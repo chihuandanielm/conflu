@@ -545,10 +545,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "broken",
         "checkedOn": "2026-12-01",
-        "httpStatus": null,
-        "note": "Site refused the automated check (timed out); open it by hand."
+        "httpStatus": 502,
+        "finalUrl": "http://aiaa.org/",
+        "note": "Link failed (HTTP 502); needs a new URL."
       },
       "tags": []
     },
