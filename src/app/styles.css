@@ -204,32 +204,32 @@ a { color: var(--violet); text-decoration-color: var(--violet); }
    starting before the last has finished, all on one strong ease-out (--glide). Screens crossfade, nothing cuts.
    Nothing overshoots: small marks settle in (--settle), step 1's questions dissolve (--dissolve). Movement is transform
    and opacity; the map's strokes trace once.
-   Each piece's delay is its --d. Until a step plays, its pieces wait unseen; with reduced motion they show finished. */
+   Each piece's delay is its --d. Durations stretch with --pace (Story.tsx sets it: the story plays at 70% speed). Until a step plays, its pieces wait unseen; with reduced motion they show finished. */
 .story { --glide: cubic-bezier(0.23, 1, 0.32, 1); --settle: cubic-bezier(0.22, 1, 0.36, 1); --dissolve: cubic-bezier(0.45, 0, 0.55, 1); }
 .story-step:not([data-play]) :is(.sa, .story-meter .grid > span, .story-map svg > *, .story-map li > *) { opacity: 0; }
-.story-step[data-play] .sa-frame { animation: sa-frame 900ms var(--glide) var(--d, 0ms) both; }
-.story-step[data-play] .sa-rise { animation: sa-rise 800ms var(--glide) var(--d, 0ms) both; }
-.story-step[data-play] .sa-left { animation: sa-left 800ms var(--glide) var(--d, 0ms) both; }
-.story-step[data-play] .sa-open { animation: sa-open 900ms var(--glide) var(--d, 0ms) both; }
-.story-step[data-play] .sa-pop { animation: sa-pop 700ms var(--settle) var(--d, 0ms) both; }
-.story-step[data-play] .sa-snap { animation: sa-snap 800ms var(--settle) var(--d, 0ms) both; }
-.story-step[data-play] .story-meter .grid > span { animation: sa-pop 600ms var(--settle) var(--d, 0ms) both; }
+.story-step[data-play] .sa-frame { animation: sa-frame calc(900ms * var(--pace, 1)) var(--glide) var(--d, 0ms) both; }
+.story-step[data-play] .sa-rise { animation: sa-rise calc(800ms * var(--pace, 1)) var(--glide) var(--d, 0ms) both; }
+.story-step[data-play] .sa-left { animation: sa-left calc(800ms * var(--pace, 1)) var(--glide) var(--d, 0ms) both; }
+.story-step[data-play] .sa-open { animation: sa-open calc(900ms * var(--pace, 1)) var(--glide) var(--d, 0ms) both; }
+.story-step[data-play] .sa-pop { animation: sa-pop calc(700ms * var(--pace, 1)) var(--settle) var(--d, 0ms) both; }
+.story-step[data-play] .sa-snap { animation: sa-snap calc(800ms * var(--pace, 1)) var(--settle) var(--d, 0ms) both; }
+.story-step[data-play] .story-meter .grid > span { animation: sa-pop calc(600ms * var(--pace, 1)) var(--settle) var(--d, 0ms) both; }
 /* Step 1's questions share one place and dissolve into each other: the old one fades out while the next fades in, at the
    same pace, so there's never an empty frame and nothing moves sideways. A pick's violet fades in. */
-.story-sheet { grid-area: 1 / 1; transition: opacity 600ms var(--dissolve); will-change: opacity; }
+.story-sheet { grid-area: 1 / 1; transition: opacity calc(600ms * var(--pace, 1)) var(--dissolve); will-change: opacity; }
 .story-sheet:not([data-state=on]) { opacity: 0; }
-.story-q [role=radio] { transition: background-color 550ms var(--dissolve), color 550ms var(--dissolve), border-color 550ms var(--dissolve); }
+.story-q [role=radio] { transition: background-color calc(550ms * var(--pace, 1)) var(--dissolve), color calc(550ms * var(--pace, 1)) var(--dissolve), border-color calc(550ms * var(--pace, 1)) var(--dissolve); }
 /* A window whose screen runs on below fades out at the bottom instead of stopping at a hard edge. */
 .story-fade { -webkit-mask-image: linear-gradient(#000 calc(100% - 96px), transparent); mask-image: linear-gradient(#000 calc(100% - 96px), transparent); }
 /* The map draws itself: streams trace (normalised to pathLength 1), dots and names arrive semester by semester. */
 .story-map path[pathLength] { stroke-dasharray: 1; }
-.story-step[data-play] .story-map path[pathLength] { animation: sa-draw 1000ms cubic-bezier(0.65, 0, 0.35, 1) var(--d, 0ms) both; }
-.story-step[data-play] .story-map svg > :is(g, circle, line, text) { animation: sa-fade 600ms var(--glide) var(--d, 0ms) both; }
-.story-step[data-play] .story-map svg > circle { transform-box: fill-box; transform-origin: center; animation: sa-pop 640ms var(--settle) var(--d, 0ms) both; }
-.story-step[data-play] .story-map li > * { animation: sa-rise 700ms var(--glide) var(--d, 0ms) both; }
+.story-step[data-play] .story-map path[pathLength] { animation: sa-draw calc(1000ms * var(--pace, 1)) cubic-bezier(0.65, 0, 0.35, 1) var(--d, 0ms) both; }
+.story-step[data-play] .story-map svg > :is(g, circle, line, text) { animation: sa-fade calc(600ms * var(--pace, 1)) var(--glide) var(--d, 0ms) both; }
+.story-step[data-play] .story-map svg > circle { transform-box: fill-box; transform-origin: center; animation: sa-pop calc(640ms * var(--pace, 1)) var(--settle) var(--d, 0ms) both; }
+.story-step[data-play] .story-map li > * { animation: sa-rise calc(700ms * var(--pace, 1)) var(--glide) var(--d, 0ms) both; }
 /* A step ticked off: the tick pops, the line strikes through, left to right. */
-.story-tick:checked { animation: sa-pop 520ms var(--settle); }
-.story-strike { background: linear-gradient(var(--green), var(--green)) no-repeat 0 58% / 0% 2px; transition: background-size 520ms var(--glide); }
+.story-tick:checked { animation: sa-pop calc(520ms * var(--pace, 1)) var(--settle); }
+.story-strike { background: linear-gradient(var(--green), var(--green)) no-repeat 0 58% / 0% 2px; transition: background-size calc(520ms * var(--pace, 1)) var(--glide); }
 .story-strike[data-done] { background-size: 100% 2px; }
 .story-step[data-settled] :is(*, *::before, *::after) { animation: none !important; }
 @keyframes sa-frame { from { opacity: 0; transform: translateY(28px) scale(0.985); } }
