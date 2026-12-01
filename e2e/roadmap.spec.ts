@@ -214,7 +214,7 @@ for (const phone of [false, true]) {
     await expect(page.getByText("A confluence of streams will carry you toward your goal")).toBeVisible();
     await expect(page.getByText("no account needed")).toHaveCount(0);
     await expect(page.getByText("No sign-up or account needed")).toBeVisible();
-    await expect(page.getByRole("heading", { level: 2, name: "Visualize your plan" })).toBeAttached();
+    await expect(page.getByRole("heading", { level: 2, name: "Visualize your goal" })).toBeAttached();
     await expect(page.getByRole("img", { name: "conflu" })).toBeVisible();
     for (const gone of ["confluence.txt", "fig. 1", "free · no account"]) await expect(page.getByText(gone, { exact: true })).toHaveCount(0);
     await expect(page.getByRole("button", { name: /sample plan/ })).toHaveCount(0);
@@ -238,10 +238,10 @@ for (const phone of [false, true]) {
       // Nothing has played before it's seen.
       await expect(picked).toHaveCount(0);
       await expect(step(1)).not.toHaveAttribute("data-play");
-      // Step 1 plays once its window is in view: a campus, then 5 hours, picked in violet; "your pick" in the window's bar.
+      // Step 1 plays once its window is in view: a campus, a career goal, then 5 hours, each picked in violet.
       await scrollDown(page, (await topOf(page, '[data-story-step="1"]')) - 40);
       await expect(step(1)).toHaveAttribute("data-play", "");
-      await expect(picked).toHaveText(["Rutgers–New Brunswick", "Software engineering", "5 hours a week outside class"], { timeout: 4000 });
+      await expect(picked).toHaveText(["Rutgers–New Brunswick", "Software engineering", "5 hours a week outside class"], { timeout: 9000 });
       await expect.poll(() => picked.last().evaluate((el) => getComputedStyle(el).backgroundColor)).toBe("rgb(84, 86, 132)");
       // Steps 2 to 4, scrolling on: Do this now, the whole map, the steps ticked off in verdigris.
       for (const n of [2, 3, 4]) await scrollDown(page, (await topOf(page, `[data-story-step="${n}"]`)) - 40);

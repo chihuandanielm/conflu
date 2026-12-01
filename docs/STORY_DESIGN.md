@@ -92,6 +92,16 @@ On a phone, step 4's list and the finished plan were cut off at the window's edg
 - **Nothing cut off.** Steps 2, 3 and 4 are as tall as their screens. The question screens show only their question line, so on a phone the picks stay in the window. On a phone the finished plan takes the full width (out past the spine) and a fixed 640 px height.
 - **The spine glides.** Its growth is smoothed with a spring, so it follows the scroll without stepping on each wheel notch.
 
+### Revision 4: calmer, even pacing (2026-12-01)
+
+The owner found step 1 choppy: each question moved differently. A frame-by-frame capture (every 100 ms) showed why:
+- the window went **completely empty** for a moment between questions (the old one had faded out before the next came in);
+- the progress caption **jumped** "Step 1 of 8", "3 of 8", "7 of 8", and the fish leapt with it;
+- only the first question's options cascaded in; the others appeared at once;
+- picks **dipped** in scale, and the corner marks **overshot**.
+
+**Now:** the three questions share one place and **dissolve** into each other (600 ms, symmetrical ease, no movement), so one is always visible. Each has the same rhythm: shown, its answer fades to violet (550 ms) at +1.1 s, the next question 1 s later. The gauge belongs to each question, so it dissolves with it and counts **1, 2, 3 of 3**. Across the whole story nothing overshoots any more: small marks **settle** in (`cubic-bezier(0.22,1,0.36,1)`, from 85% scale), corners from 104%, and the finale's ring eases in. Step 1 now takes about 6 s and settles at 7 s.
+
 ## 4. Layout (revision 2)
 
 - **Laptop (900 px and wider):** the spine in a narrow gutter on the left; the caption (about 4 parts) and the window (about 7 parts) side by side. The question window is up to 540 px tall and fades out at the bottom; the others are as tall as their screens.
@@ -104,11 +114,11 @@ On a phone, step 4's list and the finished plan were cut off at the window's edg
 Plain, short, no hype (the owner's standing rule).
 
 - **Intro:** "How it works" (the line under it was removed on 2026-11-26, at the owner's request).
-- **Step 1, "Tell it where you are":** "Your campus, major, year, the career you want, and your free time. About 3 minutes, no account, and it works for other schools too."
+- **Step 1, "Tell it where you are":** the title alone (its sentence was removed on 2026-12-01, at the owner's request).
 - **Step 2, "Get what to do now":** "This semester's goals, sized to your free hours, with one thing to do first and where to go for it."
 - **Step 3, "See the whole path":** "Every goal joins the river in the semester it starts, all the way to your goal."
 - **Step 4, "Do it, one step at a time":** "Every goal breaks into small steps, from real guides. Tick them off as you go."
-- **End, "Your plan, start to finish":** "Every semester to graduation, with the places to go, a map, resources and your major's courses. This one is the sample student's." (No button here: the closing panel, just after, has it.)
+- **End, "Your plan, start to finish":** "Every semester to graduation, with the places to go, a map, resources and your major's courses." ("This one is the sample student's." was removed on 2026-12-01.) (No button here: the closing panel, just after, has it.)
 
 ## 6. Accessibility
 
