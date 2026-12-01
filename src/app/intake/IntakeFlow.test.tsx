@@ -17,7 +17,7 @@ describe("IntakeFlow", () => {
 
   it("starts on the landing, and Build my plan fades it out, then records that the student is in college", async () => {
     render(<IntakeFlow onBuild={() => {}} />);
-    expect(screen.getByRole("heading", { level: 1, name: "Know what to do now." })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1, name: "You know your goal, see how to get there." })).toBeInTheDocument();
     // How it works (the story, tested in landing/story), then the numbers behind the site.
     expect(screen.getByRole("heading", { level: 2, name: "How it works" })).toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "The whole path, as a map" })).toBeNull();
@@ -27,7 +27,7 @@ describe("IntakeFlow", () => {
     expect(screen.getAllByRole("button", { name: /^Build my plan/ })).toHaveLength(2);
     fireEvent.click(screen.getAllByRole("button", { name: /^Build my plan/ })[0]); await act(async () => {});
     // The words fade, then the questions fade in.
-    expect(heading()).toBe("Know what to do now.");
+    expect(heading()).toBe("You know your goal, see how to get there.");
     await leaveLanding();
     expect(heading()).toBe("What do you study?");
     expect(saved().status).toBe("college-student");
