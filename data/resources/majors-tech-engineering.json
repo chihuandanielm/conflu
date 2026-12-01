@@ -545,11 +545,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-01",
-        "httpStatus": 502,
-        "finalUrl": "http://aiaa.org/",
-        "note": "Link failed (HTTP 502); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },

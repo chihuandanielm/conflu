@@ -89,9 +89,9 @@ export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinu
             <div className={`relative z-[1] ${paints ? "landing-words" : ""}`}>
               <p className="kicker">for college students</p>
               <h1 ref={h1} tabIndex={-1} className="mt-5 text-[clamp(3rem,1.8rem+4.6vw,5.5rem)] leading-[0.9] tracking-[-0.01em] text-ink">
-                Know what to do <span className="mt-[0.06em] inline-block bg-sand px-[0.12em] pb-[0.08em] leading-[0.92] text-ink">now.</span>
+                You know your goal, see how to{" "}<span className="mt-[0.06em] inline-block bg-sand px-[0.12em] pb-[0.08em] leading-[0.92] text-ink">get there.</span>
               </h1>
-              <p className="mt-6 max-w-[30em]">Tell it your major, your year and your career goal. You get a plan for each semester, with proper resources and programs in about 3 minutes.</p>
+              <p className="mt-6 max-w-[30em]">Know where you stand, then tell Conflu your end goal, and you'll get a structured plan with clear resources.</p>
               <div className="mt-8 flex flex-col items-stretch gap-2.5 min-[520px]:items-start">
                 {cta(primary.label, primary.go)}
                 {(onContinuePlan || hasProgress) && (

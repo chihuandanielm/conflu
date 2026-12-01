@@ -14,7 +14,7 @@ const heading = (page: Page) => page.getByRole("heading", { level: 1 });
 test("CS sophomore on the software track: intake to plan, mark done, PDF", async ({ page }) => {
   const seen = watch(page);
   await page.goto("./");
-  await expect(heading(page)).toHaveText("Know what to do now.");
+  await expect(heading(page)).toHaveText("You know your goal, see how to get there.");
   // The landing's painted scene is a canvas; the old session river is gone everywhere.
   await expect(page.locator("canvas")).toHaveCount(1);
   await expect(page.locator("canvas[data-river]")).toHaveCount(0);
@@ -210,7 +210,7 @@ for (const phone of [false, true]) {
   test(`landing and how it works${phone ? " @phone" : ""}`, async ({ page }) => {
     const w = watch(page);
     await page.goto("./");
-    await expect(heading(page)).toHaveText("Know what to do now.");
+    await expect(heading(page)).toHaveText("You know your goal, see how to get there.");
     await expect(page.getByText("A confluence of streams will carry you toward your goal")).toBeVisible();
     await expect(page.getByText("no account needed")).toHaveCount(0);
     await expect(page.getByText("No sign-up or account needed")).toBeVisible();
