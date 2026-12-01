@@ -4,8 +4,8 @@ import { App } from "../../App.tsx";
 import { SAMPLE_ANSWERS } from "../../state/sample.ts";
 
 const story = () => screen.getByRole("region", { name: "How it works" });
-const STEPS = [
-  ["Tell it where you are", "Your campus, major, year, the career you want, and your free time. About 3 minutes, no account, and it works for other schools too."],
+const STEPS: [string, string | null][] = [
+  ["Tell it where you are", null],
   ["Get what to do now", "This semester's goals, sized to your free hours, with one thing to do first and where to go for it."],
   ["See the whole path", "Every goal joins the river in the semester it starts, all the way to your goal."],
   ["Do it, one step at a time", "Every goal breaks into small steps, from real guides. Tick them off as you go."],
@@ -22,8 +22,11 @@ describe("How it works (the landing's story, docs/STORY_DESIGN.md)", () => {
     expect(within(story()).queryByText(/One student/)).toBeNull();
     const h3 = within(story()).getAllByRole("heading", { level: 3 }).map((h) => h.textContent);
     expect(h3).toEqual([...STEPS.map(([t]) => t), "Your plan, start to finish"]);
-    for (const [, text] of STEPS) expect(within(story()).getByText(text)).toBeInTheDocument();
-    expect(within(story()).getByText(/^Every semester to graduation, with the places to go, a map, resources and your major's courses\. This one is the sample student's\.$/)).toBeInTheDocument();
+    for (const [, text] of STEPS) if (text) expect(within(story()).getByText(text)).toBeInTheDocument();
+    // Step 1 is its title alone.
+    expect(within(story()).queryByText(/Your campus, major, year/)).toBeNull();
+    expect(within(story()).getByText(/^Every semester to graduation, with the places to go, a map, resources and your major's courses\.$/)).toBeInTheDocument();
+    expect(within(story()).queryByText(/This one is the sample student's/)).toBeNull();
     expect(within(story()).queryByRole("button", { name: /^Build my plan/ })).toBeNull();
     // The old in-place sample is gone.
     expect(screen.queryByRole("button", { name: /sample plan/ })).toBeNull();
@@ -55,11 +58,11 @@ describe("How it works (the landing's story, docs/STORY_DESIGN.md)", () => {
     // In this test browser everything is "in view" at once, so each scene plays on its clock and then settles.
     expect(steps.every((s) => s.hasAttribute("data-play"))).toBe(true);
     const step1 = steps[0].querySelector("[inert]") as HTMLElement;
-    await act(async () => { await new Promise((r) => setTimeout(r, 4200)); });
+    await act(async () => { await new Promise((r) => setTimeout(r, 7400)); });
     expect(within(step1).getAllByRole("radio", { checked: true, hidden: true }).map((r) => r.textContent)).toEqual(["Rutgers–New Brunswick", "Software engineering", "5 hours a week outside class"]);
     expect(steps.every((s) => s.hasAttribute("data-settled"))).toBe(true);
     expect(steps[3].textContent).toMatch(/(\d) of \1 done/);
-  }, 10_000);
+  }, 15_000);
 
   it("draws the whole map in its window: the map isn't cropped or slid inside a fixed frame", () => {
     const { container } = render(<App />);
@@ -102,4 +105,22 @@ describe("How it works leaves the keyboard alone", () => {
       expect(e.defaultPrevented).toBe(false);
     }
   });
+});
+
+describe("Step 1's questions", () => {
+  it("count up evenly (1, 2, 3 of 3), one showing at a time, each answered before the next", async () => {
+    const { container } = render(<App />);
+    const sheets = () => [...container.querySelectorAll<HTMLElement>('[data-story-step="1"] .story-sheet')];
+    expect(sheets().map((s) => s.textContent!.match(/Question \d of 3/)![0])).toEqual(["Question 1 of 3", "Question 2 of 3", "Question 3 of 3"]);
+    // Exactly one question is showing at any moment, and they take turns in order.
+    const seen: number[] = [];
+    for (let t = 0; t < 7600; t += 200) {
+      const on = sheets().map((s) => s.dataset.state === "on");
+      expect(on.filter(Boolean)).toHaveLength(1);
+      const i = on.indexOf(true);
+      if (seen.at(-1) !== i) seen.push(i);
+      await act(async () => { await new Promise((r) => setTimeout(r, 200)); });
+    }
+    expect(seen).toEqual([0, 1, 2]);
+  }, 20_000);
 });

@@ -69,7 +69,6 @@ export function Story() {
           <motion.span style={{ scaleY: grown }} className="absolute top-0 left-1/2 h-full w-[1.5px] origin-top -translate-x-1/2 bg-blue will-change-transform" />
         </div>
         <Step n={1} title="Tell it where you are" accent="violet" mark="your pick" reduced={reduced} fixed
-          text="Your campus, major, year, the career you want, and your free time. About 3 minutes, no account, and it works for other schools too."
           shows="the question screens, where a campus, then a career goal, then 5 free hours a week are picked in violet.">
           {(s) => <IntakeScene {...s} />}
         </Step>
@@ -96,7 +95,7 @@ export function Story() {
 
 /** One step: spine gutter (its dot) | caption | frozen screen in a window. Plays once when it comes into view. */
 function Step({ n, title, text, shows, accent, mark, reduced, fixed = false, children }: {
-  n: number; title: string; text: string; shows: string; accent: Accent; mark: string; reduced: boolean;
+  n: number; title: string; text?: string; shows: string; accent: Accent; mark: string; reduced: boolean;
   /** A fixed-height window whose screen fades out at the bottom (the question screens, which run long). Otherwise the
    *  window is as tall as its screen, so nothing is ever cut off. */
   fixed?: boolean; children: (s: Scene) => ReactNode;
@@ -121,7 +120,7 @@ function Step({ n, title, text, shows, accent, mark, reduced, fixed = false, chi
         <div className="min-[900px]:max-w-[22em]">
           <p className="kicker sa sa-rise" style={d(0)}>step {n}</p>
           <h3 id={`story-${n}`} className="sa sa-rise mt-3 text-[clamp(1.6rem,1.2rem+1.8vw,2.75rem)] leading-[1]" style={d(70)}>{title}</h3>
-          <p className="sa sa-rise mt-3 max-[899px]:text-small" style={d(140)}>{text}</p>
+          {text && <p className="sa sa-rise mt-3 max-[899px]:text-small" style={d(140)}>{text}</p>}
           <p className="sr-only">Beside it is a picture of {shows}</p>
         </div>
         {/* The frozen screen: real components, nothing to click or tab to, hidden from screen readers (the caption says it). */}
@@ -135,9 +134,9 @@ function Step({ n, title, text, shows, accent, mark, reduced, fixed = false, chi
 }
 
 /** When each step's callout lands (ms after its scene starts): the corners snap in and the bar shows its label. */
-const CALLOUT = [3300, 2000, 2200, 2500];
+const CALLOUT = [6100, 2000, 2200, 2500];
 /** When every scene has finished (the last callout plus its animation). */
-const SETTLE = 3900;
+const SETTLE = 7000;
 const SWATCH: Record<Accent, string> = { violet: "bg-violet", sand: "border-ochre bg-sand", blue: "bg-blue", green: "bg-green" };
 
 /** The callout's label, in the window's title bar: a swatch of the colour the step teaches, and its job. */
@@ -172,42 +171,36 @@ function useStagger(root: React.RefObject<HTMLElement | null>, selector: string,
 }
 
 /**
- * Step 1: three question screens, one after another, crossfading like turning pages: the campus options cascade in and
- * one is pressed and turns violet; the career goal; then the free hours. The corners snap round the last answer.
+ * Step 1: three questions, one at a time, at an even pace. Each shows, then its answer fills violet, then it dissolves
+ * into the next in place (no slide, no empty frame between them). The progress gauge belongs to each screen, so it
+ * dissolves with it and counts 1, 2, 3. The corners settle round the last answer.
  */
 function IntakeScene({ play, reduced }: Scene) {
-  // pick campus, to goal, pick goal, to hours, pick hours
-  const beat = useBeats(play, reduced, [900, 1350, 1950, 2400, 2950]);
-  const root = useRef<HTMLDivElement>(null);
-  useStagger(root, ".story-cascade [role=radio]", 260, 60);
+  // Every question gets the same rhythm: shown, its pick at +1.1 s, the next question 1 s later.
+  const beat = useBeats(play, reduced, [1100, 2100, 3300, 4300, 5500]);
   const schools = uiIntake.school.options.map((o) => ({ value: o.id, label: o.label, note: "note" in o ? (o.note as string) : undefined }));
   // Just the question lines (no help text), so on a phone the answers being picked stay inside the window.
   const goals = tracksForMajor(SAMPLE_ANSWERS.majorId).suggested.map((t) => ({ value: t.id, label: t.name }));
   const hours = intake.weeklyHours.map((h) => ({ value: h, label: `${h} hours a week outside class` }));
-  const sheet = (at: number, leaves?: number) => `story-press absolute inset-x-0 top-0 ${leaves !== undefined && beat >= leaves ? "story-out" : beat >= at ? "story-in" : "story-wait"}`;
-  return (
-    <div ref={root} className="absolute inset-0 px-[clamp(10px,3vw,28px)] pt-4">
-      <ProgressBar label="Intake progress" max={8} value={beat >= 4 ? 7 : beat >= 2 ? 3 : 1} caption={`Step ${beat >= 4 ? 7 : beat >= 2 ? 3 : 1} of 8`} />
-      <div className="relative mt-3">
-        <div className={`story-cascade ${sheet(0, 2)}`}>
-          <QuestionShell copy={{ question: COPY.school.question }} headingId="story-q-school" focusHeading={false} keyHint={false} onBack={noop} onContinue={noop}>
-            <SingleChoice numberKeys={false} labelledBy="story-q-school" choices={schools} value={beat >= 1 ? "rutgers-nb" : undefined} onSelect={noop} />
-          </QuestionShell>
-        </div>
-        <div className={sheet(2, 4)}>
-          <QuestionShell copy={{ question: COPY.track.question }} headingId="story-q-goal" focusHeading={false} keyHint={false} onBack={noop} onContinue={noop}>
-            <SingleChoice numberKeys={false} labelledBy="story-q-goal" choices={goals} value={beat >= 3 ? SAMPLE_ANSWERS.trackId : undefined} onSelect={noop} />
-          </QuestionShell>
-        </div>
-        <div className={sheet(4)}>
-          <QuestionShell copy={{ question: "How much time do you have?" }} headingId="story-q-time"
-            focusHeading={false} keyHint={false} onBack={noop} onContinue={noop}>
-            <Corners at={CALLOUT[0]}>
-              <SingleChoice numberKeys={false} labelledBy="story-q-time" choices={hours} value={beat >= 5 ? 5 : undefined} onSelect={noop} />
-            </Corners>
-          </QuestionShell>
-        </div>
+  // Which question is showing: 0 campus, 1 career goal, 2 hours.
+  const at = beat >= 4 ? 2 : beat >= 2 ? 1 : 0;
+  const state = (q: number) => (q === at ? "on" : q < at ? "gone" : "wait");
+  const screen = (q: number, id: string, question: string, body: ReactNode) => (
+    <div className="story-sheet story-q" data-state={state(q)}>
+      <ProgressBar label="Intake progress" max={3} value={q + 1} caption={`Question ${q + 1} of 3`} />
+      <div className="mt-3">
+        <QuestionShell copy={{ question }} headingId={id} focusHeading={false} keyHint={false} onBack={noop} onContinue={noop}>{body}</QuestionShell>
       </div>
+    </div>
+  );
+  return (
+    <div className="absolute inset-0 grid content-start px-[clamp(10px,3vw,28px)] pt-4">
+      {screen(0, "story-q-school", COPY.school.question,
+        <SingleChoice numberKeys={false} labelledBy="story-q-school" choices={schools} value={beat >= 1 ? "rutgers-nb" : undefined} onSelect={noop} />)}
+      {screen(1, "story-q-goal", COPY.track.question,
+        <SingleChoice numberKeys={false} labelledBy="story-q-goal" choices={goals} value={beat >= 3 ? SAMPLE_ANSWERS.trackId : undefined} onSelect={noop} />)}
+      {screen(2, "story-q-time", "How much time do you have?",
+        <Corners at={CALLOUT[0]}><SingleChoice numberKeys={false} labelledBy="story-q-time" choices={hours} value={beat >= 5 ? 5 : undefined} onSelect={noop} /></Corners>)}
     </div>
   );
 }
@@ -317,12 +310,12 @@ function Finale({ ref, sample, reduced }: { ref: React.Ref<HTMLElement>; sample:
   return (
     <section ref={setRefs} aria-labelledby="story-end" className="relative flex gap-3 pb-12 min-[900px]:gap-8 min-[760px]:pb-[72px]">
       <div className="relative w-3.5 flex-none min-[900px]:w-5">
-        {/* The last stretch of the spine draws once as the finale enters, then the ring pops: the logo's goal. */}
+        {/* The last stretch of the spine draws once as the finale enters, then the ring settles in: the logo's goal. */}
         <motion.span aria-hidden="true" initial={reduced ? false : { scaleY: 0 }} whileInView={{ scaleY: 1 }} viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.45, ease: EASE }}
           className="absolute top-0 left-1/2 h-12 w-[1.5px] origin-top -translate-x-1/2 bg-blue will-change-transform" />
-        <motion.span aria-hidden="true" initial={reduced ? false : { scale: 0.3, opacity: 0 }} whileInView={{ scale: 1, opacity: 1 }} viewport={{ once: true, amount: 0.6 }}
-          transition={{ type: "spring", stiffness: 420, damping: 16, delay: reduced ? 0 : 0.4 }}
+        <motion.span aria-hidden="true" initial={reduced ? false : { scale: 0.7, opacity: 0 }} whileInView={{ scale: 1, opacity: 1 }} viewport={{ once: true, amount: 0.6 }}
+          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: reduced ? 0 : 0.4 }}
           className="absolute top-12 left-1/2 -ml-3 -mt-3 h-6 w-6 rounded-full border-2 border-green bg-sage">
           <span aria-hidden="true" className="absolute inset-[4px] rounded-full bg-green" />
         </motion.span>
@@ -330,7 +323,7 @@ function Finale({ ref, sample, reduced }: { ref: React.Ref<HTMLElement>; sample:
       <div className="min-w-0 flex-1 pt-8">
         <p className="kicker">the result</p>
         <h3 id="story-end" tabIndex={-1} className="mt-3 text-[clamp(1.6rem,1.2rem+1.8vw,2.75rem)] leading-[1]">Your plan, start to finish</h3>
-        <p className="mt-3 max-w-[36em]">Every semester to graduation, with the places to go, a map, resources and your major's courses. This one is the sample student's.</p>
+        <p className="mt-3 max-w-[36em]">Every semester to graduation, with the places to go, a map, resources and your major's courses.</p>
         <p className="sr-only">Below is a picture of the sample student's finished plan, as it appears on the results page.</p>
         <motion.div aria-hidden="true" inert initial={reduced ? false : { opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }}
           transition={{ duration: 0.7, ease: EASE }}

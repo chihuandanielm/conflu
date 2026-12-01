@@ -20,9 +20,9 @@ describe("the landing's words and buttons", () => {
     expect(within(numbers).queryByText(/^0$/)).toBeNull();
   });
 
-  it("closes on 'Visualize your plan' with the one button after the story", () => {
+  it("closes on 'Visualize your goal' with the one button after the story", () => {
     render(<App />);
-    const panel = screen.getByRole("heading", { level: 2, name: "Visualize your plan" }).closest("section")!;
+    const panel = screen.getByRole("heading", { level: 2, name: "Visualize your goal" }).closest("section")!;
     expect(within(panel).getByRole("button", { name: /^Build my plan/ })).toBeInTheDocument();
     expect(screen.queryByText("Start your plan.")).toBeNull();
   });

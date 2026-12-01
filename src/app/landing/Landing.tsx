@@ -131,7 +131,7 @@ export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinu
           </section>
 
           <section className="flex flex-wrap items-center justify-between gap-6 border-[1.5px] border-blue bg-sand px-5 py-10 text-ink min-[760px]:px-14 min-[760px]:py-16">
-            <h2 className="text-[2.75rem] leading-none text-ink min-[760px]:text-[4rem]">Visualize your plan</h2>
+            <h2 className="text-[2.75rem] leading-none text-ink min-[760px]:text-[4rem]">Visualize your goal</h2>
             {cta(primary.label, primary.go)}
           </section>
 
