@@ -241,11 +241,11 @@ for (const phone of [false, true]) {
       // Step 1 plays once its window is in view: a campus, a career goal, then 5 hours, each picked in violet.
       await scrollDown(page, (await topOf(page, '[data-story-step="1"]')) - 40);
       await expect(step(1)).toHaveAttribute("data-play", "");
-      await expect(picked).toHaveText(["Rutgers–New Brunswick", "Software engineering", "5 hours a week outside class"], { timeout: 9000 });
+      await expect(picked).toHaveText(["Rutgers–New Brunswick", "Software engineering", "5 hours a week outside class"], { timeout: 13000 });
       await expect.poll(() => picked.last().evaluate((el) => getComputedStyle(el).backgroundColor)).toBe("rgb(84, 86, 132)");
       // Steps 2 to 4, scrolling on: Do this now, the whole map, the steps ticked off in verdigris.
       for (const n of [2, 3, 4]) await scrollDown(page, (await topOf(page, `[data-story-step="${n}"]`)) - 40);
-      await expect(step(4).getByText(/^(\d) of \1 done$/)).toBeVisible({ timeout: 4000 });
+      await expect(step(4).getByText(/^(\d) of \1 done$/)).toBeVisible({ timeout: 8000 });
       await expect(step(2).locator("[inert]").getByText("Do this now", { exact: true })).toBeVisible();
       // Forward only: back up at the map, it is whole, drawn and in its window; nothing has rewound.
       await page.evaluate(() => scrollTo(0, document.querySelector('[data-story-step="3"]')!.getBoundingClientRect().top + scrollY - 20));

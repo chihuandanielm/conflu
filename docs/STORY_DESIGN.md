@@ -102,6 +102,10 @@ The owner found step 1 choppy: each question moved differently. A frame-by-frame
 
 **Now:** the three questions share one place and **dissolve** into each other (600 ms, symmetrical ease, no movement), so one is always visible. Each has the same rhythm: shown, its answer fades to violet (550 ms) at +1.1 s, the next question 1 s later. The gauge belongs to each question, so it dissolves with it and counts **1, 2, 3 of 3**. Across the whole story nothing overshoots any more: small marks **settle** in (`cubic-bezier(0.22,1,0.36,1)`, from 85% scale), corners from 104%, and the finale's ring eases in. Step 1 now takes about 6 s and settles at 7 s.
 
+### Revision 5: 70% speed (2026-12-01)
+
+The owner found it all still a bit quick. Every delay, beat and duration in the story is now stretched by one constant, `PACE = 1 / 0.7` in `Story.tsx` (the CSS reads it as `--pace`), so the whole story plays at 70% of its previous speed and stays in proportion. Step 1 now takes about 8 s and settles at 10 s; the other steps 3–4 s. To retune, change `PACE` alone.
+
 ## 4. Layout (revision 2)
 
 - **Laptop (900 px and wider):** the spine in a narrow gutter on the left; the caption (about 4 parts) and the window (about 7 parts) side by side. The question window is up to 540 px tall and fades out at the bottom; the others are as tall as their screens.

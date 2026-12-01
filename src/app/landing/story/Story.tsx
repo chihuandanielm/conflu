@@ -26,8 +26,14 @@ const noop = () => {};
 const EASE = [0.22, 0.61, 0.36, 1] as const;
 type Accent = "violet" | "sand" | "blue" | "green";
 type Scene = { play: boolean; reduced: boolean };
+/**
+ * The story's pace: every delay, beat and duration is written at 1 and stretched by PACE. 1 / 0.7 plays it at 70% speed
+ * (the owner found it too quick). The CSS durations read it as --pace (set on the story's section).
+ */
+export const PACE = 1 / 0.7;
+const ms = (n: number) => Math.round(n * PACE);
 /** A delay for one piece of a scene (the CSS in styles.css reads it as --d). */
-const d = (ms: number) => ({ "--d": `${ms}ms` }) as CSSProperties;
+const d = (n: number) => ({ "--d": `${ms(n)}ms` }) as CSSProperties;
 
 /**
  * How it works (docs/STORY_DESIGN.md): the landing's hook. One sample student goes from the first question to a finished
@@ -54,7 +60,7 @@ export function Story() {
     end.current?.querySelector<HTMLElement>("h3")?.focus({ preventScroll: true });
   };
   return (
-    <section aria-labelledby="how-h" className="story border-t-[1.5px] border-blue pt-12 min-[760px]:pt-[72px]">
+    <section aria-labelledby="how-h" className="story border-t-[1.5px] border-blue pt-12 min-[760px]:pt-[72px]" style={{ "--pace": PACE.toFixed(3) } as CSSProperties}>
       <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
         <div>
           <h2 id="how-h" className="text-[2.625rem] leading-none min-[760px]:text-[3.5rem]">How it works</h2>
@@ -134,9 +140,9 @@ function Step({ n, title, text, shows, accent, mark, reduced, fixed = false, chi
 }
 
 /** When each step's callout lands (ms after its scene starts): the corners snap in and the bar shows its label. */
-const CALLOUT = [6100, 2000, 2200, 2500];
+const CALLOUT = [6100, 2000, 2200, 2500]; // at pace 1; d() stretches them
 /** When every scene has finished (the last callout plus its animation). */
-const SETTLE = 7000;
+const SETTLE = ms(7000);
 const SWATCH: Record<Accent, string> = { violet: "bg-violet", sand: "border-ochre bg-sand", blue: "bg-blue", green: "bg-green" };
 
 /** The callout's label, in the window's title bar: a swatch of the colour the step teaches, and its job. */
@@ -166,7 +172,7 @@ function Corners({ at, children, className = "" }: { at: number; children: React
 /** Gives each matching element in `root` a staggered --d, in document order. Runs once the scene is laid out. */
 function useStagger(root: React.RefObject<HTMLElement | null>, selector: string, start: number, step: number) {
   useEffect(() => {
-    root.current?.querySelectorAll<HTMLElement>(selector).forEach((el, i) => el.style.setProperty("--d", `${start + i * step}ms`));
+    root.current?.querySelectorAll<HTMLElement>(selector).forEach((el, i) => el.style.setProperty("--d", `${ms(start + i * step)}ms`));
   }, [root, selector, start, step]);
 }
 
@@ -177,7 +183,7 @@ function useStagger(root: React.RefObject<HTMLElement | null>, selector: string,
  */
 function IntakeScene({ play, reduced }: Scene) {
   // Every question gets the same rhythm: shown, its pick at +1.1 s, the next question 1 s later.
-  const beat = useBeats(play, reduced, [1100, 2100, 3300, 4300, 5500]);
+  const beat = useBeats(play, reduced, [1100, 2100, 3300, 4300, 5500].map(ms));
   const schools = uiIntake.school.options.map((o) => ({ value: o.id, label: o.label, note: "note" in o ? (o.note as string) : undefined }));
   // Just the question lines (no help text), so on a phone the answers being picked stay inside the window.
   const goals = tracksForMajor(SAMPLE_ANSWERS.majorId).suggested.map((t) => ({ value: t.id, label: t.name }));
@@ -247,7 +253,7 @@ function MapScene({ plan }: Scene & { plan: Plan }) {
       const svg = box.querySelector("svg");
       if (!svg) return;
       const h = svg.getBoundingClientRect().height || 1, top = svg.getBoundingClientRect().top;
-      const at = (el: Element, extra = 0) => `${Math.round(300 + ((el.getBoundingClientRect().top - top) / h) * 1300 + extra)}ms`;
+      const at = (el: Element, extra = 0) => `${ms(300 + ((el.getBoundingClientRect().top - top) / h) * 1300 + extra)}ms`;
       svg.querySelectorAll<SVGElement>(":scope > *").forEach((el) => {
         if (el.tagName === "path") el.setAttribute("pathLength", "1");
         el.style.setProperty("--d", at(el, el.tagName === "circle" ? 260 : 0));
@@ -273,7 +279,7 @@ function NextScene({ play, reduced, plan, term }: Scene & { plan: Plan; term: Pl
   const item = ready.find((i) => i.importance === "must") ?? ready[0];
   const how = howTo(item);
   const n = how.steps.length;
-  const beat = useBeats(play, reduced, how.steps.map((_, i) => 750 + i * (1350 / Math.max(1, n - 1))));
+  const beat = useBeats(play, reduced, how.steps.map((_, i) => ms(750 + i * (1350 / Math.max(1, n - 1)))));
   return (
     <div className="sa sa-rise px-[clamp(12px,3vw,30px)] pt-5 pb-6" style={d(200)}>
       <p className="fact">{term.label.toLowerCase()}</p>
@@ -285,7 +291,7 @@ function NextScene({ play, reduced, plan, term }: Scene & { plan: Plan; term: Pl
           <p className="fact">{beat} of {n} done</p>
         </div>
         <div className="mt-2 h-2 border-[1.5px] border-blue">
-          <div aria-hidden="true" className="h-full origin-left bg-green transition-transform duration-[420ms] ease-confluence" style={{ transform: `scaleX(${beat / Math.max(1, n)})` }} />
+          <div aria-hidden="true" className="h-full origin-left bg-green transition-transform ease-confluence" style={{ transform: `scaleX(${beat / Math.max(1, n)})`, transitionDuration: `${ms(420)}ms` }} />
         </div>
         <ol className="mt-2">
           {how.steps.map((s, i) => (
@@ -312,10 +318,10 @@ function Finale({ ref, sample, reduced }: { ref: React.Ref<HTMLElement>; sample:
       <div className="relative w-3.5 flex-none min-[900px]:w-5">
         {/* The last stretch of the spine draws once as the finale enters, then the ring settles in: the logo's goal. */}
         <motion.span aria-hidden="true" initial={reduced ? false : { scaleY: 0 }} whileInView={{ scaleY: 1 }} viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.45, ease: EASE }}
+          transition={{ duration: 0.45 * PACE, ease: EASE }}
           className="absolute top-0 left-1/2 h-12 w-[1.5px] origin-top -translate-x-1/2 bg-blue will-change-transform" />
         <motion.span aria-hidden="true" initial={reduced ? false : { scale: 0.7, opacity: 0 }} whileInView={{ scale: 1, opacity: 1 }} viewport={{ once: true, amount: 0.6 }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: reduced ? 0 : 0.4 }}
+          transition={{ duration: 0.7 * PACE, ease: [0.22, 1, 0.36, 1], delay: reduced ? 0 : 0.4 * PACE }}
           className="absolute top-12 left-1/2 -ml-3 -mt-3 h-6 w-6 rounded-full border-2 border-green bg-sage">
           <span aria-hidden="true" className="absolute inset-[4px] rounded-full bg-green" />
         </motion.span>
@@ -326,7 +332,7 @@ function Finale({ ref, sample, reduced }: { ref: React.Ref<HTMLElement>; sample:
         <p className="mt-3 max-w-[36em]">Every semester to graduation, with the places to go, a map, resources and your major's courses.</p>
         <p className="sr-only">Below is a picture of the sample student's finished plan, as it appears on the results page.</p>
         <motion.div aria-hidden="true" inert initial={reduced ? false : { opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }}
-          transition={{ duration: 0.7, ease: EASE }}
+          transition={{ duration: 0.7 * PACE, ease: EASE }}
           className="win pointer-events-none mt-8 h-[min(84svh,860px)] overflow-hidden select-none will-change-transform max-[899px]:-ml-[26px] max-[899px]:h-[640px]">
           <div className="win-bar win-bar--quiet"><span className="invisible">.</span></div>
           {/* The plan runs on below; it fades out rather than stopping at a hard edge. On a phone the window takes the

@@ -58,11 +58,11 @@ describe("How it works (the landing's story, docs/STORY_DESIGN.md)", () => {
     // In this test browser everything is "in view" at once, so each scene plays on its clock and then settles.
     expect(steps.every((s) => s.hasAttribute("data-play"))).toBe(true);
     const step1 = steps[0].querySelector("[inert]") as HTMLElement;
-    await act(async () => { await new Promise((r) => setTimeout(r, 7400)); });
+    await act(async () => { await new Promise((r) => setTimeout(r, 10400)); });
     expect(within(step1).getAllByRole("radio", { checked: true, hidden: true }).map((r) => r.textContent)).toEqual(["Rutgers–New Brunswick", "Software engineering", "5 hours a week outside class"]);
     expect(steps.every((s) => s.hasAttribute("data-settled"))).toBe(true);
     expect(steps[3].textContent).toMatch(/(\d) of \1 done/);
-  }, 15_000);
+  }, 25_000);
 
   it("draws the whole map in its window: the map isn't cropped or slid inside a fixed frame", () => {
     const { container } = render(<App />);
@@ -114,7 +114,7 @@ describe("Step 1's questions", () => {
     expect(sheets().map((s) => s.textContent!.match(/Question \d of 3/)![0])).toEqual(["Question 1 of 3", "Question 2 of 3", "Question 3 of 3"]);
     // Exactly one question is showing at any moment, and they take turns in order.
     const seen: number[] = [];
-    for (let t = 0; t < 7600; t += 200) {
+    for (let t = 0; t < 10800; t += 200) {
       const on = sheets().map((s) => s.dataset.state === "on");
       expect(on.filter(Boolean)).toHaveLength(1);
       const i = on.indexOf(true);
@@ -122,5 +122,5 @@ describe("Step 1's questions", () => {
       await act(async () => { await new Promise((r) => setTimeout(r, 200)); });
     }
     expect(seen).toEqual([0, 1, 2]);
-  }, 20_000);
+  }, 25_000);
 });
