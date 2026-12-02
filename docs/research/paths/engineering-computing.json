@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "civil-infrastructure-engineering",
+    "name": "Civil and infrastructure engineering",
+    "area": "engineering-computing",
+    "outcome": "license",
+    "roles": [
+      "Civil engineer (EIT) at a design or consulting firm",
+      "Transportation, structural, geotechnical, or water-resources engineer",
+      "Environmental/water engineer at a utility or consultant",
+      "Engineer at NJDOT, NJ Turnpike Authority, Port Authority, county or municipal engineering office"
+    ],
+    "entryRoute": "ABET-accredited BS in civil or environmental engineering; pass the NCEES FE exam (Engineer in Training) near graduation; about four years of supervised experience under a PE, then the PE exam for a license. The license is required to sign plans for the public.",
+    "collegeMilestones": [
+      "Choose a CEE option (structural, geotechnical, transportation, water resources/environmental, construction management) by sophomore spring",
+      "Join ASCE student chapter and a design competition team (e.g., concrete canoe/steel bridge) by sophomore year",
+      "Land a summer internship with a consulting firm or public agency after junior year",
+      "Take the FE exam in the last term before graduating (offered in NJ each semester)",
+      "Learn AutoCAD/Civil 3D and a structural or hydraulic analysis tool through coursework or the internship"
+    ],
+    "recruiterFocus": "Employers look for an ABET degree, FE passed or scheduled (EIT status), internship or co-op experience, and familiarity with design software; public agencies also weigh licensure track and writing.",
+    "typicalMajors": [
+      "Civil Engineering",
+      "environmental engineering (CEE option)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "mechanical-engineering",
+        "bridge": "Structures/fluids electives, FE exam (Civil or Other discipline), internship at a consulting firm; PE still requires qualifying experience"
+      },
+      {
+        "major": "Environmental Sciences",
+        "bridge": "Not an engineering degree, so PE route is longer in most states; fits environmental consulting/compliance roles with GIS and hydrology courses"
+      },
+      {
+        "major": "Urban Planning and Design",
+        "bridge": "Transportation planning roles alongside engineers; GIS, traffic data analysis; engineering license not available without an engineering degree"
+      }
+    ],
+    "pay": "BLS OOH: civil engineers median $99,590 (May 2024); employment +5% 2024-34 (faster than average). Environmental engineers median $104,170 (May 2024), +4%.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm",
+        "supports": "Pay, outlook, bachelor's in civil engineering typical; state license needed to serve the public",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://cee.rutgers.edu/civil-engineering-undergraduate-program-0",
+        "supports": "Rutgers CE BS options: structural, geotechnical, transportation, water resources/environmental, construction management",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://soe.rutgers.edu/oas/eit",
+        "supports": "Rutgers SOE advises taking the FE in the last term; NJ offers it each semester; most civil engineers take it",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/environmental-engineers.htm",
+        "supports": "Environmental engineers pay and outlook; top employers engineering services and state government",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://yp.ieee.org/pe-certification",
+        "supports": "Licensure steps: FE -> EIT -> ~4 years under PE -> PE exam",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers SOE Professional Licensing / FE info - https://soe.rutgers.edu/oas/eit",
+      "Rutgers CEE undergraduate handbook (FE/EIT section) - https://cee.rutgers.edu/sites/default/files/2024-10/CEE Undergraduate Student Handbook 2024-2025.pdf",
+      "Rutgers CEE program page - https://cee.rutgers.edu/civil-engineering-undergraduate-program-0"
+    ],
+    "overlapsWith": [
+      "mechanical-design"
+    ],
+    "confidence": "high",
+    "gaps": "Did not confirm NJ-specific PE experience rule (decoupling) or NJ public-agency hiring programs. Could not open BLS directly (network block); figures from BLS pages as shown in search results."
+  },
+  {
+    "id": "electrical-hardware-semiconductors",
+    "name": "Electrical, hardware, and semiconductor engineering",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "Electrical engineer (power, controls, RF, test)",
+      "Hardware/embedded systems engineer",
+      "FPGA/ASIC/digital design or verification engineer",
+      "Semiconductor process, product, or test engineer",
+      "Power systems/utility engineer"
+    ],
+    "entryRoute": "BS in electrical or computer engineering (ABET); internships or co-ops; MS common for chip design. FE/PE optional, mainly relevant for power/utility work.",
+    "collegeMilestones": [
+      "Choose the electrical vs. computer engineering option by sophomore year",
+      "Build a hands-on project (microcontroller, FPGA, PCB) by end of sophomore year and put it on a resume",
+      "Join IEEE student branch or a robotics/rocketry/solar team",
+      "Hardware or embedded internship the summer after junior year",
+      "Senior capstone in your target area (embedded, power, RF, VLSI); decide on BS/MS for chip design by junior spring"
+    ],
+    "recruiterFocus": "Hardware recruiters weigh lab and project depth (circuits, embedded C, Verilog/VHDL, test equipment), internships, and GPA; chip design teams often prefer an MS.",
+    "typicalMajors": [
+      "Electrical and Computer Engineering"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Physics",
+        "bridge": "Electronics lab courses, programming (Python/C), semiconductor device or optics electives; process/test engineering roles hire physicists"
+      },
+      {
+        "major": "computer-science",
+        "bridge": "Computer architecture, embedded systems, and digital logic electives; firmware or verification roles"
+      },
+      {
+        "major": "Chemical Engineering",
+        "bridge": "Semiconductor process engineering (thin films, etch, cleanroom) through materials electives and a fab internship"
+      },
+      {
+        "major": "mechanical-engineering",
+        "bridge": "Controls/mechatronics electives for robotics and electromechanical roles"
+      }
+    ],
+    "pay": "BLS OOH: electrical and electronics engineers median $118,780 (May 2024), +7% 2024-34; computer hardware engineers median $155,020 (May 2024), +7% 2024-34.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+        "supports": "Pay and 7% growth 2024-34",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/computer-hardware-engineers.htm",
+        "supports": "Hardware engineer pay and outlook",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://ece.rutgers.edu/undergraduate-overview",
+        "supports": "Rutgers ECE has electrical and computer options; computer track prepares for hardware, embedded, FPGA careers",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.semiconductors.org/chipping-away-assessing-and-addressing-the-labor-market-gap-facing-the-u-s-semiconductor-industry/",
+        "supports": "SIA 2023: ~67,000 semiconductor technician/engineer/computer scientist jobs at risk of going unfilled by 2030; 35% engineers with 4-year degrees or CS",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers ECE undergraduate program - https://ece.rutgers.edu/undergraduate-overview",
+      "SIA Chipping Away workforce report - https://www.semiconductors.org/chipping-away-assessing-and-addressing-the-labor-market-gap-facing-the-u-s-semiconductor-industry/",
+      "IEEE Young Professionals PE guide (power engineers) - https://yp.ieee.org/pe-certification"
+    ],
+    "overlapsWith": [
+      "software-engineering",
+      "mechanical-design",
+      "research-phd"
+    ],
+    "confidence": "high",
+    "gaps": "No Rutgers ECE placement/employer data found. NY Fed shows computer engineering with high recent-grad unemployment (7.8%, 2024 data) per press coverage; not verified on the NY Fed site (blocked). Power/utility could be its own path if the lead wants an energy path."
+  },
+  {
+    "id": "ai-ml-engineering",
+    "name": "AI and machine learning engineering",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "Machine learning engineer",
+      "AI engineer (building on LLMs/models)",
+      "Applied scientist / ML research engineer",
+      "MLOps engineer"
+    ],
+    "entryRoute": "BS in CS, data science, math, statistics, or ECE plus strong software skills; many ML roles prefer an MS. Portfolio of shipped ML projects, research, or internships is the gate.",
+    "collegeMilestones": [
+      "Finish data structures, linear algebra, probability, and intro ML by end of sophomore year",
+      "Join undergraduate research in an ML lab or a Kaggle-style competition by junior year",
+      "Software or ML internship the summer after junior year",
+      "Deploy at least one ML project end to end (data, model, API) with public code",
+      "Decide on BS/MS or direct entry by junior spring"
+    ],
+    "recruiterFocus": "Employers weigh software engineering ability (coding interviews) plus math and ML depth shown through projects, publications, or internships; an MS or research experience helps for modeling roles.",
+    "typicalMajors": [
+      "computer-science",
+      "Data Science",
+      "Electrical and Computer Engineering",
+      "Mathematics",
+      "Statistics"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Cognitive Science",
+        "bridge": "Computational track courses, Python, linear algebra, ML coursework; strongest for NLP/human-AI interaction roles"
+      },
+      {
+        "major": "Physics",
+        "bridge": "Python, ML coursework, a software portfolio; physics modeling translates to scientific ML"
+      },
+      {
+        "major": "Industrial Engineering",
+        "bridge": "Industrial AI track, optimization + ML projects, software skills"
+      }
+    ],
+    "pay": "No BLS category for ML engineer; closest is software developers median $133,080 (May 2024), software developers/QA/testers +15% 2024-34 (BLS OOH).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+        "supports": "Closest BLS occupation: pay and 15% growth",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.cbsnews.com/news/artificial-intelligence-entry-level-role-linkedin-study/",
+        "supports": "Reports LinkedIn data: AI engineer fastest-growing job title for young workers",
+        "kind": "LinkedIn-public"
+      },
+      {
+        "url": "https://www.dice.com/career-advice/ai-related-jobs-top-linkedins-fastest-growing-roles-list-for-2026",
+        "supports": "LinkedIn Jobs on the Rise 2026: AI engineers #1, AI/ML researchers #5 (press summary of LinkedIn report)",
+        "kind": "LinkedIn-public"
+      },
+      {
+        "url": "https://ise.rutgers.edu/bsie-about-program",
+        "supports": "Rutgers ISE offers an Industrial Artificial Intelligence track",
+        "kind": "Rutgers"
+      }
+    ],
+    "resourceLeads": [
+      "CompTIA State of the Tech Workforce 2025 (demand data) - https://www.comptia.org/en-us/resources/research/state-of-the-tech-workforce-2025/"
+    ],
+    "overlapsWith": [
+      "software-engineering",
+      "data-analytics",
+      "research-phd"
+    ],
+    "confidence": "medium",
+    "gaps": "No BLS occupation and no Rutgers outcome data; LinkedIn evidence is from press coverage of the public Jobs on the Rise report, not the LinkedIn page itself. Lead must decide whether this is a separate path or a track of software-engineering/data-analytics."
+  },
+  {
+    "id": "it-infrastructure-cloud",
+    "name": "IT infrastructure, cloud, and support",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "IT support / help desk analyst",
+      "Systems or network administrator",
+      "Cloud engineer / cloud support associate",
+      "DevOps or site reliability engineer (later)"
+    ],
+    "entryRoute": "Bachelor's in IT, CS, or information systems typical; vendor certifications (e.g., CompTIA A+/Network+, cloud provider associate certs) and hands-on lab work matter. Entry often through support roles.",
+    "collegeMilestones": [
+      "Work at a campus IT help desk or tech support job by sophomore year",
+      "Earn an entry IT certification (e.g., CompTIA A+ or Network+) by end of sophomore year",
+      "Build a home lab (Linux server, networking, a small cloud deployment) and document it",
+      "Earn a cloud associate certification and do an IT/infrastructure internship after junior year",
+      "Learn scripting (Bash/Python/PowerShell) and infrastructure-as-code basics by senior year"
+    ],
+    "recruiterFocus": "Hiring managers weigh hands-on troubleshooting, certifications, and scripting over GPA; support experience is the usual way in.",
+    "typicalMajors": [
+      "information-technology",
+      "Business Analytics and Information Technology",
+      "Management Science and Information Systems",
+      "computer-science"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Electrical and Computer Engineering",
+        "bridge": "Networking courses and cloud certifications"
+      },
+      {
+        "major": "Digital Studies",
+        "bridge": "Web hosting/Linux skills, CompTIA certs, help desk job"
+      },
+      {
+        "major": "criminal-justice",
+        "bridge": "IT support + Security+ toward security operations (see cybersecurity)"
+      }
+    ],
+    "pay": "BLS OOH: network and computer systems administrators median $96,800 (May 2024), projected -4% 2024-34; computer support specialists median $61,550 (May 2024), -3% 2024-34. Cloud/DevOps titles not separated by BLS.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/computer-and-information-technology/network-and-computer-systems-administrators.htm",
+        "supports": "Pay; -4% 2024-34; bachelor's in computer/information science typical",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm",
+        "supports": "Support pay and -3% outlook",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://catalogs.rutgers.edu/generated/nb-ug_current/pg1220.html",
+        "supports": "Rutgers ITI catalog lists networking and systems administration and support as graduate career areas",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.comptia.org/en/about-us/news/press-releases/Tech-employment-gains-momentum-in-October-CompTIA-analysis-finds/",
+        "supports": "CompTIA monthly analysis: DevOps engineers and infrastructure architects among occupations with posting gains",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers SC&I ITI major - https://sci.rutgers.edu/academics/undergraduate-programs/iti-major",
+      "CompTIA research - https://www.comptia.org/en-us/resources/research/state-of-the-tech-workforce-2025/"
+    ],
+    "overlapsWith": [
+      "cybersecurity",
+      "software-engineering"
+    ],
+    "confidence": "medium",
+    "gaps": "BLS projects decline for traditional sysadmin/support; cloud/DevOps growth is only from CompTIA posting data. Did not verify certification URLs. Rutgers OIT student employment not confirmed."
+  },
+  {
+    "id": "stem-teaching",
+    "name": "Teaching math and science (K-12)",
+    "area": "engineering-computing",
+    "outcome": "license",
+    "roles": [
+      "High school math teacher",
+      "High school physics/chemistry/physical science teacher",
+      "Middle school math/science teacher",
+      "Computer science teacher"
+    ],
+    "entryRoute": "Bachelor's in the subject plus a NJ teaching certificate: either a traditional program (Rutgers GSE five-year BA/BS + EdM with student teaching) or NJ alternate route (Certificate of Eligibility, hired, then ~350 hours of training with an approved provider). Praxis subject tests required.",
+    "collegeMilestones": [
+      "Take an education exploration course or tutor in local schools by sophomore year",
+      "Apply to the Rutgers GSE five-year program in junior spring (math or physical science track)",
+      "Complete field placements in sophomore and junior years",
+      "Pass the Praxis subject test before student teaching",
+      "Student-teach (fifth-year fall) or, for alternate route, get a Certificate of Eligibility before applying to districts"
+    ],
+    "recruiterFocus": "Districts weigh certification in a shortage subject, student-teaching evaluations, content mastery (Praxis), and classroom management; math and physics certifications are hard to fill.",
+    "typicalMajors": [
+      "Mathematics",
+      "Physics",
+      "Chemistry",
+      "biological-sciences"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Civil Engineering",
+        "bridge": "Engineering majors qualify for Rutgers GSE math track (CE, ME, ECE, ISE, MSE listed); pedagogy coursework and Praxis"
+      },
+      {
+        "major": "Chemical Engineering",
+        "bridge": "ChemE major qualifies for GSE physical science track"
+      },
+      {
+        "major": "computer-science",
+        "bridge": "CS endorsement or math certification via alternate route; tutoring experience"
+      },
+      {
+        "major": "Statistics",
+        "bridge": "Math certification typically needs enough math credits (about 30); check transcript"
+      }
+    ],
+    "pay": "BLS OOH: high school teachers median $64,580 (May 2024), -2% 2024-34 but about 66,200 openings a year from replacement need.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm",
+        "supports": "Pay, outlook, bachelor's + state certification",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg182.html",
+        "supports": "Rutgers GSE five-year programs in mathematics and physical science education leading to K-12 certification; eligible majors listed",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.nj.gov/education/certification/CEprogramproviders.shtml",
+        "supports": "NJ approved alternate-route providers incl. NJCTL programs in math, chemistry, physics",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.aip.org/statistics/physics-bachelors-initial-employment-academic-years-2023-24-and-2024-25",
+        "supports": "AIP tracks high school teaching as an initial employment sector for physics bachelors",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers GSE five-year programs - https://catalogs.rutgers.edu/generated/gse_2425/pg182.html",
+      "NJ DOE alternate route eligibility - https://www.nj.gov/education/certification/teachers/alternate/",
+      "NJ approved CE providers (NJCTL) - https://www.nj.gov/education/certification/CEprogramproviders.shtml"
+    ],
+    "overlapsWith": [],
+    "confidence": "high",
+    "gaps": "Could not confirm the current official NJ shortage-area list or current Praxis cut scores. Other researchers (humanities/social) may propose a general teaching path; this one should merge with it or be the STEM track."
+  },
+  {
+    "id": "actuarial",
+    "name": "Actuarial science",
+    "area": "engineering-computing",
+    "outcome": "license",
+    "roles": [
+      "Actuarial analyst/assistant at an insurer",
+      "Actuarial consultant (pensions, health, P&C)",
+      "Pricing or reserving analyst"
+    ],
+    "entryRoute": "Bachelor's in math, statistics, economics, or similar; pass SOA/CAS exams (P and FM first) and VEE credits; employers expect one or two exams passed before graduation. Credential (ASA/ACAS) earned on the job over several years.",
+    "collegeMilestones": [
+      "Take calculus through probability by sophomore year; join the Rutgers Actuarial Club",
+      "Pass SOA Exam P by end of sophomore or junior year",
+      "Pass Exam FM by junior year (Rutgers 285 maps to FM)",
+      "Complete VEE courses (economics, accounting/finance, math stats) through approved coursework",
+      "Actuarial internship the summer after junior year (Rutgers Actuarial Club career fair each fall)",
+      "Learn Excel/VBA, SQL, and R or Python"
+    ],
+    "recruiterFocus": "Exams passed is the first screen, then internships, programming/Excel skills, and communication; GPA matters less than exam progress.",
+    "typicalMajors": [
+      "Mathematics",
+      "Statistics",
+      "economics",
+      "finance"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Data Science",
+        "bridge": "Probability and financial math courses, Exams P and FM"
+      },
+      {
+        "major": "Industrial Engineering",
+        "bridge": "Probability coursework is a strong base; Exams P/FM and VEE economics"
+      },
+      {
+        "major": "Physics",
+        "bridge": "Exams P and FM, VEE coursework, Excel/SQL"
+      }
+    ],
+    "pay": "BLS OOH: actuaries median $125,770 (May 2024), +22% 2024-34 (much faster than average).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/math/actuaries.htm",
+        "supports": "Pay, 22% growth; employers expect 1-2 exams passed before graduation",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://math.rutgers.edu/academics/undergraduate/1074-actuarial-specialization",
+        "supports": "Rutgers math actuarial option; courses mapped to SOA P, FM, FAM",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.soa.org/institutions/rutgers-university-new-brunswick-campus/",
+        "supports": "SOA lists Rutgers NB exam prep and approved VEE courses",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.soa.org/education/general-info/asa-changes-transition/",
+        "supports": "SOA ASA pathway structure and changes",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers Actuarial Club (fall career fair, 10+ firms) - https://math.rutgers.edu/people/student-groups/rutgers-actuarial-club",
+      "Rutgers actuarial specialization - https://math.rutgers.edu/academics/undergraduate/1074-actuarial-specialization",
+      "SOA Rutgers page - https://www.soa.org/institutions/rutgers-university-new-brunswick-campus/"
+    ],
+    "overlapsWith": [
+      "data-analytics",
+      "corporate-finance"
+    ],
+    "confidence": "high",
+    "gaps": "Exact current ASA exam list changed recently (FAM, ALTAM/ASTAM); confirm on soa.org. Newark/Camden actuarial support not checked."
+  },
+  {
+    "id": "chemical-process-engineering",
+    "name": "Chemical and process engineering",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "Process engineer (chemicals, fuels, specialty materials)",
+      "Manufacturing/production engineer in pharma or consumer products",
+      "Process development or scale-up engineer",
+      "Environmental/water-treatment process engineer"
+    ],
+    "entryRoute": "ABET BS in chemical (or biochemical) engineering; co-op or internship strongly preferred. FE/PE optional (useful for design/consulting).",
+    "collegeMilestones": [
+      "Join AIChE student chapter by sophomore year (Chem-E-Car team)",
+      "Pick a CBE track (pharmaceutical, polymer, environmental, food, biochemical) by junior year",
+      "Co-op or internship at a pharma, chemicals, or consumer-products plant after junior year (or a semester co-op)",
+      "Do undergraduate research if considering MS/PhD",
+      "Take the FE (Chemical) in senior year if heading to design or consulting"
+    ],
+    "recruiterFocus": "Employers weigh internships/co-ops, unit operations lab and design work, process safety awareness, and GPA.",
+    "typicalMajors": [
+      "Chemical Engineering"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Chemistry",
+        "bridge": "Thermodynamics/transport electives, process-chemistry internship; scale-up and process chemistry roles"
+      },
+      {
+        "major": "biomedical-engineering",
+        "bridge": "Bioprocess electives for biologics manufacturing"
+      },
+      {
+        "major": "Food Science",
+        "bridge": "Food process engineering courses and plant internship"
+      }
+    ],
+    "pay": "BLS OOH: chemical engineers median $121,860 (May 2024), +3% 2024-34 (newer BLS page: $125,040 May 2025, +5% 2025-35). AIChE 2025 salary survey: new-grad median $79,000.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm",
+        "supports": "Pay, outlook; bachelor's typical; internships/co-op preferred",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://cbe.rutgers.edu/undergraduate-program",
+        "supports": "Rutgers CBE: graduates work as chemical/biochemical engineers; pharma, consumer, environmental co-ops; tracks",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://aiche.org/resources/publications/cep/2018/february/cep-news-update/aiches-initial-placement-survey-class-2017",
+        "supports": "AIChE initial placement: industry is the main destination of BS grads",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://chenected.aiche.org/2025/06/2025-aiche-salary-survey-results-are",
+        "supports": "AIChE 2025 salary survey new-grad median",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers CBE co-ops and internships - https://cbe.rutgers.edu/student-experience/co-ops-and-internships",
+      "AIChE salary survey - https://www.aiche.org/aiche-salary-survey"
+    ],
+    "overlapsWith": [
+      "pharma-industry",
+      "packaging-cpg",
+      "medical-devices-biotech"
+    ],
+    "confidence": "high",
+    "gaps": "AIChE placement data is old (2017). No Rutgers CBE placement stats found."
+  },
+  {
+    "id": "business-systems-it-consulting",
+    "name": "Business systems analysis and technology consulting",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "Business/systems analyst",
+      "Technology consulting analyst (Big 4 and IT consultancies)",
+      "ERP/CRM analyst (SAP, Salesforce, Workday)",
+      "IT project coordinator"
+    ],
+    "entryRoute": "Bachelor's in information systems, BAIT, IT, or CS; internships; some certifications (e.g., Salesforce admin, ERP coursework) help. Consulting firms recruit through campus programs.",
+    "collegeMilestones": [
+      "Take database/SQL and systems analysis courses by sophomore year",
+      "Join a business-technology club and attend Rutgers Business School career fairs by sophomore year",
+      "Get a technology consulting or IT analyst internship after junior year",
+      "Earn a platform certification (e.g., Salesforce Administrator) or ERP course credit",
+      "Practice case-style and behavioral interviews for consulting recruiting in junior fall"
+    ],
+    "recruiterFocus": "Recruiters weigh internship experience, ability to translate business needs into requirements, SQL/data skills, and communication; consulting firms add case/behavioral interviews.",
+    "typicalMajors": [
+      "Business Analytics and Information Technology",
+      "Management Science and Information Systems",
+      "information-technology"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "accounting",
+        "bridge": "Systems/ERP courses toward IT audit or risk consulting"
+      },
+      {
+        "major": "supply-chain",
+        "bridge": "SAP/ERP skills and SQL"
+      },
+      {
+        "major": "Industrial Engineering",
+        "bridge": "Process modeling plus SQL; ISE alumni work as financial systems analysts"
+      }
+    ],
+    "pay": "BLS OOH: computer systems analysts median $103,790 (May 2024), +9% 2024-34 (much faster than average).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+        "supports": "Pay, growth, bachelor's typical",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/business-analytics-information-technology",
+        "supports": "Rutgers BAIT graduates work on IT project development teams; factsheet cites systems analyst role",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.business.rutgers.edu/undergraduate-newark/management-information-systems",
+        "supports": "Rutgers Newark MIS (MSIS dept) targets information technology, risk, operations planning; systems analysts",
+        "kind": "Rutgers"
+      }
+    ],
+    "resourceLeads": [
+      "RBS BAIT factsheet - https://www.business.rutgers.edu/sites/default/files/documents/factsheet-undergraduate-new-brunswick-business-analytics-information-technology.pdf",
+      "RBS Newark MIS factsheet - https://www.business.rutgers.edu/sites/default/files/documents/factsheet-undergraduate-newark-management-information-systems-major.pdf"
+    ],
+    "overlapsWith": [
+      "data-analytics",
+      "consulting",
+      "supply-chain-ops"
+    ],
+    "confidence": "medium",
+    "gaps": "No BAIT/MIS-specific placement data; salary figure on the factsheet is dated (2021). Could be folded into consulting as a technology-consulting track."
+  },
+  {
+    "id": "aerospace-defense-engineering",
+    "name": "Aerospace and defense engineering",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "Aerospace engineer (aircraft, spacecraft, propulsion)",
+      "Systems engineer at a defense contractor",
+      "Flight test or guidance/navigation/controls engineer",
+      "Civilian engineer at DoD labs (e.g., Picatinny Arsenal)"
+    ],
+    "entryRoute": "ABET BS in aerospace, mechanical, or electrical engineering; US citizenship and a security clearance for many defense roles; internships. MS helps for specialized design.",
+    "collegeMilestones": [
+      "Join a design-build team (rocketry, UAV, Design/Build/Fly) by sophomore year",
+      "Apply for the DoD SMART scholarship or a DoD lab internship by sophomore/junior year",
+      "Internship at a defense/aerospace firm or federal lab after junior year",
+      "Keep a clean record; clearance processing can start with the offer",
+      "Choose aerospace or energy concentration and a capstone in your target area"
+    ],
+    "recruiterFocus": "Employers weigh hands-on team projects, internships, GPA, and clearance eligibility (citizenship, background).",
+    "typicalMajors": [
+      "Aerospace Engineering",
+      "mechanical-engineering",
+      "Electrical and Computer Engineering"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Physics",
+        "bridge": "Controls, orbital mechanics or optics electives; systems or test engineering roles"
+      },
+      {
+        "major": "computer-science",
+        "bridge": "Embedded/real-time software and clearance eligibility for defense software roles"
+      },
+      {
+        "major": "Mathematics",
+        "bridge": "Modeling and simulation, MATLAB/Python; operations research analyst roles at DoD"
+      }
+    ],
+    "pay": "BLS OOH: aerospace engineers median $134,830 (May 2024), +6% 2024-34; defense-related work may require a security clearance.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/aerospace-engineers.htm",
+        "supports": "Pay, growth, clearance note",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://mae.rutgers.edu/news/rutgers-becomes-first-public-university-new-jersey-offer-aerospace-engineering-degree",
+        "supports": "Rutgers AE BS; nearby employers include Lockheed Martin, Boeing Philadelphia, Sikorsky",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.army.mil/article/293246",
+        "supports": "DoD SMART scholars at Picatinny Arsenal (NJ): tuition, internships, civilian employment after",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "DoD SMART Scholarship (Picatinny cohort) - https://www.army.mil/article/293246",
+      "Army Educational Outreach Program at Picatinny - https://www.army.mil/article/250553/stem_students_complete_6_month_army_educational_outreach_program_at_picatinny_arsenal",
+      "Rutgers AE program - https://soe.rutgers.edu/academics/majors-and-areas-study/aerospace-engineering"
+    ],
+    "overlapsWith": [
+      "mechanical-design",
+      "electrical-hardware-semiconductors"
+    ],
+    "confidence": "high",
+    "gaps": "Could not confirm NAWC Lakehurst student programs. Lead may prefer to fold this into mechanical-design as a track; I kept it separate because clearance and defense hiring differ."
+  },
+  {
+    "id": "construction-management",
+    "name": "Construction management",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "Project engineer at a general contractor",
+      "Assistant project manager / field engineer",
+      "Estimator or scheduler",
+      "Owner's representative / construction inspector"
+    ],
+    "entryRoute": "Bachelor's in civil engineering (construction management option), construction management, or related field; field internships; OSHA 10/30 training common. No license required to start.",
+    "collegeMilestones": [
+      "Choose CEE construction management option by junior year",
+      "Join an AGC or CMAA student chapter or ASCE and enter a construction competition",
+      "Summer field internship with a contractor after sophomore and junior years",
+      "Learn scheduling (e.g., Primavera P6) and estimating tools",
+      "Get OSHA 30 construction training before senior year"
+    ],
+    "recruiterFocus": "Contractors weigh field internships, willingness to work on site, scheduling/estimating skills, and communication; large firms prefer a construction-related degree plus experience.",
+    "typicalMajors": [
+      "Civil Engineering",
+      "mechanical-engineering"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Industrial Engineering",
+        "bridge": "Scheduling/project management plus a field internship"
+      },
+      {
+        "major": "Urban Planning and Design",
+        "bridge": "Construction courses and a contractor internship; owner's-side roles"
+      },
+      {
+        "major": "supply-chain",
+        "bridge": "Procurement/estimating roles with construction internship"
+      }
+    ],
+    "pay": "BLS OOH: construction managers median $106,980 (May 2024), +9% 2024-34 (much faster than average).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/management/construction-managers.htm",
+        "supports": "Pay, growth; bachelor's in construction, engineering, or related; large firms prefer construction degree + experience",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://cee.rutgers.edu/civil-engineering-undergraduate-program-0",
+        "supports": "Rutgers CE BS includes a construction management option",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.agc.org/index.php/connect/chapters/student-chapters",
+        "supports": "AGC supports 170+ student chapters at ABET/ACCE schools",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "AGC student chapters - https://www.agc.org/index.php/connect/chapters/student-chapters",
+      "Rutgers CEE construction management option - https://cee.rutgers.edu/civil-engineering-undergraduate-program-0"
+    ],
+    "overlapsWith": [
+      "civil-infrastructure-engineering",
+      "supply-chain-ops"
+    ],
+    "confidence": "medium",
+    "gaps": "Did not confirm whether Rutgers has an AGC or CMAA student chapter. Could be merged into civil-infrastructure-engineering as a track if the lead wants fewer paths."
+  },
+  {
+    "id": "quality-process-improvement",
+    "name": "Industrial engineering: quality and process improvement",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "Quality engineer",
+      "Manufacturing/process engineer",
+      "Continuous improvement (Lean/Six Sigma) analyst",
+      "Operations or healthcare process improvement analyst"
+    ],
+    "entryRoute": "BS in industrial engineering (or mechanical/chemical); internships; Lean Six Sigma Green Belt or ASQ certifications help.",
+    "collegeMilestones": [
+      "Choose an ISE track (manufacturing, quality and reliability, industrial AI, financial) by junior year",
+      "Join IISE student chapter",
+      "Manufacturing, quality, or operations internship after junior year",
+      "Earn a Lean Six Sigma Green Belt or similar by senior year",
+      "Capstone with an industry partner"
+    ],
+    "recruiterFocus": "Employers weigh internships, statistics/quality tools (SPC, DOE), data skills, and ability to lead improvement projects.",
+    "typicalMajors": [
+      "Industrial Engineering",
+      "mechanical-engineering",
+      "packaging-engineering"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Statistics",
+        "bridge": "Quality/SPC courses and a manufacturing internship"
+      },
+      {
+        "major": "supply-chain",
+        "bridge": "Lean/Six Sigma certification for operations excellence roles"
+      },
+      {
+        "major": "Health Administration",
+        "bridge": "Lean training for hospital process improvement roles"
+      }
+    ],
+    "pay": "BLS OOH: industrial engineers median $101,140 (May 2024), +11% 2024-34 (much faster than average).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/industrial-engineers.htm",
+        "supports": "Pay and 11% growth",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://ise.rutgers.edu/admissions-undergraduate",
+        "supports": "Rutgers ISE alumni work as quality engineers, project managers, supply chain analysts, operations managers, data scientists",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.bls.gov/opub/ted/2026/force-mass-mechanisms-and-vectors-employment-projections-and-wages-in-engineering.htm",
+        "supports": "BLS TED: industrial engineers among fastest-growing engineering occupations",
+        "kind": "BLS"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers ISE program - https://ise.rutgers.edu/bsie-about-program"
+    ],
+    "overlapsWith": [
+      "supply-chain-ops",
+      "mechanical-design",
+      "medical-devices-biotech"
+    ],
+    "confidence": "medium",
+    "gaps": "No Six Sigma/ASQ source verified. Strong overlap with supply-chain-ops and mechanical-design; may be better as a broadened supply-chain-ops ('operations and industrial engineering')."
+  },
+  {
+    "id": "statistics-biostatistics",
+    "name": "Statistics and biostatistics",
+    "area": "engineering-computing",
+    "outcome": "grad-school",
+    "roles": [
+      "Statistician / biostatistician (MS)",
+      "Statistical programmer (SAS/R) in clinical trials",
+      "Survey or government statistician",
+      "Quantitative analyst in insurance or research"
+    ],
+    "entryRoute": "Bachelor's in statistics, math, or data science, then usually an MS in statistics or biostatistics (BLS: master's typical). Rutgers offers a BA/BS-MS five-year route. Some entry roles (statistical programmer) take a bachelor's.",
+    "collegeMilestones": [
+      "Finish calculus, linear algebra, and probability by sophomore year",
+      "Learn R and SAS through coursework by junior year",
+      "Apply to the five-year BA/BS-MS in junior year, or to MS/MPH biostatistics programs in senior fall",
+      "Research or internship (pharma, CRO, public health) after junior year",
+      "Take the GRE if programs require it"
+    ],
+    "recruiterFocus": "MS admissions weigh math preparation and grades; employers weigh R/SAS programming, applied projects, and for pharma, knowledge of clinical trial data standards.",
+    "typicalMajors": [
+      "Statistics",
+      "Mathematics",
+      "Data Science"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "public-health",
+        "bridge": "Calculus through linear algebra, probability, R; MPH or MS in biostatistics"
+      },
+      {
+        "major": "psychology",
+        "bridge": "Quant methods courses, math sequence, R; MS statistics"
+      },
+      {
+        "major": "economics",
+        "bridge": "Mathematical statistics and programming"
+      }
+    ],
+    "pay": "BLS OOH: statisticians median $103,300 (May 2024); mathematicians and statisticians +8% 2024-34; master's typical.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+        "supports": "Pay, growth, master's typical",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://statistics.rutgers.edu/prospective-students",
+        "supports": "Rutgers statistics prepares for industrial statistics, actuarial, biostatistics; MS alumni in pharma R&D and more",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://sph.rutgers.edu/departments/biostatistics-and-epidemiology",
+        "supports": "Rutgers SPH biostatistics grads work in health departments, pharma, biotech, insurers",
+        "kind": "Rutgers"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers BA-MS statistics five-year - https://ow3.math.rutgers.edu/undergrad/Major/5Year/ba-ms-stat.html",
+      "Rutgers SPH biostatistics - https://sph.rutgers.edu/departments/biostatistics-and-epidemiology"
+    ],
+    "overlapsWith": [
+      "data-analytics",
+      "research-phd",
+      "pharma-industry"
+    ],
+    "confidence": "medium",
+    "gaps": "Only two independent source types (BLS + Rutgers); no ASA or employer source verified. Lead may prefer to make this a grad-school track of data-analytics."
+  },
+  {
+    "id": "lab-analytical-chemistry",
+    "name": "Laboratory and analytical chemistry",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "Analytical/QC chemist",
+      "Environmental lab chemist",
+      "Formulation or R&D chemist (flavors, coatings, materials)",
+      "Forensic or public health lab scientist"
+    ],
+    "entryRoute": "Bachelor's in chemistry (ACS-certified degree helps); hands-on instrument experience; PhD for independent research roles.",
+    "collegeMilestones": [
+      "Finish general and organic chemistry by sophomore year",
+      "Join a faculty research lab by junior year to get instrument time (HPLC, GC-MS, NMR)",
+      "Lab internship or co-op (pharma QC, environmental, consumer products) after junior year",
+      "Complete ACS-certified degree requirements",
+      "Learn GLP/GMP basics and data tools (Excel, Python/R)"
+    ],
+    "recruiterFocus": "Employers weigh instrument experience, lab technique, documentation (GLP/GMP), and internship or research experience.",
+    "typicalMajors": [
+      "Chemistry",
+      "Biochemistry",
+      "Molecular Biology and Biochemistry"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "biological-sciences",
+        "bridge": "Analytical and instrumental chemistry courses, QC internship"
+      },
+      {
+        "major": "Environmental Sciences",
+        "bridge": "Analytical chemistry and environmental lab methods"
+      },
+      {
+        "major": "Food Science",
+        "bridge": "Food chemistry/QC labs"
+      }
+    ],
+    "pay": "BLS: chemists median $84,150 (May 2024, BLS STEM table); chemists and materials scientists +5% 2024-34. Newer OOH: chemists $91,240 (May 2025).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm",
+        "supports": "Outlook +5% and pay",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/k12/students/careers/stem-table.htm",
+        "supports": "Chemists median $84,150, bachelor's entry",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.acs.org/content/dam/acsorg/careers/salaries/starting-salaries-archive/new-graduates-2012.pdf",
+        "supports": "ACS annual new-graduate survey tracks employment of chemistry graduates (old data)",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [],
+    "overlapsWith": [
+      "pharma-industry",
+      "medical-devices-biotech",
+      "research-phd"
+    ],
+    "confidence": "low",
+    "gaps": "Weak major-specific evidence: ACS new-graduate data found only up to ~2016 and I could not find a Rutgers chemistry careers page. Other researchers (life sciences) may cover this; consider merging into pharma-industry or a broader 'lab science' path."
+  },
+  {
+    "id": "quantitative-finance",
+    "name": "Quantitative finance",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "Quantitative analyst / quant researcher",
+      "Quant developer",
+      "Risk analyst (market, credit, model validation)",
+      "Quant trader (prop firms, hedge funds)"
+    ],
+    "entryRoute": "Strong math/stats/CS bachelor's; many enter through a master's in quantitative/financial engineering (e.g., Rutgers MQF); top trading firms hire bachelor's grads through demanding technical interviews.",
+    "collegeMilestones": [
+      "Complete probability, linear algebra, stochastic processes or numerical analysis by junior year",
+      "Build programming depth (Python, C++) and do a trading/modeling project",
+      "Compete in math or trading competitions",
+      "Quant or risk internship after junior year (bank, asset manager, trading firm)",
+      "Decide on MQF/MFE applications in senior fall"
+    ],
+    "recruiterFocus": "Firms test probability, statistics, and coding in interviews; they weigh math competition results, research, and internships.",
+    "typicalMajors": [
+      "Mathematics",
+      "Statistics",
+      "Physics",
+      "computer-science"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "finance",
+        "bridge": "Probability, linear algebra, programming; MQF"
+      },
+      {
+        "major": "economics",
+        "bridge": "Econometrics and programming; risk analyst roles"
+      },
+      {
+        "major": "Electrical and Computer Engineering",
+        "bridge": "Signal processing/statistics + C++; quant developer roles"
+      }
+    ],
+    "pay": "No separate BLS OOH category. BLS OOH financial analysts median $103,570 (May 2025, per search snippet of BLS page). O*NET 13-2099.01 lists master's or bachelor's education.",
+    "evidence": [
+      {
+        "url": "https://www.mynextmove.org/profile/summary/13-2099.01",
+        "supports": "O*NET financial quantitative analysts: master's or bachelor's",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.business.rutgers.edu/masters-quantitative-finance",
+        "supports": "Rutgers MQF: graduates as quant analysts, risk analysts, quant trading strategists at banks, hedge funds, insurers",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/business-and-financial/financial-analysts.htm",
+        "supports": "Financial analysts pay (closest BLS group)",
+        "kind": "BLS"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers MQF Quant Summit - https://www.business.rutgers.edu/quantitative-finance",
+      "Rutgers MQF career management - https://www.business.rutgers.edu/quantitative-finance/career-management"
+    ],
+    "overlapsWith": [
+      "investment-banking",
+      "data-analytics"
+    ],
+    "confidence": "medium",
+    "gaps": "No independent placement data; Rutgers MQF salary figure is old (2017). Overlaps investment-banking (sales and trading); lead may prefer a quant track there."
+  },
+  {
+    "id": "game-interactive-media",
+    "name": "Game development and interactive media",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "Game designer / level designer",
+      "Gameplay or tools programmer",
+      "Technical artist / 3D artist",
+      "Interactive/web media developer"
+    ],
+    "entryRoute": "Portfolio is the gate: shipped games or interactive projects (game jams, student studio), plus a degree in CS, digital studies, or art/design. No license.",
+    "collegeMilestones": [
+      "Take creative coding and video game design courses by sophomore year",
+      "Ship a small game in a game jam each year (e.g., Global Game Jam)",
+      "Build an online portfolio with 3+ playable projects by junior year",
+      "Internship at a studio, digital lab, or interactive agency after junior year",
+      "Complete a capstone digital project"
+    ],
+    "recruiterFocus": "Studios weigh a playable portfolio, teamwork on shipped projects, and specific skills (engine use such as Unity/Unreal, C#/C++, 3D tools); degree matters less.",
+    "typicalMajors": [
+      "Digital Studies",
+      "computer-science",
+      "Design (graphic design)",
+      "Visual Arts / Art"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Filmmaking (Film & Television Production)",
+        "bridge": "Real-time engines, animation, a playable portfolio"
+      },
+      {
+        "major": "Performing arts (Theater, Music, Dance)",
+        "bridge": "Game audio tools and middleware, portfolio of game soundtracks"
+      },
+      {
+        "major": "Cognitive Science",
+        "bridge": "Games user research/UX path with playtesting projects"
+      }
+    ],
+    "pay": "BLS OOH: special effects artists and animators median $99,800 (May 2024), +2% 2024-34; software developers median $133,080 (May 2024). ESA: about 82,930 direct US video game industry employees in 2025 (small, competitive field).",
+    "evidence": [
+      {
+        "url": "https://camden.rutgers.edu/academics/undergraduate/programs/digital-studies-ba",
+        "supports": "Rutgers-Camden Digital Studies prepares for game design and development, web/app, UX",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.rutgers.edu/index%2Ephp/news/rutgers-university-camden-senior-fulfills-dream-be-video-game-designer",
+        "supports": "Rutgers-Camden graduate became a video game designer",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.theesa.com/resources/2026-economic-impact-report/",
+        "supports": "ESA 2026: ~82,930 direct US game industry jobs (2025)",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
+        "supports": "Animator pay and slow growth",
+        "kind": "BLS"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers-Camden Digital Studies Center - https://digitalstudies.camden.rutgers.edu/",
+      "Rutgers-Camden Digital Studies BA - https://camden.rutgers.edu/academics/undergraduate/programs/digital-studies-ba"
+    ],
+    "overlapsWith": [
+      "software-engineering",
+      "ux-design"
+    ],
+    "confidence": "medium",
+    "gaps": "Industry is small and volatile; no Rutgers placement data. Did not verify Global Game Jam URL. Lead may prefer to keep Digital Studies on software-engineering/ux-design and skip this path."
+  },
+  {
+    "id": "patent-examiner-agent",
+    "name": "Patents: examiner and patent agent",
+    "area": "engineering-computing",
+    "outcome": "job",
+    "roles": [
+      "USPTO patent examiner (federal)",
+      "Patent agent or technical specialist at an IP law firm",
+      "Later: patent attorney (with JD)"
+    ],
+    "entryRoute": "Bachelor's in engineering or science (USPTO Category A degrees). Examiner: apply to USPTO (GS-7/GS-9 start). Agent: pass the USPTO registration exam (patent bar), no JD needed; JD for patent attorney.",
+    "collegeMilestones": [
+      "Check your major against the USPTO General Requirements Bulletin Category A list by sophomore year",
+      "Take a technical writing course and an IP/law elective",
+      "Apply to USPTO examiner openings in senior fall (hiring takes about 10 weeks)",
+      "Or join an IP firm as a technical specialist and sit the patent bar",
+      "If law school is the goal, plan LSAT timing (see law-school)"
+    ],
+    "recruiterFocus": "USPTO weighs the technical degree and GPA; IP firms weigh technical depth in their clients' fields and writing.",
+    "typicalMajors": [
+      "Electrical and Computer Engineering",
+      "computer-science",
+      "Chemical Engineering",
+      "Chemistry",
+      "Physics",
+      "biomedical-engineering"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Mathematics",
+        "bridge": "Combined math/statistics/CS credits may qualify for computer examiner roles (check vacancy)"
+      },
+      {
+        "major": "biological-sciences",
+        "bridge": "Biology is a Category A degree; biotech examiner/agent roles"
+      }
+    ],
+    "pay": "USPTO examiner starts at GS-7/GS-9; a 2023-24 USAJOBS posting listed $66,726-$101,431 (varies by year and locality). No BLS OOH category.",
+    "evidence": [
+      {
+        "url": "https://www.uspto.gov/jobs/become-patent-examiner",
+        "supports": "USPTO: bachelor's in engineering or science required; hiring process",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.uspto.gov/sites/default/files/OED_GRB.pdf",
+        "supports": "USPTO GRB: technical degree categories for the registration exam",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.uspto.gov/subscription-center/2023/uspto-opens-opportunities-practice-agency-evolving-admissions-criteria",
+        "supports": "USPTO 2023: expanded Category A degrees",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "USPTO become a patent examiner - https://www.uspto.gov/jobs/become-patent-examiner",
+      "USPTO GRB - https://www.uspto.gov/sites/default/files/OED_GRB.pdf"
+    ],
+    "overlapsWith": [
+      "law-school"
+    ],
+    "confidence": "medium",
+    "gaps": "Both sources are USPTO (one institution); no data on how many grads take this route. Small path; include only if the lead wants a 'non-lab' option for science/engineering majors."
+  }
+]

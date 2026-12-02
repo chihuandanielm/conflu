@@ -1,0 +1,831 @@
+[
+ {
+  "id": "k12-teaching",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm",
+    "result": "unreachable",
+    "note": "bls.gov 403. O*NET 25-2031.00 confirms $72,040 (2025), little or no change 2025-35, 63,500 openings/yr."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/field-of-degree/foreign-language/foreign-language-field-of-degree.htm",
+    "result": "unreachable",
+    "note": "bls.gov 403; 20% figure not confirmed."
+   },
+   {
+    "url": "https://www.amacad.org/humanities-indicators/workforce/occupations-humanities-majors-terminal-bachelors-degree",
+    "result": "partial",
+    "note": "Host blocked; search snippet of this page: in 2021 about 10.5% of humanities terminal-bachelor holders were in education occupations, behind the broad management/professional group (61%). 'Largest single category' is an overstatement for terminal bachelor holders; the 2018 edition shows education is the largest by headcount across all humanities bachelor holders."
+   },
+   {
+    "url": "https://www.historians.org/resource/careers-for-history-majors/",
+    "result": "unreachable",
+    "note": "Host blocked; 18% figure not confirmed."
+   },
+   {
+    "url": "https://gse.rutgers.edu/content/gse-english-education-k-12-5-year-teacher-education-program",
+    "result": "unreachable",
+    "note": "Host blocked; same facts confirmed in GSE catalog pg177."
+   },
+   {
+    "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg177.html",
+    "result": "ok",
+    "note": "Lists 5-year programs incl. English K-12, World Languages K-12, ESL+World Languages, Math, Biological Science, Physical Science/Physics, Agricultural Science, Dance K-12, Elementary with 5-8 subject specialization (incl. Social Studies). No standalone K-12 social studies track. Admission is spring of junior year, not sophomore year. Student teaching is fall of year 5, graduate study in spring."
+   },
+   {
+    "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg182.html",
+    "result": "partial",
+    "note": "Physics education eligible majors: physics, mechanical, civil and environmental, industrial and systems, materials science engineering; chemical/biochemical engineering for physical science. It does NOT list these as math-track majors, and ECE is not listed."
+   },
+   {
+    "url": "https://www.nj.gov/education/certification/teachers/traditional/index.shtml",
+    "result": "unreachable",
+    "note": "nj.gov blocked."
+   },
+   {
+    "url": "https://www.nj.gov/education/sboe/meetings/agenda/2026/April/public/4a_Limited_CE_CEAS_presentation.pdf",
+    "result": "unreachable",
+    "note": "Seen in search results; snippet says Limited CE/CEAS candidates still need Praxis Core."
+   },
+   {
+    "url": "https://heldrich.rutgers.edu/wp-content/uploads/2026/08/New-Jerseys-Teacher-Workforce-2026-Legislative-Report.pdf",
+    "result": "unreachable",
+    "note": "Host blocked; not confirmed."
+   },
+   {
+    "url": "https://www.nj.gov/education/rpi/docs/2024_New_Jersey_Teacher_Workforce_Landscape_Annual_Report.pdf",
+    "result": "unreachable",
+    "note": "nj.gov blocked."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm",
+    "result": "unreachable",
+    "note": "403; O*NET 25-2058.00 (secondary special ed) $74,260 (2025), little or no change; the $67,170 all-special-ed figure not confirmed."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm",
+    "result": "unreachable",
+    "note": "403; O*NET 25-2021.00 confirms $63,970 (2025), little or no change."
+   },
+   {
+    "url": "https://gse.rutgers.edu/?p=6612",
+    "result": "unreachable",
+    "note": "Host blocked. Its '2.75 GPA NJDOE minimum' claim conflicts with NJ rule (3.0, see corrections)."
+   },
+   {
+    "url": "https://gse.rutgers.edu/academic-programs/five-year-teacher-education/special-education-k-12-and-elementary-education-k-5",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://njalternateroute.rutgers.edu/sites/default/files/2025-05/Certification%20101_Rutgers%20Alternate%20Route%202025.pdf",
+    "result": "unreachable",
+    "note": "Host blocked; 350-450 hours not confirmed."
+   },
+   {
+    "url": "https://www.k12dive.com/news/new-jersey-teacher-basic-skills-exam-praxis/700982/",
+    "result": "partial",
+    "note": "Host blocked; search snippet confirms NJ dropped the basic skills test; subject tests not stated in snippet."
+   },
+   {
+    "url": "https://www.nj.gov/governor/news/news/562022/20221216a.shtml",
+    "result": "unreachable",
+    "note": "nj.gov blocked; edTPA end (Dec 2022) not re-confirmed."
+   },
+   {
+    "url": "https://www.nj.gov/education/broadcasts/2026/aug/26/HESAA-TeacherLoanRedemptionProgram.pdf",
+    "result": "unreachable",
+    "note": "nj.gov blocked."
+   },
+   {
+    "url": "https://www.nj.gov/education/certification/CEprogramproviders.shtml",
+    "result": "unreachable",
+    "note": "nj.gov blocked."
+   },
+   {
+    "url": "https://www.aip.org/statistics/physics-bachelors-initial-employment-academic-years-2023-24-and-2024-25",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://pub.njleg.gov/Bills/2024/AL24/26_.HTM",
+    "result": "ok",
+    "note": "(found by search) P.L.2024 c.26 removes the basic-skills test for all instructional certificates except Limited CE/Limited CEAS; effective Jan 1, 2025."
+   },
+   {
+    "url": "https://www.nj.gov/education/certification/testing/flex",
+    "result": "ok",
+    "note": "(search result) NJ GPA and Praxis flexibility: cumulative GPA 3.0 for graduates on/after Sept 1, 2016, with flexibility rule; matches N.J.A.C. 6A:9B-8.2."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "entryRoute / collegeMilestones (GPA)",
+    "was": "2.75 GPA minimum set by NJDOE",
+    "now": "NJ certification requires a 3.00 cumulative GPA (graduates on/after Sept 1, 2016); the GPA/Praxis flexibility rule allows 2.75-2.99 with a Praxis subject score 10% above the cut. Tell students to aim for 3.0.",
+    "url": "https://www.nj.gov/education/certification/testing/flex"
+   },
+   {
+    "field": "collegeMilestones (when to apply to GSE)",
+    "was": "Sophomore year: apply to the Rutgers GSE 5-year program",
+    "now": "Sophomore and junior years: prerequisite courses and field placements; apply/admitted in spring of junior year",
+    "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg177.html"
+   },
+   {
+    "field": "collegeMilestones (year 5)",
+    "was": "Year 5: full-year clinical internship",
+    "now": "Year 5: student-teaching internship in the fall, full-time graduate study and field research project in the spring",
+    "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg177.html"
+   },
+   {
+    "field": "entryRoute (Praxis Core)",
+    "was": "NJ dropped Praxis Core",
+    "now": "Correct for standard certificates since Jan 1, 2025, but Praxis Core is still required for the Limited CE / Limited CEAS pilot route; Praxis subject tests still required",
+    "url": "https://pub.njleg.gov/Bills/2024/AL24/26_.HTM"
+   },
+   {
+    "field": "crossoverMajors (engineering into teaching)",
+    "was": "Engineering majors qualify for the GSE math track (CE, ME, ECE, ISE, MSE listed)",
+    "now": "The catalog lists mechanical, civil and environmental, industrial and systems, and materials science engineering as eligible for the PHYSICS education track, and chemical/biochemical engineering for physical science; ECE is not listed",
+    "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg182.html"
+   },
+   {
+    "field": "social studies track",
+    "was": "Implied 5-year K-12 social studies program",
+    "now": "2024-26 catalog has no K-12 social studies 5-year track; social studies appears only as a 5-8 specialization of Elementary Education. Social studies majors use the post-bacc Ed.M. or alternate route.",
+    "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg177.html"
+   },
+   {
+    "field": "pay",
+    "was": "$64,580 (May 2024), -2% 2024-34, 66,200 openings (stem-teaching source); special ed $67,170",
+    "now": "High school $72,040 (2025), little or no change 2025-35, ~63,500 openings/yr; elementary $63,970 (2025); secondary special ed $74,260 (2025)",
+    "url": "https://www.onetonline.org/link/summary/25-2031.00"
+   },
+   {
+    "field": "programs list",
+    "was": "(missing)",
+    "now": "Add the 5-year Dance Education K-12 and Agricultural Science Education programs to the arts and SEBS crossover notes",
+    "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg177.html"
+   }
+  ],
+  "payCheck": "O*NET (BLS 2025 wages, 2025-35 projections): secondary teachers 25-2031.00 $72,040, little or no change, 63,500 openings/yr; elementary 25-2021.00 $63,970; secondary special ed 25-2058.00 $74,260. https://www.onetonline.org/link/summary/25-2031.00",
+  "notes": "Merge of three sources is sound: one licensure path with subject tracks. Evidence that grads go here holds through Humanities Indicators (education ~10.5% of humanities terminal-bachelor holders, and largest by headcount) and BLS/O*NET (bachelor's plus state license); the AHA, AIP and BLS field-of-degree sources could not be opened. NJ-specific claims (shortage areas, Heldrich figures, alternate-route hours, loan redemption) are unverified from this session because nj.gov and most rutgers.edu hosts are blocked; the lead should treat them as unconfirmed. Majors are plausible. No overlap that requires a merge; research-phd overlap is minor. Strictly, only one independent outcome source holds up (Humanities Indicators, partial); Rutgers program pages do not count. Teaching is clearly a real destination, but the lead should add one reachable by-major source (e.g. BLS field-of-degree or NY Fed table) before publishing."
+ },
+ {
+  "id": "environmental-consulting",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm",
+    "result": "unreachable",
+    "note": "bls.gov 403. O*NET 19-2041.00 confirms $82,220 (2025), faster than average (5-6%) 2025-35, ~7,300 openings/yr; bachelor's is the most common requirement."
+   },
+   {
+    "url": "https://geography.rutgers.edu/jobs-in-environmental-studies",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://sgc.rutgers.edu/wp-content/uploads/2026/05/Environmental-Science-UPD-Report.pdf",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://envsci.rutgers.edu/_documents/syllabi/11_375_390_Careers_in_Environmental_Sciences.pdf",
+    "result": "unreachable",
+    "note": "Host blocked; course existence not confirmed."
+   },
+   {
+    "url": "https://geology.lafayette.edu/?p=3553",
+    "result": "partial",
+    "note": "Host blocked; search snippet says it is advantageous to have HAZWOPER before seeking employment because most new hires need it immediately; annual 8-hour refresher. Postings seen in the same search show it is often preferred or employer-provided, sometimes required."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/healthcare/occupational-health-and-safety-specialists-and-technicians.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 19-5011.00 (specialists) $90,150 (2025), much faster than average; the $83,740 combined specialists-and-technicians figure not confirmed."
+   },
+   {
+    "url": "https://www.onetonline.org/help/bright/13-1199.05",
+    "result": "ok",
+    "note": "Sustainability Specialists is Bright Outlook, but because of 'large numbers of job openings', a figure that comes from the whole 'Business Operations Specialists, All Other' group, not sustainability jobs."
+   },
+   {
+    "url": "https://www.onetonline.org/skills/zone/13-1199.05",
+    "result": "ok",
+    "note": "Job Zone Four; most need a bachelor's."
+   },
+   {
+    "url": "https://info.trellis.net/rs/211-NJY-165/images/Trellis%20State%20of%20the%20Sustainability%20Profession%202026.pdf",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://humanecology.rutgers.edu/academic-programs/sustainability-minor/sustainability-degree-career-options/",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://usgbc.gitbook.io/sustainability-excellence/sustainability-excellence-associate-candidate-handbook",
+    "result": "unreachable",
+    "note": "Host blocked; SEA no-prerequisite claim not confirmed."
+   },
+   {
+    "url": "https://www.deloitte.com/us/en/insights/topics/environmental-social-governance/staffing-for-sustainability.html",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://serc.carleton.edu/integrate/programs/workforceprep/outlook_consulting.html",
+    "result": "partial",
+    "note": "(found by search) SERC/InTeGrate workforce page on geoscience and environmental consulting careers; 2017, so dated."
+   },
+   {
+    "url": "https://www.onetonline.org/link/summary/19-4042.00",
+    "result": "ok",
+    "note": "Environmental science and protection technicians $55,090 (2025, $26.49/hr), much faster than average."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay (EHS)",
+    "was": "Occupational health and safety specialists and technicians: median $83,740 (2025)",
+    "now": "Occupational health and safety specialists $90,150 (2025), much faster than average (7%+) 2025-35",
+    "url": "https://www.onetonline.org/link/summary/19-5011.00"
+   },
+   {
+    "field": "pay (entry field tech)",
+    "was": "Entry field-tech postings seen at about $20-23/hour",
+    "now": "Unsourced; replace with BLS environmental science and protection technicians median $55,090 / $26.49 per hour (2025), much faster than average",
+    "url": "https://www.onetonline.org/link/summary/19-4042.00"
+   },
+   {
+    "field": "pay (sustainability roles, from merged source)",
+    "was": "Sustainability specialists median about $81,270 (year not stated)",
+    "now": "No sustainability-specific wage exists; O*NET shows $83,050 (2025) for the whole 'Business Operations Specialists, All Other' group. Do not show it as sustainability pay.",
+    "url": "https://www.onetonline.org/link/summary/13-1199.05"
+   },
+   {
+    "field": "collegeMilestones (HAZWOPER)",
+    "was": "Year 3-4: OSHA 40-hour HAZWOPER if not employer-provided",
+    "now": "Keep, but say it is often preferred and frequently paid for by the employer; some postings require it, and it needs an annual 8-hour refresher",
+    "url": "https://geology.lafayette.edu/?p=3553"
+   },
+   {
+    "field": "collegeMilestones (sustainability credential)",
+    "was": "optional GBCI SEA exam or LEED Green Associate (verify)",
+    "now": "Unverified from this session; keep only if the resource phase confirms GBCI SEA eligibility and cost",
+    "url": "https://usgbc.gitbook.io/sustainability-excellence/sustainability-excellence-associate-candidate-handbook"
+   }
+  ],
+  "payCheck": "O*NET 19-2041.00 environmental scientists and specialists $82,220 (2025), faster than average 2025-35: https://www.onetonline.org/link/summary/19-2041.00 ; technicians 19-4042.00 $55,090; OHS specialists 19-5011.00 $90,150.",
+  "notes": "Merging sustainability-climate into this path is right: the sustainability source was low confidence, has no BLS occupation, and its hiring signals are thin. Present sustainability/ESG as a branch of this path (roles list), not as a separate route. Name could be 'Environmental science, consulting, and sustainability'. Independent outcome evidence is modest: BLS/O*NET (bachelor's in natural science is the entry route) and the SERC consulting page; all Rutgers outcome sources were unreachable. Majors are plausible; Geography is not a major on the list, so replace 'Geography / Urban Planning' with 'Urban Planning and Design (#72)'. Overlap with civil-infrastructure-engineering (remediation) and public-health-practice (environmental health) is fine; no merge."
+ },
+ {
+  "id": "libraries-archives-museums",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/education-training-and-library/librarians.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 25-4022.00: $68,270 (2025), average growth (3-4%) 2025-35, ~12,600 openings/yr. The source mixed a May 2024 wage with 2025-35 growth."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 2025 medians: archivists $64,550, curators $63,420, museum technicians and conservators $51,440; growth 2025-35 average (3-4%) for archivists and technicians, faster (5-6%) for curators. The '+6% 2024-34' is from the older projection."
+   },
+   {
+    "url": "https://www.ala.org/cfapps/lisdir/listing.cfm?id=2935",
+    "result": "ok",
+    "note": "Host blocked for fetch, but search snippet of this page: Rutgers MI has Continued accreditation (granted Jan 27, 2019), next review 2026; outcome of the 2026 review not published in results."
+   },
+   {
+    "url": "https://sci.rutgers.edu/academics/graduate-programs/master-information",
+    "result": "unreachable",
+    "note": "Host blocked; concentrations not re-checked."
+   },
+   {
+    "url": "https://careers46.rutgers.edu/public/new_webpage_CareerMajorsNew.cfm?major_id=7",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://zimmerli.rutgers.edu/learn/internships",
+    "result": "unreachable",
+    "note": "Host blocked; internship areas not confirmed."
+   },
+   {
+    "url": "https://www.historians.org/resource/careers-for-history-majors/",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://history.rutgers.edu/academics/public-history/certificate-in-public-history",
+    "result": "unreachable",
+    "note": "Host blocked."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "pay (librarians)",
+    "was": "$64,320 (May 2024), +3% 2025-35",
+    "now": "$68,270 (May 2025), average growth (3-4%) 2025-35",
+    "url": "https://www.onetonline.org/link/summary/25-4022.00"
+   },
+   {
+    "field": "pay (archivists, curators, museum workers)",
+    "was": "$60,330 (May 2025), +6% 2024-34, ~4,300 openings/yr",
+    "now": "Use O*NET occupation figures (2025): archivists $64,550, curators $63,420, museum technicians and conservators $51,440; 2025-35 growth average to faster than average; ~4,300 combined openings/yr (1,100+1,600+1,600). The $60,330 group figure could not be confirmed.",
+    "url": "https://www.onetonline.org/link/summary/25-4012.00"
+   },
+   {
+    "field": "entryRoute (ALA)",
+    "was": "Rutgers MI is ALA-accredited",
+    "now": "Correct as of the ALA directory (continued accreditation, review due 2026); say 'ALA-accredited' without claiming the 2026 outcome",
+    "url": "https://www.ala.org/cfapps/lisdir/listing.cfm?id=2935"
+   }
+  ],
+  "payCheck": "O*NET (BLS May 2025): librarians 25-4022.00 $68,270, average growth 2025-35 (https://www.onetonline.org/link/summary/25-4022.00); archivists 25-4011.00 $64,550; curators 25-4012.00 $63,420; museum technicians 25-4013.00 $51,440.",
+  "notes": "The path is real and the grad-school framing (ALA-accredited master's for librarians; MA for curators/archivists) matches BLS. Weak spot: only the ALA listing held up; the AHA and Rutgers outcome pages could not be opened, so there is not yet a second independent source showing history/art history/English grads go here. The AHA page is the obvious candidate once reachable. Small field (about 30k combined archivist/curator/technician jobs), so expect competition; say so on the site. Majors and bridges are plausible. 'School librarians also need a NJ teaching-related certificate' is unverified (nj.gov blocked); NJ issues a school library media specialist endorsement, confirm its rules before publishing. No merge needed."
+ },
+ {
+  "id": "performing-arts",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/entertainment-and-sports/actors.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 27-2011.00 confirms $29.05/hr (May 2025); little or no change 2025-35; ~6,300 openings/yr."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/entertainment-and-sports/musicians-and-singers.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 27-2042.00 shows $47.80/hr (May 2025), little or no change 2025-35. The $42.45 (May 2024) figure is stale."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/Entertainment-and-sports/dancers-and-choreographers.htm",
+    "result": "unreachable",
+    "note": "403. O*NET confirms dancers $24.80/hr and choreographers $26.59/hr (May 2025); dancers slower than average (1-2%), choreographers average (3-4%) 2025-35."
+   },
+   {
+    "url": "https://actorsequity.org/join/emc",
+    "result": "ok",
+    "note": "Host blocked for fetch; search snippets of this page and the Equity press release confirm: no new EMCs since May 8, 2023, three-year wind-down, Open Access permanent for anyone who has worked professionally as an actor or stage manager in Equity's jurisdiction."
+   },
+   {
+    "url": "https://www.kennedy-center.org/education/resources-for-educators/classroom-resources/articles-and-how-tos/articles/collections/syya/the-myth-of-the-starving-artist/",
+    "result": "partial",
+    "note": "Host blocked; the page appears in SNAAP search results. Other SNAAP reports confirm 82% of dance, music performance and theater alumni have worked as professional artists at some point and ~41% were currently doing so (2011). The '52% have taught in the arts' figure was not confirmed."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay (musicians)",
+    "was": "$42.45/hour (May 2024), +1% 2024-34",
+    "now": "$47.80/hour (May 2025), little or no change 2025-35",
+    "url": "https://www.onetonline.org/link/summary/27-2042.00"
+   },
+   {
+    "field": "pay (outlook, filled gap)",
+    "was": "Actor 2025-35 outlook not surfaced",
+    "now": "Actors: little or no change 2025-35; dancers slower than average; choreographers average",
+    "url": "https://www.onetonline.org/link/summary/27-2011.00"
+   },
+   {
+    "field": "entryRoute (Equity)",
+    "was": "EMC points program is closed",
+    "now": "Correct: no new EMC enrollments since May 8, 2023; Open Access is permanent and open to anyone with professional actor or stage-manager work in Equity's jurisdiction",
+    "url": "https://actorsequity.org/news/PR/OpenAccessPermanently/"
+   },
+   {
+    "field": "evidence (SNAAP)",
+    "was": "52% have taught in the arts",
+    "now": "Not confirmed; use 'about 4 in 5 dance, music performance and theater alumni have worked as professional artists at some point (SNAAP 2011)' or drop the figure",
+    "url": "https://www.giarts.org/node/3636"
+   }
+  ],
+  "payCheck": "O*NET (BLS May 2025): actors $29.05/hr, musicians and singers $47.80/hr, dancers $24.80/hr, choreographers $26.59/hr; little or no change to average growth 2025-35. https://www.onetonline.org/link/summary/27-2011.00",
+  "notes": "Real path for Performing arts (#55) majors; BLS (formal degree not required; training and auditions) and SNAAP (most performing-arts alumni have worked as artists) are two independent sources. The site should be plain that work is intermittent and annual income low; the NY Fed underemployment figure (~62%) was not re-checked. USITT portfolio reviews are not verified. Technical theater and stage management are a distinct hiring route inside this path; consider listing them as their own roles track. Crossover majors are plausible. Overlap with film-tv-production is real but the entry routes differ; no merge."
+ },
+ {
+  "id": "insurance-risk",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/business-and-financial/insurance-underwriters.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 13-2053.00: $81,370 (May 2025) confirmed; projected decline (-1% or lower) 2025-35; ~6,800 openings/yr."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/business-and-financial/claims-adjusters-appraisers-examiners-and-investigators.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 13-1031.00 claims adjusters, examiners and investigators: $78,000 (May 2025) confirmed; decline 2025-35; ~20,900 openings/yr. The exact -4%/-6% figures could not be confirmed."
+   },
+   {
+    "url": "https://riskandinsurance.com/future-proofing-insurance-bridging-the-talent-gap-with-education-and-innovation/",
+    "result": "unreachable",
+    "note": "Host blocked; 400,000 retirements estimate not confirmed (trade press, approximate)."
+   },
+   {
+    "url": "https://ar.casact.org/the-insurance-industry-and-the-future-of-talent-the-results-of-the-gamma-iota-sigma-student-recruiting-survey/",
+    "result": "partial",
+    "note": "Host blocked; search coverage shows the survey measures what students want from employers (internships, mentorship, benefits), not what recruiters weigh. It does not support recruiterFocus."
+   },
+   {
+    "url": "https://www.gammaiotasigma.org/missionvalues",
+    "result": "partial",
+    "note": "Host blocked; search coverage describes GIS as a risk management, insurance and actuarial student org with a career center; '~170 campuses' not confirmed; no Rutgers chapter confirmed."
+   },
+   {
+    "url": "https://www.nj.gov/dobi/insliced/prodfaqs.htm",
+    "result": "ok",
+    "note": "(found by search) NJ producer license steps: pre-licensing education from a DOBI-approved provider for each line, PSI exam, fingerprinting, application via NIPR; age 18+."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "pay (underwriters outlook)",
+    "was": "-4% 2025-35; about 8,200 openings a year (2024-34)",
+    "now": "Decline (-1% or lower) 2025-35; about 6,800 openings a year (2025-35)",
+    "url": "https://www.onetonline.org/link/summary/13-2053.00"
+   },
+   {
+    "field": "pay (claims outlook)",
+    "was": "-6% 2025-35",
+    "now": "Decline 2025-35 (exact % not confirmed); about 20,900 openings a year",
+    "url": "https://www.onetonline.org/link/summary/13-1031.00"
+   },
+   {
+    "field": "entryRoute (license)",
+    "was": "Agents/brokers need a state producer license (NJ steps not confirmed)",
+    "now": "NJ resident producer: DOBI-approved pre-licensing course per line, PSI exam, fingerprinting, NIPR application. Underwriters do not need a license; this only applies to agent/broker and adjuster roles.",
+    "url": "https://www.nj.gov/dobi/insliced/prodfaqs.htm"
+   },
+   {
+    "field": "recruiterFocus",
+    "was": "Insurers say they face retirements and a talent gap ... weigh analytical ability, communication, and a relevant internship",
+    "now": "Keep the employer criteria only if a recruiter-side source confirms them; the cited GIS survey is about student preferences. Drop the retirement statistic unless a primary source is found.",
+    "url": "https://ar.casact.org/the-insurance-industry-and-the-future-of-talent-the-results-of-the-gamma-iota-sigma-student-recruiting-survey/"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "join Gamma Iota Sigma ... if one exists",
+    "now": "No Rutgers GIS chapter confirmed; phrase as 'use the Gamma Iota Sigma career center' or drop",
+    "url": "https://www.gammaiotasigma.org/missionvalues"
+   }
+  ],
+  "payCheck": "O*NET (BLS May 2025): insurance underwriters 13-2053.00 $81,370, decline 2025-35, 6,800 openings/yr (https://www.onetonline.org/link/summary/13-2053.00); claims adjusters 13-1031.00 $78,000, decline.",
+  "notes": "A real entry route (carrier underwriting and claims trainee programs) for finance, economics, and management majors, but evidence that these majors go here rests only on BLS (bachelor's in business-related fields), and both occupations are projected to shrink. Recruiter priorities are unsourced. Needs one more independent outcome source (e.g. The Institutes or an insurer development-program page) before publishing. Overlaps actuarial and data-analytics at the pricing end; keep separate since the hiring process differs. Lead may judge it lower priority than other candidates."
+ },
+ {
+  "id": "sports-business",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.sasundergrad.rutgers.edu/welcome/majors/explore/sport-management",
+    "result": "unreachable",
+    "note": "Host blocked; Rutgers program page would not count as outcome evidence anyway."
+   },
+   {
+    "url": "https://catalogs.rutgers.edu/generated/nb-ug_current/pg637.html",
+    "result": "partial",
+    "note": "Direct fetch now returns 404 (catalog renumbered). Search snippet of this page and the kines.rutgers.edu course listing confirm: 6-credit 01:955:490 (252 hours) in senior year; prerequisites 90 credits, 2.0 GPA overall and in major, department permission, sport management majors only. '20 credits in major' not confirmed."
+   },
+   {
+    "url": "https://sii.indianapolis.iu.edu/Research/2019-Sports-Jobs-Report.pdf",
+    "result": "unreachable",
+    "note": "Host blocked; sales share of Teamwork Online postings not confirmed; data is 2019."
+   },
+   {
+    "url": "https://www.emerald.com/insight/content/doi/10.1108/SBM-01-2022-0001/full/html",
+    "result": "ok",
+    "note": "Search abstract: Pierce et al. 2023, 1,122 Big Four entry-level ticket sellers (2015-19 media guides, LinkedIn): ~1 in 4 left in year one, ~half by 26 months; only 8% moved to non-sales sport roles."
+   },
+   {
+    "url": "https://www.emerald.com/insight/content/doi/10.1108/20426781211244015/full/html",
+    "result": "unreachable",
+    "note": "Paywalled; appears in search as a related ticket-sales hiring study; the 'work ethic and cold calling' finding not confirmed from text. A related qualitative study (fitpublishing.com/node/4073, 'How Major League Teams Hire Entry-Level Ticket Sales Representatives') exists."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "collegeMilestones (internship rules)",
+    "was": "90 credits, 20 in major, 2.0 GPA",
+    "now": "90 credits, 2.0 GPA overall and in the major, department permission (the 20-credit rule not confirmed); catalog URL pg637 is dead, cite the kines course page",
+    "url": "https://kines.rutgers.edu/undergraduate-courses/course-descriptions/374-sport-management-955/1422-01-955-490-internship-in-sport-management-6"
+   },
+   {
+    "field": "recruiterFocus",
+    "was": "Sport sales hiring managers want work ethic and cold-calling ability",
+    "now": "Unverified from text; keep only if the paper is checked. Add the confirmed fact that 1 in 4 entry ticket sellers leave within a year and only 8% move to non-sales sport roles.",
+    "url": "https://www.emerald.com/insight/content/doi/10.1108/SBM-01-2022-0001/full/html"
+   },
+   {
+    "field": "pay",
+    "was": "Pay not confirmed",
+    "now": "Still not confirmed; do not show a BLS figure. If one is needed, label it a proxy (e.g. O*NET sales or marketing occupations) and say so.",
+    "url": "not confirmed"
+   }
+  ],
+  "payCheck": "not confirmed (no BLS occupation for sports business)",
+  "notes": "The route is real for Sport Management (#67), and ticket-sales programs as the usual door are supported by the peer-reviewed attrition study. Only one independent outcome source holds up; the IU jobs report (2019) could not be opened. The site should be honest that most front-office entry roles are commission-heavy sales with high turnover. Overlaps sales-business-development (also in the shortlist) and marketing-brand; it is distinct enough because of team/league hiring and Teamwork Online, but the lead could make it a track of sales-business-development if paths must be cut. Crossover majors are plausible."
+ },
+ {
+  "id": "ai-ml-engineering",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 15-1252.00: $135,980 (May 2025), much faster than average (7%+) 2025-35, ~95,300 openings/yr. The $133,080 / +15% figures are the May 2024 / 2024-34 edition."
+   },
+   {
+    "url": "https://www.cbsnews.com/news/artificial-intelligence-entry-level-role-linkedin-study/",
+    "result": "partial",
+    "note": "Host blocked; search result title 'This is the fastest-growing job for young workers, LinkedIn says' matches. Same LinkedIn data as the Dice source, so not independent of it."
+   },
+   {
+    "url": "https://www.dice.com/career-advice/ai-related-jobs-top-linkedins-fastest-growing-roles-list-for-2026",
+    "result": "ok",
+    "note": "Host blocked for fetch; multiple outlets confirm LinkedIn Jobs on the Rise 2026 (released Jan 7, 2026): AI engineer #1, AI/ML researchers #5, based on roles started Jan 2023-Jul 2025."
+   },
+   {
+    "url": "https://ise.rutgers.edu/bsie-about-program",
+    "result": "unreachable",
+    "note": "Host blocked; Industrial AI track not confirmed."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "software developers median $133,080 (May 2024), +15% 2024-34",
+    "now": "Proxy only: software developers $135,980 (May 2025), much faster than average 2025-35; data scientists $120,230 (May 2025), much faster than average. Label as 'closest BLS occupations'.",
+    "url": "https://www.onetonline.org/link/summary/15-1252.00"
+   },
+   {
+    "field": "evidence",
+    "was": "CBS and Dice cited as two LinkedIn sources",
+    "now": "Both report the same LinkedIn Jobs on the Rise 2026 list; count as one source and cite LinkedIn's own list where possible",
+    "url": "https://www.dice.com/career-advice/ai-related-jobs-top-linkedins-fastest-growing-roles-list-for-2026"
+   },
+   {
+    "field": "crossoverMajors (Industrial Engineering)",
+    "was": "Industrial AI track",
+    "now": "Unverified; ise.rutgers.edu blocked. Keep the bridge but drop the track name until confirmed.",
+    "url": "https://ise.rutgers.edu/bsie-about-program"
+   }
+  ],
+  "payCheck": "Proxy: O*NET 15-1252.00 software developers $135,980 (May 2025), much faster than average 2025-35 (https://www.onetonline.org/link/summary/15-1252.00); O*NET 15-2051.00 data scientists $120,230 (May 2025). No BLS occupation for ML engineer.",
+  "notes": "Demand evidence is strong (LinkedIn), but there is no independent by-major outcome source and no BLS occupation; recruiterFocus (coding interviews plus ML depth, MS preferred for modeling) is unsourced. Lead decision: this sits between software-engineering and data-analytics and shares their hiring process (coding interviews). Keep it separate only if the site wants an explicit research/MS decision point; otherwise make it an 'ML/AI' track inside software-engineering. Majors (CS, Data Science, ECE, Math, Statistics; Cognitive Science, Physics crossovers) are plausible."
+ },
+ {
+  "id": "quantitative-finance",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.mynextmove.org/profile/summary/13-2099.01",
+    "result": "ok",
+    "note": "mynextmove blocked, but the same O*NET occupation on onetonline.org shows education: 60% master's, 35% bachelor's, 5% doctoral. Wages shown ($81,100, 2025) are for 'Financial Specialists, All Other', not quants."
+   },
+   {
+    "url": "https://www.business.rutgers.edu/masters-quantitative-finance",
+    "result": "partial",
+    "note": "Reachable. Page confirms the MQF exists (3 semesters full time, GMAT/GRE optional, 'become a career quant', toolbox of math, statistics, coding, stochastic processes) and shows an alumnus as Risk Analyst at Cowen; the list of graduate roles (quant analysts, trading strategists at hedge funds, insurers) was not found on the page text."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/business-and-financial/financial-analysts.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 13-2051.00 financial and investment analysts: $102,740 (May 2025), much faster than average 2025-35. The $103,570 snippet figure does not match."
+   },
+   {
+    "url": "https://janestreet.com/probability-markets",
+    "result": "partial",
+    "note": "(found by search) Jane Street describes the probability, expected value and market-making concepts its interviews draw on; supports recruiterFocus on probability; no degree requirement stated."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "BLS OOH financial analysts median $103,570 (May 2025)",
+    "now": "Closest BLS occupation: financial and investment analysts $102,740 (May 2025), much faster than average 2025-35; label as a proxy, quant pay is typically far higher at trading firms but no official figure exists",
+    "url": "https://www.onetonline.org/link/summary/13-2051.00"
+   },
+   {
+    "field": "entryRoute",
+    "was": "many enter through a master's",
+    "now": "Supported: O*NET respondents for financial quantitative analysts report 60% master's, 35% bachelor's, 5% doctoral",
+    "url": "https://www.onetonline.org/link/summary/13-2099.01"
+   },
+   {
+    "field": "evidence (Rutgers MQF)",
+    "was": "graduates as quant analysts, risk analysts, quant trading strategists at banks, hedge funds, insurers",
+    "now": "Not visible on the program page as fetched; cite the MQF career-management page instead after checking it, and treat any MQF salary figure (2017) as too old to show",
+    "url": "https://www.business.rutgers.edu/masters-quantitative-finance"
+   }
+  ],
+  "payCheck": "Proxy: O*NET 13-2051.00 financial and investment analysts $102,740 (May 2025), much faster than average 2025-35 (https://www.onetonline.org/link/summary/13-2051.00). No BLS figure specific to quants.",
+  "notes": "Real and distinct route (math/stats/physics/CS majors; probability-heavy technical interviews; MFE/MQF common), but evidence of where graduates go is thin: O*NET education data plus firm interview pages; no by-major outcome source. Overlaps investment-banking (sales and trading) heavily for the trading side. Lead decision: keep as its own path (its gate is a technical probability/coding interview, not the IB recruiting cycle), or make it a 'quant' track of investment-banking. Small number of entry seats; serves fewer students than most paths. Majors plausible."
+ },
+ {
+  "id": "clinical-research",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.mynextmove.org/profile/summary/11-9121.01",
+    "result": "ok",
+    "note": "mynextmove blocked; same occupation on onetonline.org: 60% bachelor's required; growth figure 'much faster than average' and wage ($167,220, 2025) are borrowed from Natural Sciences Managers, so neither describes CRCs."
+   },
+   {
+    "url": "https://acrpnet.org/certification/crc-certification",
+    "result": "ok",
+    "note": "Host blocked for fetch; search snippet of this page: 3,000 hours of verifiable work experience to sit for the CCRC exam. Unpaid internships and degree coursework do not count."
+   },
+   {
+    "url": "https://socra.org/?p=2357",
+    "result": "partial",
+    "note": "Host blocked; secondary sources (CASRAI, USC HRPP comparison) give 2 years full-time (or part-time equivalent) within 5 years, or 1 year with a clinical-research degree/certificate. The 'about one year' claim understates it for most graduates."
+   },
+   {
+    "url": "https://asuforlife.asu.edu/careers/clinical-research-coordinators",
+    "result": "unreachable",
+    "note": "Host blocked; '+7.5% 2025-35' not confirmed."
+   },
+   {
+    "url": "https://www.bu.edu/sph/blog/clinical-research-coordinator",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://careerservices.fas.harvard.edu/getting-experience-premed/",
+    "result": "ok",
+    "note": "(found by search) Harvard career office: full-time clinical RA or CRC positions are good paid gap-year options for pre-meds."
+   },
+   {
+    "url": "https://emergency.med.ufl.edu/research/research-coordinator-program",
+    "result": "ok",
+    "note": "(found by search) UF research coordinator program hires bachelor's graduates and welcomes gap-year applicants."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "entryRoute (SOCRA)",
+    "was": "SOCRA CCRP: about 1 year full time",
+    "now": "SOCRA CCRP: usually 2 years full-time clinical research work (or 3,500 part-time hours) in the last 5 years; 1 year only with a clinical-research degree or certificate. Verify on socra.org before publishing.",
+    "url": "https://casrai.org/compare/acrp-vs-socra-certification"
+   },
+   {
+    "field": "pay",
+    "was": "O*NET shows about $161,000 borrowed from Natural Sciences Managers; treat as unknown",
+    "now": "Agree treat as unknown; the borrowed figure is now $167,220 (2025). Do not show any O*NET wage or growth for CRCs. The '$73,000' secondary figure is unsourced.",
+    "url": "https://www.onetonline.org/link/summary/11-9121.01"
+   },
+   {
+    "field": "evidence (ASU growth)",
+    "was": "projected +7.5% 2025-35 (O*NET-based)",
+    "now": "Not confirmed; drop",
+    "url": "https://asuforlife.asu.edu/careers/clinical-research-coordinators"
+   }
+  ],
+  "payCheck": "not confirmed (O*NET 11-9121.01 borrows Natural Sciences Managers wages, $167,220 in 2025, which do not describe CRC pay)",
+  "notes": "Real, high-volume entry job for biology, public health, psychology and neuroscience grads, and a common pre-health gap year (Harvard and UF sources). ACRP 3,000-hour rule confirmed; certification comes after hiring. Lead decision: this works both as its own path and as a gap-year step inside medicine/allied-health; the grown-up career (CRC to CRA/monitor at a CRO or sponsor) overlaps pharma-industry. Recommend keeping it separate but cross-linking from medicine and pharma-industry. Majors plausible; the Foreign languages bilingual-coordinator bridge is reasonable but unsourced."
+ },
+ {
+  "id": "food-science-industry",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/OOH/life-physical-and-social-science/agricultural-and-food-scientists.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 19-1012.00 food scientists and technologists: $88,720 (May 2025), faster than average (5-6%) 2025-35, ~1,000 openings/yr; 82% say a bachelor's is required. The $81,970 group figure (all agricultural and food scientists) could not be confirmed."
+   },
+   {
+    "url": "https://www.ift.org/about-us/press/press-releases/compensation-and-career-path-report-2026",
+    "result": "ok",
+    "note": "Host blocked for fetch; search snippets of IFT pages: 2026 survey (Jan 2026) entry-level median starting salary $76,000 for food science graduates; overall US median $120,000."
+   },
+   {
+    "url": "https://www.foodingredientsfirst.com/news/ift-food-science-workforce-report-salaries-2026.html",
+    "result": "ok",
+    "note": "Search snippet agrees with the $76,000 entry-level figure (secondary to IFT)."
+   },
+   {
+    "url": "https://foodsci.rutgers.edu/CareerOpportunityInFS.php",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://foodsci.rutgers.edu/Undergraduate/successstories.php",
+    "result": "unreachable",
+    "note": "Host blocked; alumni internships (Mafco, Mars) not confirmed."
+   },
+   {
+    "url": "https://www.nsf.org/training/series/fspca-preventive-controls-for-human-food-pcqi-training",
+    "result": "unreachable",
+    "note": "Host blocked. The FSMA PCQI rule (21 CFR 117) is well established, but the page was not opened."
+   },
+   {
+    "url": "https://www.purdue.edu/usda/employment/",
+    "result": "unreachable",
+    "note": "Host blocked; 104,766 openings/yr figure not confirmed."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "BLS agricultural and food scientists $81,970 (2025; May 2024 $78,770), +6% 2024-34",
+    "now": "Food scientists and technologists $88,720 (May 2025), faster than average (5-6%) 2025-35; IFT 2026 entry-level median $76,000 (cite IFT directly, not trade press)",
+    "url": "https://www.onetonline.org/link/summary/19-1012.00"
+   },
+   {
+    "field": "evidence (IFT entry median)",
+    "was": "from trade press, not the report",
+    "now": "Confirmed on IFT's own career-report pages",
+    "url": "https://www.ift.org/career-report"
+   }
+  ],
+  "payCheck": "O*NET 19-1012.00 food scientists and technologists $88,720 (May 2025), faster than average 2025-35 (https://www.onetonline.org/link/summary/19-1012.00); IFT 2026 entry-level median $76,000.",
+  "notes": "Solid path: Food Science (#33) is a Rutgers strength and NJ has many flavor and ingredient employers. Evidence holds via O*NET (bachelor's entry) and IFT (graduate starting pay). Rutgers alumni and Purdue/USDA figures not confirmed. HACCP/PCQI as QA credentials is standard; keep them as 'helps for QA roles', not requirements. Small occupation (about 14,100 jobs), so the path should also point to QA/regulatory roles at CPG makers. Overlap with packaging-cpg and pharma-industry is partial; no merge. Majors plausible."
+ },
+ {
+  "id": "genetic-counseling",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/healthcare/genetic-counselors.htm",
+    "result": "unreachable",
+    "note": "403. O*NET 29-9092.00: $100,040 (May 2025), much faster than average 2025-35, 4,200 jobs, ~300 openings/yr; 90% say a master's is required."
+   },
+   {
+    "url": "https://genetics.rutgers.edu/academics/undergraduate/certificates/genetic-counseling",
+    "result": "partial",
+    "note": "Host blocked; search snippets of this page and the current GCCP requirements doc: minimum 3.2 GPA (3.4+ preferred), interview with the program director, open only to declared Genetics majors who have completed Genetic Analysis I; selective; not a substitute for the master's."
+   },
+   {
+    "url": "https://sas.rutgers.edu/about/news/students/students-news-detail/mastering-difficult-science-and-practicing-empathy",
+    "result": "unreachable",
+    "note": "Host blocked. The Rutgers MS (gcmp.rutgers.edu) is confirmed by search: ACGC Full accreditation, ~10-12 students/yr, no GPA minimum (competitive 3.2+), prerequisites genetics, statistics, biochemistry."
+   },
+   {
+    "url": "https://medresearch.umich.edu/departments/human-genetics/education/ms-program-genetic-counseling/apply",
+    "result": "unreachable",
+    "note": "Host blocked; advocacy-experience expectation is consistent with other program pages in search (BU, UMN, Mount Sinai)."
+   },
+   {
+    "url": "https://www.nsgc.org/Research-and-Publications/Professional-Status-Survey",
+    "result": "unreachable",
+    "note": "Host blocked."
+   },
+   {
+    "url": "https://Icahn.mssm.edu/files/ISMMS/Assets/Education/Masters/Becoming a Genetic Counselor.pdf",
+    "result": "partial",
+    "note": "(found by search) Mount Sinai guide citing program-director data: biology, genetics and psychology were the top majors of admitted students (2010 data, old)."
+   },
+   {
+    "url": "https://gcmp.rutgers.edu/about-us/faqs",
+    "result": "ok",
+    "note": "(found by search) Rutgers MS FAQ: ACGC accredited, no GPA minimum, competitive applicants 3.2+."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "$98,910 (May 2024); +10% 2025-35",
+    "now": "$100,040 (May 2025); much faster than average 2025-35; ~4,200 jobs, ~300 openings/yr",
+    "url": "https://www.onetonline.org/link/summary/29-9092.00"
+   },
+   {
+    "field": "collegeMilestones (Rutgers certificate)",
+    "was": "Year 2-3: apply to the Rutgers Genetic Counseling Certificate Program (min 3.2 GPA)",
+    "now": "Only declared Genetics majors who have completed Genetic Analysis I can apply (3.2 minimum, 3.4+ preferred, interview). Other majors (biology, psychology, MBB) should instead plan prerequisites: genetics, statistics, biochemistry, plus advocacy work and counselor shadowing.",
+    "url": "https://genetics.rutgers.edu/academics/undergraduate/certificates/genetic-counseling"
+   },
+   {
+    "field": "entryRoute (Rutgers MS)",
+    "was": "Rutgers has its own MS in New Brunswick",
+    "now": "Confirmed: Rutgers GCMP, ACGC Full accreditation, about 10-12 students a year; prerequisites genetics, statistics, biochemistry (embryology may follow admission)",
+    "url": "https://gcmp.rutgers.edu/about-us/faqs"
+   },
+   {
+    "field": "crossoverMajors (psychology/social-work bridge)",
+    "was": "Genetics and biochemistry coursework plus genetics-lab or clinic exposure",
+    "now": "Add statistics (a standard prerequisite) and note the Rutgers certificate is closed to non-Genetics majors",
+    "url": "https://gcmp.rutgers.edu/about-us/faqs"
+   }
+  ],
+  "payCheck": "O*NET 29-9092.00 genetic counselors $100,040 (May 2025), much faster than average 2025-35 (https://www.onetonline.org/link/summary/29-9092.00).",
+  "notes": "Strong, well-defined grad-school path. Evidence that biology, genetics and psychology majors go here holds via program-director data (old, 2010) and BLS/O*NET entry route; NSGC survey not reachable. The Match runs through National Matching Services (URL still to verify). ABGC exam and state licensure details not re-checked. Small field (about 300 openings a year), so it serves few students, but it is distinct from clinical-mental-health and medicine; no merge."
+ }
+]

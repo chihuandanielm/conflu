@@ -1,0 +1,558 @@
+[
+ {
+  "id": "actuarial",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/math/actuaries.htm",
+    "result": "partial",
+    "note": "Fetch blocked (bls.gov not resolvable in this session); search results show the page now carries May 2025 / 2025-35 figures: median $130,000, +9%, ~1,500 openings/yr, bachelor's typical. The cited $125,770 / +22% (2024-34) is the prior edition."
+   },
+   {
+    "url": "https://math.rutgers.edu/academics/undergraduate/1074-actuarial-specialization",
+    "result": "ok",
+    "note": "Via search: lists 01:640:285 Intro to Interest Theory covering SOA FM material; P maps to 01:640:477. Program description only."
+   },
+   {
+    "url": "https://www.soa.org/institutions/rutgers-university-new-brunswick-campus/",
+    "result": "partial",
+    "note": "Fetch blocked; search snippet shows SOA lists Rutgers NB as preparing for P, FM and MLC (MLC is a retired exam), so the listing looks dated. VEE-approved-course claim not confirmed."
+   },
+   {
+    "url": "https://www.soa.org/education/general-info/asa-changes-transition/",
+    "result": "ok",
+    "note": "Via search: current ASA pathway = P, FM, FAM, ALTAM or ASTAM, SRM, PA plus VEE (Economics, Accounting and Finance, Mathematical Statistics) and e-learning modules."
+   },
+   {
+    "url": "https://ar.casact.org/the-insurance-industry-and-the-future-of-talent-the-results-of-the-gamma-iota-sigma-student-recruiting-survey/",
+    "result": "unreachable",
+    "note": "Not checked (fetch blocked); not needed for the verdict."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "median $125,770 (May 2024), +22% 2024-34",
+    "now": "median $130,000 (May 2025), +9% 2025-35 (much faster than average), about 1,500 openings a year",
+    "url": "https://www.bls.gov/ooh/math/actuaries.htm"
+   },
+   {
+    "field": "entryRoute",
+    "was": "pass SOA/CAS exams (P and FM first) and VEE credits",
+    "now": "add that the SOA ASA pathway is P, FM, FAM, ALTAM or ASTAM, SRM, PA plus three VEE topics (Economics, Accounting and Finance, Mathematical Statistics); CAS track differs after P/FM",
+    "url": "https://www.soa.org/education/general-info/asa-changes-transition/"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "Rutgers Actuarial Club career fair each fall",
+    "now": "drop the 'career fair each fall' detail unless confirmed in the resource phase; club exists (math.rutgers.edu/people/student-groups/rutgers-actuarial-club)",
+    "url": "https://math.rutgers.edu/people/student-groups/rutgers-actuarial-club"
+   }
+  ],
+  "payCheck": "BLS OOH actuaries: median $130,000 (May 2025), +9% 2025-35; confirmed via search snippets of https://www.bls.gov/ooh/math/actuaries.htm and BLS TED 2026 math occupations (direct fetch blocked).",
+  "notes": "Merge of the two source entries is right; use engineering-computing's milestones with the corrected pay. Independent sources: BLS (degree fields, exams before graduation) and SOA (pathway). Rutgers page is program-only. Distinct entry route (exams), no merge needed; insurance-risk touches it but actuarial exam track is separate."
+ },
+ {
+  "id": "graphic-brand-design",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm",
+    "result": "ok",
+    "note": "Via search snippets (fetch blocked): $62,960 May 2025; -2% 2025-35; ~253,100 jobs; bachelor's typical. The current page snippet did not show the portfolio line, though BLS field-of-degree text says candidates should have a portfolio."
+   },
+   {
+    "url": "https://www.masongross.rutgers.edu/degrees-programs/art-design/programs/design/",
+    "result": "unreachable",
+    "note": "Fetch blocked; program-only source, does not count toward outcomes."
+   },
+   {
+    "url": "https://camden.rutgers.edu/academics/concentration/programs/graphic-design-visual-arts-bfa",
+    "result": "unreachable",
+    "note": "Fetch blocked; program-only."
+   },
+   {
+    "url": "https://baltimore.aiga.org/category/employment-advice",
+    "result": "unreachable",
+    "note": "Fetch blocked; a single AIGA chapter blog category, weak as a recruiter source."
+   },
+   {
+    "url": "https://www.adobe.com/ai/research/202606/economic-state-of-creative-professions.html",
+    "result": "partial",
+    "note": "Exists (seen in search). Uses -1.2% 2024-34, an older projection; do not show alongside BLS 2025-35 figure."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "evidence",
+    "was": "no field-of-degree source",
+    "now": "add BLS field of degree: fine and performing arts (ACS 2023): commercial art and graphic design is the largest major in that group (25%); graphic designers is the top listed occupation for these degree holders",
+    "url": "https://www.bls.gov/ooh/field-of-degree/fine-arts/fine-arts-field-of-degree.htm"
+   },
+   {
+    "field": "pay",
+    "was": "Adobe's June 2026 report also shows declining projections",
+    "now": "drop the Adobe clause (it uses the superseded 2024-34 projection); keep BLS $62,960 May 2025, -2% 2025-35",
+    "url": "https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm"
+   },
+   {
+    "field": "recruiterFocus",
+    "was": "Creative directors ... often weigh it more; coursework matters more than GPA",
+    "now": "keep 'portfolio is the main screen' but source it to BLS (portfolio expected) rather than a chapter blog; drop the coursework-over-GPA claim unless the AIGA post is confirmed",
+    "url": "https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm"
+   }
+  ],
+  "payCheck": "BLS OOH graphic designers: $62,960 (May 2025), -2% 2025-35, via search snippets of https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm (fetch blocked).",
+  "notes": "Independent sources that hold up: BLS OOH + BLS field-of-degree (same org) plus Adobe (industry). Strictly that is 2 organizations. Declining field; site copy should say so plainly. Distinct from ux-design (portfolio of print/brand work, agency hiring) so keep separate."
+ },
+ {
+  "id": "market-social-research",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm",
+    "result": "ok",
+    "note": "Via search (fetch blocked): $78,760 May 2025; +7% 2025-35; ~82,000 openings/yr."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm",
+    "result": "ok",
+    "note": "Via search: $69,460 May 2025; -5% 2025-35; ~600 openings/yr."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm",
+    "result": "unreachable",
+    "note": "Fetch blocked; claim not independently confirmed this session."
+   },
+   {
+    "url": "https://sociology.rutgers.edu/academics/undergraduate/careers-in-sociology",
+    "result": "unreachable",
+    "note": "Fetch blocked; department careers page."
+   },
+   {
+    "url": "https://www.amec.msstate.edu/undergraduate-program/anthropology-jobs/ux-design-research",
+    "result": "unreachable",
+    "note": "Fetch blocked; about UX research, which is the existing ux-design path, not market research."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "roles",
+    "was": "includes 'Qualitative/ethnographic researcher' and 'Program evaluation assistant'",
+    "now": "drop qualitative/ethnographic researcher as an entry role (no source; UX research belongs to ux-design); keep program evaluation only if the resource phase finds a source",
+    "url": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm"
+   },
+   {
+    "field": "evidence",
+    "was": "MSU anthropology UX page",
+    "now": "remove from this path (supports ux-design, not market research)",
+    "url": "https://www.amec.msstate.edu/undergraduate-program/anthropology-jobs/ux-design-research"
+   }
+  ],
+  "payCheck": "BLS OOH market research analysts $78,760 (May 2025), +7% 2025-35; survey researchers $69,460 (May 2025), -5% 2025-35; via search snippets of the two bls.gov OOH pages (fetch blocked).",
+  "notes": "Lead must decide overlap: hiring for market research analyst looks a lot like data-analytics (Excel/SQL/stats) and marketing-brand (insights roles). Distinct enough as the social-science route (survey design, Qualtrics, polling), and BLS shows large openings, so keep, but describe survey researcher as master's-typical. Independent sources counted: BLS and Rutgers Sociology careers page (weak; not opened)."
+ },
+ {
+  "id": "translation-interpreting",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm",
+    "result": "ok",
+    "note": "Via search (fetch blocked): $60,170 May 2025; +2% 2025-35 (slower than average); 73,900 jobs; ~6,000 openings/yr; bachelor's typical."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/field-of-degree/foreign-language/foreign-language-field-of-degree.htm",
+    "result": "unreachable",
+    "note": "Fetch blocked; not confirmed this session."
+   },
+   {
+    "url": "https://cchicertification.org/certifications/eligibility",
+    "result": "partial",
+    "note": "Via search: page exists; snippet confirms 18+ and general education prerequisite and documentation upload; the 40-hour training line was not in the snippet (it is CCHI's long-standing requirement, but not re-confirmed here)."
+   },
+   {
+    "url": "https://www.njcourts.gov/sites/default/files/forms/10294_oral_exam_appl.pdf",
+    "result": "ok",
+    "note": "Via search: application revised Sept 2025 says 89% of oral-exam takers fail; written exam score of 70%+ needed for oral eligibility. Approval also requires the Court Interpreter Approval Program (orientation), not just the exams."
+   },
+   {
+    "url": "https://www.atanet.org/certification/questions/",
+    "result": "unreachable",
+    "note": "Fetch blocked; not confirmed."
+   },
+   {
+    "url": "https://tech.slator.com/?p=105543",
+    "result": "partial",
+    "note": "Seen in search results with matching title ('Job Outlook for Translators and Interpreters Worsens'); body not read."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "entryRoute",
+    "was": "NJ courts: written exam (70%+), then a language-specific oral exam",
+    "now": "NJ courts: written exam (70%+), then oral exam (70%+ in every section), then the Court Interpreter Approval Program; Master level needs 80%+ oral and 85%+ written",
+    "url": "https://www.njcourts.gov/faq/what-are-possible-outcomes-interpreter-test"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "Senior year: sit for CCHI CoreCHI or the NJ court interpreter written exam",
+    "now": "keep, but say CoreCHI is the knowledge exam only; the full CHI credential needs a language-specific performance exam (where offered). Confirm on CCHI handbook before publishing",
+    "url": "https://cchicertification.org/certifications/eligibility"
+   },
+   {
+    "field": "pay",
+    "was": "Industry press reports BLS outlook worsened",
+    "now": "drop the press clause on the site; show BLS $60,170 (May 2025), +2% 2025-35",
+    "url": "https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm"
+   }
+  ],
+  "payCheck": "BLS OOH interpreters and translators: $60,170 (May 2025), +2% 2025-35, ~6,000 openings/yr; via search snippets of https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm (fetch blocked).",
+  "notes": "Only one independent organization (BLS) confirmed showing graduates go here; the field-of-degree page was not reachable and CCHI/NJ Judiciary describe credentials, not graduate flows. Entry route facts (CCHI, NJ courts) do hold up. Lead decides: keep as a small, credential-driven path (heritage speakers from any major are the realistic audience), or demote. The 40-hour CCHI line should be re-checked by someone with fetch access before it goes on the site."
+ },
+ {
+  "id": "real-estate",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/real-estate-concentration",
+    "result": "unreachable",
+    "note": "Fetch blocked; program-only source (does not count as outcome evidence)."
+   },
+   {
+    "url": "https://www.business.rutgers.edu/undergraduate-newark/real-estate-concentration",
+    "result": "unreachable",
+    "note": "Fetch blocked; program-only."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm",
+    "result": "partial",
+    "note": "Via search: $66,700 May 2024 and 2024-34 projection match the prior edition. Search index did not show the 2025/2025-35 edition that other OOH pages now carry; the figure is likely superseded."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/business-and-financial/appraisers-and-assessors-of-real-estate.htm",
+    "result": "partial",
+    "note": "Via search: $65,420 May 2024, +4% 2024-34 (prior edition). Same staleness caveat."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "entryRoute",
+    "was": "Brokerage needs a NJ salesperson license",
+    "now": "NJ salesperson license: age 18+, 75-hour prelicensing course, state exam (PSI), sponsoring broker, apply within one year of the course; waivers for college real estate coursework/degree",
+    "url": "https://www.nj.gov/dobi/division_rec/licensing/reclicrequire.htm"
+   },
+   {
+    "field": "pay",
+    "was": "May 2024 medians, 2024-34 outlook",
+    "now": "refresh to the current OOH edition (May 2025, 2025-35) before publishing; not confirmed in this session",
+    "url": "https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm"
+   },
+   {
+    "field": "entryRoute",
+    "was": "appraisal needs a state license with supervised hours",
+    "now": "keep only as a pointer until the NJ Real Estate Appraisers Board trainee rules are checked; not confirmed",
+    "url": "https://www.njconsumeraffairs.gov/rea"
+   },
+   {
+    "field": "recruiterFocus",
+    "was": "Not confirmed from a recruiter source",
+    "now": "needs a sourced sentence or must be left off the site",
+    "url": ""
+   }
+  ],
+  "payCheck": "not confirmed (only the superseded May 2024 / 2024-34 figures were visible via search; bls.gov and O*NET fetch blocked).",
+  "notes": "Weakest-evidenced path in the batch: only BLS holds up as an independent source, and nothing independent shows finance/econ graduates' share going into real estate. Also mixes three entry routes (investment/development analyst = finance hiring; brokerage = license; appraisal = license + supervised hours). Lead decides: keep with a second source found in the resource phase (e.g., ULI or NAIOP student programs, NY Fed by-major), or fold the analyst side into investment-banking/corporate-finance and drop brokerage/appraisal."
+ },
+ {
+  "id": "urban-planning",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm",
+    "result": "partial",
+    "note": "Via search: $83,720 (May 2024), +3% 2024-34 is the prior edition; current-edition figures not visible. Newer text says 'bachelor's or master's from an accredited planning program', older text says master's; typical entry education still listed as master's."
+   },
+   {
+    "url": "https://bloustein.rutgers.edu/undergraduate/urbanplanninganddesign/",
+    "result": "unreachable",
+    "note": "Fetch blocked; program-only."
+   },
+   {
+    "url": "https://bloustein.rutgers.edu/?p=51658",
+    "result": "unreachable",
+    "note": "Fetch blocked; MCRP outcomes (94.3%, $71,800) not re-confirmed. If confirmed, this is real outcome data, but for the master's, not the BS."
+   },
+   {
+    "url": "https://bloustein.rutgers.edu/graduate/uppd/joint-degrees/mcrp-ba-bs/",
+    "result": "unreachable",
+    "note": "Fetch blocked; program-only."
+   },
+   {
+    "url": "https://planning.org/certification/eligible",
+    "result": "ok",
+    "note": "Via search: any APA member may take the AICP exam with no degree/experience requirement; passing confers AICP Candidate. APA moved to 'One Path to AICP' in 2026; a pilot exam window for students/grads of PAB-accredited programs ran Oct-Nov 2026."
+   },
+   {
+    "url": "https://www.njconsumeraffairs.gov/plan/Pages/FAQ.aspx",
+    "result": "ok",
+    "note": "Via search: NJ PP license requires passing national and state (Municipal Land Use Law) parts, plus education/experience criteria; exams in May and November; AICP not required for the NJ license."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "$83,720 (May 2024); 3% growth 2024-34",
+    "now": "refresh to the current OOH edition (May 2025, 2025-35) before publishing; May 2024 figures are the prior edition",
+    "url": "https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm"
+   },
+   {
+    "field": "entryRoute",
+    "was": "Certification: AICP (exam open to APA members, Candidate status on passing; experience needed later)",
+    "now": "AICP under APA's 2026 'One Path to AICP': any APA member can sit the exam; passing gives AICP Candidate; full AICP after qualifying experience. Note the 2026 student pilot window has closed; check 2027 dates",
+    "url": "https://planning.org/certification"
+   },
+   {
+    "field": "entryRoute",
+    "was": "NJ also licenses Professional Planners (PP) by exam",
+    "now": "NJ PP license: national + NJ state exam parts (May/November) plus education and experience thresholds set in N.J.A.C. 13:41; not an entry-level credential",
+    "url": "https://www.njconsumeraffairs.gov/plan/Pages/FAQ.aspx"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "Senior or MCRP year: consider the AICP exam",
+    "now": "keep, tied to APA membership (student membership) and the current exam window",
+    "url": "https://planning.org/certification/eligible"
+   }
+  ],
+  "payCheck": "not confirmed for the current edition; prior edition $83,720 (May 2024), +3% 2024-34 seen via search of https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm (fetch blocked).",
+  "notes": "Independent sources: BLS (degree, certification) and APA (credential, profession); Rutgers MCRP outcomes would be a third if re-confirmed. Distinct entry route (accredited planning degree, AICP, NJ PP), so not a merge with government-policy. Real-estate path lists urban-planning majors as crossover; fine."
+ },
+ {
+  "id": "it-infrastructure-cloud",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/computer-and-information-technology/network-and-computer-systems-administrators.htm",
+    "result": "partial",
+    "note": "Via search: page now shows $99,130 (May 2025), -4% 2025-35, 323,600 jobs. Cited $96,800 (May 2024) is the prior edition; -4% still right."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm",
+    "result": "partial",
+    "note": "Via search: $62,890 (May 2025) combined; user support $61,860, network support $76,220; -3% 2025-35. Cited $61,550 is the prior edition."
+   },
+   {
+    "url": "https://catalogs.rutgers.edu/generated/nb-ug_current/pg1220.html",
+    "result": "unreachable",
+    "note": "Fetch blocked; program-only."
+   },
+   {
+    "url": "https://www.comptia.org/en/about-us/news/press-releases/Tech-employment-gains-momentum-in-October-CompTIA-analysis-finds/",
+    "result": "unreachable",
+    "note": "Fetch blocked; monthly job-posting commentary, not evidence of graduate flows; which month/year is unclear."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "sysadmins $96,800 (May 2024), -4% 2024-34; support $61,550 (May 2024), -3% 2024-34",
+    "now": "sysadmins $99,130 (May 2025), -4% 2025-35; computer support specialists $62,890 (May 2025), -3% 2025-35",
+    "url": "https://www.bls.gov/ooh/computer-and-information-technology/network-and-computer-systems-administrators.htm"
+   },
+   {
+    "field": "roles",
+    "was": "Cloud engineer / cloud support associate; DevOps or SRE (later)",
+    "now": "keep, but the site should not imply growth figures for cloud/DevOps; only BLS decline figures are sourced",
+    "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm"
+   },
+   {
+    "field": "evidence",
+    "was": "CompTIA press release as growth evidence",
+    "now": "replace with a second outcome source (e.g., NY Fed by-major table for Information Systems/Computer Science, or CompTIA State of the Tech Workforce report) before publishing",
+    "url": ""
+   }
+  ],
+  "payCheck": "BLS OOH network and computer systems administrators $99,130 (May 2025), -4% 2025-35; computer support specialists $62,890 (May 2025), -3% 2025-35; via search snippets of the bls.gov OOH pages (fetch blocked).",
+  "notes": "Real path with a distinct entry route (help desk + certifications) that software-engineering and cybersecurity do not cover, so no merge. But only BLS holds up as independent evidence, and BLS projects decline for both occupations; site copy must say so. Lead decides whether a second source is required before launch."
+ },
+ {
+  "id": "game-interactive-media",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://camden.rutgers.edu/academics/undergraduate/programs/digital-studies-ba",
+    "result": "unreachable",
+    "note": "Fetch blocked; program-only."
+   },
+   {
+    "url": "https://www.rutgers.edu/index%2Ephp/news/rutgers-university-camden-senior-fulfills-dream-be-video-game-designer",
+    "result": "unreachable",
+    "note": "Fetch blocked; a single-student news story, anecdotal at best."
+   },
+   {
+    "url": "https://www.theesa.com/resources/2026-economic-impact-report/",
+    "result": "partial",
+    "note": "Via search: report exists (TEConomy for ESA): 250,838 jobs created and supported, $65.5B GDP in 2025; 14,461 remote jobs = 17% of industry employment (implies ~85,000 direct). The exact 82,930 figure was not seen."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
+    "result": "partial",
+    "note": "Via search: current edition shows $102,030 (May 2025), little or no change 2025-35, 51,900 jobs, ~63% self-employed. Cited $99,800 / +2% 2024-34 is the prior edition."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "animators $99,800 (May 2024), +2% 2024-34; software developers $133,080 (May 2024)",
+    "now": "special effects artists and animators $102,030 (May 2025), little or no change 2025-35, about 63% self-employed; drop the software developer figure or refresh it to May 2025",
+    "url": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm"
+   },
+   {
+    "field": "pay",
+    "was": "ESA: about 82,930 direct US video game industry employees in 2025",
+    "now": "'roughly 85,000 direct US jobs in 2025 (ESA 2026 report)' only after the PDF table is checked; otherwise use '250,838 jobs created and supported' which the report states",
+    "url": "https://www.theesa.com/wp-content/uploads/2026/04/EIR_2026_FINAL.pdf"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "Ship a small game in a game jam each year (e.g., Global Game Jam)",
+    "now": "keep as a goal, but Global Game Jam must be confirmed in the resource phase (not verified)",
+    "url": ""
+   }
+  ],
+  "payCheck": "BLS OOH special effects artists and animators $102,030 (May 2025), little or no change 2025-35; via search snippets of https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm (fetch blocked). Software developer figure not confirmed.",
+  "notes": "No independent source shows where graduates of the listed majors go; ESA gives industry size only and the Rutgers items are program/anecdote. The portfolio/game-jam entry route is distinct from software-engineering and ux-design, so if kept it should not merge, but the lead must decide whether to keep it on this evidence (the researcher also flagged it as optional). If kept, say plainly it is a small, volatile field."
+ },
+ {
+  "id": "dentistry",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/healthcare/dentists.htm",
+    "result": "partial",
+    "note": "Via search: page now shows 161,400 jobs (2025) and +6% 2025-35 (faster than average). Median shown in snippet still $179,210 (May 2024); May 2025 median not seen. Cited +4% 2024-34 is the prior edition."
+   },
+   {
+    "url": "https://www.ada.org/en/education-careers/dental-admission-test/dat-guide",
+    "result": "ok",
+    "note": "DAT scoring change confirmed via ADEA FAQ and others in search: 200-600 scale in 10-point steps for tests on or after March 1, 2025."
+   },
+   {
+    "url": "https://www.adea.org/detail-pages/blog/adea---news-and-events/2026/04/07/adea-releases-new-data-on-u.s.-dental-school-applicants-and-enrollees--2025-entering-class",
+    "result": "unreachable",
+    "note": "Fetch blocked; not re-confirmed. ADEA applicant data by major is the natural second independent source."
+   },
+   {
+    "url": "https://dentistry.uiowa.edu/node/566",
+    "result": "unreachable",
+    "note": "Fetch blocked; 40-hour example not re-confirmed."
+   },
+   {
+    "url": "https://www.dent.umich.edu/sites/default/files/2019-04/UM%20DDS%20Requirements.pdf",
+    "result": "partial",
+    "note": "Fetch blocked; the file is dated 2019-04, so the '100 hours' claim may be outdated; do not present it as 'now'."
+   },
+   {
+    "url": "https://genetics.rutgers.edu/academics/undergraduate/careers-graduate-school",
+    "result": "unreachable",
+    "note": "Fetch blocked."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/field-of-degree/biology/biology-field-of-degree.htm",
+    "result": "unreachable",
+    "note": "Fetch blocked; not re-confirmed."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "median $179,210 (May 2024); +4% 2024-34",
+    "now": "+6% 2025-35 (faster than average), 161,400 jobs in 2025; median: refresh to the May 2025 figure on the current page (only $179,210 May 2024 was visible)",
+    "url": "https://www.bls.gov/ooh/healthcare/dentists.htm"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "Michigan now asks 100 hours with a non-relative general dentist; Iowa 40",
+    "now": "'Schools set their own shadowing minimums (often 40-100 hours); check each school' with no named-school figures unless rechecked; the Michigan source is a 2019 PDF",
+    "url": "https://www.dent.umich.edu/sites/default/files/2019-04/UM%20DDS%20Requirements.pdf"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "take the DAT (new 200-600 scale since March 2025)",
+    "now": "confirmed; keep",
+    "url": "https://www.adea.org/godental/Apply/admissions-process/ada-dat-faq"
+   }
+  ],
+  "payCheck": "Partly confirmed: BLS OOH dentists +6% 2025-35 and 161,400 jobs (2025) via search snippets of https://www.bls.gov/ooh/healthcare/dentists.htm; May 2025 median not confirmed (fetch blocked).",
+  "notes": "Strong, distinct path (DAT, AADSAS, shadowing) that medicine does not cover; keep separate. Independent sources counted: BLS (doctoral degree, license; biology field-of-degree) and ADEA/ADA (applicant pool and admission test). ADEA by-major numbers still worth pulling for the site."
+ },
+ {
+  "id": "conservation-natural-resources",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm",
+    "result": "partial",
+    "note": "Via search: current figures are $76,780 (May 2025), +4% 2025-35, ~19,500 jobs. Cited $72,860 (May 2024), +2% 2024-34 is the prior edition. Education ladder (bachelor's entry, master's higher, PhD research) not re-confirmed but consistent with prior editions."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm",
+    "result": "ok",
+    "note": "Via search: conservation scientists $73,010 (May 2025); +4% 2025-35 is for conservation scientists and foresters combined."
+   },
+   {
+    "url": "https://fws.gov/intern",
+    "result": "unreachable",
+    "note": "Fetch blocked; federal Pathways rules changed in 2025 (federal hiring changes); current status not confirmed."
+   },
+   {
+    "url": "https://wildlife.org/tws-certifications/",
+    "result": "ok",
+    "note": "Via search: AWB designation exists with semester-hour coursework categories (e.g., wildlife management and biology min. 12 hours); 2026 Certification Program Manual on wildlife.org."
+   },
+   {
+    "url": "https://marine.rutgers.edu/rios/",
+    "result": "partial",
+    "note": "Via search: NSF REU run by Rutgers DMCS; a past-cycle Handshake listing says currently enrolled Rutgers students are not eligible. Not a resource for Conflu's users."
+   },
+   {
+    "url": "https://www.purdue.edu/usda/employment/",
+    "result": "unreachable",
+    "note": "Fetch blocked; not re-confirmed."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "zoologists $72,860 (May 2024), +2% 2024-34, slower than average",
+    "now": "zoologists and wildlife biologists $76,780 (May 2025), +4% 2025-35 (about average); conservation scientists $73,010 (May 2025), +4% 2025-35 (with foresters)",
+    "url": "https://www.bls.gov/ooh/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "apply for an REU such as RIOS (non-Rutgers students) or Rutgers field station work",
+    "now": "remove RIOS (Rutgers students appear ineligible); say 'apply for summer REUs at other universities (NSF REU site list) or Rutgers field station work'",
+    "url": "https://marine.rutgers.edu/rios/"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "federal Pathways internship or seasonal technician job (apply on USAJOBS in winter)",
+    "now": "keep seasonal technician jobs; re-check current federal Pathways availability before publishing (2025 federal hiring changes); add state (NJ Fish & Wildlife) and nonprofit seasonal crews as the main route",
+    "url": "https://fws.gov/intern"
+   }
+  ],
+  "payCheck": "BLS OOH zoologists and wildlife biologists $76,780 (May 2025), +4% 2025-35; conservation scientists $73,010 (May 2025), +4% 2025-35 with foresters; via search snippets of the bls.gov OOH pages (fetch blocked).",
+  "notes": "Independent sources: BLS and The Wildlife Society. Overlap with environmental-consulting (kept in batch 0/other): different employers and route (agencies, field seasons, often a master's vs. consulting firms and compliance work), so keep separate; the lead should make sure the two descriptions draw that line. Seasonal tech pay still unsourced."
+ }
+]

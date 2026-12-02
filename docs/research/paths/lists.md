@@ -1,0 +1,106 @@
+## The 27 career paths on the site now (plus 'Still exploring')
+
+- `software-engineering` Software engineering: Building software products at tech companies, banks, and startups. (suggested for: computer-science, information-technology, mechanical-engineering, economics)
+- `data-analytics` Data analytics and data science: Turning data into decisions in business, health, and government. (suggested for: computer-science, information-technology, economics, finance, public-health, psychology, supply-chain, marketing)
+- `cybersecurity` Cybersecurity: Defending systems in government, finance, and security firms. (suggested for: computer-science, information-technology)
+- `ux-design` UX and product design: Researching users and designing digital products. (suggested for: information-technology, psychology, communication, marketing, computer-science)
+- `mechanical-design` Mechanical design and manufacturing: Designing and building products in automotive, aerospace, energy, and manufacturing. (suggested for: mechanical-engineering, packaging-engineering)
+- `medical-devices-biotech` Medical devices and biotech: R&D, quality, and manufacturing roles in devices and biotech, a major NJ industry. (suggested for: biomedical-engineering, biological-sciences, mechanical-engineering, packaging-engineering)
+- `pharma-industry` Pharmaceutical industry: Research, regulatory, medical affairs, and operations roles at drug companies. (suggested for: pharmacy, biological-sciences, biomedical-engineering, supply-chain, packaging-engineering)
+- `research-phd` Research and PhD programs: Academic or industry research careers that start with a PhD. (suggested for: biological-sciences, psychology, biomedical-engineering, computer-science, economics, neuroscience-behavior)
+- `medicine` Medicine (pre-med): MD or DO programs: clinical experience, research, service, and the MCAT. (suggested for: biological-sciences, psychology, exercise-science, biomedical-engineering, public-health, neuroscience-behavior)
+- `allied-health` Physical therapy, PA, and allied health: DPT, PA, OT, and athletic training programs, which require observation and patient-care hours. (suggested for: exercise-science, biological-sciences, psychology, public-health)
+- `nursing-clinical` Clinical nursing: Registered nursing in hospitals and community settings. (suggested for: nursing)
+- `pharmacist` Pharmacist (community, hospital, or residency): Patient-facing pharmacy practice, with or without residency. (suggested for: pharmacy)
+- `public-health-practice` Public health practice: Health departments, nonprofits, and health systems working on population health. (suggested for: public-health, social-work, nursing, biological-sciences)
+- `clinical-mental-health` Clinical psychology and counseling: Counseling, therapy, and clinical research; usually needs a master's or doctorate. (suggested for: psychology, social-work, neuroscience-behavior)
+- `social-work-practice` Social work practice: Case management, child welfare, school and clinical social work. (suggested for: social-work, psychology)
+- `investment-banking` Investment banking and markets: Banking, sales and trading, and asset management. (suggested for: finance, economics, accounting)
+- `corporate-finance` Corporate finance and FP&A: Planning, analysis, and treasury roles inside companies. (suggested for: finance, accounting, economics)
+- `public-accounting` Public accounting (audit and tax): Big 4 and regional CPA firms; leads to the CPA license. (suggested for: accounting)
+- `marketing-brand` Marketing, brand, and digital: Brand management, digital marketing, advertising, and social media. (suggested for: marketing, communication)
+- `supply-chain-ops` Supply chain and operations: Planning, procurement, logistics, and operations at manufacturers and retailers. (suggested for: supply-chain, mechanical-engineering, economics, packaging-engineering)
+- `consulting` Management consulting: Solving business problems for clients; case interviews are the gate. (suggested for: economics, finance, marketing, supply-chain, computer-science, political-science)
+- `human-resources` Human resources and people operations: Recruiting, HR business partner, compensation, and people analytics. (suggested for: human-resource-management, psychology)
+- `pr-media` PR, media, and journalism: Public relations, newsrooms, broadcasting, and content. (suggested for: communication, political-science, marketing)
+- `government-policy` Government and public policy: Legislative offices, agencies, think tanks, and campaigns. (suggested for: political-science, economics, public-health, criminal-justice, communication)
+- `law-school` Law school: JD programs and legal careers; LSAT and GPA drive admissions. (suggested for: political-science, criminal-justice, economics, communication)
+- `federal-law-enforcement` Law enforcement and federal investigation: FBI, DEA, Marshals, state police, and investigative roles. (suggested for: criminal-justice, political-science, information-technology, accounting)
+- `packaging-cpg` Packaging engineering and consumer products: Designing, testing, and launching packages for food, consumer, and pharmaceutical products. (suggested for: packaging-engineering, mechanical-engineering, supply-chain)
+
+## The 22 majors on the site now
+
+- `computer-science` Computer Science (nb, newark, camden)
+- `information-technology` Information Technology and Informatics (nb)
+- `mechanical-engineering` Mechanical Engineering (nb)
+- `biomedical-engineering` Biomedical Engineering (nb)
+- `biological-sciences` Biological Sciences (nb, newark, camden)
+- `psychology` Psychology (nb, newark, camden)
+- `neuroscience-behavior` Neuroscience and Behavior (newark)
+- `nursing` Nursing (nb, newark, camden)
+- `pharmacy` Pharmacy (PharmD) (nb)
+- `public-health` Public Health (nb)
+- `exercise-science` Exercise Science (nb)
+- `finance` Finance (nb, newark, camden)
+- `accounting` Accounting (nb, newark, camden)
+- `marketing` Marketing (nb, newark, camden)
+- `supply-chain` Supply Chain Management (nb, newark)
+- `economics` Economics (nb, newark, camden)
+- `human-resource-management` Human Resource Management (nb, camden)
+- `communication` Communication (nb)
+- `political-science` Political Science (nb, newark, camden)
+- `criminal-justice` Criminal Justice (nb, newark, camden)
+- `social-work` Social Work (nb, camden)
+- `packaging-engineering` Packaging Engineering (nb)
+
+## The 49 majors being added (owner's list numbers)
+
+- #2: Aerospace Engineering [nb]
+- #3: Agriculture and Food Systems [nb]
+- #4: Animal Science [nb]
+- #5: Anthropology [nb]; Anthropology [newark]
+- #6: Art History [nb]; Art History [newark]
+- #7: Biochemistry [nb]
+- #10: Biotechnology [nb]
+- #11: Business Analytics and Information Technology (BAIT) [nb]
+- #12: Leadership and Management [nb]; Leadership and Management [newark]; Management [camden]
+- #13: Cell Biology and Neuroscience [nb]
+- #14: Chemical Engineering [nb]
+- #15: Chemistry [nb]; Chemistry [newark]; Chemistry [camden]
+- #16: Civil Engineering [nb]
+- #17: Cognitive Science [nb]
+- #19: Electrical and Computer Engineering [nb]
+- #22: Data Science [nb]; Data Science [newark]
+- #26: English [nb]; English [newark]; English [camden]
+- #27: Environmental Sciences [nb]; Environmental Sciences [newark]
+- #28: Environmental Studies [nb]
+- #30: Filmmaking (Film & Television Production) [nb]
+- #32: Visual Arts / Art [nb]; Fine Art [newark]; Art [camden]
+- #33: Food Science [nb]
+- #34: Foreign languages (Spanish, French, Chinese, ...) [nb]; Foreign languages (Spanish, French, ...) [newark]; Foreign languages (Spanish, French, German) [camden]
+- #35: Women's, Gender, and Sexuality Studies [nb]; Women's and Gender Studies [newark]
+- #36: Genetics [nb]
+- #37: Design (graphic design) [nb]; Graphic Design [newark]; Graphic Design [camden]
+- #38: Health Administration [nb]
+- #39: History [nb]; History [newark]; History [camden]
+- #41: Industrial Engineering [nb]
+- #42: Management Science and Information Systems [newark]
+- #44: Journalism and Media Studies [nb]; Journalism [newark]
+- #45: Labor and Employment Relations [nb]
+- #46: Marine Sciences [nb]
+- #48: Mathematics [nb]; Mathematics [newark]; Mathematics [camden]
+- #50: Molecular Biology and Biochemistry [nb]
+- #53: Nutritional Sciences [nb]
+- #55: Performing arts (Theater, Music, Dance) [nb]; Music (performing arts) [newark]; Performing arts (Music, Theater Arts, Dance) [camden]
+- #57: Philosophy [nb]; Philosophy [newark]; Philosophy [camden]
+- #58: Physics [nb]; Physics [newark]; Physics [camden]
+- #61: Public Administration [newark]
+- #63: Public Policy [nb]
+- #65: Sociology [nb]; Sociology [newark]; Sociology [camden]
+- #66: Special Education (5-year B.A./B.S. + Ed.M.) [nb]
+- #67: Sport Management [nb]
+- #68: Statistics [nb]; Statistics [camden]
+- #70: Religion [nb]
+- #71: Plant Science (turfgrass option) [nb]
+- #72: Urban Planning and Design [nb]
+- #73: Digital Studies [camden]

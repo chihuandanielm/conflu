@@ -1,6 +1,6 @@
 # Career Pathway Mapper
 
-A free website that turns a college student's answers into a semester-by-semester career roadmap, with the programs and resources that fit them. It covers Rutgers undergraduates at New Brunswick, Newark, and Camden, in 21 majors (each campus sees only the majors it offers and its own campus offices).
+A free website that turns a college student's answers into a semester-by-semester career roadmap, with the programs and resources that fit them. It covers Rutgers undergraduates at New Brunswick, Newark, and Camden, in 74 majors (each campus sees only the majors it offers and its own campus offices).
 
 - **The look:** follows `design/DESIGN.md` (Confluence): a navy landing with a painted ASCII landscape that paints itself in, then calm sage screens for the questions and the plan; Barlow Semi Condensed, Quantico and IBM Plex Mono.
 - **A short intake:** 8 screens of related questions, goal first and personal questions last (`docs/INTAKE_ORDER.md`). It works by keyboard or touch, saves as you go, and marks any missing answer in color instead of greying out the button.
@@ -81,7 +81,7 @@ Saved state lives only in the browser: `cpm.intake.v1` (answers in progress), `c
 
 ## The data
 
-- **381 resources** (including 34 how-to guides tagged by year and 8 gender-related programs) for 21 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
+- **420 resources** (including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
 - **111 career goals** and **28 career tracks** (including Packaging Engineering) that the engine turns into a semester-by-semester roadmap.
 
 ## Why JSON files
@@ -98,7 +98,7 @@ The site is a static TypeScript app with no server, so the data ships as JSON ne
 ```
 data/
   campuses.json      the three Rutgers campuses and the intake value for each
-  majors.json        21 majors with CIP codes (for joining to O*NET occupations); offeredAt lists the campuses and program pages
+  majors.json        74 majors with CIP codes (for joining to O*NET occupations); offeredAt lists the campuses and program pages
   goals.json         111 milestones: competencies, weights, hours, time windows, prerequisites, linked resources, steps, done-when, guides
   tracks.json        28 career targets: per-goal weight boosts, must-do gates, suppressed goals, timing overrides
   intake.json        intake questions and which goals each answer marks done

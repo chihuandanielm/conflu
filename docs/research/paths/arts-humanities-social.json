@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "k12-teaching",
+    "name": "Teaching K-12 (English, social studies, languages, arts)",
+    "area": "arts-humanities-social",
+    "outcome": "license",
+    "roles": [
+      "High school English teacher",
+      "Social studies/history teacher",
+      "World language teacher (K-12)",
+      "Art, music, or theater teacher",
+      "ESL/bilingual teacher (with added endorsement)"
+    ],
+    "entryRoute": "Bachelor's in the subject plus an approved teacher-prep program, leading to a NJ Certificate of Eligibility with Advanced Standing (CEAS), then a standard certificate after a mentored first year. Rutgers GSE runs 5-year BA + Ed.M. programs (English K-12, world languages K-12, elementary with subject specialization). Alternate route: the Certificate of Eligibility (CE) lets degree holders teach while completing prep. Subject Praxis II tests still apply for most endorsements; NJ dropped the Praxis Core basic-skills requirement (P.L. 2024, c.26) and the edTPA-style performance assessment.",
+    "collegeMilestones": [
+      "Year 1-2: tutor or coach in a school or after-school program; take intro education courses",
+      "Sophomore year: apply to the Rutgers GSE 5-year program (English, world languages) or plan an alternate-route timeline",
+      "Junior year: hit the program GPA bar and take subject content courses that count toward NJ endorsement credit requirements",
+      "Senior year: pass the Praxis II subject test for your endorsement",
+      "Year 5 (Ed.M.): full-year clinical internship / student teaching, then apply to districts in spring",
+      "Language majors: get an ACTFL OPI proficiency rating if your endorsement requires it, and consider adding ESL"
+    ],
+    "recruiterFocus": "Districts hire on certification in the right subject, student-teaching performance and mentor references, and classroom management shown in a demo lesson. World languages and ESL/bilingual are listed shortage areas in NJ, so those candidates have more choice.",
+    "typicalMajors": [
+      "English (#26)",
+      "History (#39)",
+      "Foreign languages (#34)",
+      "Visual Arts / Art (#32)",
+      "Performing arts (#55)",
+      "political-science"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Mathematics (#48)",
+        "bridge": "Math teacher prep; math is a NJ shortage area"
+      },
+      {
+        "major": "Sociology (#65), Anthropology (#5), economics",
+        "bridge": "Enough history/social-science credits for the Social Studies endorsement, then teacher prep"
+      },
+      {
+        "major": "psychology",
+        "bridge": "Elementary or special-education certification route; Special Education (#66) is a direct path"
+      },
+      {
+        "major": "Philosophy (#57), Religion (#70)",
+        "bridge": "Count humanities credits toward English or social studies endorsement, add teacher prep"
+      },
+      {
+        "major": "Journalism (#44), communication",
+        "bridge": "English endorsement credit count; advise a school newspaper as a selling point"
+      }
+    ],
+    "pay": "BLS: high school teachers median $72,040 (May 2025); little or no change projected 2025-35. Openings come mostly from turnover. NJ teacher workforce ~117,500 and stable, with world language teacher counts falling over the decade (Heldrich Center 2025/2026).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm",
+        "supports": "Median pay May 2025 $72,040; outlook 2025-35 little/no change; bachelor's + state license",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/field-of-degree/foreign-language/foreign-language-field-of-degree.htm",
+        "supports": "About 20% of foreign-language degree holders work in educational instruction and library occupations, the largest group (ACS 2023)",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.amacad.org/humanities-indicators/workforce/occupations-humanities-majors-terminal-bachelors-degree",
+        "supports": "Education is the largest single occupational category for humanities graduates (Humanities Indicators)",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.historians.org/resource/careers-for-history-majors/",
+        "supports": "AHA: ACS data show ~18% of history majors in education, training, and library occupations",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://gse.rutgers.edu/content/gse-english-education-k-12-5-year-teacher-education-program",
+        "supports": "Rutgers GSE 5-year English Education K-12 Ed.M. with recommendation for NJ CEAS",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg177.html",
+        "supports": "Rutgers GSE catalog 2024-26 lists 5-year programs incl. world languages K-12",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.nj.gov/education/certification/teachers/traditional/index.shtml",
+        "supports": "NJ CEAS route: complete prep program, academic and test requirements",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.nj.gov/education/sboe/meetings/agenda/2026/April/public/4a_Limited_CE_CEAS_presentation.pdf",
+        "supports": "Praxis Core no longer required (P.L. 2024, c.26); performance assessment eliminated; limited CEAS pilot",
+        "kind": "other"
+      },
+      {
+        "url": "https://heldrich.rutgers.edu/wp-content/uploads/2026/08/New-Jerseys-Teacher-Workforce-2026-Legislative-Report.pdf",
+        "supports": "NJ teacher workforce stable; world language and math saw largest declines",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.nj.gov/education/rpi/docs/2024_New_Jersey_Teacher_Workforce_Landscape_Annual_Report.pdf",
+        "supports": "NJ names world languages and ELL among shortage subjects; 9% decrease in world language instructors",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers GSE 5-year teacher education programs - https://gse.rutgers.edu",
+      "NJDOE certification and testing requirements - https://www.nj.gov/education/certification/testing/req/",
+      "NJDOE approved CEAS providers - https://www.nj.gov/education/certification/CEAS_Preparation_Program_Providers.shtml",
+      "HESAA loan redemption for teachers in high-need fields - https://he7606.hesaa.org/Documents/LoanRedemptionPrograms/LRPTHNFEES_High-NeedFields.pdf",
+      "Sigma Tau Delta / Phi Alpha Theta (honor societies; check Rutgers chapters)"
+    ],
+    "overlapsWith": [
+      "research-phd"
+    ],
+    "confidence": "high",
+    "gaps": "Could not open BLS or NJDOE pages directly (network block); figures are from search-result text of those pages. Could not confirm whether Rutgers GSE still runs a standalone K-12 social studies 5-year track (older catalogs list it; 2024-26 catalog shows middle-school social studies via elementary). Current Praxis II codes/scores not checked."
+  },
+  {
+    "id": "nonprofit-advocacy",
+    "name": "Nonprofits, fundraising, and advocacy",
+    "area": "arts-humanities-social",
+    "outcome": "job",
+    "roles": [
+      "Program coordinator / associate",
+      "Development (fundraising) associate",
+      "Grants writer",
+      "Community organizer / advocacy associate",
+      "Arts administration coordinator (theaters, orchestras, arts councils)",
+      "AmeriCorps member (common first step)"
+    ],
+    "entryRoute": "Bachelor's in any field plus nonprofit experience (internships, volunteering, AmeriCorps). No license. Grant-writing samples and event or campaign work help. A master's (MPA, MSW, arts administration) is for later advancement, not entry.",
+    "collegeMilestones": [
+      "Year 1: join a service or advocacy group on campus and keep at it for several years (depth over count)",
+      "Year 2: take a nonprofit, grant-writing, or arts-management course; volunteer on a fundraising event",
+      "Summer after year 2 or 3: paid internship at a NJ nonprofit, arts organization, or advocacy group",
+      "Year 3: write a real grant section or donor appeal you can show as a sample",
+      "Senior year: apply to entry coordinator roles in spring, or to AmeriCorps (living allowance plus a $7,395 Segal Education Award for full-time service)"
+    ],
+    "recruiterFocus": "Nonprofits look for proof you have done the work: volunteer or internship history, writing samples (grant or appeal), and comfort with budgets, databases, and events. Fundraising employers value internship or volunteer experience at a nonprofit.",
+    "typicalMajors": [
+      "Sociology (#65)",
+      "Women's and Gender Studies (#35)",
+      "Anthropology (#5)",
+      "political-science",
+      "social-work",
+      "Religion (#70)",
+      "Art History (#6)",
+      "Performing arts (#55)",
+      "English (#26)",
+      "communication"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "marketing, communication",
+        "bridge": "Development/communications roles: donor CRM, email campaigns, event marketing"
+      },
+      {
+        "major": "finance, accounting",
+        "bridge": "Nonprofit finance and grants-compliance roles; learn fund accounting basics"
+      },
+      {
+        "major": "public-health",
+        "bridge": "Community health nonprofits; program evaluation skills"
+      },
+      {
+        "major": "Visual Arts (#32), Performing arts (#55)",
+        "bridge": "Arts administration: box office, education, development roles at arts organizations; take an arts-management course"
+      }
+    ],
+    "pay": "BLS: fundraisers median $72,550 (May 2025), +6% 2025-35 (faster than average). Social and community service managers +7% 2025-35 (median $78,240 in May 2024 per older page version). Entry coordinator pay is much lower; one university guide estimates $40-50k for entry arts administration (informal).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/business-and-financial/fundraisers.htm",
+        "supports": "Fundraisers median $72,550 May 2025; +6% 2025-35; bachelor's; nonprofit internship/volunteer experience valued",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/management/social-and-community-service-managers.htm",
+        "supports": "+7% 2025-35; bachelor's in social work or related field plus experience",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://sociology.rutgers.edu/academics/undergraduate/careers-in-sociology",
+        "supports": "Rutgers Sociology lists social services, policy analysis, and related fields as BA outcomes",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://careers46.rutgers.edu/public/new_webpage_CareerMajorsNew.cfm?major_id=7",
+        "supports": "Rutgers Career Exploration: art history grads go to museum, nonprofit, and arts work",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://faa.illinois.edu/student-resources/career-services/arts-administration-careers",
+        "supports": "Arts administration: bachelor's enough for entry, 'coordinator'/'assistant' titles; graduate degree for advancement",
+        "kind": "other"
+      },
+      {
+        "url": "https://nj.gov/state/assets/pdf/volunteer/FY27-28-ACNJ-formula-NOFO-flyer-final.pdf",
+        "supports": "AmeriCorps NJ: $7,395 Segal Education Award; living allowance ~$20,400 FT",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "AmeriCorps New Jersey (NJ Dept of State) - https://nj.gov/state/volunteer-grant-opportunities.shtml",
+      "Americans for the Arts (arts administration network) - https://www.americansforthearts.org",
+      "Center for Non-Profits (NJ statewide association) - https://www.njnonprofits.org (not opened; verify)",
+      "Rutgers American Studies Certificate in Curation and Cultural Programming - https://amerstudies.rutgers.edu/academics/undergraduate/certificate-in-curation-and-cultural-programming"
+    ],
+    "overlapsWith": [
+      "social-work-practice",
+      "government-policy",
+      "public-health-practice"
+    ],
+    "confidence": "medium",
+    "gaps": "No single dataset tying these majors to nonprofit jobs; evidence is BLS occupation pages plus Rutgers/university career pages. Could not get NJ nonprofit employment figures. Arts administration evidence is thin (university career pages only); I folded it in here rather than proposing a separate path."
+  },
+  {
+    "id": "graphic-brand-design",
+    "name": "Graphic and brand design",
+    "area": "arts-humanities-social",
+    "outcome": "job",
+    "roles": [
+      "Junior graphic designer",
+      "Brand / marketing designer (in-house)",
+      "Agency design assistant",
+      "Production artist",
+      "Digital/social content designer",
+      "Art director (later)"
+    ],
+    "entryRoute": "Portfolio first. Most hires hold a bachelor's (BFA or BA) in design or art; employers judge the portfolio more than the degree or GPA. Tools: Adobe Creative Suite, Figma; typography and layout fundamentals.",
+    "collegeMilestones": [
+      "Year 1-2: core studio, typography, and design history; learn Adobe InDesign/Illustrator/Photoshop and Figma",
+      "Year 2: design for a campus group, publication, or event (real clients)",
+      "Summer after year 3: in-house or agency design internship",
+      "Year 3-4: build a focused portfolio site with 6-10 projects showing process, cut to fit the job",
+      "Senior year: BFA thesis/show; enter student competitions; apply in spring"
+    ],
+    "recruiterFocus": "Creative directors ask for a portfolio alongside the resume and often weigh it more; for entry-level candidates, coursework matters more than GPA, and real internship or client work helps. Show work relevant to the role rather than everything.",
+    "typicalMajors": [
+      "Graphic Design (#37)",
+      "Visual Arts / Art (#32)",
+      "Digital Studies (#73)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "marketing, communication",
+        "bridge": "Typography and layout courses, Adobe/Figma, and a portfolio of campaign work"
+      },
+      {
+        "major": "Art History (#6)",
+        "bridge": "Studio design courses and a portfolio; museum/publishing design roles fit"
+      },
+      {
+        "major": "Journalism (#44)",
+        "bridge": "News design and data-graphics skills"
+      },
+      {
+        "major": "information-technology",
+        "bridge": "Visual design fundamentals to move toward UI/web design"
+      }
+    ],
+    "pay": "BLS: graphic designers median $62,960 (May 2025); projected -2% 2025-35. About 253,100 jobs. Art directors (a later step) earn more. Adobe's June 2026 report also shows declining projections for graphic designers.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm",
+        "supports": "Median $62,960 May 2025; -2% 2025-35; bachelor's typical; portfolio expected",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.masongross.rutgers.edu/degrees-programs/art-design/programs/design/",
+        "supports": "Rutgers Mason Gross BFA in Design (typography and visual language for print, time-based, interactive media)",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://camden.rutgers.edu/academics/concentration/programs/graphic-design-visual-arts-bfa",
+        "supports": "Rutgers-Camden BFA Graphic Design concentration lists graphic designer, art director as career paths",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://baltimore.aiga.org/category/employment-advice",
+        "supports": "AIGA chapter: directors ask for portfolio and often prioritize it over resume; coursework over GPA for entry level",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.adobe.com/ai/research/202606/economic-state-of-creative-professions.html",
+        "supports": "Adobe 2026 analysis of BLS data shows graphic designer projected decline (-1.2% 2024-34)",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "AIGA (professional association, student groups, NJ chapter) - https://www.aiga.org",
+      "Mason Gross School of the Arts, Design BFA - https://www.masongross.rutgers.edu",
+      "Rutgers-Camden BFA Visual Arts (Graphic Design concentration) - https://camden.rutgers.edu/academics/concentration/programs/graphic-design-visual-arts-bfa"
+    ],
+    "overlapsWith": [
+      "ux-design",
+      "marketing-brand"
+    ],
+    "confidence": "high",
+    "gaps": "AIGA Design Census hiring findings not reached; employer-priority evidence is an AIGA chapter post plus a design school interview (Sessions.edu), not a formal survey. No NY Fed number pulled for 'Commercial Art and Graphic Design' (site blocked)."
+  },
+  {
+    "id": "publishing-editing",
+    "name": "Publishing and editing",
+    "area": "arts-humanities-social",
+    "outcome": "job",
+    "roles": [
+      "Editorial assistant (book or magazine)",
+      "Production / managing editorial assistant",
+      "Copy editor / proofreader",
+      "Publicity or marketing assistant at a publisher",
+      "Literary agency assistant",
+      "Academic/scholarly press or journal editorial assistant"
+    ],
+    "entryRoute": "Bachelor's (usually English, journalism, or communications) plus internships. Book publishing is concentrated in New York, an easy commute from NJ. Big publishers run paid internship programs; some say a degree is not required for most roles. Post-grad summer courses (e.g. Columbia Publishing Course) are an optional route.",
+    "collegeMilestones": [
+      "Year 1-2: edit or write for a campus magazine, literary journal, or newspaper",
+      "Year 2: learn Chicago Manual of Style basics and track changes / copyediting marks",
+      "Fall of year 3: apply to publisher internships (Penguin Random House summer applications close in early October)",
+      "Summer after year 3: paid publishing or literary agency internship",
+      "Senior year: build a short list of editing samples and reader reports; apply to editorial-assistant roles in spring and summer"
+    ],
+    "recruiterFocus": "Publishers want strong writing and editing, real experience on a publication, knowledge of their list, and attention to detail; internships are the main pipeline. No prior publishing experience is required for PRH internships.",
+    "typicalMajors": [
+      "English (#26)",
+      "Journalism (#44)",
+      "communication",
+      "Foreign languages (#34)",
+      "History (#39)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Art History (#6), Visual Arts (#32)",
+        "bridge": "Art book and museum publications; production and design roles"
+      },
+      {
+        "major": "biological-sciences, Chemistry (#15)",
+        "bridge": "Science/medical editing and journals; take an editing course"
+      },
+      {
+        "major": "marketing",
+        "bridge": "Publisher marketing and publicity departments"
+      },
+      {
+        "major": "Philosophy (#57), Religion (#70)",
+        "bridge": "Academic and religious presses; build editing samples"
+      }
+    ],
+    "pay": "BLS: editors median $77,920 (May 2025); projected -1% 2025-35, about 7,900 openings a year from turnover. Editorial-assistant starting pay is well below the median.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/media-and-communication/editors.htm",
+        "supports": "Median $77,920 May 2025; -1% 2025-35; bachelor's in English, communications, or journalism typical",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://careers.penguinrandomhouse.com/internships/",
+        "supports": "PRH paid 10-week remote internships incl. editorial, production; no publishing experience needed",
+        "kind": "other"
+      },
+      {
+        "url": "https://penguinrandomhouse.com/articles/get-into-publishing",
+        "supports": "PRH: many publishing jobs, college degree not required for most roles",
+        "kind": "other"
+      },
+      {
+        "url": "https://english.rutgers.edu/academics/undergraduate-91/internships.html",
+        "supports": "Rutgers English Career Advising Initiative; alumni in journalism and publication among other fields",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://camden.rutgers.edu/sites/default/files/document/English-rev.pdf",
+        "supports": "Rutgers-Camden English majors' sample first jobs include assistant editor",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.amacad.org/humanities-indicators/workforce/occupations-humanities-majors-terminal-bachelors-degree",
+        "supports": "Humanities majors are over 20% of college grads in arts/media jobs",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Penguin Random House internship program - https://careers.penguinrandomhouse.com/internships/",
+      "Columbia Publishing Course (post-grad summer; not verified in this round) - https://journalism.columbia.edu/columbia-publishing-course",
+      "Rutgers English Career Advising Initiative - https://english.rutgers.edu/academics/undergraduate-91/internships.html",
+      "Sigma Tau Delta (English honor society; PRH priority process mentioned)"
+    ],
+    "overlapsWith": [
+      "pr-media"
+    ],
+    "confidence": "medium",
+    "gaps": "No first-destination data specific to Rutgers English grads in publishing. Columbia Publishing Course details not confirmed (search returned nothing). Lee & Low diversity baseline survey not reached."
+  },
+  {
+    "id": "content-technical-writing",
+    "name": "Technical and content writing",
+    "area": "arts-humanities-social",
+    "outcome": "job",
+    "roles": [
+      "Technical writer / documentation specialist",
+      "Content writer or content strategist",
+      "UX writer / content designer",
+      "Proposal writer",
+      "Medical or regulatory writer (with science background)",
+      "Instructional designer"
+    ],
+    "entryRoute": "Bachelor's plus a writing portfolio aimed at the industry (software docs, how-tos, help articles, web copy). Knowledge of a technical subject helps a lot. Most learn on the job. The main US certification (STC's CPTC) ended when the Society for Technical Communication dissolved in 2025, so the portfolio carries the weight.",
+    "collegeMilestones": [
+      "Year 1-2: take a technical or professional writing course (Rutgers Writing Program)",
+      "Year 2: pair your major with a technical minor or courses (IT, data, health, science)",
+      "Year 3: write documentation for an open-source project or a campus office; learn Markdown, Git basics, and a docs tool",
+      "Summer after year 3: tech writing, content, or communications internship",
+      "Senior year: portfolio site with 4-6 samples (API or how-to doc, help article, UX microcopy, edited before/after)"
+    ],
+    "recruiterFocus": "Hiring managers want clear writing samples about technical material and evidence you can learn a subject quickly; subject knowledge (software, science, engineering) is a plus per BLS.",
+    "typicalMajors": [
+      "English (#26)",
+      "Journalism (#44)",
+      "communication",
+      "Digital Studies (#73)",
+      "Philosophy (#57)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "computer-science, information-technology",
+        "bridge": "Developer documentation and API docs; writing samples"
+      },
+      {
+        "major": "biological-sciences, pharmacy, Chemistry (#15)",
+        "bridge": "Medical/regulatory writing; learn ICH/clinical document basics"
+      },
+      {
+        "major": "psychology, Cognitive Science (#17)",
+        "bridge": "UX writing/content design; Figma and usability-testing basics"
+      },
+      {
+        "major": "Foreign languages (#34)",
+        "bridge": "Localization and multilingual content"
+      }
+    ],
+    "pay": "BLS: technical writers median $90,390 (May 2025); +1% 2025-35 (slower than average). Writers and authors is a separate, lower-paid BLS group.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/media-and-communication/technical-writers.htm",
+        "supports": "Median $90,390 May 2025; +1% 2025-35; bachelor's; technical subject knowledge beneficial; on-the-job training",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.stc.org/?p=57327",
+        "supports": "STC dissolved (Chapter 7, Feb 2025); CPTC certification program ceased",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/media-and-communication/editors.htm",
+        "supports": "BLS: candidates from other backgrounds who show strong writing skills also find editor/writing jobs",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://english.rutgers.edu/academics/undergraduate-91/internships.html",
+        "supports": "Rutgers English alumni work across fields incl. journalism, publication, marketing, and finance; department runs career advising",
+        "kind": "Rutgers"
+      }
+    ],
+    "resourceLeads": [
+      "Write the Docs (documentation community, meetups, job board) - https://www.writethedocs.org (not opened; verify)",
+      "Rutgers Writing Program professional/technical writing courses - https://wp.rutgers.edu (verify)",
+      "Google Technical Writing courses (free) - https://developers.google.com/tech-writing (not opened; verify)"
+    ],
+    "overlapsWith": [
+      "pr-media",
+      "marketing-brand",
+      "ux-design"
+    ],
+    "confidence": "medium",
+    "gaps": "Only BLS supports the occupation directly; I lack a second independent source showing English/humanities grads specifically flow into technical writing (Humanities Indicators covers 'arts/media' broadly). Content writing/strategy has no clean BLS category. AI pressure on writing roles not quantified."
+  },
+  {
+    "id": "libraries-archives-museums",
+    "name": "Libraries, archives, and museums",
+    "area": "arts-humanities-social",
+    "outcome": "grad-school",
+    "roles": [
+      "Librarian (public, academic, school, special)",
+      "Archivist / records manager",
+      "Museum educator",
+      "Collections or registration assistant / museum technician",
+      "Curatorial assistant",
+      "Digital collections / metadata specialist"
+    ],
+    "entryRoute": "Most professional roles need a master's: an ALA-accredited MLIS/MI for librarians (Rutgers SC&I Master of Information is ALA-accredited and offers archives and school-library concentrations), or an MA (art history, history, museum studies) for curators and archivists. Museum technician and education-assistant roles can start with a bachelor's. Internships and volunteer work in collections are expected. School librarians also need a NJ teaching-related certificate.",
+    "collegeMilestones": [
+      "Year 1-2: work or volunteer at a Rutgers library, the Zimmerli Art Museum, or a local historical society",
+      "Year 2-3: take the NB Certificate in Public History, Camden Museum Studies minor, or Curation and Cultural Programming certificate",
+      "Summer after year 3: museum, archive, or library internship (Zimmerli offers credit internships in collections, registration, communications)",
+      "Year 3: learn a second language if aiming at curatorial work; learn basic metadata and digitization",
+      "Senior year: apply to MI/MLIS or MA programs; ask about graduate assistantships in libraries"
+    ],
+    "recruiterFocus": "Graduate programs and employers weigh hands-on collections, library, or archives experience from internships or volunteering, plus subject knowledge; curatorial roles also want research writing and languages.",
+    "typicalMajors": [
+      "History (#39)",
+      "Art History (#6)",
+      "English (#26)",
+      "Anthropology (#5)",
+      "Religion (#70)",
+      "Foreign languages (#34)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "information-technology, Digital Studies (#73)",
+        "bridge": "Digital collections, metadata, and systems librarian roles; MI with technology concentration"
+      },
+      {
+        "major": "biological-sciences, Environmental Sciences (#27)",
+        "bridge": "Science museum and natural history collections; museum education"
+      },
+      {
+        "major": "Visual Arts (#32)",
+        "bridge": "Gallery, exhibition preparation, and conservation (conservation also needs chemistry)"
+      },
+      {
+        "major": "Chemistry (#15)",
+        "bridge": "Art conservation MA programs require chemistry plus studio art"
+      }
+    ],
+    "pay": "BLS: librarians and library media specialists median $64,320 (May 2024), +3% 2025-35. Archivists, curators, and museum workers median $60,330 (May 2025), +6% 2024-34 (faster than average), ~4,300 openings/yr.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/education-training-and-library/librarians.htm",
+        "supports": "Master's in library science typical; ALA accredits programs; median $64,320 May 2024; +3% 2025-35",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm",
+        "supports": "Median $60,330 May 2025; master's for archivists/curators; bachelor's for museum technicians; fields include history and arts; internship/volunteer experience helps",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.ala.org/cfapps/lisdir/listing.cfm?id=2935",
+        "supports": "Rutgers MI listed as ALA-accredited (continued accreditation)",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://sci.rutgers.edu/academics/graduate-programs/master-information",
+        "supports": "Rutgers Master of Information, concentrations incl. Archives and Preservation, School Librarianship",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://careers46.rutgers.edu/public/new_webpage_CareerMajorsNew.cfm?major_id=7",
+        "supports": "Rutgers art history grads aim at curatorial/archival roles; first jobs incl. museum administrator, curator/researcher",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://zimmerli.rutgers.edu/learn/internships",
+        "supports": "Zimmerli credit internships for Rutgers undergrads (collections, registration, communications)",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.historians.org/resource/careers-for-history-majors/",
+        "supports": "AHA: archives, libraries, and museums as a career area for history majors",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://history.rutgers.edu/academics/public-history/certificate-in-public-history",
+        "supports": "Rutgers NB Certificate in Public History, open to all majors, internship capstone",
+        "kind": "Rutgers"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers SC&I Master of Information (ALA-accredited) - https://sci.rutgers.edu/academics/graduate-programs/master-information",
+      "Zimmerli Art Museum internships - https://zimmerli.rutgers.edu/learn/internships",
+      "Rutgers Certificate in Public History - https://history.rutgers.edu/academics/public-history/certificate-in-public-history",
+      "Rutgers-Camden Museum Studies minor - https://vmpa.camden.rutgers.edu/?p=156703",
+      "American Alliance of Museums JobHQ and career resources - https://www.aam-us.org",
+      "Society of American Archivists (student chapters) - https://www2.archivists.org (not opened; verify)"
+    ],
+    "overlapsWith": [
+      "research-phd"
+    ],
+    "confidence": "high",
+    "gaps": "ALA listing showed a 2026 review; current accreditation outcome not confirmed. Could be split later into 'library science (MLIS)' and 'museums and archives' if the lead wants finer paths; I kept one because both go through a master's plus collections experience."
+  },
+  {
+    "id": "market-social-research",
+    "name": "Market and social research",
+    "area": "arts-humanities-social",
+    "outcome": "job",
+    "roles": [
+      "Market research analyst / insights analyst",
+      "Survey or research assistant (polling, policy research firms)",
+      "Consumer insights associate",
+      "Program evaluation assistant (nonprofit, government)",
+      "Qualitative/ethnographic researcher"
+    ],
+    "entryRoute": "Bachelor's with research-methods and statistics coursework, plus tools (Excel, SPSS/R or Python, survey platforms like Qualtrics). Market research analyst roles start with a bachelor's; survey researcher roles often prefer a master's.",
+    "collegeMilestones": [
+      "Year 1-2: take statistics and research methods in your major (sociology, anthropology, psychology)",
+      "Year 2: learn Excel well plus R or Python basics and Qualtrics",
+      "Year 3: work as a research assistant on a faculty project or at a campus survey center; run your own survey or interview study",
+      "Summer after year 3: insights/market research internship or policy research firm internship",
+      "Senior year: write up a research project as a portfolio piece (question, method, findings, chart)"
+    ],
+    "recruiterFocus": "Employers want quantitative skills, survey and interview design, and the ability to turn findings into a clear story for clients; BLS says the degree is typically in business, communications, or a social science.",
+    "typicalMajors": [
+      "Sociology (#65)",
+      "Anthropology (#5)",
+      "psychology",
+      "economics",
+      "marketing",
+      "communication"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Women's and Gender Studies (#35), political-science",
+        "bridge": "Methods and statistics courses; policy/advocacy research and polling"
+      },
+      {
+        "major": "English (#26), Philosophy (#57)",
+        "bridge": "Statistics course plus Excel/Qualtrics; qualitative interview work"
+      },
+      {
+        "major": "Statistics (#68), Mathematics (#48)",
+        "bridge": "Survey sampling and weighting; strong path into quantitative research"
+      }
+    ],
+    "pay": "BLS: market research analysts median $78,760 (May 2025), +7% 2025-35 (much faster than average). Survey researchers median $69,460 (May 2025), -5% 2025-35, about 600 openings/yr, master's typical.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm",
+        "supports": "Median $78,760 May 2025; +7% 2025-35; bachelor's in business, communications, or social science",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm",
+        "supports": "Survey researchers $69,460, -5%; social-science courses like sociology useful; master's typical",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm",
+        "supports": "Many people with a sociology background work as survey researchers and related roles",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://sociology.rutgers.edu/academics/undergraduate/careers-in-sociology",
+        "supports": "Rutgers Sociology: BA leads to consumer research, policy analysis; market research analyst uses social-science skills",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.amec.msstate.edu/undergraduate-program/anthropology-jobs/ux-design-research",
+        "supports": "Anthropology BA can lead to entry UX/design research roles",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers Eagleton Center for Public Interest Polling (student research roles; not verified this round) - https://eagletonpoll.rutgers.edu",
+      "Insights Association (market research trade body) - https://www.insightsassociation.org (not opened)",
+      "Qualtrics free student training - verify"
+    ],
+    "overlapsWith": [
+      "data-analytics",
+      "ux-design",
+      "marketing-brand"
+    ],
+    "confidence": "medium",
+    "gaps": "Overlaps data-analytics; the lead may prefer to broaden data-analytics' suggested majors instead. No Rutgers outcomes data. Insights Association and Pew hiring info not reached."
+  },
+  {
+    "id": "film-tv-production",
+    "name": "Film, TV, and video production",
+    "area": "arts-humanities-social",
+    "outcome": "job",
+    "roles": [
+      "Production assistant (set or office)",
+      "Assistant editor / editor",
+      "Camera assistant / camera operator",
+      "Post-production coordinator",
+      "Video producer (brand, news, nonprofit)",
+      "Development or writers' assistant"
+    ],
+    "entryRoute": "A reel or portfolio of finished work plus set experience. Most editor and camera roles want a bachelor's in film or broadcasting and fluency with digital cameras and editing software. Hiring is by referral; most start as production assistants and move up by department. Union membership (IATSE, DGA trainee programs) comes later. NJ's film tax credit (up to 35%) and Netflix's Fort Monmouth studio (opening ~2028) are growing local work.",
+    "collegeMilestones": [
+      "Year 1: crew on student films every semester; learn Premiere/DaVinci Resolve/Avid",
+      "Year 2: pick a department (editing, camera, producing, writing) and build skill there",
+      "Each semester from year 2: internship (Mason Gross filmmaking students intern each semester; past placements include AMPAS and Warner Bros.)",
+      "Year 3: PA on a NJ or NYC professional shoot; register with NJ film office crew resources",
+      "Senior year: finish a thesis film and a 1-2 minute reel; submit to festivals; have a crew contacts list ready for PA calls"
+    ],
+    "recruiterFocus": "Producers and department heads hire people they or their crew know and trust; a reel, reliability on set, and software skills matter more than grades.",
+    "typicalMajors": [
+      "Filmmaking (#30)",
+      "Journalism (#44)",
+      "communication",
+      "Digital Studies (#73)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "English (#26)",
+        "bridge": "Screenwriting and development: writers'-assistant and script-reader work, a finished script sample"
+      },
+      {
+        "major": "Visual Arts (#32), Graphic Design (#37)",
+        "bridge": "Motion graphics, editing, art department"
+      },
+      {
+        "major": "Performing arts (#55)",
+        "bridge": "Production and stage-management skills transfer to set work"
+      },
+      {
+        "major": "marketing",
+        "bridge": "Brand video and social content production"
+      }
+    ],
+    "pay": "BLS: film and video editors and camera operators median $70,570 (May 2024), +3% 2024-34 (~6,400 openings/yr). Producers and directors median $83,480 (May 2024), +5% 2024-34. Freelance pay varies widely.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm",
+        "supports": "Median $70,570 (2024); +3% 2024-34; bachelor's in film/broadcasting; camera and editing software essential",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/entertainment-and-sports/producers-and-directors.htm",
+        "supports": "Median $83,480 (2024); +5%; degree in film/cinema/related; many start as assistants",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.masongross.rutgers.edu/degrees-programs/filmmaking/bfa/",
+        "supports": "Rutgers Filmmaking BFA: internships each semester (AMPAS, Warner Bros.); competitive and growing",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://njeda.gov/2024-film-industry-spending-breaks-yet-another-record-in-nj",
+        "supports": "NJ film spending record; production growth in state",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.njeda.gov/netflix-studio-project-approved-for-aspire-tax-credits-by-njeda-board/",
+        "supports": "Netflix Fort Monmouth studio; projected permanent jobs",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.motionpictures.org/2014/07/on-set-the-crucial-role-of-the-production-assistant/",
+        "supports": "MPA: production assistant as the entry role",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers Filmmaking Center (Mason Gross) - https://www.masongross.rutgers.edu/degrees-programs/filmmaking/bfa/",
+      "NJ Motion Picture and Television Commission (crew/production resources) - https://www.nj.gov/njfilm/",
+      "NJEDA film and digital media tax credit info - https://www.njeda.gov",
+      "Rutgers-Camden Digital Media MA (graduate option) - https://camden.rutgers.edu/academics/graduate/programs/digital-media-ma"
+    ],
+    "overlapsWith": [
+      "pr-media"
+    ],
+    "confidence": "medium",
+    "gaps": "BLS figures here are May 2024 / 2024-34 (2025 figures not surfaced). No placement data for Rutgers film grads. NJ job counts are state press releases and projections. Union entry routes (IATSE locals, DGA Training Program) not checked."
+  },
+  {
+    "id": "higher-ed-student-affairs",
+    "name": "Higher education and student affairs",
+    "area": "arts-humanities-social",
+    "outcome": "grad-school",
+    "roles": [
+      "Admissions counselor",
+      "Residence life coordinator / hall director",
+      "Academic advisor",
+      "Student activities / orientation coordinator",
+      "Career services or study-abroad advisor"
+    ],
+    "entryRoute": "Admissions counselor roles hire with a bachelor's. Most student-affairs roles want a master's in higher education / college student personnel, usually funded through a graduate assistantship (housing, advising) that pays tuition. Undergraduate RA, orientation leader, and peer-advisor jobs are the standard preparation.",
+    "collegeMilestones": [
+      "Year 1: join a student organization and apply to be an orientation leader or peer mentor",
+      "Year 2: become a resident assistant or work in an admissions, advising, or career office",
+      "Year 2-3: apply to the NASPA Undergraduate Fellows Program (NUFP) for mentoring and a summer internship",
+      "Year 3: present at a regional student-affairs conference or lead a campus program",
+      "Senior year: apply to higher-ed master's programs and graduate assistantships (placement exchanges run in winter/spring), or to admissions counselor jobs"
+    ],
+    "recruiterFocus": "Programs and hiring offices weigh campus leadership and paraprofessional work (RA, orientation, peer advising), and mentoring relationships; NASPA research found mentoring the strongest predictor of entering the field.",
+    "typicalMajors": [
+      "psychology",
+      "Sociology (#65)",
+      "communication",
+      "English (#26)",
+      "Women's and Gender Studies (#35)",
+      "History (#39)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Any major",
+        "bridge": "RA or orientation experience plus a higher-ed master's with assistantship"
+      },
+      {
+        "major": "human-resource-management",
+        "bridge": "Career services and recruiting roles"
+      },
+      {
+        "major": "Foreign languages (#34)",
+        "bridge": "Study abroad and international student services"
+      }
+    ],
+    "pay": "BLS: postsecondary education administrators median $104,590 (May 2025); master's typical. BLS does not break out entry student-affairs pay, which is far below that median.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/management/postsecondary-education-administrators.htm",
+        "supports": "Median $104,590 May 2025; master's typical; duties span admissions, student affairs, registrar",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.naspa.org/constituent-groups/professionals/nufp",
+        "supports": "NASPA NUFP: undergrad mentoring into student affairs; mentoring is greatest predictor of entering field",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.amacad.org/humanities-indicators/workforce/occupations-college-humanities-majors-who-earned-advanced-degree",
+        "supports": "Education-related jobs most common for humanities majors with advanced degrees (27%)",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "NASPA Undergraduate Fellows Program - https://www.naspa.org/constituent-groups/professionals/nufp",
+      "Rutgers GSE College Student Affairs Ed.M. (verify current name) - https://gse.rutgers.edu",
+      "ACPA (College Student Educators International) - https://myacpa.org (not opened)"
+    ],
+    "overlapsWith": [
+      "human-resources"
+    ],
+    "confidence": "medium",
+    "gaps": "No BLS split for entry student-affairs roles; no data tying specific majors to the field beyond Humanities Indicators' broad 'education' category. Rutgers master's program not confirmed this round. Lower demand signals possible from college enrollment declines not checked."
+  },
+  {
+    "id": "animation-illustration",
+    "name": "Animation, illustration, and visual effects",
+    "area": "arts-humanities-social",
+    "outcome": "job",
+    "roles": [
+      "Junior 2D/3D animator",
+      "Motion graphics designer",
+      "Storyboard artist / revisionist",
+      "Illustrator (editorial, books, products)",
+      "VFX compositor / junior artist",
+      "Game art (environment, character, UI)"
+    ],
+    "entryRoute": "Portfolio or demo reel is the gate. Bachelor's typical (BFA with animation concentration or minor). Tools: Adobe After Effects, Toon Boom/Harmony, Maya or Blender, Photoshop/Procreate. Much work is freelance or project-based.",
+    "collegeMilestones": [
+      "Year 1-2: drawing, figure, and design fundamentals; start the Mason Gross animation minor or Camden animation concentration",
+      "Year 2: learn After Effects and one 3D tool (Blender or Maya)",
+      "Year 3: make a short animated film or a series of finished illustrations; enter student festivals",
+      "Summer after year 3: studio, motion-design agency, or in-house brand internship",
+      "Senior year: 1-minute demo reel and a focused online portfolio; apply to studios and motion agencies"
+    ],
+    "recruiterFocus": "Studios hire from the reel or portfolio: drawing and animation fundamentals, polish, and fit to the studio's style; a degree in art or computer graphics helps build that portfolio.",
+    "typicalMajors": [
+      "Visual Arts / Art (#32)",
+      "Graphic Design (#37)",
+      "Filmmaking (#30)",
+      "Digital Studies (#73)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "computer-science",
+        "bridge": "Technical artist / tools roles; learn 3D pipelines and scripting (Python in Maya/Blender)"
+      },
+      {
+        "major": "English (#26)",
+        "bridge": "Story and writing roles in animation; storyboarding practice"
+      },
+      {
+        "major": "Art History (#6)",
+        "bridge": "Studio courses and a portfolio; concept-art research"
+      }
+    ],
+    "pay": "BLS: special effects artists and animators median $102,030 (May 2025); little or no change projected 2025-35, about 4,200 openings a year.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
+        "supports": "Median $102,030 May 2025; little or no change 2025-35; bachelor's typical; degree in computer graphics/art helps portfolio",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://camden.rutgers.edu/academics/concentration/programs/graphic-design-visual-arts-bfa",
+        "supports": "Rutgers-Camden BFA Visual Arts with Animation concentration; lists animator, illustrator as career paths",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.masongross.rutgers.edu/degrees-programs/art-design/programs",
+        "supports": "Mason Gross: Minor in Animation available for BFA majors",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.adobe.com/ai/research/202606/economic-state-of-creative-professions.html",
+        "supports": "Adobe 2026 analysis of BLS data for animators (+4.2% 2024-34 in their window)",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "ASIFA-East (animation society, NYC; not opened) - https://www.asifa-east.com",
+      "Rutgers-Camden BFA Animation concentration - https://camden.rutgers.edu",
+      "Society of Illustrators student competition (NYC; not opened) - https://societyillustrators.org"
+    ],
+    "overlapsWith": [
+      "software-engineering"
+    ],
+    "confidence": "medium",
+    "gaps": "Few sources on hiring priorities beyond BLS; no outcomes data. Could be merged with graphic-brand-design if the lead wants fewer arts paths, but the reel-based studio pipeline differs. AI impact on illustration not quantified."
+  },
+  {
+    "id": "performing-arts",
+    "name": "Performing arts careers",
+    "area": "arts-humanities-social",
+    "outcome": "job",
+    "roles": [
+      "Actor / performer",
+      "Musician or singer (performance, session, church, teaching studio)",
+      "Dancer / choreographer",
+      "Stage manager / assistant stage manager",
+      "Theater technician (lighting, sound, scenic, costumes)",
+      "Production or company management"
+    ],
+    "entryRoute": "Training and auditions, not a degree requirement: BLS says musicians and actors do not need a formal degree, though BFA/BM programs are the usual training and classical musicians often hold performance degrees. Work is mostly part-time and freelance. Actors' Equity (stage actors and stage managers) now admits members through Open Access with qualifying professional work; the EMC points program is closed. Many performers also teach privately or in schools (see the K-12 teaching path).",
+    "collegeMilestones": [
+      "Every semester: perform or crew in department and student productions",
+      "Year 2: build a headshot/resume or audition repertoire; for tech/stage management, take on assistant stage manager roles",
+      "Summers: summer stock, festivals, or regional theater internships/apprenticeships",
+      "Year 3: attend unified/professional auditions or portfolio reviews (e.g. USITT for technicians)",
+      "Senior year: showcase or recital, reel/website, plan a city move or regional theater season; know Equity's Open Access rules"
+    ],
+    "recruiterFocus": "Casting and hiring are by audition, reel, and referral; directors and production managers also weigh reliability and prior professional credits.",
+    "typicalMajors": [
+      "Performing arts (#55)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "English (#26)",
+        "bridge": "Dramaturgy and playwriting; literary-office internships"
+      },
+      {
+        "major": "mechanical-engineering, Electrical and Computer Engineering (#19)",
+        "bridge": "Theater technology, automation, lighting and sound systems"
+      },
+      {
+        "major": "marketing, finance",
+        "bridge": "Company management and arts administration (see nonprofit-advocacy)"
+      }
+    ],
+    "pay": "BLS: actors median $29.05/hour (May 2025); dancers $24.80/hour and choreographers $26.59/hour (May 2025); musicians and singers $42.45/hour (May 2024), +1% 2024-34. Work is often intermittent, so annual earnings are low for many.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/entertainment-and-sports/actors.htm",
+        "supports": "Actors median $29.05/hr May 2025; formal education not always required",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/entertainment-and-sports/musicians-and-singers.htm",
+        "supports": "$42.45/hr May 2024; +1% 2024-34; classical musicians may get performance degrees",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/Entertainment-and-sports/dancers-and-choreographers.htm",
+        "supports": "Dancers $24.80/hr, choreographers $26.59/hr May 2025; training starts young",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://actorsequity.org/join/emc",
+        "supports": "EMC program phased out; replaced by Open Access membership",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.kennedy-center.org/education/resources-for-educators/classroom-resources/articles-and-how-tos/articles/collections/syya/the-myth-of-the-starving-artist/",
+        "supports": "SNAAP arts-alumni data: arts grads' employment; 52% have taught in the arts",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Mason Gross School of the Arts (theater, music, dance) - https://www.masongross.rutgers.edu",
+      "Actors' Equity Open Access - https://actorsequity.org",
+      "USITT (theater technology; student portfolio reviews; not opened) - https://www.usitt.org",
+      "SNAAP arts alumni research - https://snaaparts.org (not opened)"
+    ],
+    "overlapsWith": [
+      "film-tv-production"
+    ],
+    "confidence": "medium",
+    "gaps": "Hard to show majors-to-jobs flow with numbers; NY Fed shows performing arts underemployment ~62% (2023, via a St. Louis Fed citation), which the site should be honest about. Actor 2025-35 outlook not surfaced. Union rules change; verify Equity Open Access details."
+  },
+  {
+    "id": "translation-interpreting",
+    "name": "Translation and interpreting",
+    "area": "arts-humanities-social",
+    "outcome": "job",
+    "roles": [
+      "Medical/healthcare interpreter",
+      "Court interpreter",
+      "Community or school interpreter",
+      "Translator / localization specialist",
+      "Bilingual case worker or customer roles (adjacent)"
+    ],
+    "entryRoute": "Bachelor's plus near-native fluency in two languages and specialized training. Healthcare: 40 hours of interpreter training, then CCHI or NBCMI certification exams. NJ courts: written exam (70%+), then a language-specific oral exam; most candidates fail the oral (89% per NJ Judiciary). ATA translator certification is a mid-career credential, not for new graduates. Machine translation is pressuring routine translation work.",
+    "collegeMilestones": [
+      "Year 1-2: advanced language coursework and a study-abroad semester",
+      "Year 2: get a formal proficiency rating (ACTFL OPI/WPT) to document your level",
+      "Year 3: complete a 40-hour medical interpreter course; volunteer interpreting at a clinic or community organization",
+      "Year 3-4: take translation courses; build a glossary and sample translations in one specialty (legal, medical, technical)",
+      "Senior year: sit for CCHI CoreCHI or the NJ court interpreter written exam"
+    ],
+    "recruiterFocus": "Employers and courts test you directly: certification or exam results in your language pair matter most, plus subject knowledge (medical, legal) and professional ethics.",
+    "typicalMajors": [
+      "Foreign languages (#34)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Any major with heritage-language fluency",
+        "bridge": "40-hour interpreter training and CCHI/NBCMI certification; many interpreters are heritage speakers"
+      },
+      {
+        "major": "nursing, public-health, biological-sciences",
+        "bridge": "Medical interpreting or bilingual clinical roles"
+      },
+      {
+        "major": "criminal-justice, political-science",
+        "bridge": "Court interpreting (NJ Judiciary exams)"
+      }
+    ],
+    "pay": "BLS: interpreters and translators median $60,170 (May 2025); +2% 2025-35 (slower than average). Industry press reports BLS outlook worsened (machine translation).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm",
+        "supports": "Median $60,170 May 2025; +2% 2025-35; bachelor's typical",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/field-of-degree/foreign-language/foreign-language-field-of-degree.htm",
+        "supports": "Foreign-language degree holders' occupations (ACS 2023)",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://cchicertification.org/certifications/eligibility",
+        "supports": "CCHI: 40 hours healthcare interpreter training; 18+, high school diploma; two-part exam",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.njcourts.gov/sites/default/files/forms/10294_oral_exam_appl.pdf",
+        "supports": "NJ Judiciary oral exam; 89% fail; written exam 70% prerequisite",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.atanet.org/certification/questions/",
+        "supports": "ATA certification is mid-career, not for recent graduates",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://tech.slator.com/?p=105543",
+        "supports": "Industry press: BLS outlook for translators/interpreters worsened",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "CCHI healthcare interpreter certification - https://cchicertification.org",
+      "NJ Judiciary Language Services interpreter testing - https://www.njcourts.gov",
+      "American Translators Association (student membership) - https://www.atanet.org",
+      "NBCMI (medical interpreter certification; not opened) - https://www.certifiedmedicalinterpreters.org"
+    ],
+    "overlapsWith": [
+      "allied-health"
+    ],
+    "confidence": "medium",
+    "gaps": "Few language majors become full-time interpreters; the bigger flows are teaching and general business. Rutgers language departments' outcomes not found. AI/machine-translation effect on entry demand not quantified beyond BLS slowdown."
+  },
+  {
+    "id": "foreign-service-international",
+    "name": "Foreign service and international affairs",
+    "area": "arts-humanities-social",
+    "outcome": "job",
+    "roles": [
+      "Foreign Service Officer (State Department)",
+      "Foreign Service Specialist",
+      "International program officer (NGO, development)",
+      "International affairs analyst (think tank, government)",
+      "Peace Corps volunteer (common first step)"
+    ],
+    "entryRoute": "FSO: no degree required; US citizenship, the Foreign Service Officer Test (computer-based; revised Oct 2025 and no longer pass/fail gateway; offered quarterly in 2026), personal narratives reviewed by a panel, a day-long oral assessment, then medical and security clearances. Most applicants are older than new graduates. Rangel and Pickering fellowships (fund a master's and lead to FSO jobs) postponed their 2026 cycle. NGO and analyst roles typically want a master's in international affairs plus language skills and overseas experience.",
+    "collegeMilestones": [
+      "Year 1-2: reach advanced level in a language (critical languages earn credit in the process)",
+      "Year 2-3: study abroad; apply for Gilman or Boren awards (verify current status)",
+      "Summer after year 3: State Department student internship or an international NGO internship (verify program status)",
+      "Senior year: take a practice FSOT; check whether Rangel/Pickering cycles have reopened; consider Peace Corps or Fulbright ETA",
+      "After college: 2-4 years of work abroad or in government, then FSOT or a master's"
+    ],
+    "recruiterFocus": "The State Department scores candidates on the whole picture: education and work history, narrative answers, and FSOT score, then 13 dimensions in the oral assessment; language skills and overseas experience help.",
+    "typicalMajors": [
+      "political-science",
+      "History (#39)",
+      "Foreign languages (#34)",
+      "economics",
+      "Anthropology (#5)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Any major",
+        "bridge": "No degree requirement; language, study abroad, and post-college work experience matter"
+      },
+      {
+        "major": "public-health",
+        "bridge": "Global health programs (USAID-type and NGO work; check current funding)"
+      },
+      {
+        "major": "Religion (#70), Philosophy (#57)",
+        "bridge": "Language study plus area-studies coursework"
+      }
+    ],
+    "pay": "Not a BLS OOH occupation; federal FSO pay follows the Foreign Service salary schedule (not checked this round).",
+    "evidence": [
+      {
+        "url": "https://careers.state.gov/work/foreign-service/officer/test-process",
+        "supports": "FSO 5-step selection; no specific degree required; FSOT, QEP, FSOA, clearances",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.pearsonvue.com/us/en/fsot.html",
+        "supports": "FSOT quarterly in 2026; revised Oct 2025, no longer pass/fail gateway",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.sc.edu/about/offices_and_divisions/fellowships_and_scholar_programs/national_fellowships/competitions_and_deadlines/fellowship.php?fid=56",
+        "supports": "2026 Rangel and Pickering cycles postponed pending State Department updates",
+        "kind": "other"
+      },
+      {
+        "url": "https://careers46.rutgers.edu/public/new_webpage_CareerMajorsNew.cfm?major_id=6",
+        "supports": "Rutgers anthropology first jobs include a Senate aide (government/international adjacent)",
+        "kind": "Rutgers"
+      }
+    ],
+    "resourceLeads": [
+      "careers.state.gov (FSO process, practice FSOT) - https://careers.state.gov",
+      "Rangel and Pickering fellowships (status pending) - https://careers.state.gov/faq-items/how-can-i-apply-for-the-rangel-and-pickering-fellowships/",
+      "Rutgers Office of Distinguished Fellowships (Boren, Gilman, Fulbright; not opened) - verify URL"
+    ],
+    "overlapsWith": [
+      "government-policy"
+    ],
+    "confidence": "low",
+    "gaps": "Federal foreign-affairs hiring changed sharply in 2025-26 (reorganization, postponed fellowships); demand for new grads is uncertain. Only one weak source ties these majors to the path. Recommend folding into government-policy as a variant rather than a standalone path unless the lead wants it."
+  }
+]

@@ -1,0 +1,1139 @@
+[
+  {
+    "id": "physician-assistant",
+    "name": "Physician assistant (PA)",
+    "outcome": "grad-school",
+    "roles": [
+      "Physician assistant (after a master's-level PA program and the PANCE)",
+      "Pre-PA jobs while applying: EMT, medical scribe, patient care technician, medical assistant, CNA"
+    ],
+    "entryRoute": "Bachelor's in any major with PA prerequisites (A&P, micro, chem, stats, psych), paid hands-on patient care hours (many programs ask 1,000+; the median reported by entrants is far higher), PA shadowing, then a CASPA application to an ARC-PA accredited program (about 27 months), then the NCCPA PANCE and a state license.",
+    "collegeMilestones": [
+      "Year 1: map prerequisites against 3-5 target programs (Rutgers SHP PA, others in NJ/NY/PA) and keep science GPA up",
+      "Year 1-2: get a credential that pays for patient contact (EMT-B, CNA, phlebotomy, scribe) and start logging direct patient care hours",
+      "Year 2-3: shadow a PA (not only physicians); keep a dated log with supervisor contacts",
+      "Year 3: GRE or PA-CAT if your target programs ask; line up 3 letters including one from a PA",
+      "Summer before senior year or after graduation: submit CASPA early in the cycle; many applicants take 1-2 gap years to build hours"
+    ],
+    "recruiterFocus": "PA programs weigh science GPA and the amount and quality of paid, hands-on patient care experience; shadowing a PA is often required and does not count as patient care.",
+    "typicalMajors": [
+      "biological-sciences",
+      "exercise-science",
+      "psychology",
+      "public-health",
+      "neuroscience-behavior",
+      "Cell Biology and Neuroscience (#13)",
+      "Nutritional Sciences (#53)",
+      "Biochemistry (#7)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Health Administration (#38)",
+        "bridge": "Add PA science prerequisites (two semesters of chem with lab, A&P, micro) and a paid clinical job such as EMT or scribe"
+      },
+      {
+        "major": "Sociology / Anthropology (#65, #5)",
+        "bridge": "Science prerequisites as a post-bacc or alongside the major, plus 1,000+ paid patient-care hours"
+      },
+      {
+        "major": "nursing",
+        "bridge": "RN work counts as strong patient-care experience; usually after a few years of bedside work"
+      }
+    ],
+    "pay": "BLS OOH: median $133,260 (May 2024); employment projected +20% 2024-34, much faster than average (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results). A 2025 median was not confirmed on bls.gov.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/healthcare/physician-assistants.htm",
+        "supports": "Pay, growth, master's program and certification requirement",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.nccpa.net/become-certified/",
+        "supports": "Graduating from an ARC-PA accredited program is the only route to PANCE eligibility",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://shp.rutgers.edu/ms-physician-assistant/",
+        "supports": "Rutgers SHP PA program: no fixed hour minimum but direct patient experience is what makes applicants competitive; ~1,500 applications for 50 seats (self-assessment doc)",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://shp.rutgers.edu/physician-assistant/wp-content/uploads/sites/14/2018/07/Applicant-Self-Assessment-Questionnaire.pdf",
+        "supports": "~1,500 applicants for 50 seats at Rutgers PA",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.med.unc.edu/healthsciences/unc-pa/wp-content/uploads/sites/482/2025/04/Patient-Care-Experience-Verification-Form-2026.pdf",
+        "supports": "Example program minimum of 1,000 paid direct patient care hours",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.thepalife.com/pa-school-applicant-statistics/",
+        "supports": "Secondary summary of PAEA CASPA 2024-25 matriculants: biology 27%, health science 11%, psychology 7%, exercise science 5.5%; PAEA survey median 3,200 patient-contact hours (secondary, unverified against PAEA)",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers SHP MS Physician Assistant and BA/MS PA (3+3) https://shp.rutgers.edu/ms-physician-assistant/ and https://hpo.rutgers.edu/special-programs/academic-programs/ba-ms-physician-assistant",
+      "CASPA (PAEA central application) - check paeaonline.org",
+      "NCCPA PANCE https://www.nccpa.net/become-certified/",
+      "Rutgers Health Professions Office https://hpo.rutgers.edu"
+    ],
+    "overlapsWith": [
+      "allied-health",
+      "medicine",
+      "nursing-clinical"
+    ],
+    "confidence": "high",
+    "gaps": "Could not open PAEA's own CASPA matriculant report; national major shares and hour medians are from a secondary site. 2025 BLS PA figures not confirmed.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "healthcare-administration",
+    "name": "Healthcare administration and management",
+    "outcome": "job",
+    "roles": [
+      "Practice or department coordinator",
+      "Patient access / revenue cycle analyst",
+      "Operations or quality improvement analyst at a hospital system",
+      "Healthcare consulting analyst",
+      "Later: MHA and administrative fellowship"
+    ],
+    "entryRoute": "Bachelor's in health administration, public health, business, or nursing; entry roles in specialized areas (patient access, billing and coding, revenue cycle, quality, practice management). An MHA/MPH/MBA is usually needed to reach executive roles; post-graduate administrative fellowships mostly expect a master's.",
+    "collegeMilestones": [
+      "Year 1-2: take intro health systems, accounting, and statistics; get Excel to pivot tables and lookups",
+      "Year 2: any job inside a hospital or practice (front desk, patient transport, scribe) to learn operations",
+      "Year 3: summer internship at a health system, insurer, or practice-management firm; join ACHE as a student member and its NJ chapter",
+      "Year 4: Bloustein Professional Practice Internship (required for the HA major, 100+ credits); decide on direct-to-MHA vs work first",
+      "Optional: Lean Six Sigma yellow/green belt or an Epic/EHR exposure project"
+    ],
+    "recruiterFocus": "Hospitals hire bachelor's graduates into specific operational areas and look for internship or work experience inside a healthcare facility plus spreadsheet and communication skills; executive tracks and fellowships look for a master's.",
+    "typicalMajors": [
+      "Health Administration (#38)",
+      "public-health",
+      "nursing",
+      "Public Administration (#61)",
+      "Leadership and Management (#12)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "finance / accounting",
+        "bridge": "Healthcare revenue cycle or hospital finance internship; learn payer and reimbursement basics"
+      },
+      {
+        "major": "Business Analytics and IT (#11) / information-technology",
+        "bridge": "SQL and dashboard project on public CMS hospital data; aim at health informatics or decision-support analyst roles"
+      },
+      {
+        "major": "biological-sciences / psychology",
+        "bridge": "Hospital operations job plus coursework in health policy and management; many pre-health students who change course land here"
+      },
+      {
+        "major": "supply-chain",
+        "bridge": "Hospital supply chain or materials management internship"
+      }
+    ],
+    "pay": "BLS OOH medical and health services managers: median $123,860 (May 2025); +24% 2025-35, much faster than average (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results). Note this median is for managers; entry analyst roles pay much less.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm",
+        "supports": "Bachelor's typical entry, health administration a common major, pay and growth",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://ache.org/about-ache/our-story/our-commitments/policy-statements/appropriate-preparation-for-positions",
+        "supports": "ACHE: bachelor's enough for some entry-level and middle management jobs; master's for executive levels",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.ache.org/membership/health-management-careers/getting-started",
+        "supports": "First jobs often in specialized areas such as finance, registration, billing and coding, risk management",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://bloustein.rutgers.edu/health-administration-leadership-and-public-service/",
+        "supports": "Rutgers B.S. Health Administration prepares supervisors and managers",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.policy.rutgers.edu/undergraduate/undergraduate-internships/",
+        "supports": "Required Professional Practice Internship for HA majors",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/field-of-degree/healthcare-and-related/healthcare-and-related-field-of-degree.htm",
+        "supports": "Medical and health services managers among top occupations for healthcare-degree holders",
+        "kind": "BLS"
+      }
+    ],
+    "resourceLeads": [
+      "ACHE student membership and NJ chapter https://www.ache.org",
+      "ACHE/AUPHA administrative fellowship guide https://www.ache.org/-/media/ache/career-resource-center/seek-new-opportunities/postgraduate-fellowships/advice-and-guidance-for-pursuing-an-administrative-fellowship-aupha-ache.pdf",
+      "Rutgers Master of Health Administration https://mha.rutgers.edu",
+      "Bloustein undergraduate internships https://www.policy.rutgers.edu/undergraduate/undergraduate-internships/",
+      "Rutgers-Newark SPAA healthcare careers https://spaa.newark.rutgers.edu/healthcare-careers"
+    ],
+    "overlapsWith": [
+      "public-health-practice",
+      "consulting",
+      "data-analytics"
+    ],
+    "confidence": "high",
+    "gaps": "No Rutgers placement data for HA bachelor's graduates. Entry-level salary not sourced (BLS median is for managers).",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "clinical-research",
+    "name": "Clinical research (trials coordination)",
+    "outcome": "job",
+    "roles": [
+      "Clinical research assistant",
+      "Clinical research coordinator (CRC)",
+      "Regulatory/start-up coordinator at a site",
+      "Later: clinical research associate (CRA, monitor) at a CRO or sponsor"
+    ],
+    "entryRoute": "Bachelor's in a science or health field; hired into hospital, academic medical center, or site-network roles and trained on GCP. Certification (ACRP CCRC, SOCRA CCRP) comes after paid experience (ACRP: 3,000 hours; SOCRA: about 1 year full time), not before hiring.",
+    "collegeMilestones": [
+      "Year 1-2: volunteer or work in a hospital to get comfortable with patients",
+      "Year 2-3: research assistant in a Rutgers/RWJ/Cancer Institute clinical study (patient recruitment, data entry, REDCap)",
+      "Year 3: complete CITI human-subjects and GCP training (free through most universities)",
+      "Year 4: apply to CRA/CRC roles at academic medical centers and CROs; also a common 1-2 year gap job for pre-med and pre-PA students"
+    ],
+    "recruiterFocus": "Sites look for a science or health degree, comfort with patients, attention to detail with protocols and data, and any prior human-subjects research experience; certification is for people already working.",
+    "typicalMajors": [
+      "biological-sciences",
+      "public-health",
+      "psychology",
+      "neuroscience-behavior",
+      "Cell Biology and Neuroscience (#13)",
+      "Nutritional Sciences (#53)",
+      "Genetics (#36)",
+      "exercise-science"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Health Administration (#38)",
+        "bridge": "Research regulatory/start-up coordinator roles; add CITI/GCP training and a research-office internship"
+      },
+      {
+        "major": "Statistics / Data Science (#68, #22)",
+        "bridge": "Clinical data coordinator or data manager roles; learn REDCap and CDISC basics"
+      },
+      {
+        "major": "Foreign languages (#34)",
+        "bridge": "Bilingual coordinators recruit and consent non-English-speaking participants; pair with a science minor and CITI training"
+      }
+    ],
+    "pay": "No standalone BLS OOH profile. O*NET 11-9121.01 shows wages borrowed from Natural Sciences Managers (about $161,000), which do not reflect CRC pay; treat as unknown. A career site cites a CRC median total pay of about $73,000 (secondary).",
+    "evidence": [
+      {
+        "url": "https://www.mynextmove.org/profile/summary/11-9121.01",
+        "supports": "O*NET occupation exists; bachelor's typical",
+        "kind": "other"
+      },
+      {
+        "url": "https://acrpnet.org/certification/crc-certification",
+        "supports": "CCRC requires 3,000 hours of paid human-subjects research work; certification follows experience",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://socra.org/?p=2357",
+        "supports": "SOCRA CCRP eligibility based on about one year of full-time clinical research experience",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://asuforlife.asu.edu/careers/clinical-research-coordinators",
+        "supports": "Bachelor's held by about 60% of the workforce; projected +7.5% 2025-35 (O*NET-based)",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.bu.edu/sph/blog/clinical-research-coordinator",
+        "supports": "CRC as a public health / science graduate entry role",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "ACRP student resources https://acrpnet.org",
+      "SOCRA https://socra.org",
+      "Rutgers Cancer Institute and RBHS research job boards (to verify)",
+      "CITI Program GCP training via Rutgers (to verify link)"
+    ],
+    "overlapsWith": [
+      "pharma-industry",
+      "medicine",
+      "research-phd",
+      "public-health-practice"
+    ],
+    "confidence": "medium",
+    "gaps": "No BLS pay or growth data specific to CRCs; Rutgers-specific hiring data not found. Strong as a gap-year step for pre-health students; lead should decide if it is its own path or a sub-route of pharma-industry.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "dentistry",
+    "name": "Dentistry (pre-dental)",
+    "outcome": "grad-school",
+    "roles": [
+      "Dentist (DDS/DMD), general or after a specialty residency",
+      "Pre-dental gap jobs: dental assistant, research assistant"
+    ],
+    "entryRoute": "Bachelor's with dental-school prerequisites (biology, general and organic chemistry, physics, biochemistry at many schools), the ADA Dental Admission Test (DAT), dental shadowing (school minimums run about 40-100 hours), then ADEA AADSAS, a 4-year DDS/DMD, and national board and state clinical licensure.",
+    "collegeMilestones": [
+      "Year 1: plan prerequisites; join the pre-dental society",
+      "Year 1-3: shadow general dentists in person (Michigan now asks 100 hours with a non-relative general dentist; Iowa 40); keep a log",
+      "Year 2-3: manual dexterity activity (lab work, art, instrument) and community service",
+      "Spring of junior year or the summer after: take the DAT (new 200-600 scale since March 2025)",
+      "Early June before senior year: submit AADSAS early; letters from science faculty and a dentist"
+    ],
+    "recruiterFocus": "Dental schools weigh science GPA and DAT scores most, and they screen out applicants without the required in-person shadowing hours.",
+    "typicalMajors": [
+      "biological-sciences",
+      "Biochemistry (#7)",
+      "Molecular Biology and Biochemistry (#50)",
+      "Cell Biology and Neuroscience (#13)",
+      "Genetics (#36)",
+      "Chemistry (#15)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Visual Arts / Art (#32)",
+        "bridge": "Complete the science prerequisites as a minor or post-bacc; art builds the manual dexterity schools value"
+      },
+      {
+        "major": "psychology / public-health / exercise-science",
+        "bridge": "Add organic chemistry, physics and biochemistry, plus DAT prep and shadowing"
+      },
+      {
+        "major": "finance / accounting",
+        "bridge": "Post-bacc prerequisites; useful later for running a practice"
+      }
+    ],
+    "pay": "BLS OOH dentists: median $179,210 (May 2024); +4% 2024-34, as fast as average (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/healthcare/dentists.htm",
+        "supports": "Pay, outlook, doctoral degree and license",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.ada.org/en/education-careers/dental-admission-test/dat-guide",
+        "supports": "DAT required; 2025 scoring change",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.adea.org/detail-pages/blog/adea---news-and-events/2026/04/07/adea-releases-new-data-on-u.s.-dental-school-applicants-and-enrollees--2025-entering-class",
+        "supports": "ADEA publishes applicant/enrollee data incl. major, GPA, DAT; academic profiles strengthening",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://dentistry.uiowa.edu/node/566",
+        "supports": "Example: 40-hour shadowing minimum",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.dent.umich.edu/sites/default/files/2019-04/UM%20DDS%20Requirements.pdf",
+        "supports": "Example: 100 hours shadowing required at application",
+        "kind": "other"
+      },
+      {
+        "url": "https://genetics.rutgers.edu/academics/undergraduate/careers-graduate-school",
+        "supports": "Rutgers Genetics: many graduates go to medicine, dentistry, optometry",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/field-of-degree/biology/biology-field-of-degree.htm",
+        "supports": "About a third of biology degree holders work in healthcare practitioner occupations",
+        "kind": "BLS"
+      }
+    ],
+    "resourceLeads": [
+      "ADEA GoDental https://www.adea.org/godental/dental-admission-test-(dat)",
+      "ADA DAT https://www.ada.org/DAT",
+      "Rutgers School of Dental Medicine (Newark) - verify pipeline programs",
+      "Rutgers Health Professions Office https://hpo.rutgers.edu"
+    ],
+    "overlapsWith": [
+      "medicine"
+    ],
+    "confidence": "high",
+    "gaps": "Did not open ADEA's report numbers (share of biology majors, mean DAT). Rutgers pre-dental acceptance numbers not found.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "environmental-consulting",
+    "name": "Environmental science and consulting",
+    "outcome": "job",
+    "roles": [
+      "Environmental field technician / staff scientist at a consulting firm",
+      "Environmental compliance or EHS specialist in industry",
+      "Environmental specialist at NJ DEP, EPA, or a county",
+      "Lab analyst (water, soil, air)",
+      "Later: project manager; LSRP (NJ Licensed Site Remediation Professional)"
+    ],
+    "entryRoute": "Bachelor's in environmental science or a natural science; first jobs are field technician, staff scientist, or lab analyst. OSHA 40-hour HAZWOPER is common and often paid for by the employer. A master's helps for senior consulting and research roles.",
+    "collegeMilestones": [
+      "Year 1-2: chemistry, soils/hydrology, statistics; start GIS (ArcGIS or QGIS)",
+      "Year 2: field or lab research position in a SEBS lab",
+      "Year 3: summer internship at a consulting firm, utility, or NJ DEP; take the Rutgers 'Careers in Environmental Sciences' course",
+      "Year 3-4: OSHA 40-hour HAZWOPER if not employer-provided; driver's license and comfort with field work",
+      "Year 4: apply to staff scientist / field tech roles in fall; consider the EHS track (certification later: ASP/CSP)"
+    ],
+    "recruiterFocus": "Consulting firms hire for field and lab readiness: a science degree, GIS and data skills, safety training like HAZWOPER (often provided), and internship or field research experience; senior roles favor a master's.",
+    "typicalMajors": [
+      "Environmental Sciences (#27)",
+      "Environmental Studies (#28)",
+      "Marine Sciences (#46)",
+      "Chemistry (#15)",
+      "Plant Science (#71)",
+      "biological-sciences"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Civil Engineering (#16) / Chemical Engineering (#14)",
+        "bridge": "Remediation and water projects; environmental elective sequence"
+      },
+      {
+        "major": "Geography / Urban Planning (#72)",
+        "bridge": "GIS certificate and an environmental regulations course; aim at environmental planning and NEPA roles"
+      },
+      {
+        "major": "public-health",
+        "bridge": "Environmental health track: toxicology, industrial hygiene coursework, HAZWOPER"
+      },
+      {
+        "major": "political-science / Public Policy (#63)",
+        "bridge": "Regulatory compliance or environmental policy roles; add chemistry and environmental law coursework"
+      }
+    ],
+    "pay": "BLS OOH environmental scientists and specialists: median $82,220 (May 2025); +6% 2025-35, faster than average (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results). Occupational health and safety specialists and technicians: median $83,740 (2025). Entry field-tech postings seen at about $20-23/hour.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm",
+        "supports": "Bachelor's entry, pay, growth",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://geography.rutgers.edu/jobs-in-environmental-studies",
+        "supports": "Rutgers environmental graduates working in management, analysis and consulting (ICF, SWCA, SUEZ)",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://sgc.rutgers.edu/wp-content/uploads/2026/05/Environmental-Science-UPD-Report.pdf",
+        "supports": "Rutgers Env Sci students commonly go to environmental consulting and environmental health services",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://envsci.rutgers.edu/_documents/syllabi/11_375_390_Careers_in_Environmental_Sciences.pdf",
+        "supports": "Rutgers careers course with consulting panel; 3 credits experiential learning required",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://geology.lafayette.edu/?p=3553",
+        "supports": "Many consulting employers require HAZWOPER",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/healthcare/occupational-health-and-safety-specialists-and-technicians.htm",
+        "supports": "EHS specialist pay and bachelor's entry",
+        "kind": "BLS"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers Environmental Sciences experiential learning https://envsci.rutgers.edu/academics/envsci/experiential_learning_in_envsci.html",
+      "Rutgers-Newark natural resources and sustainability career community https://careers.newark.rutgers.edu/channels/natural-resources-sustainability-environmental-science/",
+      "NJ DEP internships (verify)",
+      "USAJOBS Pathways (EPA) https://www.usajobs.gov"
+    ],
+    "overlapsWith": [
+      "government-policy",
+      "public-health-practice"
+    ],
+    "confidence": "high",
+    "gaps": "No Rutgers placement rates or salary data. EHS could be split later if the site gets many engineering/public health users aiming there.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "veterinary-medicine",
+    "name": "Veterinary medicine (pre-vet)",
+    "outcome": "grad-school",
+    "roles": [
+      "Veterinarian (DVM/VMD): companion animal, mixed or food animal, lab animal, public health",
+      "Pre-vet gap jobs: veterinary assistant, research animal technician"
+    ],
+    "entryRoute": "Bachelor's with vet-school prerequisites, veterinary and animal experience hours (school minimums range from none to about 500; one AAVMC-cited figure puts the applicant average near 1,100 animal hours), VMCAS application, a 4-year DVM, then the national licensing exam and a state license. Most schools have dropped the GRE.",
+    "collegeMilestones": [
+      "Year 1: plan prerequisites with the Animal Science pre-vet track; start a work log separating veterinary vs animal hours",
+      "Year 1-3: work or volunteer under a veterinarian in at least two settings (small animal, large animal/equine, lab animal, wildlife)",
+      "Year 2-3: research in an animal science lab; Rutgers farm or equine center hands-on work",
+      "Year 3: check each target school's prerequisite chart (AAVMC VMSAR) and whether it still wants the GRE",
+      "Summer before senior year: VMCAS opens; letters including one from a veterinarian"
+    ],
+    "recruiterFocus": "Vet schools weigh GPA (especially science) and the depth and variety of veterinary experience, plus letters from veterinarians; hours requirements differ widely by school.",
+    "typicalMajors": [
+      "Animal Science (#4)",
+      "biological-sciences",
+      "Biochemistry (#7)",
+      "Genetics (#36)",
+      "Biotechnology (#10)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Agriculture and Food Systems (#3)",
+        "bridge": "Add organic chem, biochem, physics; large-animal experience is a strength"
+      },
+      {
+        "major": "Marine Sciences (#46)",
+        "bridge": "Aquatic animal experience counts; add vet-supervised hours and prerequisites"
+      },
+      {
+        "major": "psychology / neuroscience-behavior",
+        "bridge": "Animal behavior research plus prerequisites and clinic hours"
+      }
+    ],
+    "pay": "BLS OOH veterinarians: median $130,100 (May 2025); +9% 2025-35, much faster than average (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/OOH/healthcare/veterinarians.htm",
+        "supports": "DVM and license required; pay and growth",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.aavmc.org/wp-content/uploads/2026/06/AAVMC-VMCAS-ApplicantGuide-2027-updated.pdf",
+        "supports": "VMCAS applicant guide (current cycle); veterinary vs animal experience categories",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://animalsciences.rutgers.edu/undergraduate/vet.html",
+        "supports": "Rutgers Animal Science pre-vet track; >70% acceptance for qualified graduates since 2000 (self-reported); >50% of pre-vet starters change direction",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.vetmed.ucdavis.edu/node/111",
+        "supports": "Example: 180 hours veterinary experience required",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.vin.com/doc/?id=8147950",
+        "supports": "Required hours declining at several schools (AAVMC official quoted)",
+        "kind": "other"
+      },
+      {
+        "url": "https://guidebook.hppla.indiana.edu/veterinary-medicine/gre.html",
+        "supports": "Most vet schools no longer require the GRE",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers Animal Sciences pre-vet https://animalsciences.rutgers.edu/undergraduate/vet.html",
+      "AAVMC VMCAS https://www.aavmc.org",
+      "Rutgers 4-H Animal Science https://4hanimalscience.rutgers.edu",
+      "Rutgers Equine Science Center (verify)"
+    ],
+    "overlapsWith": [
+      "medicine",
+      "research-phd"
+    ],
+    "confidence": "high",
+    "gaps": "Could not confirm AAVMC applicant major breakdown or national average hours from AAVMC directly; NAVLE details not confirmed. Rutgers acceptance figure is self-reported.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "registered-dietitian",
+    "name": "Registered dietitian (RDN)",
+    "outcome": "license",
+    "roles": [
+      "Clinical dietitian (hospital, long-term care, dialysis)",
+      "Community/WIC nutritionist",
+      "Food service management dietitian",
+      "Sports or outpatient dietitian",
+      "Before the credential: diet technician, nutrition assistant"
+    ],
+    "entryRoute": "Since January 1, 2024: an ACEND-accredited didactic program (DPD) or coordinated program, a graduate degree, about 1,000+ hours of ACEND-accredited supervised practice (dietetic internship or a graduate program that includes it), then the CDR registration exam and state licensure (NJ licenses dietitians).",
+    "collegeMilestones": [
+      "Year 1: declare the Rutgers Nutritional Sciences Dietetics option (DPD); take Careers in Nutrition",
+      "Year 2-3: food-service or clinical nutrition work (hospital diet aide, WIC, food bank) and a volunteer role",
+      "Year 3: plan the graduate step: combined MS + internship (e.g. Rutgers SHP MS Clinical Nutrition) vs separate DI + master's",
+      "Year 4: get the DPD Verification Statement; apply through DICAS / the graduate program in fall-winter",
+      "After: pass the CDR exam; apply for state license"
+    ],
+    "recruiterFocus": "Supervised practice and graduate programs weigh DPD GPA, work or volunteer experience in food service and clinical or community nutrition, and letters; employers hire RDN-credentialed candidates.",
+    "typicalMajors": [
+      "Nutritional Sciences (#53)",
+      "Food Science (#33)",
+      "exercise-science",
+      "public-health"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "biological-sciences / Biochemistry (#7)",
+        "bridge": "Finish DPD coursework as a post-bacc (Rutgers has an ISPP/DPD route) or enter a graduate program that includes the DPD"
+      },
+      {
+        "major": "psychology",
+        "bridge": "DPD coursework plus counseling skills; fits eating-disorder and behavioral nutrition work"
+      },
+      {
+        "major": "nursing",
+        "bridge": "Graduate nutrition program; uncommon but used for diabetes education"
+      }
+    ],
+    "pay": "BLS OOH dietitians and nutritionists: median $73,850 (May 2024); +6% 2024-34, faster than average (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results).",
+    "evidence": [
+      {
+        "url": "https://www.cdrnet.org/graduatedegree",
+        "supports": "Graduate degree required for the RDN exam from Jan 1, 2024; other requirements unchanged",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm",
+        "supports": "Pay, growth, supervised training, licensure",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://nutrition.rutgers.edu/dietetics-option/steps-to-rdn.html",
+        "supports": "Rutgers DPD: Verification Statement, then supervised practice and the RDN exam",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://shp.rutgers.edu/nutrition-sciences/master-of-science-clinical-nutrition-future-dietitian/",
+        "supports": "Rutgers graduate route to RDN",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.unr.edu/nutrition/dietetics/requirements",
+        "supports": "Supervised practice of at least 1,000 hours",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers Dietetics option https://nutrition.rutgers.edu/dietetics-option/",
+      "Rutgers SHP MS Clinical Nutrition (future dietitian) https://shp.rutgers.edu/nutrition-sciences/master-of-science-clinical-nutrition-future-dietitian/",
+      "Rutgers ISPP https://nutrition.rutgers.edu/ispp/curriculum.html",
+      "CDR https://www.cdrnet.org",
+      "Academy of Nutrition and Dietetics student membership (verify URL)"
+    ],
+    "overlapsWith": [
+      "public-health-practice",
+      "allied-health"
+    ],
+    "confidence": "high",
+    "gaps": "The 1,000-hour supervised practice figure comes from university pages, not CDR directly. NY Fed nutrition unemployment figure seen only via older press coverage.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "food-science-industry",
+    "name": "Food science: product development and food safety",
+    "outcome": "job",
+    "roles": [
+      "Product development / R&D technologist",
+      "Quality assurance or food safety technician/specialist",
+      "Sensory scientist",
+      "Flavor or ingredient applications scientist",
+      "Regulatory/labeling specialist"
+    ],
+    "entryRoute": "Bachelor's in food science (IFT-approved programs) or chemistry/biology with food coursework; internships at food, flavor, or ingredient companies. Food-safety credentials (HACCP, FSPCA PCQI course, later SQF Practitioner) help for QA roles.",
+    "collegeMilestones": [
+      "Year 1-2: general and organic chemistry, microbiology; join the Rutgers Food Science Club / IFT student association",
+      "Year 2: summer job in a food plant QA lab or a SEBS lab",
+      "Year 3: R&D or QA internship (NJ has many flavor, ingredient and CPG employers); compete in IFTSA product development competitions",
+      "Year 3-4: HACCP course; FSPCA Preventive Controls (PCQI) course if aiming at QA",
+      "Year 4: choose research vs management track; apply in fall to rotational and R&D programs"
+    ],
+    "recruiterFocus": "Food companies hire food science graduates through internships, and value lab and pilot-plant skills, food chemistry and microbiology, and for QA roles food-safety training such as HACCP and PCQI.",
+    "typicalMajors": [
+      "Food Science (#33)",
+      "Nutritional Sciences (#53)",
+      "Biochemistry (#7)",
+      "Chemistry (#15)",
+      "Agriculture and Food Systems (#3)",
+      "Biotechnology (#10)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "packaging-engineering",
+        "bridge": "Shelf-life and package-product interaction projects; overlaps packaging-cpg"
+      },
+      {
+        "major": "Chemical Engineering (#14)",
+        "bridge": "Process development / scale-up roles; food processing elective"
+      },
+      {
+        "major": "marketing / supply-chain",
+        "bridge": "Food science minor or courses; aim at commercialization, sourcing, or the Food Science & Management Economics track"
+      },
+      {
+        "major": "biological-sciences",
+        "bridge": "Food microbiology and HACCP; aim at QA/micro lab roles"
+      }
+    ],
+    "pay": "BLS OOH agricultural and food scientists: median $81,970 (2025 Quick Facts; May 2024 was $78,770); +6% 2024-34 (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results). IFT 2026 Compensation report (via trade press): entry-level median about $76,000.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/OOH/life-physical-and-social-science/agricultural-and-food-scientists.htm",
+        "supports": "Bachelor's in food/animal/plant science typical; pay and growth",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.ift.org/about-us/press/press-releases/compensation-and-career-path-report-2026",
+        "supports": "IFT 2026 compensation and career path report",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.foodingredientsfirst.com/news/ift-food-science-workforce-report-salaries-2026.html",
+        "supports": "Entry-level median $76,000 from IFT 2026 report (trade press)",
+        "kind": "other"
+      },
+      {
+        "url": "https://foodsci.rutgers.edu/CareerOpportunityInFS.php",
+        "supports": "Rutgers Food Science career opportunities; tracks in research, general, management economics",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://foodsci.rutgers.edu/Undergraduate/successstories.php",
+        "supports": "Alumni R&D internships (e.g. Mafco, Mars)",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.nsf.org/training/series/fspca-preventive-controls-for-human-food-pcqi-training",
+        "supports": "FSMA requires a PCQI at each facility; FSPCA course is the standard route",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.purdue.edu/usda/employment/",
+        "supports": "USDA/Purdue 2025-30: ~104,766 openings/year for food, ag, natural resources and environment graduates; FARNRE graduates fill under half",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers Food Science https://foodsci.rutgers.edu",
+      "IFT and IFTSA competitions https://www.ift.org",
+      "FSPCA PCQI course providers (NSF) https://www.nsf.org/training/series/fspca-preventive-controls-for-human-food-pcqi-training",
+      "Rutgers Food Innovation Center (verify)"
+    ],
+    "overlapsWith": [
+      "packaging-cpg",
+      "pharma-industry",
+      "supply-chain-ops"
+    ],
+    "confidence": "high",
+    "gaps": "No Rutgers employment rates; the IFT entry-level figure came from trade press, not the report itself.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "conservation-natural-resources",
+    "name": "Conservation, wildlife, and marine resources",
+    "outcome": "job",
+    "roles": [
+      "Biological science technician (seasonal field crews)",
+      "Wildlife or fisheries biologist (state/federal)",
+      "Marine/coastal research technician",
+      "Natural resource or park specialist",
+      "Land trust / conservation nonprofit stewardship staff"
+    ],
+    "entryRoute": "Bachelor's in biology, ecology, environmental or marine science; most start in seasonal field technician jobs (federal Pathways internships, state agencies, nonprofits) and move to permanent roles; many permanent biologist jobs and all research-lead roles need a master's or PhD. The Wildlife Society's Associate Wildlife Biologist credential sets coursework benchmarks.",
+    "collegeMilestones": [
+      "Year 1-2: ecology, statistics, GIS; check courses against TWS certification coursework",
+      "Year 2: volunteer with NJ Fish & Wildlife, a land trust, or a SEBS field lab; learn species ID",
+      "Year 2-3: apply for an REU such as RIOS (non-Rutgers students) or Rutgers field station work; Rutgers students look for equivalent REUs elsewhere",
+      "Year 3: federal Pathways internship or seasonal technician job (apply on USAJOBS in winter)",
+      "Year 4: decide on a master's with funding vs 1-3 seasons of tech work first"
+    ],
+    "recruiterFocus": "Agencies and nonprofits weigh field experience (seasons worked, species and methods, permits), relevant coursework that meets federal and TWS standards, and GIS/statistics; a funded master's is the usual step to permanent biologist jobs.",
+    "typicalMajors": [
+      "Environmental Sciences (#27)",
+      "Marine Sciences (#46)",
+      "biological-sciences",
+      "Animal Science (#4)",
+      "Environmental Studies (#28)",
+      "Plant Science (#71)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Geography / Data Science (#22)",
+        "bridge": "GIS and remote sensing for habitat mapping; add ecology courses"
+      },
+      {
+        "major": "Communication / Journalism (#44)",
+        "bridge": "Environmental education and outreach roles at parks and nonprofits; add natural science courses"
+      },
+      {
+        "major": "Statistics (#68)",
+        "bridge": "Population and fisheries modeling in R; usually with a master's"
+      }
+    ],
+    "pay": "BLS OOH zoologists and wildlife biologists: median $72,860 (May 2024); +2% 2024-34, slower than average. Conservation scientists: median $73,010 (May 2025); +4% 2025-35 (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results). Seasonal tech pay is much lower and not sourced here.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm",
+        "supports": "Bachelor's for entry, master's for higher-level, PhD to lead research; slow growth",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm",
+        "supports": "Conservation scientists pay and growth; bachelor's in natural resources, agriculture, biology",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://fws.gov/intern",
+        "supports": "USFWS Pathways internships for enrolled students",
+        "kind": "other"
+      },
+      {
+        "url": "https://wildlife.org/tws-certifications/",
+        "supports": "TWS Associate Wildlife Biologist certification and coursework standards",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://marine.rutgers.edu/rios/",
+        "supports": "Rutgers DMCS NSF REU in ocean sciences with career panels",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.purdue.edu/usda/employment/",
+        "supports": "USDA/Purdue projections include renewable natural resources and environment openings",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "USFWS Pathways https://fws.gov/intern",
+      "USAJOBS biological science technician postings https://www.usajobs.gov",
+      "The Wildlife Society certification https://wildlife.org/tws-certifications/",
+      "Rutgers RIOS REU https://marine.rutgers.edu/rios/",
+      "Rutgers Marine Field Station / Haskin Shellfish Lab (via marine.rutgers.edu)"
+    ],
+    "overlapsWith": [
+      "research-phd"
+    ],
+    "confidence": "medium",
+    "gaps": "No Rutgers placement data for Marine Sciences or Environmental Sciences into conservation; seasonal pay unsourced; RIOS excludes current Rutgers students per one listing (to confirm). Lead may prefer to merge this into environmental-consulting if the path count is tight.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "sustainability-climate",
+    "name": "Sustainability and climate careers",
+    "outcome": "job",
+    "roles": [
+      "Sustainability coordinator / analyst (corporate, university, municipal)",
+      "ESG or carbon accounting analyst",
+      "Energy efficiency or clean energy program associate",
+      "Climate resilience / environmental planning assistant"
+    ],
+    "entryRoute": "Bachelor's in environmental studies or science paired with a quantitative or business skill (data, accounting, GIS, policy); internships with a sustainability office, utility, or consultancy. Optional entry credential: GBCI Sustainability Excellence Associate (formerly ISSP-SA), no prerequisites. Many mid-level professionals hold a master's.",
+    "collegeMilestones": [
+      "Year 1-2: pair Environmental Studies with a primary major; take statistics and Excel",
+      "Year 2: work with Rutgers sustainability programs or a campus energy/waste project",
+      "Year 3: internship with a municipal Green Team, utility, or sustainability consultancy; learn GHG Protocol basics",
+      "Year 3-4: optional GBCI SEA exam or LEED Green Associate (verify)",
+      "Year 4: build a portfolio piece (emissions inventory, climate plan analysis) for interviews"
+    ],
+    "recruiterFocus": "Employers look for a concrete skill (data analysis, carbon accounting, GIS, project management) applied to sustainability work through internships; senior roles increasingly expect a master's.",
+    "typicalMajors": [
+      "Environmental Studies (#28)",
+      "Environmental Sciences (#27)",
+      "Agriculture and Food Systems (#3)",
+      "Urban Planning and Design (#72)",
+      "Public Policy (#63)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "accounting / finance",
+        "bridge": "ESG reporting and carbon accounting; GHG Protocol and disclosure frameworks"
+      },
+      {
+        "major": "supply-chain",
+        "bridge": "Scope 3 supplier data and sustainable procurement projects"
+      },
+      {
+        "major": "economics",
+        "bridge": "Energy and environmental economics; aim at utilities and policy shops"
+      },
+      {
+        "major": "marketing / communication",
+        "bridge": "Sustainability communications; learn claims rules to avoid greenwashing"
+      }
+    ],
+    "pay": "No BLS OOH profile. O*NET 13-1199.05 Sustainability Specialists is a Bright Outlook occupation, Job Zone 4 (most need a bachelor's); a university page shows median about $81,270 (year not stated).",
+    "evidence": [
+      {
+        "url": "https://www.onetonline.org/help/bright/13-1199.05",
+        "supports": "O*NET Bright Outlook for sustainability specialists",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.onetonline.org/skills/zone/13-1199.05",
+        "supports": "Job Zone 4: most need a bachelor's degree",
+        "kind": "other"
+      },
+      {
+        "url": "https://info.trellis.net/rs/211-NJY-165/images/Trellis%20State%20of%20the%20Sustainability%20Profession%202026.pdf",
+        "supports": "Trellis (GreenBiz) State of the Profession 2026; earlier editions show most managers hold master's degrees",
+        "kind": "other"
+      },
+      {
+        "url": "https://humanecology.rutgers.edu/academic-programs/sustainability-minor/sustainability-degree-career-options/",
+        "supports": "Rutgers lists sustainability career roles such as corporate sustainability strategist, environmental consultant",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://usgbc.gitbook.io/sustainability-excellence/sustainability-excellence-associate-candidate-handbook",
+        "supports": "SEA credential has no prerequisites; aimed at students and new entrants",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.deloitte.com/us/en/insights/topics/environmental-social-governance/staffing-for-sustainability.html",
+        "supports": "Entry-level sustainability postings grew but lag mid-level ones",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers sustainability minor career options https://humanecology.rutgers.edu/academic-programs/sustainability-minor/sustainability-degree-career-options/",
+      "Rutgers-Newark climate and sustainability experiences https://careers.newark.rutgers.edu/experiences/climate-sustainability/",
+      "GBCI Sustainability Excellence Associate https://usgbc.gitbook.io/sustainability-excellence/sustainability-excellence-associate-candidate-handbook",
+      "Sustainable Jersey (municipal program; verify)"
+    ],
+    "overlapsWith": [
+      "government-policy",
+      "consulting",
+      "supply-chain-ops"
+    ],
+    "confidence": "low",
+    "gaps": "No BLS profile; pay figure year unknown; entry-level hiring volume is unclear and sensitive to policy changes. Evidence that Rutgers grads land here is thin. Consider merging into environmental-consulting.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "agriculture-agribusiness",
+    "name": "Agriculture, horticulture, and agribusiness",
+    "outcome": "job",
+    "roles": [
+      "Crop or livestock production / farm manager",
+      "Agronomy or crop consultant, sales rep for seed, feed, fertilizer",
+      "Golf course / turf / nursery and greenhouse manager",
+      "Cooperative extension or 4-H program staff, ag teacher",
+      "USDA (NRCS, FSA, APHIS) specialist",
+      "Animal health industry roles (feed, nutrition, animal pharma)"
+    ],
+    "entryRoute": "Bachelor's in agriculture, animal or plant science (or the Rutgers turf certificate for turf); hands-on farm, greenhouse, or course work experience; some licenses later (NJ pesticide applicator, Certified Crop Adviser). Agricultural education option needs a teaching certificate (Rutgers 4+1 with GSE).",
+    "collegeMilestones": [
+      "Year 1-2: work at Rutgers Gardens, the research farms, or a local farm/greenhouse",
+      "Year 2-3: internship with a seed/feed/agrochemical company, USDA Pathways, or extension; turf students do a golf-course internship season",
+      "Year 3: NJ pesticide applicator core exam if working with crops or turf (verify)",
+      "Year 4: apply to industry sales/agronomy trainee programs or USDA; ag-education students start the 4+1"
+    ],
+    "recruiterFocus": "Agricultural employers value hands-on production experience and internships, plus technical knowledge of crops or animals; for turf, practical course experience matters alongside education.",
+    "typicalMajors": [
+      "Agriculture and Food Systems (#3)",
+      "Plant Science (#71)",
+      "Animal Science (#4)",
+      "Environmental Sciences (#27)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "economics / finance",
+        "bridge": "Agricultural business and food systems courses; ag lending and commodity roles"
+      },
+      {
+        "major": "Data Science (#22) / computer-science",
+        "bridge": "Precision agriculture: sensor and yield data, remote sensing"
+      },
+      {
+        "major": "biological-sciences / Biotechnology (#10)",
+        "bridge": "Plant breeding and seed company technician roles"
+      }
+    ],
+    "pay": "BLS OOH farmers, ranchers and other agricultural managers: median $87,980 (May 2024); -1% 2024-34 but about 85,500 openings a year; typical entry is high school plus experience, not a degree (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results). Rutgers cites a $123,333 average superintendent base salary from the 2025 GCSAA report (for certificate holders).",
+    "evidence": [
+      {
+        "url": "https://www.purdue.edu/usda/employment/",
+        "supports": "USDA-NIFA/Purdue 2025-30: ~104,766 annual openings for food/ag/natural resources/environment graduates; 41% business and management",
+        "kind": "other"
+      },
+      {
+        "url": "https://dafre.rutgers.edu/academic-programs/agriculture-and-food-systems",
+        "supports": "Rutgers A&FS aims at agribusiness, government, ag education/extension, farm operation",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://careers46.rutgers.edu/public/new_webpage_CareerMajorsNew.cfm?major_id=3",
+        "supports": "Rutgers career services: most A&FS graduates in related occupations, many earn advanced degrees",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://cpe.rutgers.edu/golf-turf/alumni",
+        "supports": "Rutgers turf alumni: 730+ superintendents, 600+ assistants",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm",
+        "supports": "Farm manager pay and outlook",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/OOH/life-physical-and-social-science/agricultural-and-food-scientists.htm",
+        "supports": "Bachelor's in animal, food, or plant science for agricultural scientist roles",
+        "kind": "BLS"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers Agriculture and Food Systems https://dafre.rutgers.edu/academic-programs/agriculture-and-food-systems",
+      "Rutgers turfgrass education https://turf.rutgers.edu/education/undergraduate/",
+      "Rutgers 4-H Animal Science https://4hanimalscience.rutgers.edu",
+      "USDA employment report https://www.purdue.edu/usda/employment/",
+      "Rutgers Agricultural Business and Food Systems https://agricultureandfoodsystems.rutgers.edu/agricultural-business-and-food-systems"
+    ],
+    "overlapsWith": [
+      "supply-chain-ops"
+    ],
+    "confidence": "medium",
+    "gaps": "This path bundles several sub-routes (production, turf, ag education, agribusiness, animal industry); no Rutgers placement numbers; pesticide licensing and CCA details not verified this round.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "clinical-lab-science",
+    "name": "Clinical laboratory science (medical lab scientist)",
+    "outcome": "license",
+    "roles": [
+      "Medical laboratory scientist / clinical lab technologist (hospital, reference labs)",
+      "Microbiology, blood bank, chemistry, hematology bench roles",
+      "Molecular diagnostics technologist"
+    ],
+    "entryRoute": "Bachelor's plus a NAACLS-accredited MLS program (Rutgers SHP offers a joint BS with partner schools and a post-bacc route for science graduates), then the ASCP BOC MLS exam; some states license lab staff (NJ: verify). Alternate route: science bachelor's plus years of clinical lab experience.",
+    "collegeMilestones": [
+      "Year 1-2: biology, chemistry, microbiology; check Rutgers SHP MLS joint-degree partner rules",
+      "Sophomore fall (partner route): apply to the Rutgers SHP MLS clinical program",
+      "Junior-senior: 15-month clinical training with hospital rotations",
+      "After graduation: sit for ASCP BOC MLS; or for science graduates, the post-bacc solo BS"
+    ],
+    "recruiterFocus": "Hospital and reference labs hire ASCP-certified MLS graduates; the accredited program and the certification are the gate, and rotations often lead to offers.",
+    "typicalMajors": [
+      "biological-sciences",
+      "Biochemistry (#7)",
+      "Molecular Biology and Biochemistry (#50)",
+      "Biotechnology (#10)",
+      "Genetics (#36)",
+      "Chemistry (#15)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "public-health",
+        "bridge": "Microbiology and chemistry prerequisites, then the post-bacc MLS route; public health lab roles"
+      },
+      {
+        "major": "Cell Biology and Neuroscience (#13)",
+        "bridge": "Post-bacc MLS program; molecular diagnostics fits"
+      }
+    ],
+    "pay": "BLS OOH clinical laboratory technologists and technicians: median $61,890 (May 2024); +2% 2024-34, slower than average, about 24,000 openings a year (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results). Rutgers SHP self-reports a $75,000 average starting salary in the tri-state area and 100% employment for graduates seeking work.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm",
+        "supports": "Bachelor's for technologists, licensure in some states, pay and outlook",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.ascp.org/boc/explore-credentials/view-all-credentials/MLS",
+        "supports": "MLS certification routes: bachelor's + NAACLS program",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://shp.rutgers.edu/bs-medical-laboratory-science/",
+        "supports": "Rutgers SHP NAACLS-accredited MLS program, routes, employment and salary claims",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://catalogs.rutgers.edu/generated/shp_current/pg76.html",
+        "supports": "Joint BS with 13 partner institutions; post-bacc for science graduates",
+        "kind": "Rutgers"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers SHP BS Medical Laboratory Science https://shp.rutgers.edu/bs-medical-laboratory-science/",
+      "ASCP BOC https://www.ascp.org/boc",
+      "NAACLS program finder (verify)"
+    ],
+    "overlapsWith": [
+      "medical-devices-biotech",
+      "public-health-practice"
+    ],
+    "confidence": "high",
+    "gaps": "Whether Rutgers-NB SAS/SEBS biology students can use the joint route (partner list) was not confirmed. NJ lab licensure status not checked. Smaller student population than other paths.",
+    "area": "life-health-environment"
+  },
+  {
+    "id": "genetic-counseling",
+    "name": "Genetic counseling",
+    "outcome": "grad-school",
+    "roles": [
+      "Genetic counselor (prenatal, cancer, pediatrics, lab-based, industry)",
+      "Before grad school: genetic counseling assistant, lab or research assistant, crisis-line counselor"
+    ],
+    "entryRoute": "Bachelor's with genetics, biochemistry, statistics and psychology coursework; advocacy or counseling-related experience (crisis line, disability services) and exposure to genetic counselors; application through the Genetic Counseling Admissions Match to an ACGC-accredited master's (about 2 years), then the ABGC certification exam and a state license in most states.",
+    "collegeMilestones": [
+      "Year 1-2: genetics major or coursework; start a sustained advocacy role (crisis hotline, camp for kids with disabilities)",
+      "Year 2-3: apply to the Rutgers Genetic Counseling Certificate Program (min 3.2 GPA) during junior and senior years",
+      "Year 3: shadow or interview genetic counselors (NSGC student resources); research in a genetics lab",
+      "Year 4 fall: register for the NMS Match; apply to ACGC programs (Rutgers has its own MS in New Brunswick)"
+    ],
+    "recruiterFocus": "Programs look for strong science grades, sustained advocacy or counseling experience, and evidence the applicant understands the role from talking with or shadowing genetic counselors.",
+    "typicalMajors": [
+      "Genetics (#36)",
+      "biological-sciences",
+      "Molecular Biology and Biochemistry (#50)",
+      "Cell Biology and Neuroscience (#13)",
+      "psychology"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "psychology / social-work",
+        "bridge": "Genetics and biochemistry coursework plus a genetics-lab or clinic exposure"
+      },
+      {
+        "major": "Biochemistry (#7) / Biotechnology (#10)",
+        "bridge": "Add psychology/counseling coursework and a sustained advocacy role"
+      },
+      {
+        "major": "public-health",
+        "bridge": "Human genetics coursework; population screening and lab-based GC roles"
+      }
+    ],
+    "pay": "BLS OOH genetic counselors: median $98,910 (May 2024); +10% 2025-35, much faster than average; small field (about 4,200 jobs in 2025, ~300 openings/year) (bls.gov could not be fetched from this session; figure read from the BLS page as shown in search results).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/healthcare/genetic-counselors.htm",
+        "supports": "Master's required, licensure via board certification, pay and growth",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://genetics.rutgers.edu/academics/undergraduate/certificates/genetic-counseling",
+        "supports": "Rutgers Genetic Counseling Certificate Program for genetics majors heading to GC master's",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://sas.rutgers.edu/about/news/students/students-news-detail/mastering-difficult-science-and-practicing-empathy",
+        "supports": "Rutgers launched its own GC master's program",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://medresearch.umich.edu/departments/human-genetics/education/ms-program-genetic-counseling/apply",
+        "supports": "Advocacy experience expected; programs use the Match",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.nsgc.org/Research-and-Publications/Professional-Status-Survey",
+        "supports": "NSGC Professional Status Survey on settings and salaries",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers Genetic Counseling Certificate https://genetics.rutgers.edu/academics/undergraduate/certificates/genetic-counseling",
+      "NSGC Student Corner https://www.nsgc.org/Members/Student-Corner",
+      "Genetic Counseling Admissions Match (National Matching Services; verify URL)",
+      "ABGC https://www.abgc.net"
+    ],
+    "overlapsWith": [
+      "clinical-mental-health",
+      "research-phd"
+    ],
+    "confidence": "high",
+    "gaps": "Small field: serves fewer students than other paths. ABGC eligibility details beyond ACGC graduation not confirmed.",
+    "area": "life-health-environment"
+  }
+]

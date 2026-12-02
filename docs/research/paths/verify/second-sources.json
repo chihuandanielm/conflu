@@ -1,0 +1,101 @@
+[
+ {
+  "id": "agriculture-agribusiness",
+  "url": "https://www.purdue.edu/usda/employment/wp-content/uploads/2026/06/USDA_Report-Summary.pdf",
+  "org": "USDA NIFA / Purdue University (Employment Opportunities for College Graduates in FARNRE, 2025-2030)",
+  "quote": "Projects an average of 104,766 employment opportunities annually in the U.S. from 2025 to 2030; graduates from associate, baccalaureate, and postgraduate/professional programs will fill 47.8% (50,057) of the available FARNRE positions annually; Food and Biomaterials Production (19,725 openings) and Education, Communication and Governmental Services (19,888) each account for 19%.",
+  "kind": "search-confirmed",
+  "holds": true,
+  "note": "Different org from BLS/O*NET (the only source that held before). Shows ag/food/natural-resource degree holders fill these openings. Also summarized by NIFA blog https://www.nifa.usda.gov/about-nifa/blogs/employment-outlook-remains-strong-agriculture-graduates. purdue.edu not fetchable here."
+ },
+ {
+  "id": "game-interactive-media",
+  "url": "https://igda.org/news-archive/igda-dss-2017-press-release/",
+  "org": "International Game Developers Association (Developer Satisfaction Survey 2017)",
+  "quote": "The typical developer had a university degree (45%) probably in computer science (16%) or game design (13%).",
+  "kind": "search-confirmed",
+  "holds": true,
+  "note": "Different org from ESA (the held source). Shows CS and game-design graduates work as game developers. Data is 2017; 2023 DSS reports 80% hold a college/vocational/university credential but no major breakdown in search text. igda.org blocked here."
+ },
+ {
+  "id": "ai-ml-engineering",
+  "url": "https://hai.stanford.edu/ai-index/2023-ai-index-report/education",
+  "org": "Stanford HAI (AI Index 2023, Education chapter, from CRA Taulbee data)",
+  "quote": "The proportion of new computer science PhD graduates from U.S. universities who specialized in AI jumped to 19.1% in 2021 ... In 2021, 65.4% of AI PhDs took jobs in industry, more than double the 28.2% who took jobs in academia.",
+  "kind": "search-confirmed",
+  "holds": true,
+  "note": "Different org from LinkedIn (Dice/CBS both repackage LinkedIn Jobs on the Rise). Shows computer science graduates go into AI industry roles; it is PhD-level, so it supports the grad-school end of the path more than BS entry. 2024 edition says the migration to industry 'continues at an accelerating pace'. hai.stanford.edu not fetched."
+ },
+ {
+  "id": "nonprofit-public-management",
+  "url": "https://martin.uky.edu/naspaa_",
+  "org": "University of Kentucky Martin School of Public Policy and Administration (NASPAA-required outcomes disclosure)",
+  "quote": "Nonprofit Sector: 38% (2024-25 MPA graduates' employment sectors).",
+  "kind": "search-confirmed",
+  "holds": true,
+  "note": "Different org from BLS/O*NET. Large public university outcomes report; shows public-administration graduates enter nonprofit work. Caveat: MPA (master's) graduates, not bachelor's. Other NASPAA disclosures in the same search vary widely (Arizona 18% in 2023-24, Baruch 43%, American 47%), so use as 'nonprofits hire many MPA grads', not a fixed share. Weak for the sociology/arts-humanities majors in the merged path."
+ },
+ {
+  "id": "k12-teaching",
+  "url": "https://www.historians.org/resource/what-can-you-do-with-that-history-degree-exploring-the-data/",
+  "org": "American Historical Association",
+  "quote": "About 20 percent of history majors choose to work in education, a rate only slightly higher than that for all college graduates (18 percent). (Companion AHA Perspectives article, April 2017, https://www.historians.org/perspectives-article/history-is-not-a-useless-major-fighting-myths-with-data-april-2017/, from ACS data: education is the largest single destination for history majors, nearly one in five, just over half as primary-, middle-, and high-school teachers.)",
+  "kind": "search-confirmed",
+  "holds": true,
+  "note": "Different org from the American Academy of Arts and Sciences (Humanities Indicators). ACS-based. Covers History directly; implies roughly 10% of history majors are K-12 teachers. Does not cover STEM or language majors; historians.org blocked here."
+ },
+ {
+  "id": "translation-interpreting",
+  "url": "https://atanet.org/wp-content/uploads/2020/10/compensation_executive_summary_2016.pdf",
+  "org": "American Translators Association (Compensation Survey, 2016 executive summary)",
+  "quote": "About 30% of respondents reported a degree in translation; master's degree (45.6%) was the largest single education category; about half held a non-degree or professional certificate in translation or interpreting.",
+  "kind": "search-confirmed",
+  "holds": true,
+  "note": "Different org from BLS. Shows working translators/interpreters commonly hold degrees in translation (a foreign-language field), weaker on undergraduate foreign-language majors specifically and 10 years old; the 2022 sixth edition is members-only and its degree breakdown was not found. Treat as a moderate second source. atanet.org blocked here."
+ },
+ {
+  "id": "film-tv-production",
+  "url": "https://career.uga.edu/classof2021/major_summary21/film_studies_-_bachelors21",
+  "org": "University of Georgia Career Center (Career Outcomes Initiative, first-destination survey)",
+  "quote": "Class of 2021 Film Studies bachelor's employers include Blackhall Studios (Stage Manager) and Tyler Perry Studios (Photographer); Class of 2023 report (https://career.uga.edu/outcomes/major_summary23/film_studies_-_bachelors23) lists Straight Up Films (Creative Development Intern) and The Walt Disney Company (Cast Director).",
+  "kind": "search-confirmed",
+  "holds": true,
+  "note": "Different org from BLS/O*NET. Large public university first-destination data showing film majors in studio/production jobs. Weak: small cohorts (Class of 2024: 21 degrees, 9 responses) and only named examples, no share in production. career.uga.edu blocked here; the lead may want a stronger quantitative source (no SNAAP figure found)."
+ },
+ {
+  "id": "insurance-risk",
+  "url": "https://career.uga.edu/outcomes/major_summary20/risk_management_and_insurance_-_bachelors20",
+  "org": "University of Georgia Career Center (Career Outcomes Initiative, first-destination survey)",
+  "quote": "Class of 2020 Risk Management and Insurance bachelor's employers include Garner and Glover, Georgia Municipal Association, Georgia Underwriting Association, and Glenn-Davis & Associates, with roles such as commercial sales agent and underwriter; Class of 2021 (https://career.uga.edu/classof2021/major_summary21/risk_management_and_insurance_-_bachelors21) lists Starr Insurance Companies and Sompo International.",
+  "kind": "search-confirmed",
+  "holds": false,
+  "note": "Different org from NJ DOBI (the held source, which is a licensing page, not destination evidence). It shows RMI majors enter underwriting and brokerage, but RMI is not one of the path's listed majors (finance, economics, accounting, leadership and management), and no source found shows those majors' share going into insurance. Close miss: holds only if the lead accepts 'business majors' broadly. Also found only an archived BLS line that large insurers prefer business administration or finance degrees (old, same org as BLS). career.uga.edu blocked here."
+ },
+ {
+  "id": "sports-business",
+  "url": "https://www2.cortland.edu/departments/sport-management/Student-Forms/2023 Graduate Employment Outcomes.pdf",
+  "org": "SUNY Cortland Sport Management Department / Career Services (alumni first destinations, classes 2016-2023)",
+  "quote": "Lists sport management graduates in roles such as account executive with the Adirondack Thunder and Auburn Doubledays (minor league teams), basketball operations at Fordham, and assistant athletic director at La Salle; destinations reported by alumni one year after graduation.",
+  "kind": "search-confirmed",
+  "holds": true,
+  "note": "Different org from Pierce et al. 2023 (Emerald journal, the held source). Public university outcomes list showing Sport Management majors in team ticket sales and athletics operations, which matches the path's entry roles. Weak: named examples, no percentage seen in search text; covers Sport Management only, not marketing/communication majors. Hosts blocked here (cortland.edu not fetched). UMass Isenberg's page (89% of job-seekers hired within 6 months, classes 2023-24) does not say how many in sport, so not used."
+ },
+ {
+  "id": "libraries-archives-museums",
+  "url": "https://sr.ithaka.org/?p=317224",
+  "org": "Society of American Archivists with Ithaka S+R (A*CENSUS II All Archivists Survey Report, 2022)",
+  "quote": "Among respondents with an MA, MS, or MFA, history was by far the most popular concentration, reported by 37.2 percent.",
+  "kind": "search-confirmed",
+  "holds": true,
+  "note": "Different org from ALA (the held source, which is only an accreditation listing, not destination evidence). National survey of working archivists showing history-trained people make up the largest share of the field. Caveat: the figure is graduate concentration, not undergraduate major (undergrad breakdown is likely in the report appendix but was not seen). Covers archives only, not libraries or museums. Note the ALA source is not itself destination evidence, so the lead may still count this path as having one real destination source."
+ },
+ {
+  "id": "it-infrastructure-cloud",
+  "url": "https://www.uwstout.edu/academics/career-services/career-outcomes/information-technology-communications-career-outcomes",
+  "org": "University of Wisconsin-Stout Career Services (first-destination outcomes, 2022-2023)",
+  "quote": "Information Technology & Communications career outcomes: typical job titles include account manager, application developer, associate network engineer, and associate software developer.",
+  "kind": "search-confirmed",
+  "holds": true,
+  "note": "Different org from BLS. Public university first-destination page showing IT majors entering network engineering. Weak: one network title among mixed titles, no share given, no cloud/sysadmin titles seen. Supporting context, not counted: CompTIA IT Career Insights 2026 (https://www.comptia.org/en/resources/research/it-career-insights-2026/) says 43% of IT professionals entered via a bachelor's or postgraduate degree and 29% via certification, but names no majors. uwstout.edu not fetched here."
+ }
+]

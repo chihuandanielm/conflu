@@ -47,7 +47,8 @@
       "majors": [
         "finance",
         "economics",
-        "accounting"
+        "accounting",
+        "mathematics"
       ],
       "years": [
         1,
@@ -334,7 +335,11 @@
       "majors": [
         "marketing",
         "communication",
-        "information-technology"
+        "information-technology",
+        "art",
+        "graphic-design",
+        "leadership-management",
+        "sport-management"
       ],
       "years": [
         1,
@@ -369,7 +374,11 @@
       "scope": "national",
       "majors": [
         "marketing",
-        "communication"
+        "communication",
+        "art",
+        "graphic-design",
+        "leadership-management",
+        "sport-management"
       ],
       "years": [
         1,
@@ -616,7 +625,9 @@
       "scope": "national",
       "majors": [
         "human-resource-management",
-        "psychology"
+        "psychology",
+        "labor-employment-relations",
+        "leadership-management"
       ],
       "years": [
         1,
@@ -651,7 +662,9 @@
       "scope": "national",
       "majors": [
         "human-resource-management",
-        "psychology"
+        "psychology",
+        "labor-employment-relations",
+        "leadership-management"
       ],
       "years": [
         3,

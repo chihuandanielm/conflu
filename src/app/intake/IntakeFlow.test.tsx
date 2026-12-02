@@ -43,7 +43,7 @@ describe("IntakeFlow", () => {
     expect(majors).toContain("Human Resource Management");
     expect(majors).not.toContain("Pharmacy");
     fireEvent.change(screen.getByRole("searchbox", { name: "Search majors" }), { target: { value: "pharm" } });
-    expect(screen.getByText("No majors match. This version covers 12 majors offered at Rutgers–Camden.")).toBeInTheDocument();
+    expect(screen.getByText("No majors match. This version covers 26 majors offered at Rutgers–Camden.")).toBeInTheDocument();
     fireEvent.change(screen.getByRole("searchbox", { name: "Search majors" }), { target: { value: "account" } });
     fireEvent.keyDown(screen.getByRole("searchbox", { name: "Search majors" }), { key: "Enter" }); advance(); await act(async () => {});
     expect(saved()).toMatchObject({ school: "rutgers-camden", majorId: "accounting" });
