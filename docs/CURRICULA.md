@@ -37,7 +37,7 @@ The first pass couldn't find these in the catalogs. The owner checked each one: 
 | 25 | Elementary Education (5-year) | New Brunswick | Removed from the majors to add: the owner couldn't find it either. (The Graduate School of Education's five-year program, #66, does include elementary certification.) |
 | 29 | Exercise Science | Camden | Camden doesn't offer exercise science or kinesiology (owner checked). Camden's Health Sciences major is a separate program: https://healthsciences.camden.rutgers.edu/major/ . New Brunswick's Exercise Science is already on the site. |
 | 38 | Health Administration | Camden | Camden doesn't offer health administration (owner checked). New Brunswick's stays on the list. |
-| 40 | Human Resource Management | Newark | Newark doesn't offer HRM; the owner says it's only at New Brunswick. Note: the Camden catalog does list a B.S. in Human Resource Management (School of Business-Camden), which is on the site now. |
+| 40 | Human Resource Management | Newark | Newark doesn't offer HRM. It's at New Brunswick and Camden; the owner confirmed Camden's B.S. (https://business.camden.rutgers.edu/programs-academics/undergraduate/bachelor-of-science-programs/bs-human-resource-management), which is on the site now. |
 | 62 | Public Health | Newark | Newark doesn't offer public health (owner checked). |
 | 73 | Video Game Design | Newark | Newark doesn't offer video game design (owner checked). Camden's Digital Studies stays on the list. |
 

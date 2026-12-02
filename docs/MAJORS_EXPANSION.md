@@ -7,7 +7,7 @@ Each major's official course-requirement page, per campus, is in **docs/CURRICUL
 ## Owner decisions (2026-12-02)
 
 - **Removed:** #25 Elementary Education (New Brunswick), and these campuses, which don't offer the major: Camden for #29 Exercise Science and #38 Health Administration; Newark for #40 Human Resource Management, #62 Public Health and #73 Video Game Design.
-- **Human Resource Management:** the owner says it's only at New Brunswick, but the Camden catalog lists a B.S. in Human Resource Management (School of Business–Camden), which is on the site now. To settle before changing the site.
+- **Human Resource Management:** offered at New Brunswick and Camden, not Newark. The owner confirmed Camden's B.S. ([School of Business–Camden page](https://business.camden.rutgers.edu/programs-academics/undergraduate/bachelor-of-science-programs/bs-human-resource-management), link-checked 200 on 2026-12-02), so the site's Camden entry stays.
 - **Found by the owner:** #66 Special Education (the Graduate School of Education's five-year program, which also certifies elementary K–6) and #37 Graphic Design at Camden (the Art Program's concentration page).
 
 ## Where the site stands
