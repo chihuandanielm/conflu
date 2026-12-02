@@ -4,6 +4,12 @@ The owner's list of 73 popular Rutgers majors, compared with what the site has n
 
 Each major's official course-requirement page, per campus, is in **docs/CURRICULA.md** (80 of 88 found and checked; 8 not in the catalogs).
 
+## Owner decisions (2026-12-02)
+
+- **Removed:** #25 Elementary Education (New Brunswick), and these campuses, which don't offer the major: Camden for #29 Exercise Science and #38 Health Administration; Newark for #40 Human Resource Management, #62 Public Health and #73 Video Game Design.
+- **Human Resource Management:** the owner says it's only at New Brunswick, but the Camden catalog lists a B.S. in Human Resource Management (School of Business–Camden), which is on the site now. To settle before changing the site.
+- **Found by the owner:** #66 Special Education (the Graduate School of Education's five-year program, which also certifies elementary K–6) and #37 Graphic Design at Camden (the Art Program's concentration page).
+
 ## Where the site stands
 
 - **21 majors**, not 44. The landing's "44 major course lists" counts one list per major per campus (for example, Computer Science has three: New Brunswick, Newark and Camden).

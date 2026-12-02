@@ -11,36 +11,37 @@ The machine-readable list, with each page's check result, is `docs/research/curr
 
 - **Found from the catalogs' own navigation.** Each catalog page carries the catalog's whole navigation (every program, with its address) in the page itself. One ordinary page load per catalog gave every program's page: 593 entries for New Brunswick, 187 for Newark, 184 for Camden. Each major was matched to its entry, and ambiguous ones were opened and read.
 - **Every address is a real catalog entry.** The catalogs are single-page apps that answer 200 even for a wrong address, so each address was also confirmed to match a navigation entry exactly.
-- **Link-checked** with the repo's own checker (`check()` in `scripts/check-links.mjs`): one request at a time, 4 seconds apart. That covered the 80 pages found and the 44 course lists already on the site.
+- **Link-checked** with the repo's own checker (`check()` in `scripts/check-links.mjs`): one request at a time, 4 seconds apart. That covered the 82 pages found and the 44 course lists already on the site.
 - **Newark has a page per major now.** docs/MAJOR_REQUIREMENTS.md says it hadn't; it does in the current catalog, so the site's Newark course lists could link those pages instead of the catalog home.
 
 ## Summary
 
 | | Major-campus pairs |
 |---|---|
-| To add (the owner's list, not yet on the site) | 88 |
-| Official page found | **80** (80 link-checked) |
-| Not found in the catalogs | **8** (below) |
+| To add (the owner's list, not yet on the site) | 82 |
+| Official page found | **82** (82 link-checked) |
+| Not found | **0** |
+| Removed by the owner (not offered there) | 6 (below) |
 | Already on the site (data/requirements.json) | 44 |
 
 Some majors share a page with a related one; the Note column says so:
 - Camden: Chemistry with Biochemistry; Mathematics with Statistics; Philosophy with Religion; Sociology with Anthropology and Criminal Justice; English with Communication.
 - New Brunswick: Journalism and Media Studies is a section of the SC&I programs page, like Communication on the site now.
 
-## Not found: help wanted (8)
+## Removed by the owner (6, 2026-12-02)
 
-| # | Major | Campus | What was looked for |
+The first pass couldn't find these in the catalogs. The owner checked each one: the campus doesn't offer the major, or (Elementary Education) it's dropped from the list. Two more the owner found pages for: Special Education (New Brunswick) and Graphic Design (Camden), both in the table below.
+
+| # | Major | Campus | Why |
 |---|---|---|---|
-| 25 | Elementary Education (5-year) | New Brunswick | Not in the catalog. The catalog's 5-Year B.S./Ed.M. Teacher Education page (SEBS) and Education 300 (SAS) don't name elementary or special education; the program is run by the Graduate School of Education, whose pages aren't in the undergraduate catalog |
-| 29 | Exercise Science | Camden | Not in the Camden catalog under that name. Camden's nearest is Health Sciences 499 (CCAS), whose page doesn't mention exercise science or kinesiology |
-| 37 | Graphic Design | Camden | Not in the Camden catalog: Art 080 (CCAS) doesn't mention graphic design |
-| 38 | Health Administration | Camden | Not in the Camden catalog under that name; Health Sciences 499 (CCAS) doesn't mention health administration |
-| 40 | Human Resource Management | Newark | Not in the Newark catalog (no HRM program at SAS-N or RBS-N). The site has HRM at New Brunswick (SMLR) and Camden (School of Business-Camden), both in their catalogs |
-| 62 | Public Health | Newark | Not in the Newark catalog. Newark's nearest is Health and Society 502 (SAS-N), a different program |
-| 66 | Special Education (5-year) | New Brunswick | Not in the catalog; same as elementary education (#25): run by the Graduate School of Education |
-| 73 | Video Game Design | Newark | Not in the Newark catalog: no game design program; the nearest are Video Production 089 and the B.F.A. in Visual Arts (graphic design) |
+| 25 | Elementary Education (5-year) | New Brunswick | Removed from the majors to add: the owner couldn't find it either. (The Graduate School of Education's five-year program, #66, does include elementary certification.) |
+| 29 | Exercise Science | Camden | Camden doesn't offer exercise science or kinesiology (owner checked). Camden's Health Sciences major is a separate program: https://healthsciences.camden.rutgers.edu/major/ . New Brunswick's Exercise Science is already on the site. |
+| 38 | Health Administration | Camden | Camden doesn't offer health administration (owner checked). New Brunswick's stays on the list. |
+| 40 | Human Resource Management | Newark | Newark doesn't offer HRM; the owner says it's only at New Brunswick. Note: the Camden catalog does list a B.S. in Human Resource Management (School of Business-Camden), which is on the site now. |
+| 62 | Public Health | Newark | Newark doesn't offer public health (owner checked). |
+| 73 | Video Game Design | Newark | Newark doesn't offer video game design (owner checked). Camden's Digital Studies stays on the list. |
 
-## Found (80)
+## Found (82)
 
 | # | Major | Campus | Catalog entry | Page | Check | Note |
 |---|---|---|---|---|---|---|
@@ -86,6 +87,7 @@ Some majors share a page with a related one; the Note column says so:
 | 36 | Genetics | New Brunswick | Genetics 447 (SAS) | [link](https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/genetics-447) | link-checked 200 · shows requirements (0 course numbers) |  |
 | 37 | Design (graphic design) | New Brunswick | Design 208 (Mason Gross) | [link](https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/mgsa/programs/design) | link-checked 200 · shows requirements (0 course numbers) |  |
 | 37 | Graphic Design | Newark | B.F.A. in Visual Arts (081D) with a Specialization in Graphic Design (SAS-N) | [link](https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/art-design-and-art-history-080-081-082-083-085/bfa-in-visual-arts-with-a-specialization-in-graphic-design) | link-checked 200 · shows requirements (33 course numbers) |  |
+| 37 | Graphic Design | Camden | Graphic Design, Art Program (Department of Visual, Media, and Performing Arts, Camden) | [link](https://vmpa.camden.rutgers.edu/art-program/graphic-design/) | link-checked 200 · shows required courses (15 course numbers) | found by the owner; a department page, not a catalog page (Camden's catalog Art 080 page doesn't mention graphic design) |
 | 38 | Health Administration | New Brunswick | Health Administration Major (501, 501D) and Minor (Bloustein) | [link](https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/ejbsppp/programs-study/health-admin-major-minor) | link-checked 200 · shows requirements (0 course numbers) |  |
 | 39 | History | New Brunswick | History (SAS) | [link](https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/history) | link-checked 200 · shows requirements (0 course numbers) |  |
 | 39 | History | Newark | History (510 and 512) (SAS-N) | [link](https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/history-510-and-512) | link-checked 200 · shows requirements (0 course numbers) |  |
@@ -117,6 +119,7 @@ Some majors share a page with a related one; the Note column says so:
 | 65 | Sociology | New Brunswick | Sociology 920 (SAS) | [link](https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/sociology-920) | link-checked 200 · shows requirements (0 course numbers) |  |
 | 65 | Sociology | Newark | Sociology 920 (SAS-N) | [link](https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/sociology-920) | link-checked 200 · shows requirements (0 course numbers) |  |
 | 65 | Sociology | Camden | Sociology 920, Anthropology 070, and Criminal Justice 202 (CCAS) | [link](https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/sociology-920-anthropology-070-criminal-justice-202) | link-checked 200 · shows requirements (1 course numbers) | one page for sociology, anthropology and criminal justice |
+| 66 | Special Education (5-year B.A./B.S. + Ed.M.) | New Brunswick | Five-Year Program in Special Education and Elementary Education (Graduate School of Education catalog 2024-2026) | [link](https://catalogs.rutgers.edu/generated/gse_2425/pg169.html) | link-checked 200 · names the Five-Year Program in Special Education and Elementary Education (read by hand) | found by the owner; one program gives both certifications (students with disabilities K-12, elementary K-6). Older catalog edition (2024-2026): the Graduate School of Education isn't in the 2026-2027 undergraduate catalogs |
 | 67 | Sport Management | New Brunswick | Sport Management 955 (SAS) | [link](https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/sport-management-955) | link-checked 200 · shows requirements (0 course numbers) |  |
 | 68 | Statistics | New Brunswick | Statistics 960 (SAS) | [link](https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/statistics-960) | link-checked 200 · shows requirements (0 course numbers) |  |
 | 68 | Statistics | Camden | Mathematical Sciences (Mathematics 640, Statistics 960) (CCAS) | [link](https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/mathematical-sciences-640-960) | link-checked 200 · shows requirements (0 course numbers) | the same page as Camden mathematics |

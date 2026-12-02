@@ -859,14 +859,6 @@
    }
   },
   {
-   "n": 25,
-   "major": "Elementary Education (5-year)",
-   "campus": "nb",
-   "url": null,
-   "label": null,
-   "note": "Not in the catalog. The catalog's 5-Year B.S./Ed.M. Teacher Education page (SEBS) and Education 300 (SAS) don't name elementary or special education; the program is run by the Graduate School of Education, whose pages aren't in the undergraduate catalog"
-  },
-  {
    "n": 26,
    "major": "English",
    "campus": "nb",
@@ -949,14 +941,6 @@
     "httpStatus": 200,
     "content": "shows requirements (0 course numbers)"
    }
-  },
-  {
-   "n": 29,
-   "major": "Exercise Science",
-   "campus": "camden",
-   "url": null,
-   "label": null,
-   "note": "Not in the Camden catalog under that name. Camden's nearest is Health Sciences 499 (CCAS), whose page doesn't mention exercise science or kinesiology"
   },
   {
    "n": 30,
@@ -1144,9 +1128,15 @@
    "n": 37,
    "major": "Graphic Design",
    "campus": "camden",
-   "url": null,
-   "label": null,
-   "note": "Not in the Camden catalog: Art 080 (CCAS) doesn't mention graphic design"
+   "url": "https://vmpa.camden.rutgers.edu/art-program/graphic-design/",
+   "label": "Graphic Design, Art Program (Department of Visual, Media, and Performing Arts, Camden)",
+   "note": "found by the owner; a department page, not a catalog page (Camden's catalog Art 080 page doesn't mention graphic design)",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows required courses (15 course numbers)"
+   }
   },
   {
    "n": 38,
@@ -1161,14 +1151,6 @@
     "httpStatus": 200,
     "content": "shows requirements (0 course numbers)"
    }
-  },
-  {
-   "n": 38,
-   "major": "Health Administration",
-   "campus": "camden",
-   "url": null,
-   "label": null,
-   "note": "Not in the Camden catalog under that name; Health Sciences 499 (CCAS) doesn't mention health administration"
   },
   {
    "n": 39,
@@ -1211,14 +1193,6 @@
     "httpStatus": 200,
     "content": "shows requirements (0 course numbers)"
    }
-  },
-  {
-   "n": 40,
-   "major": "Human Resource Management",
-   "campus": "newark",
-   "url": null,
-   "label": null,
-   "note": "Not in the Newark catalog (no HRM program at SAS-N or RBS-N). The site has HRM at New Brunswick (SMLR) and Camden (School of Business-Camden), both in their catalogs"
   },
   {
    "n": 41,
@@ -1529,14 +1503,6 @@
    }
   },
   {
-   "n": 62,
-   "major": "Public Health",
-   "campus": "newark",
-   "url": null,
-   "label": null,
-   "note": "Not in the Newark catalog. Newark's nearest is Health and Society 502 (SAS-N), a different program"
-  },
-  {
    "n": 63,
    "major": "Public Policy",
    "campus": "nb",
@@ -1608,11 +1574,17 @@
   },
   {
    "n": 66,
-   "major": "Special Education (5-year)",
+   "major": "Special Education (5-year B.A./B.S. + Ed.M.)",
    "campus": "nb",
-   "url": null,
-   "label": null,
-   "note": "Not in the catalog; same as elementary education (#25): run by the Graduate School of Education"
+   "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg169.html",
+   "label": "Five-Year Program in Special Education and Elementary Education (Graduate School of Education catalog 2024-2026)",
+   "note": "found by the owner; one program gives both certifications (students with disabilities K-12, elementary K-6). Older catalog edition (2024-2026): the Graduate School of Education isn't in the 2026-2027 undergraduate catalogs",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "names the Five-Year Program in Special Education and Elementary Education (read by hand)"
+   }
   },
   {
    "n": 67,
@@ -1700,14 +1672,6 @@
   },
   {
    "n": 73,
-   "major": "Video Game Design",
-   "campus": "newark",
-   "url": null,
-   "label": null,
-   "note": "Not in the Newark catalog: no game design program; the nearest are Video Production 089 and the B.F.A. in Visual Arts (graphic design)"
-  },
-  {
-   "n": 73,
    "major": "Digital Studies",
    "campus": "camden",
    "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/digital-studies-209",
@@ -1719,6 +1683,50 @@
     "httpStatus": 200,
     "content": "shows requirements (0 course numbers)"
    }
+  }
+ ],
+ "removed": [
+  {
+   "n": 25,
+   "major": "Elementary Education (5-year)",
+   "campus": "nb",
+   "reason": "Removed from the majors to add: the owner couldn't find it either. (The Graduate School of Education's five-year program, #66, does include elementary certification.)",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 29,
+   "major": "Exercise Science",
+   "campus": "camden",
+   "reason": "Camden doesn't offer exercise science or kinesiology (owner checked). Camden's Health Sciences major is a separate program: https://healthsciences.camden.rutgers.edu/major/ . New Brunswick's Exercise Science is already on the site.",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 38,
+   "major": "Health Administration",
+   "campus": "camden",
+   "reason": "Camden doesn't offer health administration (owner checked). New Brunswick's stays on the list.",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 40,
+   "major": "Human Resource Management",
+   "campus": "newark",
+   "reason": "Newark doesn't offer HRM; the owner says it's only at New Brunswick. Note: the Camden catalog does list a B.S. in Human Resource Management (School of Business-Camden), which is on the site now.",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 62,
+   "major": "Public Health",
+   "campus": "newark",
+   "reason": "Newark doesn't offer public health (owner checked).",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 73,
+   "major": "Video Game Design",
+   "campus": "newark",
+   "reason": "Newark doesn't offer video game design (owner checked). Camden's Digital Studies stays on the list.",
+   "date": "2026-12-02"
   }
  ]
 }
