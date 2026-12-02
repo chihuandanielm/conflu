@@ -508,7 +508,15 @@
         "biological-sciences",
         "supply-chain",
         "marketing",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "business-analytics-it",
+        "cognitive-science",
+        "data-science",
+        "industrial-engineering",
+        "information-systems",
+        "mathematics",
+        "physics",
+        "statistics"
       ],
       "years": [
         1,
@@ -898,7 +906,8 @@
       "majors": [
         "finance",
         "accounting",
-        "economics"
+        "economics",
+        "mathematics"
       ],
       "years": [
         1,
@@ -1058,7 +1067,33 @@
         "public-health",
         "economics",
         "computer-science",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "aerospace-engineering",
+        "agriculture-food-systems",
+        "animal-science",
+        "anthropology",
+        "art-history",
+        "biochemistry",
+        "biotechnology",
+        "cell-biology-neuroscience",
+        "chemical-engineering",
+        "chemistry",
+        "civil-engineering",
+        "cognitive-science",
+        "electrical-computer-engineering",
+        "environmental-sciences",
+        "food-science",
+        "genetics",
+        "history",
+        "marine-sciences",
+        "mathematics",
+        "molecular-biology-biochemistry",
+        "philosophy",
+        "physics",
+        "plant-science",
+        "religion",
+        "sociology",
+        "statistics"
       ],
       "years": [
         1,

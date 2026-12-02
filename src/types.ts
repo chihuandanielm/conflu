@@ -5,7 +5,18 @@ export type MajorId =
   | "biological-sciences" | "psychology" | "nursing" | "pharmacy" | "public-health" | "exercise-science"
   | "finance" | "accounting" | "marketing" | "supply-chain" | "economics" | "human-resource-management"
   | "communication" | "political-science" | "criminal-justice" | "social-work" | "packaging-engineering"
-  | "neuroscience-behavior";
+  | "neuroscience-behavior"
+  | "leadership-management" | "spanish" | "mathematics" | "sociology" | "theater" | "agriculture-food-systems"
+  | "biochemistry" | "environmental-studies" | "health-administration" | "chemical-engineering"
+  | "marine-sciences" | "public-policy" | "religion" | "chemistry" | "music" | "french" | "anthropology"
+  | "environmental-sciences" | "dance" | "civil-engineering" | "industrial-engineering" | "filmmaking"
+  | "molecular-biology-biochemistry" | "plant-science" | "biotechnology" | "business-analytics-it"
+  | "philosophy" | "graphic-design" | "art-history" | "womens-gender-studies" | "food-science"
+  | "information-systems" | "nutritional-sciences" | "urban-planning-design" | "statistics"
+  | "cognitive-science" | "special-education" | "english" | "art" | "history" | "physics" | "data-science"
+  | "journalism" | "aerospace-engineering" | "animal-science" | "cell-biology-neuroscience"
+  | "electrical-computer-engineering" | "genetics" | "labor-employment-relations" | "public-administration"
+  | "sport-management" | "digital-studies";
 
 export type CampusId = "nb" | "newark" | "camden";
 
@@ -16,7 +27,9 @@ export interface Major {
   id: MajorId;
   name: string;
   cip: string;            // federal CIP code, joins to O*NET occupations
-  cluster: "tech-engineering" | "health-life" | "business" | "social-communication";
+  cluster:
+    | "tech-engineering" | "health-life" | "business" | "social-communication"
+    | "arts-humanities" | "environment-agriculture" | "education";
   industries: string[];
   /** Campuses that offer the major, with the school and program page at each. */
   offeredAt: Partial<Record<CampusId, { school: string; url: string }>>;

@@ -8,7 +8,12 @@
         "computer-science",
         "information-technology",
         "mechanical-engineering",
-        "economics"
+        "economics",
+        "business-analytics-it",
+        "electrical-computer-engineering",
+        "data-science",
+        "physics",
+        "digital-studies"
       ],
       "description": "Building software products at tech companies, banks, and startups.",
       "recruiterFocus": "Recruiters screen for internships and projects you built, then test data structures and algorithms in technical interviews.",
@@ -64,7 +69,15 @@
         "public-health",
         "psychology",
         "supply-chain",
-        "marketing"
+        "marketing",
+        "business-analytics-it",
+        "cognitive-science",
+        "data-science",
+        "industrial-engineering",
+        "information-systems",
+        "mathematics",
+        "physics",
+        "statistics"
       ],
       "description": "Turning data into decisions in business, health, and government.",
       "recruiterFocus": "Entry-level analyst postings ask for SQL and Excel most often, then a visualisation tool; Python is a plus that sets you apart.",
@@ -107,7 +120,9 @@
       "name": "Cybersecurity",
       "suggestedMajors": [
         "computer-science",
-        "information-technology"
+        "information-technology",
+        "electrical-computer-engineering",
+        "information-systems"
       ],
       "description": "Defending systems in government, finance, and security firms.",
       "recruiterFocus": "Employers want hands-on practice (labs, capture-the-flag) and an entry certificate such as Security+, which many government roles require.",
@@ -150,7 +165,11 @@
         "psychology",
         "communication",
         "marketing",
-        "computer-science"
+        "computer-science",
+        "anthropology",
+        "cognitive-science",
+        "graphic-design",
+        "digital-studies"
       ],
       "description": "Researching users and designing digital products.",
       "recruiterFocus": "Hiring managers judge a UX candidate mainly by the portfolio: case studies that show your process, not just final screens.",
@@ -189,7 +208,8 @@
       "name": "Mechanical design and manufacturing",
       "suggestedMajors": [
         "mechanical-engineering",
-        "packaging-engineering"
+        "packaging-engineering",
+        "aerospace-engineering"
       ],
       "description": "Designing and building products in automotive, aerospace, energy, and manufacturing.",
       "recruiterFocus": "Engineering employers hire heavily from their own interns and co-ops; CAD skill and design-team projects are what get you that first internship.",
@@ -234,7 +254,10 @@
         "biomedical-engineering",
         "biological-sciences",
         "mechanical-engineering",
-        "packaging-engineering"
+        "packaging-engineering",
+        "biochemistry",
+        "biotechnology",
+        "genetics"
       ],
       "description": "R&D, quality, and manufacturing roles in devices and biotech, a major NJ industry.",
       "recruiterFocus": "Device and biotech employers look for internships or co-ops, lab or design experience, and comfort with regulated quality processes.",
@@ -275,7 +298,12 @@
         "biological-sciences",
         "biomedical-engineering",
         "supply-chain",
-        "packaging-engineering"
+        "packaging-engineering",
+        "biochemistry",
+        "biotechnology",
+        "chemical-engineering",
+        "chemistry",
+        "molecular-biology-biochemistry"
       ],
       "description": "Research, regulatory, medical affairs, and operations roles at drug companies.",
       "recruiterFocus": "Pharma hiring for bachelor's graduates starts from hands-on lab skills, then internships or co-ops and research experience.",
@@ -316,7 +344,33 @@
         "biomedical-engineering",
         "computer-science",
         "economics",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "aerospace-engineering",
+        "agriculture-food-systems",
+        "animal-science",
+        "anthropology",
+        "art-history",
+        "biochemistry",
+        "biotechnology",
+        "cell-biology-neuroscience",
+        "chemical-engineering",
+        "chemistry",
+        "civil-engineering",
+        "cognitive-science",
+        "electrical-computer-engineering",
+        "environmental-sciences",
+        "food-science",
+        "genetics",
+        "history",
+        "marine-sciences",
+        "mathematics",
+        "molecular-biology-biochemistry",
+        "philosophy",
+        "physics",
+        "sociology",
+        "statistics",
+        "religion",
+        "plant-science"
       ],
       "description": "Academic or industry research careers that start with a PhD.",
       "recruiterFocus": "PhD committees weigh research experience and strong letters from faculty who saw your research above grades and test scores.",
@@ -369,7 +423,12 @@
         "exercise-science",
         "biomedical-engineering",
         "public-health",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry"
       ],
       "description": "MD or DO programs: clinical experience, research, service, and the MCAT.",
       "recruiterFocus": "Medical schools look at the MCAT and GPA first, then clinical experience, shadowing, service and letters that show you know what the work is.",
@@ -428,7 +487,8 @@
         "exercise-science",
         "biological-sciences",
         "psychology",
-        "public-health"
+        "public-health",
+        "nutritional-sciences"
       ],
       "description": "DPT, PA, OT, and athletic training programs, which require observation and patient-care hours.",
       "recruiterFocus": "PA and PT programs require logged patient-care or observation hours, often hundreds or more, alongside prerequisites and letters.",
@@ -559,7 +619,8 @@
         "public-health",
         "social-work",
         "nursing",
-        "biological-sciences"
+        "biological-sciences",
+        "health-administration"
       ],
       "description": "Health departments, nonprofits, and health systems working on population health.",
       "recruiterFocus": "Public health employers want practical experience from an internship or practicum and clear written and spoken communication, which nearly all entry-level ads ask for.",
@@ -642,7 +703,11 @@
       "name": "Social work practice",
       "suggestedMajors": [
         "social-work",
-        "psychology"
+        "psychology",
+        "womens-gender-studies",
+        "sociology",
+        "special-education",
+        "religion"
       ],
       "description": "Case management, child welfare, school and clinical social work.",
       "recruiterFocus": "MSW programs look for related human-service experience, paid or volunteer, and supervised field work.",
@@ -685,7 +750,8 @@
       "suggestedMajors": [
         "finance",
         "economics",
-        "accounting"
+        "accounting",
+        "mathematics"
       ],
       "description": "Banking, sales and trading, and asset management.",
       "recruiterFocus": "Banks hire full-time analysts from their summer interns; networking, technical modelling questions and early programs decide who gets those internships.",
@@ -804,7 +870,11 @@
       "name": "Marketing, brand, and digital",
       "suggestedMajors": [
         "marketing",
-        "communication"
+        "communication",
+        "leadership-management",
+        "art",
+        "graphic-design",
+        "sport-management"
       ],
       "description": "Brand management, digital marketing, advertising, and social media.",
       "recruiterFocus": "Marketing hiring managers look for real experience first (internships, campaigns you ran), with analytics skills next; a portfolio matters less.",
@@ -844,7 +914,10 @@
         "supply-chain",
         "mechanical-engineering",
         "economics",
-        "packaging-engineering"
+        "packaging-engineering",
+        "agriculture-food-systems",
+        "leadership-management",
+        "industrial-engineering"
       ],
       "description": "Planning, procurement, logistics, and operations at manufacturers and retailers.",
       "recruiterFocus": "Supply chain employers look for internships or co-ops, strong Excel, and process-improvement exposure such as Lean.",
@@ -886,7 +959,11 @@
         "marketing",
         "supply-chain",
         "computer-science",
-        "political-science"
+        "political-science",
+        "business-analytics-it",
+        "leadership-management",
+        "industrial-engineering",
+        "information-systems"
       ],
       "description": "Solving business problems for clients; case interviews are the gate.",
       "recruiterFocus": "Consulting firms screen on grades, leadership and networking, then decide on case interviews, so case practice matters most.",
@@ -927,7 +1004,9 @@
       "name": "Human resources and people operations",
       "suggestedMajors": [
         "human-resource-management",
-        "psychology"
+        "psychology",
+        "leadership-management",
+        "labor-employment-relations"
       ],
       "description": "Recruiting, HR business partner, compensation, and people analytics.",
       "recruiterFocus": "Entry-level HR hiring looks for an HR internship, comfort with HR systems and Excel, and often an early credential such as the aPHR.",
@@ -964,7 +1043,13 @@
       "suggestedMajors": [
         "communication",
         "political-science",
-        "marketing"
+        "marketing",
+        "english",
+        "filmmaking",
+        "journalism",
+        "music",
+        "theater",
+        "dance"
       ],
       "description": "Public relations, newsrooms, broadcasting, and content.",
       "recruiterFocus": "PR employers ask for writing samples and media experience first, usually through internships and student media.",
@@ -1006,7 +1091,18 @@
         "economics",
         "public-health",
         "criminal-justice",
-        "communication"
+        "communication",
+        "anthropology",
+        "environmental-sciences",
+        "environmental-studies",
+        "spanish",
+        "french",
+        "womens-gender-studies",
+        "history",
+        "public-administration",
+        "public-policy",
+        "sociology",
+        "urban-planning-design"
       ],
       "description": "Legislative offices, agencies, think tanks, and campaigns.",
       "recruiterFocus": "Government and policy employers value internships in public offices and strong writing; federal student roles come through Pathways on USAJOBS.",
@@ -1046,7 +1142,16 @@
         "political-science",
         "criminal-justice",
         "economics",
-        "communication"
+        "communication",
+        "english",
+        "spanish",
+        "french",
+        "womens-gender-studies",
+        "history",
+        "labor-employment-relations",
+        "philosophy",
+        "public-policy",
+        "religion"
       ],
       "description": "JD programs and legal careers; LSAT and GPA drive admissions.",
       "recruiterFocus": "Law schools weigh the LSAT and undergraduate GPA most, then the personal statement and letters.",
@@ -1129,7 +1234,8 @@
       "suggestedMajors": [
         "packaging-engineering",
         "mechanical-engineering",
-        "supply-chain"
+        "supply-chain",
+        "food-science"
       ],
       "description": "Designing, testing, and launching packages for food, consumer, and pharmaceutical products.",
       "recruiterFocus": "Packaging employers strongly prefer co-op or internship experience, plus CAD and hands-on design or competition work.",

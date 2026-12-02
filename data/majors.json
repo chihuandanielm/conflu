@@ -466,6 +466,10 @@
         "camden": {
           "school": "Rutgers School of Social Work (Camden)",
           "url": "https://camden.rutgers.edu/academics/undergraduate/programs/social-work-basw"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences-Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/social-work-910"
         }
       }
     },
@@ -487,15 +491,1105 @@
           "url": "https://mae.rutgers.edu/admissions/undergraduate-program/packaging-engineering"
         }
       }
+    },
+    {
+      "id": "leadership-management",
+      "name": "Leadership and Management",
+      "cip": "52.0201",
+      "cluster": "business",
+      "industries": [
+        "consulting",
+        "hr",
+        "corporate-finance",
+        "nonprofit",
+        "government"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Rutgers Business School: Undergraduate-New Brunswick",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/rbsnb/degree-requirements/programs-majors-minors/leadership-management"
+        },
+        "newark": {
+          "school": "Rutgers Business School: Undergraduate-Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/rutgers-business-school-undergraduate-newark/program-faculty-and-courses/leadership-and-management"
+        },
+        "camden": {
+          "school": "Rutgers School of Business-Camden",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/rutgers-school-of-business-camden/school-of-business-camden/degree-programs/bachelor-of-science/bachelor-of-science-in-management"
+        }
+      }
+    },
+    {
+      "id": "spanish",
+      "name": "Spanish",
+      "cip": "16.0905",
+      "cluster": "arts-humanities",
+      "industries": [
+        "education",
+        "healthcare",
+        "social-services",
+        "media",
+        "government"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/spanish-940"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/spanish-940"
+        },
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/spanish-940"
+        }
+      }
+    },
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "cip": "27.0101",
+      "cluster": "tech-engineering",
+      "industries": [
+        "data",
+        "insurance",
+        "education",
+        "research",
+        "software"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/mathematics-640"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/mathematics-640"
+        },
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/mathematical-sciences-640-960"
+        }
+      }
+    },
+    {
+      "id": "sociology",
+      "name": "Sociology",
+      "cip": "45.1101",
+      "cluster": "social-communication",
+      "industries": [
+        "social-services",
+        "research",
+        "policy",
+        "nonprofit",
+        "hr"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/sociology-920"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/sociology-920"
+        },
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/sociology-920-anthropology-070-criminal-justice-202"
+        }
+      }
+    },
+    {
+      "id": "theater",
+      "name": "Theater",
+      "cip": "50.0501",
+      "cluster": "arts-humanities",
+      "industries": [
+        "media",
+        "education",
+        "advertising",
+        "nonprofit"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Mason Gross School of the Arts",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/theater-965"
+        },
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/treater-arts-965-dance-203"
+        }
+      }
+    },
+    {
+      "id": "agriculture-food-systems",
+      "name": "Agriculture and Food Systems",
+      "cip": "01.0000",
+      "cluster": "environment-agriculture",
+      "industries": [
+        "food-and-beverage",
+        "environment",
+        "education",
+        "policy",
+        "nonprofit"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Environmental and Biological Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/agriculture-food-systems"
+        }
+      }
+    },
+    {
+      "id": "biochemistry",
+      "name": "Biochemistry",
+      "cip": "26.0202",
+      "cluster": "health-life",
+      "industries": [
+        "biotech",
+        "pharma",
+        "research",
+        "healthcare",
+        "food-and-beverage"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Environmental and Biological Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/biochemistry"
+        }
+      }
+    },
+    {
+      "id": "environmental-studies",
+      "name": "Environmental Studies",
+      "cip": "03.0103",
+      "cluster": "environment-agriculture",
+      "industries": [
+        "environment",
+        "policy",
+        "energy",
+        "nonprofit",
+        "government"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/environmental-studies-381"
+        }
+      }
+    },
+    {
+      "id": "health-administration",
+      "name": "Health Administration",
+      "cip": "51.0701",
+      "cluster": "health-life",
+      "industries": [
+        "healthcare",
+        "insurance",
+        "public-health",
+        "consulting",
+        "pharma"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Edward J. Bloustein School of Planning and Public Policy",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/ejbsppp/programs-study/health-admin-major-minor"
+        }
+      }
+    },
+    {
+      "id": "chemical-engineering",
+      "name": "Chemical Engineering",
+      "cip": "14.0701",
+      "cluster": "tech-engineering",
+      "industries": [
+        "pharma",
+        "energy",
+        "manufacturing",
+        "biotech",
+        "consumer-products"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Engineering",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/eng/programs-study/chemical"
+        }
+      }
+    },
+    {
+      "id": "marine-sciences",
+      "name": "Marine Sciences",
+      "cip": "40.0607",
+      "cluster": "environment-agriculture",
+      "industries": [
+        "environment",
+        "research",
+        "government",
+        "energy",
+        "education"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Environmental and Biological Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/marine-sciences"
+        }
+      }
+    },
+    {
+      "id": "public-policy",
+      "name": "Public Policy",
+      "cip": "44.0501",
+      "cluster": "social-communication",
+      "industries": [
+        "government",
+        "policy",
+        "nonprofit",
+        "consulting",
+        "law"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Edward J. Bloustein School of Planning and Public Policy",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/ejbsppp/programs-study/public-policy-major-minor"
+        }
+      }
+    },
+    {
+      "id": "religion",
+      "name": "Religion",
+      "cip": "38.0201",
+      "cluster": "arts-humanities",
+      "industries": [
+        "education",
+        "nonprofit",
+        "social-services",
+        "law",
+        "media"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/religion-840"
+        }
+      }
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "cip": "40.0501",
+      "cluster": "tech-engineering",
+      "industries": [
+        "pharma",
+        "research",
+        "manufacturing",
+        "environment",
+        "healthcare"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/chemistry-160"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences-Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/chemistry-160"
+        },
+        "camden": {
+          "school": "School of Arts and Sciences-Camden",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/biochemistry-115-chemistry-160"
+        }
+      }
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "cip": "50.0901",
+      "cluster": "arts-humanities",
+      "industries": [
+        "media",
+        "education",
+        "nonprofit",
+        "digital"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences (Department of Music, Mason Gross School of the Arts)",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/music"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences-Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/music-087"
+        },
+        "camden": {
+          "school": "School of Arts and Sciences-Camden",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/music-700-applied-music-701"
+        }
+      }
+    },
+    {
+      "id": "french",
+      "name": "French",
+      "cip": "16.0901",
+      "cluster": "arts-humanities",
+      "industries": [
+        "education",
+        "government",
+        "media",
+        "nonprofit"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/french-420"
+        }
+      }
+    },
+    {
+      "id": "anthropology",
+      "name": "Anthropology",
+      "cip": "45.0201",
+      "cluster": "social-communication",
+      "industries": [
+        "research",
+        "nonprofit",
+        "public-health",
+        "government",
+        "ux"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/anthropology-070"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences-Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/anthropology-070"
+        }
+      }
+    },
+    {
+      "id": "environmental-sciences",
+      "name": "Environmental Sciences",
+      "cip": "03.0104",
+      "cluster": "environment-agriculture",
+      "industries": [
+        "environment",
+        "energy",
+        "regulatory",
+        "government",
+        "public-health"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Environmental and Biological Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/environmental-sciences"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences-Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/environmental-sciences-375"
+        }
+      }
+    },
+    {
+      "id": "dance",
+      "name": "Dance",
+      "cip": "50.0301",
+      "cluster": "arts-humanities",
+      "industries": [
+        "education",
+        "fitness",
+        "nonprofit",
+        "media"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Mason Gross School of the Arts",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/mgsa/programs/dance"
+        }
+      }
+    },
+    {
+      "id": "civil-engineering",
+      "name": "Civil Engineering",
+      "cip": "14.0801",
+      "cluster": "tech-engineering",
+      "industries": [
+        "government",
+        "energy",
+        "environment",
+        "consulting",
+        "logistics"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Engineering",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/eng/programs-study/civil"
+        }
+      }
+    },
+    {
+      "id": "industrial-engineering",
+      "name": "Industrial Engineering",
+      "cip": "14.3501",
+      "cluster": "tech-engineering",
+      "industries": [
+        "manufacturing",
+        "logistics",
+        "consulting",
+        "healthcare",
+        "data"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Engineering",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/eng/programs-study/industrial"
+        }
+      }
+    },
+    {
+      "id": "filmmaking",
+      "name": "Filmmaking",
+      "cip": "50.0602",
+      "cluster": "arts-humanities",
+      "industries": [
+        "media",
+        "advertising",
+        "digital",
+        "brand"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Mason Gross School of the Arts",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/mgsa/programs/filmmaking"
+        }
+      }
+    },
+    {
+      "id": "molecular-biology-biochemistry",
+      "name": "Molecular Biology and Biochemistry",
+      "cip": "26.0210",
+      "cluster": "health-life",
+      "industries": [
+        "biotech",
+        "pharma",
+        "research",
+        "healthcare"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/molecular-biology-biochemistry-694"
+        }
+      }
+    },
+    {
+      "id": "plant-science",
+      "name": "Plant Science",
+      "cip": "01.1101",
+      "cluster": "environment-agriculture",
+      "industries": [
+        "environment",
+        "food-and-beverage",
+        "research",
+        "biotech"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Environmental and Biological Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/plant-science"
+        }
+      }
+    },
+    {
+      "id": "biotechnology",
+      "name": "Biotechnology",
+      "cip": "26.1201",
+      "cluster": "health-life",
+      "industries": [
+        "biotech",
+        "pharma",
+        "research",
+        "food-and-beverage",
+        "healthcare"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Environmental and Biological Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/biotechnology"
+        }
+      }
+    },
+    {
+      "id": "business-analytics-it",
+      "name": "Business Analytics and Information Technology",
+      "cip": "52.1301",
+      "cluster": "business",
+      "industries": [
+        "data",
+        "it",
+        "consulting",
+        "banking",
+        "software"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Rutgers Business School",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/rbsnb/degree-requirements/programs-majors-minors/bait"
+        }
+      }
+    },
+    {
+      "id": "philosophy",
+      "name": "Philosophy",
+      "cip": "38.0101",
+      "cluster": "arts-humanities",
+      "industries": [
+        "law",
+        "policy",
+        "education",
+        "research",
+        "nonprofit"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/philosophy-730"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/philosophy-730"
+        },
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/philosophy-730-religion-840"
+        }
+      }
+    },
+    {
+      "id": "graphic-design",
+      "name": "Graphic Design",
+      "cip": "50.0409",
+      "cluster": "arts-humanities",
+      "industries": [
+        "advertising",
+        "brand",
+        "media",
+        "ux",
+        "digital"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Mason Gross School of the Arts",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/mgsa/programs/design"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/art-design-and-art-history-080-081-082-083-085/bfa-in-visual-arts-with-a-specialization-in-graphic-design"
+        },
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://vmpa.camden.rutgers.edu/art-program/graphic-design/"
+        }
+      }
+    },
+    {
+      "id": "art-history",
+      "name": "Art History",
+      "cip": "50.0703",
+      "cluster": "arts-humanities",
+      "industries": [
+        "education",
+        "nonprofit",
+        "research",
+        "media"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/art-history-082"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/art-design-and-art-history-080-081-082-083-085/ba-in-art-080-with-a-specialization-in-art-history"
+        }
+      }
+    },
+    {
+      "id": "womens-gender-studies",
+      "name": "Women's and Gender Studies",
+      "cip": "05.0207",
+      "cluster": "social-communication",
+      "industries": [
+        "nonprofit",
+        "policy",
+        "law",
+        "public-health",
+        "social-services"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/womens-gender-and-sexuality-studies-988"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/womens-and-gender-studies-988"
+        }
+      }
+    },
+    {
+      "id": "food-science",
+      "name": "Food Science",
+      "cip": "01.1001",
+      "cluster": "environment-agriculture",
+      "industries": [
+        "food-and-beverage",
+        "consumer-goods",
+        "manufacturing",
+        "regulatory",
+        "research"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Environmental and Biological Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/food-science"
+        }
+      }
+    },
+    {
+      "id": "information-systems",
+      "name": "Management Science and Information Systems",
+      "cip": "52.1201",
+      "cluster": "business",
+      "industries": [
+        "it",
+        "data",
+        "cybersecurity",
+        "consulting",
+        "software"
+      ],
+      "offeredAt": {
+        "newark": {
+          "school": "Rutgers Business School–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/rutgers-business-school-undergraduate-newark/program-faculty-and-courses/management-science-and-information-systems"
+        }
+      }
+    },
+    {
+      "id": "nutritional-sciences",
+      "name": "Nutritional Sciences",
+      "cip": "30.1901",
+      "cluster": "health-life",
+      "industries": [
+        "healthcare",
+        "public-health",
+        "food-and-beverage",
+        "fitness",
+        "research"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Environmental and Biological Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/nutritional-sciences"
+        }
+      }
+    },
+    {
+      "id": "urban-planning-design",
+      "name": "Urban Planning and Design",
+      "cip": "04.0301",
+      "cluster": "social-communication",
+      "industries": [
+        "government",
+        "policy",
+        "environment",
+        "consulting",
+        "nonprofit"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Edward J. Bloustein School of Planning and Public Policy",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/ejbsppp/programs-study/urban-planning-design-major-minor"
+        }
+      }
+    },
+    {
+      "id": "statistics",
+      "name": "Statistics",
+      "cip": "27.0501",
+      "cluster": "tech-engineering",
+      "industries": [
+        "data",
+        "insurance",
+        "research",
+        "pharma",
+        "banking"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/statistics-960"
+        }
+      }
+    },
+    {
+      "id": "cognitive-science",
+      "name": "Cognitive Science",
+      "cip": "30.2501",
+      "cluster": "social-communication",
+      "industries": [
+        "research",
+        "ux",
+        "software",
+        "data",
+        "healthcare"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/cognitive-science-185"
+        }
+      }
+    },
+    {
+      "id": "special-education",
+      "name": "Special Education and Elementary Education",
+      "cip": "13.1001",
+      "cluster": "education",
+      "industries": [
+        "education",
+        "child-welfare",
+        "social-services"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Graduate School of Education",
+          "url": "https://catalogs.rutgers.edu/generated/gse_2425/pg169.html"
+        }
+      }
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "cip": "23.0101",
+      "cluster": "arts-humanities",
+      "industries": [
+        "education",
+        "media",
+        "law",
+        "pr",
+        "nonprofit"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/english"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/english-350"
+        },
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/english-communication"
+        }
+      }
+    },
+    {
+      "id": "art",
+      "name": "Art and Visual Arts",
+      "cip": "50.0702",
+      "cluster": "arts-humanities",
+      "industries": [
+        "media",
+        "advertising",
+        "digital",
+        "education",
+        "brand"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "Mason Gross School of the Arts",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/mgsa/programs/visual-arts"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/art-design-and-art-history-080-081-082-083-085/ba-in-art-080-with-a-specialization-in-fine-art"
+        },
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/art-080"
+        }
+      }
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "cip": "54.0101",
+      "cluster": "arts-humanities",
+      "industries": [
+        "education",
+        "law",
+        "government",
+        "research",
+        "nonprofit"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/history"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/history-510-and-512"
+        },
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/history"
+        }
+      }
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "cip": "40.0801",
+      "cluster": "tech-engineering",
+      "industries": [
+        "research",
+        "energy",
+        "aerospace",
+        "data",
+        "education"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/physics-750"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/physics-750"
+        },
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/physics-750"
+        }
+      }
+    },
+    {
+      "id": "data-science",
+      "name": "Data Science",
+      "cip": "30.7001",
+      "cluster": "tech-engineering",
+      "industries": [
+        "data",
+        "software",
+        "fintech",
+        "research",
+        "consulting"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/data-science-219"
+        }
+      }
+    },
+    {
+      "id": "journalism",
+      "name": "Journalism and Media Studies",
+      "cip": "09.0401",
+      "cluster": "social-communication",
+      "industries": [
+        "media",
+        "pr",
+        "digital",
+        "advertising",
+        "marketing"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Communication and Information",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sci/undergraduate-programs-of-study#journalism-and-media-studies-567"
+        },
+        "newark": {
+          "school": "School of Arts and Sciences–Newark",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/journalism-086"
+        }
+      }
+    },
+    {
+      "id": "aerospace-engineering",
+      "name": "Aerospace Engineering",
+      "cip": "14.0201",
+      "cluster": "tech-engineering",
+      "industries": [
+        "aerospace",
+        "manufacturing",
+        "energy",
+        "government",
+        "automotive"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Engineering",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/eng/programs-study/aerospace"
+        }
+      }
+    },
+    {
+      "id": "animal-science",
+      "name": "Animal Science",
+      "cip": "01.0901",
+      "cluster": "environment-agriculture",
+      "industries": [
+        "healthcare",
+        "research",
+        "food-and-beverage",
+        "pharma",
+        "veterinary"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Environmental and Biological Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/animal-science"
+        }
+      }
+    },
+    {
+      "id": "cell-biology-neuroscience",
+      "name": "Cell Biology and Neuroscience",
+      "cip": "26.0401",
+      "cluster": "health-life",
+      "industries": [
+        "healthcare",
+        "research",
+        "biotech",
+        "pharma",
+        "medical-devices"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/cell-biology-neuroscience-146"
+        }
+      }
+    },
+    {
+      "id": "electrical-computer-engineering",
+      "name": "Electrical and Computer Engineering",
+      "cip": "14.1001",
+      "cluster": "tech-engineering",
+      "industries": [
+        "software",
+        "it",
+        "energy",
+        "manufacturing",
+        "cybersecurity"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Engineering",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/eng/programs-study/electrical-computer"
+        }
+      }
+    },
+    {
+      "id": "genetics",
+      "name": "Genetics",
+      "cip": "26.0801",
+      "cluster": "health-life",
+      "industries": [
+        "biotech",
+        "research",
+        "healthcare",
+        "pharma",
+        "data"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/genetics-genomics"
+        }
+      }
+    },
+    {
+      "id": "labor-employment-relations",
+      "name": "Labor and Employment Relations",
+      "cip": "52.1002",
+      "cluster": "business",
+      "industries": [
+        "labor-relations",
+        "hr",
+        "law",
+        "government",
+        "nonprofit"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Management and Labor Relations",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/smlr/labor-studies-employment-relations/bs-labor-employment-relations"
+        }
+      }
+    },
+    {
+      "id": "public-administration",
+      "name": "Public Administration",
+      "cip": "44.0401",
+      "cluster": "social-communication",
+      "industries": [
+        "government",
+        "nonprofit",
+        "policy",
+        "social-services",
+        "public-health"
+      ],
+      "offeredAt": {
+        "newark": {
+          "school": "School of Public Affairs and Administration",
+          "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-public-affairs-administration/programs-faculty-and-courses/undergraduate-major-in-public-administration"
+        }
+      }
+    },
+    {
+      "id": "sport-management",
+      "name": "Sport Management",
+      "cip": "31.0504",
+      "cluster": "business",
+      "industries": [
+        "sports",
+        "marketing",
+        "fitness",
+        "media",
+        "brand"
+      ],
+      "offeredAt": {
+        "nb": {
+          "school": "School of Arts and Sciences",
+          "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/sport-management-955"
+        }
+      }
+    },
+    {
+      "id": "digital-studies",
+      "name": "Digital Studies",
+      "cip": "09.0702",
+      "cluster": "arts-humanities",
+      "industries": [
+        "digital",
+        "media",
+        "ux",
+        "marketing",
+        "software"
+      ],
+      "offeredAt": {
+        "camden": {
+          "school": "Camden College of Arts and Sciences",
+          "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/digital-studies-209"
+        }
+      }
     }
   ],
-  "alternates": [
-    "Electrical and Computer Engineering",
-    "Mathematics",
-    "English",
-    "Journalism and Media Studies",
-    "Environmental Sciences",
-    "Animal Science",
-    "Planning and Public Policy"
-  ]
+  "alternates": []
 }

@@ -11,7 +11,33 @@ Each major's official course-requirement page, per campus, is in **docs/CURRICUL
 - **Added:** #51 Neuroscience and Behavior at Newark (data 2026.12.02-1), from the [department page](https://sasn.rutgers.edu/psychology/ba-neuroscience-and-behavior) and the 2026–2027 Newark catalog: 43 credits, suggested for Medicine, Research and PhD programs, and Clinical psychology and counseling.
 - **Found by the owner:** #66 Special Education (the Graduate School of Education's five-year program, which also certifies elementary K–6) and #37 Graphic Design at Camden (the Art Program's concentration page).
 
-## Where the site stands
+## Phase 2: added to the site (data 2026.12.02-2)
+
+52 majors, Social Work at Newark, and 84 course lists (128 in all). Four transcribers wrote them from the 2026–2027 catalogs (Special Education from the GSE 2024–2026 catalog). The lead re-rendered every page and matched every course code against the page text; codes printed in shorthand ("07:206:346, 347, or 348") were checked by hand.
+
+**Not added (no major to transcribe):**
+- Data Science at Newark: the catalog offers only a minor.
+- French at Newark: the page has a course list and no major requirements.
+- French at Camden: the page gives only credit totals and names no courses.
+- Dance at Camden: Camden has a Theater Arts B.A., not a dance major.
+- Statistics at Camden: Camden's degree is the B.S. in Mathematics and Statistics for AI and Data Science, a different program.
+
+**Lead decisions:**
+- **Leadership and Management at Camden** is the B.S. in Management, the nearest Camden program.
+- **Genetics** uses the renamed Genetics and Genomics (449) page.
+- **Theater at New Brunswick** is the SAS B.A. (the Mason Gross B.F.A. page lists no courses).
+- **Dance at New Brunswick** is the Mason Gross B.F.A. (the SAS B.A. page names no courses).
+- **Electrical and Computer Engineering** uses the computer engineering option, and **Physics at New Brunswick** the Professional Option.
+- **Nutritional Sciences** uses the Dietetics option.
+- **Physics at Newark** comes from the department's B.A. page, because the catalog page has no course list.
+- **Cognitive Science** comes from the program's major page (ruccs.rutgers.edu), because the catalog names no courses.
+- **Credits** are left out where the page states no total and gives no section totals to add up. They are left out for 23 lists, including Chemistry at all three campuses.
+- **CIP codes:** none could be confirmed on the NCES site from here, so all 52 are standard CIP 2020 codes still to be checked.
+- **Paths:** each new major is listed under the nearest current paths until phase 3 adds the new ones. Some of these are stand-ins: the performing arts under PR and media; Special Education under social work practice; Civil Engineering, Marine Sciences and Plant Science under research.
+- **Resources:** eight goals that the new majors now reach through those paths (Kaggle, the research profile, Lean Six Sigma, the aPHR and SHRM, Bloomberg Market Concepts, the packaging competitions, digital marketing certificates, and the CFI courses) list those majors on their resources. Before this, these steps showed no resources for the new majors.
+- **`alternates`** in majors.json is now empty: every major it listed is on the site.
+
+## Where the site stood before phase 2
 
 - **21 majors**, not 44. The landing's "44 major course lists" counts one list per major per campus (for example, Computer Science has three: New Brunswick, Newark and Camden).
 - **27 career paths** (plus "still exploring"), **420 resources**.

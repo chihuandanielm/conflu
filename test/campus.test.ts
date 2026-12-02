@@ -162,3 +162,36 @@ test("Neuroscience and Behavior is a Newark-only major with its catalog requirem
     assert.ok(shown(p).every((x) => usableAt(x, "newark")), trackId);
   }
 });
+
+test("Phase 2 majors: 52 new majors on the campuses whose catalogs list them, each with requirements (data 2026.12.02-2)", () => {
+  const want: Record<string, string[]> = {
+    "aerospace-engineering": ["nb"], "agriculture-food-systems": ["nb"], "animal-science": ["nb"], anthropology: ["nb", "newark"],
+    "art-history": ["nb", "newark"], biochemistry: ["nb"], biotechnology: ["nb"], "business-analytics-it": ["nb"],
+    "leadership-management": ["nb", "newark", "camden"], "cell-biology-neuroscience": ["nb"], "chemical-engineering": ["nb"],
+    chemistry: ["nb", "newark", "camden"], "civil-engineering": ["nb"], "cognitive-science": ["nb"],
+    "electrical-computer-engineering": ["nb"], "data-science": ["nb"], english: ["nb", "newark", "camden"],
+    "environmental-sciences": ["nb", "newark"], "environmental-studies": ["nb"], filmmaking: ["nb"], art: ["nb", "newark", "camden"],
+    "food-science": ["nb"], spanish: ["nb", "newark", "camden"], french: ["nb"], "womens-gender-studies": ["nb", "newark"],
+    genetics: ["nb"], "graphic-design": ["nb", "newark", "camden"], "health-administration": ["nb"], history: ["nb", "newark", "camden"],
+    "industrial-engineering": ["nb"], "information-systems": ["newark"], journalism: ["nb", "newark"],
+    "labor-employment-relations": ["nb"], "marine-sciences": ["nb"], mathematics: ["nb", "newark", "camden"],
+    "molecular-biology-biochemistry": ["nb"], "nutritional-sciences": ["nb"], music: ["nb", "newark", "camden"],
+    theater: ["nb", "camden"], dance: ["nb"], philosophy: ["nb", "newark", "camden"], physics: ["nb", "newark", "camden"],
+    "public-administration": ["newark"], "public-policy": ["nb"], sociology: ["nb", "newark", "camden"],
+    "special-education": ["nb"], "sport-management": ["nb"], statistics: ["nb"], religion: ["nb"], "plant-science": ["nb"],
+    "urban-planning-design": ["nb"], "digital-studies": ["camden"],
+  };
+  assert.equal(Object.keys(want).length, 52);
+  const reqs = JSON.parse(readFileSync(join(here, "../data/requirements.json"), "utf8")).requirements as { majorId: string; campus: string }[];
+  const tracks = JSON.parse(readFileSync(join(here, "../data/tracks.json"), "utf8")).tracks as { suggestedMajors: string[] }[];
+  for (const [id, campuses] of Object.entries(want)) {
+    const m = majors.find((x) => x.id === id);
+    assert.ok(m, id);
+    assert.deepEqual(Object.keys(m!.offeredAt).sort(), [...campuses].sort(), id);
+    for (const c of campuses) assert.ok(reqs.some((r) => r.majorId === id && r.campus === c), `${id}/${c} requirements`);
+    assert.ok(tracks.some((t) => t.suggestedMajors.includes(id)), `${id} has a path`);
+  }
+  // Social Work gains Newark.
+  assert.ok(majors.find((x) => x.id === "social-work")!.offeredAt.newark, "social-work at newark");
+  assert.ok(reqs.some((r) => r.majorId === "social-work" && r.campus === "newark"));
+});

@@ -60,7 +60,7 @@ The owner's goals: about 71 majors (49 new), about 60–70 career paths (27 now)
 |---|---|---|
 | 0 | Ground rules, briefs, staging format | (this file) |
 | 1 | Path discovery and verification: shortlist with evidence (`docs/CAREER_PATHS_RESEARCH.md`) | **Owner approves the shortlist** |
-| 2 | Add the 49 majors and their 81 course lists | PR |
+| 2 | Add the majors and their course lists. **Done in data 2026.12.02-2:** 52 majors, Social Work at Newark, 84 new course lists (128 in all) | PR |
 | 3 | Add the approved paths, their areas, and path-specific goals (test-first) | PR |
 | 4 | Engine: bridge steps, resource crossover, path grouping in the intake | PR |
 | 5 | Resource scouting to 800+, staged, verified, link-checked | PR per batch of categories |

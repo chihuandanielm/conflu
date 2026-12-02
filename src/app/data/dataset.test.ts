@@ -4,7 +4,7 @@ import { campuses, dataset, majors, resources, uiIntake } from "./dataset.ts";
 
 describe("browser dataset", () => {
   it("loads every data file", () => {
-    expect(majors).toHaveLength(22);
+    expect(majors).toHaveLength(74);
     expect(campuses.map((c) => c.school)).toEqual(["rutgers-nb", "rutgers-newark", "rutgers-camden"]);
     expect(dataset.goals).toHaveLength(112);
     expect(dataset.tracks).toHaveLength(28);
