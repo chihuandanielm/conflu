@@ -2,6 +2,8 @@
 
 The owner's list of 73 popular Rutgers majors, compared with what the site has now (`data/majors.json`). The list is the owner's; nothing in it has been checked against Rutgers' catalogs yet. Under CLAUDE.md ("never invent resources or programs"), every major and campus is confirmed on Rutgers' own pages before it goes into `data/`.
 
+Each major's official course-requirement page, per campus, is in **docs/CURRICULA.md** (80 of 88 found and checked; 8 not in the catalogs).
+
 ## Where the site stands
 
 - **21 majors**, not 44. The landing's "44 major course lists" counts one list per major per campus (for example, Computer Science has three: New Brunswick, Newark and Camden).

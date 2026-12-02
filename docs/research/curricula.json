@@ -1,0 +1,1724 @@
+{
+ "_about": "Official course-requirement pages for the majors on the owner's list of 73 popular Rutgers majors (docs/MAJORS_EXPANSION.md), one per major per campus, from the 2026-2027 Rutgers undergraduate catalogs. Found from each catalog's own navigation; every url is checked with scripts/check-links.mjs. Research only: nothing here is shown on the site until it goes through data/ with tests (CLAUDE.md).",
+ "catalogs": {
+  "nb": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu",
+  "newark": "https://newark-undergrad-26-27.catalogs.rutgers.edu",
+  "camden": "https://camden-undergrad-26-27.catalogs.rutgers.edu"
+ },
+ "onSite": [
+  {
+   "majorId": "computer-science",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/VSbgggHtgjolUCQloHSE",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "information-technology",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sci/undergraduate-programs-of-study#information-technology-and-informatics-547",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "mechanical-engineering",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/FXMGpUzNN7OR6VNCQbMX",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "biomedical-engineering",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/bqrmKSXWF0pJo8C0E1Cb",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "packaging-engineering",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/ccKjnI4098dZwY3R4jG2",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "biological-sciences",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/abluiYZ6SA3rioUu0YGe",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "psychology",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/f1mcjttpZ6Uie8vJzkZY",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "economics",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/KJhYP0xnNSfUIuQVE1Hd",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "political-science",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/ynUq3QFcA7oYr9vlEryG",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "criminal-justice",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/nMkUrsSM8UfoAU6mGNjh",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "exercise-science",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/e2AHx3Qj1T1oyeWfWEO4",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "social-work",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/cNFocxpqUabPbU5Le4eE",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "public-health",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/DQcSAJnrfKdtnTTDGH56",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "pharmacy",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/JMeJG2a2NMVzrl0SvFPD",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "human-resource-management",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/pages/vL6spobaXwxMJyJXK6SR",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "finance",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/rbsnb/degree-requirements/programs-majors-minors/finance",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "accounting",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/rbsnb/degree-requirements/programs-majors-minors/accounting",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "marketing",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/rbsnb/degree-requirements/programs-majors-minors/marketing",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "supply-chain",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/rbsnb/degree-requirements/programs-majors-minors/supply-chain-management",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "communication",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sci/undergraduate-programs-of-study#communication-192",
+   "catalog": "2026–2027 New Brunswick Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "nursing",
+   "campus": "nb",
+   "url": "https://nursing.rutgers.edu/academics-admissions/bachelors/bs/curriculum/",
+   "catalog": "Rutgers School of Nursing sample curriculum, fall 2026 to present (New Brunswick)",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "computer-science",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "biological-sciences",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "psychology",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "economics",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "political-science",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "criminal-justice",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "finance",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "accounting",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "marketing",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "supply-chain",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "nursing",
+   "campus": "newark",
+   "url": "https://nursing.rutgers.edu/academics-admissions/bachelors/bs/curriculum/",
+   "catalog": "Rutgers School of Nursing sample curriculum, Newark (fall 2027)",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "computer-science",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/pages/CNk7kSsTKRmmf1UmUwex",
+   "catalog": "2026–2027 Camden Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "biological-sciences",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/pages/TcoB5ZVVBlg3nPZW2KhJ",
+   "catalog": "2026–2027 Camden Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "psychology",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/pages/njybXubukM75heQHWnzK",
+   "catalog": "2026–2027 Camden Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "economics",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/pages/c3ry8bC64CzUt2gYIq5e",
+   "catalog": "2026–2027 Camden Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "political-science",
+   "campus": "camden",
+   "url": "https://catalogs.rutgers.edu/generated/cam-ug_2325/pg247.html",
+   "catalog": "Camden Undergraduate Catalog 2023–2025",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "criminal-justice",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/pages/gPnmOLilF7NpcFZCyjTl",
+   "catalog": "2026–2027 Camden Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "social-work",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/pages/fUSrXcdGHefWpkoJgMDB",
+   "catalog": "2026–2027 Camden Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "accounting",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/pages/IwSmkiV2l39BKOkIFvPP",
+   "catalog": "2026–2027 Camden Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "finance",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/pages/vNDpbXWUqCXlHWV5op1I",
+   "catalog": "2026–2027 Camden Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "marketing",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/pages/cygCM3X2jaZxTsHdfN54",
+   "catalog": "2026–2027 Camden Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "human-resource-management",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/rutgers-school-of-business-camden/school-of-business-camden/degree-programs/bachelor-of-science/bachelor-of-science-in-human-resource-management",
+   "catalog": "2026–2027 Camden Undergraduate Catalog",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  },
+  {
+   "majorId": "nursing",
+   "campus": "camden",
+   "url": "https://nursing.camden.rutgers.edu/find-your-program/undergraduate-students/bachelor-science-nursing",
+   "catalog": "Rutgers School of Nursing–Camden, Traditional BSN Curriculum (2026)",
+   "note": "already on the site (data/requirements.json); checked weekly",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200
+   }
+  }
+ ],
+ "toAdd": [
+  {
+   "n": 2,
+   "major": "Aerospace Engineering",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/eng/programs-study/aerospace",
+   "label": "Aerospace Engineering (School of Engineering)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 3,
+   "major": "Agriculture and Food Systems",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/agriculture-food-systems",
+   "label": "Agriculture and Food Systems 020 (SEBS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 4,
+   "major": "Animal Science",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/animal-science",
+   "label": "Animal Science 067 (SEBS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 5,
+   "major": "Anthropology",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/anthropology-070",
+   "label": "Anthropology 070 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 5,
+   "major": "Anthropology",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/anthropology-070",
+   "label": "Anthropology 070 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 6,
+   "major": "Art History",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/art-history-082",
+   "label": "Art History 082 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 6,
+   "major": "Art History",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/art-design-and-art-history-080-081-082-083-085/ba-in-art-080-with-a-specialization-in-art-history",
+   "label": "B.A. in Art (080) with a Specialization in Art History (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (25 course numbers)"
+   }
+  },
+  {
+   "n": 7,
+   "major": "Biochemistry",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/biochemistry",
+   "label": "Biochemistry 115 (SEBS)",
+   "note": "SAS's version is Molecular Biology and Biochemistry (#50)",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 10,
+   "major": "Biotechnology",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/biotechnology",
+   "label": "Biotechnology 126 (SEBS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 11,
+   "major": "Business Analytics and Information Technology (BAIT)",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/rbsnb/degree-requirements/programs-majors-minors/bait",
+   "label": "136 Business Analytics and Information Technology (RBS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (42 course numbers)"
+   }
+  },
+  {
+   "n": 12,
+   "major": "Leadership and Management",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/rbsnb/degree-requirements/programs-majors-minors/leadership-management",
+   "label": "605 Leadership and Management (RBS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (41 course numbers)"
+   }
+  },
+  {
+   "n": 12,
+   "major": "Leadership and Management",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/rutgers-business-school-undergraduate-newark/program-faculty-and-courses/leadership-and-management",
+   "label": "Leadership and Management 620 (RBS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows the core and electives (read by hand)"
+   }
+  },
+  {
+   "n": 12,
+   "major": "Management",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/rutgers-school-of-business-camden/school-of-business-camden/degree-programs/bachelor-of-science/bachelor-of-science-in-management",
+   "label": "Bachelor of Science in Management (School of Business-Camden)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (6 course numbers)"
+   }
+  },
+  {
+   "n": 13,
+   "major": "Cell Biology and Neuroscience",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/cell-biology-neuroscience-146",
+   "label": "Cell Biology and Neuroscience 146 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 14,
+   "major": "Chemical Engineering",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/eng/programs-study/chemical",
+   "label": "Chemical Engineering (School of Engineering)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 15,
+   "major": "Chemistry",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/chemistry-160",
+   "label": "Chemistry 160 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 15,
+   "major": "Chemistry",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/chemistry-160",
+   "label": "Chemistry 160 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 15,
+   "major": "Chemistry",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/biochemistry-115-chemistry-160",
+   "label": "Chemistry (Biochemistry 115, Chemistry 160) (CCAS)",
+   "note": "one page for chemistry and biochemistry",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 16,
+   "major": "Civil Engineering",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/eng/programs-study/civil",
+   "label": "Civil Engineering (School of Engineering)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 17,
+   "major": "Cognitive Science",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/cognitive-science-185",
+   "label": "Cognitive Science 185 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "has a Major Program section (read by hand)"
+   }
+  },
+  {
+   "n": 19,
+   "major": "Electrical and Computer Engineering",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/eng/programs-study/electrical-computer",
+   "label": "Electrical and Computer Engineering (School of Engineering)",
+   "note": "covers the owner's #19 Computer engineering and #24 Electrical engineering",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 22,
+   "major": "Data Science",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/data-science-219",
+   "label": "Data Science 219 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 22,
+   "major": "Data Science",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/data-science-219",
+   "label": "Data Science 219 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 25,
+   "major": "Elementary Education (5-year)",
+   "campus": "nb",
+   "url": null,
+   "label": null,
+   "note": "Not in the catalog. The catalog's 5-Year B.S./Ed.M. Teacher Education page (SEBS) and Education 300 (SAS) don't name elementary or special education; the program is run by the Graduate School of Education, whose pages aren't in the undergraduate catalog"
+  },
+  {
+   "n": 26,
+   "major": "English",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/english",
+   "label": "English (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 26,
+   "major": "English",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/english-350",
+   "label": "English 350, 352 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 26,
+   "major": "English",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/english-communication",
+   "label": "English and Communication 192, 350, ... (CCAS)",
+   "note": "one page for English and communication",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 27,
+   "major": "Environmental Sciences",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/environmental-sciences",
+   "label": "Environmental Sciences 375 (SEBS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (1 course numbers)"
+   }
+  },
+  {
+   "n": 27,
+   "major": "Environmental Sciences",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/environmental-sciences-375",
+   "label": "Environmental Sciences 375 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 28,
+   "major": "Environmental Studies",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/environmental-studies-381",
+   "label": "Environmental Studies 381 (SAS)",
+   "note": "SEBS also has Environmental Policy, Institutions, and Behavior 374",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 29,
+   "major": "Exercise Science",
+   "campus": "camden",
+   "url": null,
+   "label": null,
+   "note": "Not in the Camden catalog under that name. Camden's nearest is Health Sciences 499 (CCAS), whose page doesn't mention exercise science or kinesiology"
+  },
+  {
+   "n": 30,
+   "major": "Filmmaking (Film & Television Production)",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/mgsa/programs/filmmaking",
+   "label": "Filmmaking 211 (Mason Gross)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 32,
+   "major": "Visual Arts / Art",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/mgsa/programs/visual-arts",
+   "label": "Visual Arts 081 (Mason Gross); SAS also has Art 080",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 32,
+   "major": "Fine Art",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/art-design-and-art-history-080-081-082-083-085/ba-in-art-080-with-a-specialization-in-fine-art",
+   "label": "B.A. in Art (080) with a Specialization in Fine Art (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (18 course numbers)"
+   }
+  },
+  {
+   "n": 32,
+   "major": "Art",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/art-080",
+   "label": "Art 080 (CCAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 33,
+   "major": "Food Science",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/food-science",
+   "label": "Food Science 400 (SEBS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 34,
+   "major": "Foreign languages (Spanish, French, Chinese, ...)",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/french-420",
+   "label": "French 420, Spanish 940, Chinese 165, German 470, Italian 560, Japanese 565, Korean 574, ... (SAS)",
+   "note": "one page per language; French linked here",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 34,
+   "major": "Foreign languages (Spanish, French, ...)",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/spanish-940",
+   "label": "Spanish 940, French 420, Chinese 165, Italian 560, Japanese 565, Arabic 074 (SAS-N)",
+   "note": "one page per language; Spanish linked here",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 34,
+   "major": "Foreign languages (Spanish, French, German)",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/spanish-940",
+   "label": "Spanish 940, French 420, German 470 (CCAS)",
+   "note": "one page per language; Spanish linked here",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (1 course numbers)"
+   }
+  },
+  {
+   "n": 35,
+   "major": "Women's, Gender, and Sexuality Studies",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/womens-gender-and-sexuality-studies-988",
+   "label": "Women's, Gender, and Sexuality Studies 988 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 35,
+   "major": "Women's and Gender Studies",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/womens-and-gender-studies-988",
+   "label": "Women's and Gender Studies 988 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (4 course numbers)"
+   }
+  },
+  {
+   "n": 36,
+   "major": "Genetics",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/genetics-447",
+   "label": "Genetics 447 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 37,
+   "major": "Design (graphic design)",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/mgsa/programs/design",
+   "label": "Design 208 (Mason Gross)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 37,
+   "major": "Graphic Design",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/art-design-and-art-history-080-081-082-083-085/bfa-in-visual-arts-with-a-specialization-in-graphic-design",
+   "label": "B.F.A. in Visual Arts (081D) with a Specialization in Graphic Design (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (33 course numbers)"
+   }
+  },
+  {
+   "n": 37,
+   "major": "Graphic Design",
+   "campus": "camden",
+   "url": null,
+   "label": null,
+   "note": "Not in the Camden catalog: Art 080 (CCAS) doesn't mention graphic design"
+  },
+  {
+   "n": 38,
+   "major": "Health Administration",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/ejbsppp/programs-study/health-admin-major-minor",
+   "label": "Health Administration Major (501, 501D) and Minor (Bloustein)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 38,
+   "major": "Health Administration",
+   "campus": "camden",
+   "url": null,
+   "label": null,
+   "note": "Not in the Camden catalog under that name; Health Sciences 499 (CCAS) doesn't mention health administration"
+  },
+  {
+   "n": 39,
+   "major": "History",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/history",
+   "label": "History (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 39,
+   "major": "History",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/history-510-and-512",
+   "label": "History (510 and 512) (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 39,
+   "major": "History",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/history",
+   "label": "History 509, 510, 512, 516 (CCAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 40,
+   "major": "Human Resource Management",
+   "campus": "newark",
+   "url": null,
+   "label": null,
+   "note": "Not in the Newark catalog (no HRM program at SAS-N or RBS-N). The site has HRM at New Brunswick (SMLR) and Camden (School of Business-Camden), both in their catalogs"
+  },
+  {
+   "n": 41,
+   "major": "Industrial Engineering",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/eng/programs-study/industrial",
+   "label": "Industrial Engineering (School of Engineering)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 42,
+   "major": "Management Science and Information Systems",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/rutgers-business-school-undergraduate-newark/program-faculty-and-courses/management-science-and-information-systems",
+   "label": "Management Science and Information Systems 623 (RBS-N)",
+   "note": "the owner's MIS at Newark",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 44,
+   "major": "Journalism and Media Studies",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sci/undergraduate-programs-of-study#journalism-and-media-studies-567",
+   "label": "Journalism and Media Studies 567 (SC&I undergraduate programs of study)",
+   "note": "a section of the SC&I programs page, as Communication is on the site now",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "a section of the SC&I programs page, like Communication on the site (read by hand)"
+   }
+  },
+  {
+   "n": 44,
+   "major": "Journalism",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/journalism-086",
+   "label": "Journalism 086 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 45,
+   "major": "Labor and Employment Relations",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/smlr/labor-studies-employment-relations/bs-labor-employment-relations",
+   "label": "Bachelor of Science in Labor and Employment Relations (SMLR)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 46,
+   "major": "Marine Sciences",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/marine-sciences",
+   "label": "Marine Sciences 628 (SEBS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 48,
+   "major": "Mathematics",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/mathematics-640",
+   "label": "Mathematics 640 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 48,
+   "major": "Mathematics",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/mathematics-640",
+   "label": "Mathematics 640 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 48,
+   "major": "Mathematics",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/mathematical-sciences-640-960",
+   "label": "Mathematical Sciences (Mathematics 640, Statistics 960) (CCAS)",
+   "note": "one page for mathematics and statistics",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 50,
+   "major": "Molecular Biology and Biochemistry",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/molecular-biology-biochemistry-694",
+   "label": "Molecular Biology and Biochemistry 694 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 51,
+   "major": "Neuroscience and Behavior",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/neuroscience-and-behavior-706",
+   "label": "Neuroscience and Behavior 706 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 53,
+   "major": "Nutritional Sciences",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/nutritional-sciences",
+   "label": "Nutritional Sciences 709 (SEBS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 55,
+   "major": "Performing arts (Theater, Music, Dance)",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/mgsa/programs/theater",
+   "label": "Theater 966, Music 702, Dance 206 (Mason Gross); SAS also lists Theater 965, Music, Dance 203",
+   "note": "one page per art; Mason Gross Theater linked here",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 55,
+   "major": "Music (performing arts)",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/music-087",
+   "label": "Music 087 (SAS-N)",
+   "note": "Newark's catalog has music only: no theater or dance major",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 55,
+   "major": "Performing arts (Music, Theater Arts, Dance)",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/music-700-applied-music-701",
+   "label": "Music 700, Applied Music 701; Theater Arts (Dance 203, Theater Arts 965) (CCAS)",
+   "note": "two pages; music linked here",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 57,
+   "major": "Philosophy",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/philosophy-730",
+   "label": "Philosophy 730 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 57,
+   "major": "Philosophy",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/philosophy-730",
+   "label": "Philosophy 730 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 57,
+   "major": "Philosophy",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/philosophy-730-religion-840",
+   "label": "Philosophy 730 and Religion 840 (CCAS)",
+   "note": "one page for philosophy and religion",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 58,
+   "major": "Physics",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/physics-750",
+   "label": "Physics 750 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 58,
+   "major": "Physics",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/physics-750",
+   "label": "Physics 750 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 58,
+   "major": "Physics",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/physics-750",
+   "label": "Physics 750 (CCAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 61,
+   "major": "Public Administration",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-public-affairs-administration/programs-faculty-and-courses/undergraduate-major-in-public-administration",
+   "label": "Undergraduate Major in Public Administration (B.A.) (SPAA)",
+   "note": "the owner's Public & Nonprofit Administration; the catalog's major is Public Administration",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 62,
+   "major": "Public Health",
+   "campus": "newark",
+   "url": null,
+   "label": null,
+   "note": "Not in the Newark catalog. Newark's nearest is Health and Society 502 (SAS-N), a different program"
+  },
+  {
+   "n": 63,
+   "major": "Public Policy",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/ejbsppp/programs-study/public-policy-major-minor",
+   "label": "Public Policy Major (833, 833D) and Minor (Bloustein)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 64,
+   "major": "Social Work",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/social-work-910",
+   "label": "Social Work 910 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 65,
+   "major": "Sociology",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/sociology-920",
+   "label": "Sociology 920 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 65,
+   "major": "Sociology",
+   "campus": "newark",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/sociology-920",
+   "label": "Sociology 920 (SAS-N)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 65,
+   "major": "Sociology",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/sociology-920-anthropology-070-criminal-justice-202",
+   "label": "Sociology 920, Anthropology 070, and Criminal Justice 202 (CCAS)",
+   "note": "one page for sociology, anthropology and criminal justice",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (1 course numbers)"
+   }
+  },
+  {
+   "n": 66,
+   "major": "Special Education (5-year)",
+   "campus": "nb",
+   "url": null,
+   "label": null,
+   "note": "Not in the catalog; same as elementary education (#25): run by the Graduate School of Education"
+  },
+  {
+   "n": 67,
+   "major": "Sport Management",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/sport-management-955",
+   "label": "Sport Management 955 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 68,
+   "major": "Statistics",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/statistics-960",
+   "label": "Statistics 960 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 68,
+   "major": "Statistics",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/mathematical-sciences-640-960",
+   "label": "Mathematical Sciences (Mathematics 640, Statistics 960) (CCAS)",
+   "note": "the same page as Camden mathematics",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 70,
+   "major": "Religion",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sas/program-listing/religion-840",
+   "label": "Religion 840 (SAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 71,
+   "major": "Plant Science (turfgrass option)",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/sebs/programs/plant-science",
+   "label": "Plant Science 776 (SEBS)",
+   "note": "the page names turfgrass among its areas; SEBS also has a Certificate in Turfgrass Science",
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 72,
+   "major": "Urban Planning and Design",
+   "campus": "nb",
+   "url": "https://newbrunswick-26-27-undergrad.catalogs.rutgers.edu/schools/ejbsppp/programs-study/urban-planning-design-major-minor",
+   "label": "Urban Planning and Design Major (971, 971D) and Minor (Bloustein)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  },
+  {
+   "n": 73,
+   "major": "Video Game Design",
+   "campus": "newark",
+   "url": null,
+   "label": null,
+   "note": "Not in the Newark catalog: no game design program; the nearest are Video Production 089 and the B.F.A. in Visual Arts (graphic design)"
+  },
+  {
+   "n": 73,
+   "major": "Digital Studies",
+   "campus": "camden",
+   "url": "https://camden-undergrad-26-27.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/program-listing/digital-studies-209",
+   "label": "Digital Studies 209 (CCAS)",
+   "note": null,
+   "check": {
+    "date": "2026-12-02",
+    "state": "link-checked",
+    "httpStatus": 200,
+    "content": "shows requirements (0 course numbers)"
+   }
+  }
+ ]
+}
