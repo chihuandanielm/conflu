@@ -70,8 +70,8 @@
       "verification": {
         "state": "blocked",
         "checkedOn": "2026-12-02",
-        "httpStatus": 429,
-        "note": "Site refused the automated check (HTTP 429); open it by hand."
+        "httpStatus": 999,
+        "note": "Site refused the automated check (HTTP 999); open it by hand."
       },
       "tags": [],
       "campuses": [
@@ -822,10 +822,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-02",
-        "httpStatus": null,
-        "note": "Site refused the automated check (timed out); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
