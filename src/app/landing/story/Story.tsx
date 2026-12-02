@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { motion, useReducedMotion, useSpring } from "motion/react";
 import type { Plan, PlanTerm } from "../../../engine/types.ts";
 import { intake, uiIntake } from "../../data/dataset.ts";
@@ -156,10 +156,10 @@ function Legend({ accent, label, at }: { accent: Accent; label: string; at: numb
 }
 
 /** Drafting corners that snap in around their child at `at` ms. */
-function Corners({ at, children, className = "" }: { at: number; children: ReactNode; className?: string }) {
+function Corners({ at, children, className = "", style }: { at: number; children: ReactNode; className?: string; style?: CSSProperties }) {
   const c = "absolute h-3.5 w-3.5 border-blue";
   return (
-    <div className={`relative ${className}`}>
+    <div className={`relative ${className}`} style={style}>
       {children}
       <div aria-hidden="true" className="sa sa-snap pointer-events-none absolute -inset-2.5" style={d(at)}>
         <span className={`${c} top-0 left-0 border-t-[1.5px] border-l-[1.5px]`} /><span className={`${c} top-0 right-0 border-t-[1.5px] border-r-[1.5px]`} />
@@ -192,7 +192,7 @@ function IntakeScene({ play, reduced }: Scene) {
   const at = beat >= 4 ? 2 : beat >= 2 ? 1 : 0;
   const state = (q: number) => (q === at ? "on" : q < at ? "gone" : "wait");
   const screen = (q: number, id: string, question: string, body: ReactNode) => (
-    <div className="story-sheet story-q" data-state={state(q)}>
+    <div className="story-sheet story-q min-w-0" data-state={state(q)}>
       <ProgressBar label="Intake progress" max={3} value={q + 1} caption={`Question ${q + 1} of 3`} />
       <div className="mt-3">
         <QuestionShell copy={{ question }} headingId={id} focusHeading={false} keyHint={false} onBack={noop} onContinue={noop}>{body}</QuestionShell>
@@ -200,7 +200,9 @@ function IntakeScene({ play, reduced }: Scene) {
     </div>
   );
   return (
-    <div className="absolute inset-0 grid content-start px-[clamp(10px,3vw,28px)] pt-4">
+    // One column no wider than the window (minmax(0, 1fr)): without it the grid takes the widest question's natural
+    // width and, on a phone, the screens overflow the window and get cut off.
+    <div className="absolute inset-0 grid grid-cols-[minmax(0,1fr)] content-start px-[clamp(10px,3vw,28px)] pt-4">
       {screen(0, "story-q-school", COPY.school.question,
         <SingleChoice numberKeys={false} labelledBy="story-q-school" choices={schools} value={beat >= 1 ? "rutgers-nb" : undefined} onSelect={noop} />)}
       {screen(1, "story-q-goal", COPY.track.question,
@@ -244,6 +246,9 @@ function MapScene({ plan }: Scene & { plan: Plan }) {
     return mapModel(plan, outcomeText(SAMPLE_ANSWERS.trackId), shown);
   }, [plan]);
   const root = useRef<HTMLDivElement>(null);
+  // Where the goal's name is drawn, so the corners frame it: centred under the river on a wide map, beside the goal's
+  // dot on a phone's one-sided map. Measured with the map's own layout (getBBox, untouched by any animation).
+  const [goal, setGoal] = useState<CSSProperties | null>(null);
   // Each piece's delay follows how far down the map it sits, so the drawing runs from now to the goal. Measured after
   // layout and again if the map re-lays itself out (a new width), never per frame.
   useEffect(() => {
@@ -259,6 +264,14 @@ function MapScene({ plan }: Scene & { plan: Plan }) {
         el.style.setProperty("--d", at(el, el.tagName === "circle" ? 260 : 0));
       });
       box.querySelectorAll<HTMLElement>("li > *").forEach((el) => el.style.setProperty("--d", at(el, 200)));
+      const lines = [...svg.querySelectorAll<SVGTextElement>(':scope > text[font-weight="700"]')].filter((t) => typeof t.getBBox === "function").map((t) => t.getBBox());
+      const host = svg.parentElement as HTMLElement | null;
+      if (lines.length && host) {
+        const l = Math.min(...lines.map((r) => r.x)), r = Math.max(...lines.map((r) => r.x + r.width));
+        const t = Math.min(...lines.map((r) => r.y)), b = Math.max(...lines.map((r) => r.y + r.height));
+        const pad = 12;
+        setGoal({ left: host.offsetLeft + l - pad, top: host.offsetTop + t - pad, width: r - l + pad * 2, height: b - t + pad * 2 });
+      }
     };
     time();
     const ro = typeof ResizeObserver === "function" ? new ResizeObserver(time) : null;
@@ -266,9 +279,9 @@ function MapScene({ plan }: Scene & { plan: Plan }) {
     return () => ro?.disconnect();
   }, [model]);
   return (
-    <div ref={root} className="story-map px-[clamp(8px,3vw,32px)] pt-6 pb-8">
+    <div ref={root} className="story-map relative px-[clamp(8px,3vw,32px)] pt-6 pb-8">
       <ConfluenceMap model={model} label="The sample plan as a confluence" />
-      <Corners at={CALLOUT[2]} className="pointer-events-none mx-auto -mt-16 h-16 w-[min(70%,420px)]"><span /></Corners>
+      {goal && <Corners at={CALLOUT[2]} className="pointer-events-none !absolute" style={goal}><span /></Corners>}
     </div>
   );
 }
