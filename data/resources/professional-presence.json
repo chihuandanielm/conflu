@@ -31,9 +31,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-02",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -67,10 +68,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "blocked",
         "checkedOn": "2026-12-02",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 999,
+        "note": "Site refused the automated check (HTTP 999); open it by hand."
       },
       "tags": [],
       "campuses": [
@@ -810,9 +811,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-02",
-        "httpStatus": 200
+        "httpStatus": null,
+        "note": "Site refused the automated check (timed out); open it by hand."
       },
       "tags": []
     },
@@ -1118,10 +1120,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-02",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },

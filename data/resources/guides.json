@@ -924,9 +924,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-02",
-        "httpStatus": 200
+        "httpStatus": null,
+        "note": "Site refused the automated check (UND_ERR_HEADERS_OVERFLOW); open it by hand."
       },
       "tags": [
         "guide"
@@ -1314,10 +1315,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-02",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "httpStatus": 200,
+        "finalUrl": "https://writingcenter.unc.edu/tips-and-tools/honors-theses/"
       },
       "tags": [
         "guide"
