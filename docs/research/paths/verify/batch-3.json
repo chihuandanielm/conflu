@@ -1,0 +1,608 @@
+[
+ {
+  "id": "civil-infrastructure-engineering",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm",
+    "result": "partial",
+    "note": "Direct fetch blocked (bls.gov not in session network); page content read via search results. Bachelor's in civil engineering typical and state license to serve the public: confirmed. Pay/growth cited are the superseded 2024 edition: current OOH shows $100,840 (May 2025), +6% 2025-35, ~23,600 openings/yr."
+   },
+   {
+    "url": "https://cee.rutgers.edu/civil-engineering-undergraduate-program-0",
+    "result": "unreachable",
+    "note": "Not fetched (network). Rutgers program page; does not count as outcome evidence anyway."
+   },
+   {
+    "url": "https://soe.rutgers.edu/oas/eit",
+    "result": "partial",
+    "note": "Seen in search results. Its 'FE offered each semester (Oct/April)' wording is outdated: the FE is computer-based and offered year-round at Pearson VUE centers; NJ board no longer requires pre-approval, candidates register with NCEES."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/environmental-engineers.htm",
+    "result": "unreachable",
+    "note": "Not confirmed; $104,170 / +4% are 2024-edition figures and almost certainly superseded by the May 2025 / 2025-35 edition."
+   },
+   {
+    "url": "https://yp.ieee.org/pe-certification",
+    "result": "unreachable",
+    "note": "Not fetched. Licensure sequence FE -> EIT -> 4 yrs -> PE is consistent with NJ code (N.J.A.C. 13:40-2.2: four years of experience to sit for the PE)."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/management/construction-managers.htm",
+    "result": "partial",
+    "note": "(merged construction-management source) Seen via search: current OOH $114,990 (May 2025), +9% 2025-35, ~49,700 openings/yr; large firms 'may prefer' construction experience plus a construction-related bachelor's. Cited $106,980 (May 2024) is superseded."
+   },
+   {
+    "url": "https://www.agc.org/index.php/connect/chapters/student-chapters",
+    "result": "unreachable",
+    "note": "Not fetched (network). Resource lead only; Rutgers AGC/CMAA chapter still unconfirmed."
+   },
+   {
+    "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-40/subchapter-2/section-13-40-2-2/",
+    "result": "ok",
+    "note": "Added by verifier (search result): NJ requires four years of experience to sit for the PE exam."
+   },
+   {
+    "url": "https://njconsumeraffairs.gov/pels/Pages/FAQ.aspx",
+    "result": "ok",
+    "note": "Added by verifier (search result): NJ board no longer requires registration/approval before the FE and PE; register with NCEES."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "civil engineers median $99,590 (May 2024); +5% 2024-34",
+    "now": "civil engineers median $100,840 (May 2025); +6% 2025-35 (faster than average), about 23,600 openings a year",
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm"
+   },
+   {
+    "field": "pay (construction track)",
+    "was": "construction managers median $106,980 (May 2024), +9% 2024-34",
+    "now": "construction managers median $114,990 (May 2025), +9% 2025-35 (much faster than average)",
+    "url": "https://www.bls.gov/ooh/management/construction-managers.htm"
+   },
+   {
+    "field": "pay (environmental engineers)",
+    "was": "$104,170 (May 2024), +4%",
+    "now": "drop or re-confirm against the current (May 2025) OOH edition; not confirmed by verifier",
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/environmental-engineers.htm"
+   },
+   {
+    "field": "collegeMilestones (FE)",
+    "was": "Take the FE exam in the last term before graduating (offered in NJ each semester)",
+    "now": "Take the FE exam in the final year (computer-based, year-round at Pearson VUE; register directly with NCEES, no NJ board pre-approval)",
+    "url": "https://njconsumeraffairs.gov/pels/Pages/FAQ.aspx"
+   },
+   {
+    "field": "entryRoute",
+    "was": "about four years of supervised experience under a PE, then the PE exam",
+    "now": "NJ: four years of progressive engineering experience to sit for the PE exam (N.J.A.C. 13:40-2.2), then licensure",
+    "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-40/subchapter-2/section-13-40-2-2/"
+   },
+   {
+    "field": "construction track recruiterFocus",
+    "was": "large firms prefer a construction degree + experience",
+    "now": "large firms may prefer construction experience plus a construction-related bachelor's; small-project managers may enter with an associate's plus experience",
+    "url": "https://www.bls.gov/ooh/management/construction-managers.htm"
+   }
+  ],
+  "payCheck": "Civil engineers $100,840 median, May 2025; +6% 2025-35 (BLS OOH, read via search results, https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm). Construction managers $114,990, May 2025; +9% 2025-35 (https://www.bls.gov/ooh/management/construction-managers.htm). O*NET unreachable from this session.",
+  "notes": "Merge with construction-management is sound: same major (CE with CM option), and the construction track is a sub-route (no license, OSHA 30, field internships). Keep it as a named track in milestones. Only two independent orgs hold up (BLS + NJ licensing board/code); the Rutgers pages do not count. Mechanical-engineering crossover is fine; Environmental Sciences and Urban Planning crossovers should be worded as adjacent roles (no PE), which the entry already does. No duplicate of existing paths."
+ },
+ {
+  "id": "content-technical-writing",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/media-and-communication/technical-writers.htm",
+    "result": "ok",
+    "note": "Read via search results (bls.gov fetch blocked). $90,390 median May 2025; +1% 2025-35, slower than average; ~46,400 jobs 2025; bachelor's typical; employers generally prefer a bachelor's in English, communications, journalism or related; technical subject knowledge helps."
+   },
+   {
+    "url": "https://www.stc.org/?p=57327",
+    "result": "ok",
+    "note": "Seen via search: STC board dissolved chapters on Feb 3, 2025 for a Chapter 7 bankruptcy; FAQ says the CPTC certification program has ceased operations."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/media-and-communication/editors.htm",
+    "result": "partial",
+    "note": "Seen via search: editors typically need a bachelor's in English/communications/journalism. The 'other backgrounds with strong writing skills' claim was not seen. Same organization as the first source (BLS)."
+   },
+   {
+    "url": "https://english.rutgers.edu/academics/undergraduate-91/internships.html",
+    "result": "unreachable",
+    "note": "Not fetched (network). Rutgers department page; does not count as outcome evidence."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/field-of-degree/english/english-field-of-degree.htm",
+    "result": "ok",
+    "note": "Added by verifier (search result): editors and writers/authors are among top occupations for English degree holders (2023 data). Technical writers not in the excerpt."
+   },
+   {
+    "url": "https://www.amacad.org/node/32296",
+    "result": "partial",
+    "note": "Added by verifier: Humanities Indicators (American Academy of Arts and Sciences) counts technical writers (48,900, 2015 ACS) among humanities-related occupations. Old data and counts, not shares."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "recruiterFocus",
+    "was": "subject knowledge (software, science, engineering) is a plus per BLS",
+    "now": "keep, and add: BLS says employers generally prefer a bachelor's in English, communications, journalism or a related field, plus technical subject knowledge",
+    "url": "https://www.bls.gov/ooh/media-and-communication/technical-writers.htm"
+   },
+   {
+    "field": "roles",
+    "was": "includes medical/regulatory writer and instructional designer",
+    "now": "keep technical writer, documentation, UX/content writer, proposal writer; flag medical/regulatory writing as a science-major variant and drop instructional designer (separate education/ID route, often a master's), or the plan will mix hiring processes",
+    "url": "https://www.bls.gov/ooh/media-and-communication/technical-writers.htm"
+   },
+   {
+    "field": "pay",
+    "was": "+1% 2025-35",
+    "now": "confirmed; add that content writing/strategy has no BLS category, so the pay line applies only to technical writers",
+    "url": "https://www.bls.gov/ooh/media-and-communication/technical-writers.htm"
+   }
+  ],
+  "payCheck": "Technical writers $90,390 median, May 2025; +1% 2025-35 (BLS OOH, read via search results, https://www.bls.gov/ooh/media-and-communication/technical-writers.htm). O*NET unreachable.",
+  "notes": "Second independent source is thin (Humanities Indicators, 2015 counts). STC/CPTC fact confirmed. Overlap: check against the new publishing-editing path (same majors, writing-sample gate); the split is defensible (docs/software vs. publishing houses) but the lead should make the boundary explicit. Also borders ux-design (UX writing). Resource leads (Write the Docs, Google tech writing course, Rutgers Writing Program) are unverified by the researcher and by me."
+ },
+ {
+  "id": "animation-illustration",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
+    "result": "ok",
+    "note": "Read via search results (bls.gov fetch blocked). $102,030 median May 2025; little or no change (0%) 2025-35; ~51,900 jobs 2025. Bachelor's/portfolio details not seen in the snippet but are long-standing OOH content."
+   },
+   {
+    "url": "https://camden.rutgers.edu/academics/concentration/programs/graphic-design-visual-arts-bfa",
+    "result": "unreachable",
+    "note": "Not fetched (network). Program page; not outcome evidence."
+   },
+   {
+    "url": "https://www.masongross.rutgers.edu/degrees-programs/art-design/programs",
+    "result": "unreachable",
+    "note": "Not fetched (network). Animation minor claim unconfirmed; program page, not outcome evidence."
+   },
+   {
+    "url": "https://www.adobe.com/ai/research/202606/economic-state-of-creative-professions.html",
+    "result": "partial",
+    "note": "Exists (June 2026, seen in search). It re-analyses BLS data on animators; it is not independent evidence of where art graduates go, and its +4.2% 2024-34 conflicts with the current BLS 0% for 2025-35. Do not show it on the site."
+   },
+   {
+    "url": "https://www.finearts.utah.edu/alumni/about-our-alumni",
+    "result": "partial",
+    "note": "Added by verifier: SNAAP alumni survey results for one university list illustrator among the top 10 occupations of arts alumni. One-school sample; animators not broken out."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "little or no change projected 2025-35, about 4,200 openings a year",
+    "now": "$102,030 (May 2025) and little or no change 2025-35 confirmed; openings figure not confirmed. Add: this median is for salaried animators/VFX artists; freelance illustrators are counted under BLS craft and fine artists, which pay much less, so do not present $102k as typical for illustration",
+    "url": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm"
+   },
+   {
+    "field": "evidence",
+    "was": "Adobe 2026 analysis (+4.2% 2024-34)",
+    "now": "drop from site-facing facts; conflicts with current BLS projection",
+    "url": "https://www.adobe.com/ai/research/202606/economic-state-of-creative-professions.html"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "start the Mason Gross animation minor",
+    "now": "verify the minor exists before showing it (not confirmed this session)",
+    "url": "https://www.masongross.rutgers.edu/degrees-programs/art-design/programs"
+   }
+  ],
+  "payCheck": "Special effects artists and animators $102,030 median, May 2025; little or no change (0%) 2025-35 (BLS OOH via search results, https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm). O*NET unreachable.",
+  "notes": "Second source is weak (SNAAP via one university). Recruiter priorities rest only on BLS. Overlap: the role list includes game art, which belongs to the new game-interactive-media path, and motion graphics, which borders graphic-brand-design; the lead should drop 'Game art' from roles or cross-link. Reel/portfolio gate distinguishes it from graphic design, so keep separate. Majors and bridges are plausible."
+ },
+ {
+  "id": "commercial-banking-credit",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm",
+    "result": "partial",
+    "note": "bls.gov fetch blocked; search snippets still showed the 2024 edition ($74,180, May 2024). Secondary sites citing BLS give $76,690 (May 2025) and +1% 2025-35, ~283,000 jobs; not confirmed on an official page. Education/on-the-job training and mortgage NMLS licensing claims are standard OOH content but not re-read."
+   },
+   {
+    "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/leadership-management",
+    "result": "unreachable",
+    "note": "Not fetched (network). Rutgers program page; not outcome evidence."
+   },
+   {
+    "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/real-estate-concentration",
+    "result": "unreachable",
+    "note": "Not fetched (network). Rutgers program page; not outcome evidence."
+   },
+   {
+    "url": "https://jobs.citizensbank.com/job/chicago/2027-commercial-banker-development-program-associate/288/99762918448",
+    "result": "ok",
+    "note": "Added by verifier (search result): Citizens Commercial Banker Development Program hires graduating undergrads into a credit analyst role after training; min GPA 3.2 (3.5 preferred); no required major named."
+   },
+   {
+    "url": "https://www.key.com/about/careers/students-and-graduates/analysts/ccu-analyst.html",
+    "result": "ok",
+    "note": "Added by verifier (search result): KeyBank Commercial Credit Analyst Program trains graduates in underwriting and portfolio management through classroom training and rotations."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "loan officers median $74,180 (May 2024); 2% growth 2024-34; about 20,300 openings a year",
+    "now": "update to the current OOH edition: secondary sources citing BLS give $76,690 (May 2025) and +1% 2025-35; lead must confirm on bls.gov or O*NET (13-2072.00) before publishing",
+    "url": "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm"
+   },
+   {
+    "field": "recruiterFocus",
+    "was": "Banks look for accounting and financial-statement skills, Excel, and a finance-related internship",
+    "now": "add: bank credit programs set GPA screens (e.g. Citizens minimum 3.2, 3.5 preferred) and hire a year ahead (graduating class recruited the prior year)",
+    "url": "https://jobs.citizensbank.com/job/chicago/2027-commercial-banker-development-program-associate/288/99762918448"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "Senior fall: apply to bank credit-analyst and commercial banking development programs",
+    "now": "Junior year: apply for credit/commercial banking summer internships (these feed the full-time programs); senior fall: full-time program applications",
+    "url": "https://ieor.berkeley.edu/jobs/2023-credit-analyst-summer-intern-early-careers-undergraduate-at-u-s-bank/"
+   },
+   {
+    "field": "roles",
+    "was": "includes mortgage loan officer and branch management trainee",
+    "now": "keep the credit-analyst/commercial-banking core; mark mortgage loan officer (commission sales, NMLS license) and branch trainee as separate, lower-barrier variants so the plan does not mix them",
+    "url": "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm"
+   }
+  ],
+  "payCheck": "Not confirmed on an official BLS/O*NET page this session (both hosts blocked). Researcher's $74,180 (May 2024) is from the superseded edition; secondary sources give $76,690 (May 2025), +1% 2025-35.",
+  "notes": "Still no source showing which majors these programs draw from; finance/accounting/economics is plausible but unproven. The distinct hiring process (bank credit training programs) justifies a separate path from corporate-finance and investment-banking. Crossovers: math/statistics to credit risk analytics is plausible; political-science/history only via branch trainee route, which is weak."
+ },
+ {
+  "id": "paralegal-legal-services",
+  "verdict": "merge-into:law-school",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm",
+    "result": "partial",
+    "note": "bls.gov fetch blocked; search snippets showed $61,010 (May 2024), little or no change 2024-34, ~40,800 openings/yr; some employers prefer a bachelor's, others accept a high school diploma plus experience. The researcher's $62,890 (May 2025) could not be confirmed, and the entry pairs a May 2025 wage with a 2024-34 projection (mixed editions)."
+   },
+   {
+    "url": "https://www.montclair.edu/chss/?p=18797",
+    "result": "ok",
+    "note": "Seen via search: Montclair State's paralegal program is ABA-approved and has a post-baccalaureate certificate. Program page, not outcome evidence; page dates from 2018."
+   },
+   {
+    "url": "https://www.mccc.edu/programs/parlgl_aas/academic_cert.shtml",
+    "result": "ok",
+    "note": "Seen via search: Mercer County CC Paralegal Certificate of Proficiency requires a prior associate or bachelor's and is ABA-approved. Program page, not outcome evidence."
+   },
+   {
+    "url": "https://www.rcsj.edu/programs/paralegal/",
+    "result": "partial",
+    "note": "Exists (search result) but appears to be an AAS, not a post-bacc certificate; entryRoute lists RCSJ Gloucester among post-bacc certificates, which is not confirmed."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "median $62,890 (May 2025); little or no change 2024-34",
+    "now": "confirmed only: $61,010 (May 2024), little or no change 2024-34, ~40,800 openings/yr. Use one OOH edition consistently; confirm May 2025 / 2025-35 on bls.gov or O*NET (23-2011.00) before publishing",
+    "url": "https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm"
+   },
+   {
+    "field": "recruiterFocus",
+    "was": "Employers prefer a paralegal certificate or a bachelor's; some accept experience instead",
+    "now": "Some employers prefer a bachelor's; others accept a high school diploma plus experience; a certificate helps (BLS wording)",
+    "url": "https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm"
+   },
+   {
+    "field": "entryRoute",
+    "was": "post-baccalaureate ABA-approved certificates exist (Montclair State, Mercer CCC, RCSJ Gloucester)",
+    "now": "Montclair State and Mercer CCC confirmed; RCSJ appears to be an associate degree, drop it from the post-bacc list; point students to the ABA approved-program directory",
+    "url": "https://www.mccc.edu/programs/parlgl_aas/academic_cert.shtml"
+   }
+  ],
+  "payCheck": "Not confirmed for May 2025. Confirmed via search: $61,010 median, May 2024; little or no change 2024-34 (https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm). O*NET unreachable.",
+  "notes": "Only one independent source (BLS) for where graduates go; the NJ program pages describe training, not outcomes. The researcher's own framing ('often taken as a 1-2 year job before law school') and the thin milestones (3 items) make it a better fit as a step inside law-school (a 'work first as a paralegal' variant with the post-bacc certificate option). If the lead wants it standalone, it needs a second outcome source (e.g. NALA/NFPA survey or LSAC data on pre-law work experience) before shipping."
+ },
+ {
+  "id": "electrical-hardware-semiconductors",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+    "result": "partial",
+    "note": "Read via search results (fetch blocked). Current edition: electrical engineers $120,630 and electronics engineers (except computer) $130,220 median, May 2025; +8% 2025-35 (much faster than average); 297,900 jobs 2025. Cited $118,780 / +7% 2024-34 are superseded."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/computer-hardware-engineers.htm",
+    "result": "partial",
+    "note": "Only the 2024 figure ($155,020) surfaced; May 2025 / 2025-35 values not confirmed."
+   },
+   {
+    "url": "https://ece.rutgers.edu/undergraduate-overview",
+    "result": "unreachable",
+    "note": "Not fetched (network). Program page; not outcome evidence."
+   },
+   {
+    "url": "https://www.semiconductors.org/chipping-away-assessing-and-addressing-the-labor-market-gap-facing-the-u-s-semiconductor-industry/",
+    "result": "ok",
+    "note": "Seen via search (SIA with Oxford Economics, July 2023): ~67,000 of ~115,000 new chip jobs by 2030 at risk of going unfilled; of those, ~39% technicians, ~35% engineers with four-year degrees or computer scientists, ~26% master's/PhD engineers."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "electrical and electronics engineers median $118,780 (May 2024), +7% 2024-34",
+    "now": "electrical engineers $120,630, electronics engineers $130,220 (May 2025); electrical and electronics engineers +8% 2025-35, much faster than average",
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+   },
+   {
+    "field": "pay (hardware)",
+    "was": "computer hardware engineers median $155,020 (May 2024), +7% 2024-34",
+    "now": "not confirmed for the current edition; re-check on bls.gov / O*NET 17-2061.00 or drop",
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/computer-hardware-engineers.htm"
+   },
+   {
+    "field": "evidence (SIA)",
+    "was": "35% engineers with 4-year degrees or CS",
+    "now": "keep, phrased as: of the ~67,000 at-risk jobs, about 35% are engineers with four-year degrees or computer scientists and 26% need a master's or PhD (supports 'MS common for chip design')",
+    "url": "https://www.semiconductors.org/chipping-away-assessing-and-addressing-the-labor-market-gap-facing-the-u-s-semiconductor-industry/"
+   }
+  ],
+  "payCheck": "Electrical engineers $120,630; electronics engineers $130,220 (May 2025); +8% 2025-35 (BLS OOH via search results). Hardware engineers not confirmed. O*NET unreachable.",
+  "notes": "Recruiter priorities (projects, Verilog/embedded C, GPA, MS for chip design) are reasonable but have no cited employer/professional source; mark as researcher judgment or source them. Majors and bridges are plausible (physics and ChemE into process/test is well established). Distinct from software-engineering and mechanical-design; not a duplicate. Borders aerospace-defense (shared ECE majors) but hiring differs."
+ },
+ {
+  "id": "aerospace-defense-engineering",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/aerospace-engineers.htm",
+    "result": "partial",
+    "note": "Read via search results (fetch blocked). Current edition: $134,960 median May 2025; +8% 2025-35 (much faster than average); ~3,800 openings/yr; 68,700 jobs 2025. Defense-related work may need a security clearance: confirmed. Cited $134,830 / +6% 2024-34 are superseded."
+   },
+   {
+    "url": "https://mae.rutgers.edu/news/rutgers-becomes-first-public-university-new-jersey-offer-aerospace-engineering-degree",
+    "result": "unreachable",
+    "note": "Not fetched (network). Rutgers news page; the employer names are not outcome evidence."
+   },
+   {
+    "url": "https://www.army.mil/article/293246",
+    "result": "unreachable",
+    "note": "Not fetched (network). The SMART program itself is confirmed active via search: 2027-28 cycle opened Aug 1, 2026 and closes Dec 4, 2026 (first Friday of December); includes summer internships at a DoD facility and civilian employment after graduation. Picatinny cohort detail not re-confirmed."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "aerospace engineers median $134,830 (May 2024), +6% 2024-34",
+    "now": "aerospace engineers median $134,960 (May 2025), +8% 2025-35, much faster than average",
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/aerospace-engineers.htm"
+   },
+   {
+    "field": "collegeMilestones (SMART)",
+    "was": "Apply for the DoD SMART scholarship or a DoD lab internship by sophomore/junior year",
+    "now": "Apply for SMART in the fall (deadline the first Friday of December, e.g. Dec 4, 2026 for 2027-28) of freshman, sophomore or junior year; it carries a post-graduation DoD civilian service commitment; ROTC/future military commitments are ineligible (per secondary summaries, confirm at smartscholarship.org)",
+    "url": "https://engineering.purdue.edu/AAE/academics/graduate/Announcements/funding-FA26/FA26-SMART_Scholarship-for-Service_program"
+   },
+   {
+    "field": "naming",
+    "was": "DoD",
+    "now": "The department now also uses the name Department of War (SMART pages say DoW); the site should name both so students recognise postings",
+    "url": "https://drexel.edu/pennoni/urep/fellowships/finding-fellowships/dod-smart"
+   },
+   {
+    "field": "entryRoute",
+    "was": "US citizenship and a security clearance for many defense roles",
+    "now": "keep; clarify that clearances require US citizenship and the employer sponsors the clearance after an offer (students cannot obtain one themselves)",
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/aerospace-engineers.htm"
+   }
+  ],
+  "payCheck": "Aerospace engineers $134,960 median, May 2025; +8% 2025-35 (BLS OOH via search results, https://www.bls.gov/ooh/architecture-and-engineering/aerospace-engineers.htm). O*NET unreachable.",
+  "notes": "Second independent source is a DoD program, which shows the route into federal labs rather than general aerospace hiring; acceptable but thin. Recruiter priorities have no cited employer source. Overlaps with mechanical-design (which already lists aerospace) and electrical-hardware; separation is justified by clearance-gated defense hiring. Lead might rename to make the defense/clearance angle the distinguishing feature, and should edit mechanical-design's description so both don't claim aerospace."
+ },
+ {
+  "id": "healthcare-administration",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm",
+    "result": "ok",
+    "note": "Read via search results (fetch blocked). $123,860 median May 2025; +24% 2025-35, much faster than average; ~62,300 openings/yr; 640,400 jobs 2025. Matches the entry."
+   },
+   {
+    "url": "https://ache.org/about-ache/our-story/our-commitments/policy-statements/appropriate-preparation-for-positions",
+    "result": "unreachable",
+    "note": "Not fetched (network); not re-confirmed by search. ACHE's long-standing position (bachelor's for some entry and middle-management roles, master's for executive levels) is consistent with the claim."
+   },
+   {
+    "url": "https://www.ache.org/membership/health-management-careers/getting-started",
+    "result": "unreachable",
+    "note": "Not fetched (network)."
+   },
+   {
+    "url": "https://bloustein.rutgers.edu/health-administration-leadership-and-public-service/",
+    "result": "unreachable",
+    "note": "Not fetched. Program page; not outcome evidence."
+   },
+   {
+    "url": "https://www.policy.rutgers.edu/undergraduate/undergraduate-internships/",
+    "result": "unreachable",
+    "note": "Not fetched. The 'required internship, 100+ credits' milestone is unverified this session."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/field-of-degree/healthcare-and-related/healthcare-and-related-field-of-degree.htm",
+    "result": "unreachable",
+    "note": "Not fetched; same organization as BLS OOH anyway."
+   },
+   {
+    "url": "https://www.beckershospitalreview.com/workforce/10-fastest-growing-healthcare-jobs-ranked/",
+    "result": "ok",
+    "note": "Added by verifier (search result): repeats the BLS 2025-35 figure (24.2%, 155,100 new jobs); corroboration only, not independent data."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "(bls.gov could not be fetched; figure read from search results)",
+    "now": "$123,860 (May 2025), +24% 2025-35 confirmed; keep the note that this is a manager median and entry analyst/coordinator roles pay much less",
+    "url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "Bloustein Professional Practice Internship (required for the HA major, 100+ credits)",
+    "now": "verify the requirement and credit threshold on the Bloustein page before showing; unverified this session",
+    "url": "https://www.policy.rutgers.edu/undergraduate/undergraduate-internships/"
+   }
+  ],
+  "payCheck": "Medical and health services managers $123,860 median, May 2025; +24% 2025-35 (BLS OOH via search results, https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm). O*NET unreachable.",
+  "notes": "Two independent orgs (BLS, ACHE) hold up on content even though ACHE pages could not be reopened. Strong path with a large student pool. Overlap with public-health-practice is real (same public-health majors) but the hiring process (hospital operations, revenue cycle, MHA/fellowship) differs; keep separate and cross-link. Crossover majors and bridges are plausible."
+ },
+ {
+  "id": "registered-dietitian",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.cdrnet.org/graduatedegree",
+    "result": "partial",
+    "note": "Not fetched (network). Rule confirmed via search: CDR graduate-degree requirement for the RDN exam from Jan 1, 2024 (CDR FAQ PDF and university pages); those who established eligibility before then are exempt."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm",
+    "result": "partial",
+    "note": "Read via search results (fetch blocked). Current edition: $76,400 median May 2025; +8% 2025-35, much faster than average; 86,300 jobs 2025. Cited $73,850 (May 2024) / +6% 2024-34 are superseded."
+   },
+   {
+    "url": "https://nutrition.rutgers.edu/dietetics-option/steps-to-rdn.html",
+    "result": "unreachable",
+    "note": "Not fetched (network). Program page."
+   },
+   {
+    "url": "https://shp.rutgers.edu/nutrition-sciences/master-of-science-clinical-nutrition-future-dietitian/",
+    "result": "unreachable",
+    "note": "Not fetched (network). Program page."
+   },
+   {
+    "url": "https://www.unr.edu/nutrition/dietetics/requirements",
+    "result": "partial",
+    "note": "Not fetched. The 1,000-hour minimum is confirmed by other search results (UNLV, ACEND pathway descriptions): minimum 1,000 hours of ACEND-accredited supervised practice."
+   },
+   {
+    "url": "https://njconsumeraffairs.gov/dan/Pages/FAQ.aspx",
+    "result": "ok",
+    "note": "Added by verifier (search result): NJ passed the Dietitian/Nutritionist Licensing Act (P.L.2019, c.331), but the Division of Consumer Affairs says licensure is not available yet; the board is drafting regulations. The statute references 1,200 supervised hours for the NJ license."
+   },
+   {
+    "url": "https://CDRnet.org/vault/2459/web//Graduate Degree Registration Eligibility Requirement FAQ November 2023[60].pdf",
+    "result": "ok",
+    "note": "Added by verifier (search result): CDR FAQ on the graduate-degree requirement and grandfathering."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "median $73,850 (May 2024); +6% 2024-34",
+    "now": "median $76,400 (May 2025); +8% 2025-35, much faster than average",
+    "url": "https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm"
+   },
+   {
+    "field": "entryRoute (NJ licensure)",
+    "was": "then the CDR registration exam and state licensure (NJ licenses dietitians)",
+    "now": "then the CDR exam (RDN credential). NJ passed a licensing law in 2019 but, per the Division of Consumer Affairs, licenses are not yet being issued while regulations are drafted; when they are, the statute references 1,200 supervised hours. Say 'NJ licensure pending' and re-check before launch",
+    "url": "https://njconsumeraffairs.gov/dan/Pages/FAQ.aspx"
+   },
+   {
+    "field": "entryRoute (program types)",
+    "was": "an ACEND-accredited didactic program (DPD) or coordinated program, a graduate degree, about 1,000+ hours",
+    "now": "two main routes: (a) DPD bachelor's, then a dietetic internship plus a master's (separately or combined), or (b) an ACEND graduate program that combines coursework and 1,000+ supervised hours (some do not require a DPD). Minimum 1,000 supervised hours",
+    "url": "https://www.unlv.edu/sites/default/files/media/document/2023-02/Requirements-and-Process-to-Become-an-RDN.pdf"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "After: pass the CDR exam; apply for state license",
+    "now": "After: pass the CDR exam; NJ license once the board opens applications (pending)",
+    "url": "https://njconsumeraffairs.gov/dan/Pages/FAQ.aspx"
+   }
+  ],
+  "payCheck": "Dietitians and nutritionists $76,400 median, May 2025; +8% 2025-35 (BLS OOH via search results, https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm). O*NET unreachable.",
+  "notes": "The NJ licensure claim was wrong as stated and is the most important fix. Independent sources: BLS and CDR/ACEND (professional body); NJ DCA adds a third on licensure. Majors fine; Food Science as a typical major is a stretch (it is a crossover unless the student adds DPD coursework). Overlaps lightly with allied-health and public-health-practice; distinct credential route, keep separate."
+ },
+ {
+  "id": "clinical-lab-science",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm",
+    "result": "partial",
+    "note": "Read via search results (fetch blocked); still showed the 2024 edition: $61,890 (May 2024), +2% 2024-34 slower than average, ~22,600 openings/yr (not 24,000); bachelor's typical for technologists; some states require licensure. A May 2025 figure ($62,930) appears only on a staffing site; unconfirmed."
+   },
+   {
+    "url": "https://www.ascp.org/boc/explore-credentials/view-all-credentials/MLS",
+    "result": "unreachable",
+    "note": "Not fetched (network). Route 1 (bachelor's + NAACLS-accredited MLS program) is the standard ASCP BOC MLS route; search results confirm employers typically require ASCP BOC or equivalent certification."
+   },
+   {
+    "url": "https://shp.rutgers.edu/bs-medical-laboratory-science/",
+    "result": "unreachable",
+    "note": "Not fetched (network). The $75,000 average start and 100% employment are program self-reports; unverified, do not show without re-checking."
+   },
+   {
+    "url": "https://catalogs.rutgers.edu/generated/shp_current/pg76.html",
+    "result": "unreachable",
+    "note": "Not fetched (network). Joint BS with partner institutions / post-bacc route unverified this session."
+   },
+   {
+    "url": "https://www.udel.edu/content/dam/udelImages/chs/Documents/MMS/CHS_MLS-State-Licensure_2026.pdf",
+    "result": "ok",
+    "note": "Added by verifier (search result, updated July 2026): New Jersey does not require personnel licensure; New York, Hawaii, Louisiana, Montana, Nevada, North Dakota, Tennessee and others do."
+   },
+   {
+    "url": "https://ascls.org/?p=197",
+    "result": "ok",
+    "note": "Added by verifier: ASCLS personnel-licensure state list (CA, HI, FL, NY, ND, TN, LA, NV, WV, MT); NJ not included. NJ licenses lab facilities, not staff (nj.gov/health/phel)."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "entryRoute",
+    "was": "some states license lab staff (NJ: verify)",
+    "now": "NJ does not license lab personnel (it licenses labs); ASCP BOC MLS certification is the practical requirement. New York does require a state license, which matters for NYC-area jobs",
+    "url": "https://www.udel.edu/content/dam/udelImages/chs/Documents/MMS/CHS_MLS-State-Licensure_2026.pdf"
+   },
+   {
+    "field": "outcome",
+    "was": "license",
+    "now": "certification (ASCP BOC) rather than license for NJ; keep 'license' only if the site's outcome enum has no certification value, and explain in text",
+    "url": "https://ascls.org/?p=197"
+   },
+   {
+    "field": "pay",
+    "was": "median $61,890 (May 2024); +2% 2024-34; about 24,000 openings a year",
+    "now": "confirmed only for the 2024 edition: $61,890 (May 2024), +2% 2024-34, about 22,600 openings a year. Confirm the May 2025 / 2025-35 edition on bls.gov or O*NET (29-2011.00) before publishing",
+    "url": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+   },
+   {
+    "field": "pay (Rutgers claim)",
+    "was": "Rutgers SHP self-reports $75,000 average starting salary and 100% employment",
+    "now": "unverified this session; if shown, label as the program's own claim",
+    "url": "https://shp.rutgers.edu/bs-medical-laboratory-science/"
+   }
+  ],
+  "payCheck": "Not confirmed for May 2025. Confirmed via search: $61,890 median, May 2024; +2% 2024-34; ~22,600 openings/yr (https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm). O*NET unreachable.",
+  "notes": "Path is well defined (NAACLS program + ASCP BOC). The main open question for the site is whether Rutgers-NB SAS/SEBS biology students can use the SHP joint route (researcher flagged it; I could not reach the catalog). The 'sophomore fall: apply' milestone depends on that and must be verified. Small student pool; no duplicate of existing paths (borders medical-devices-biotech and public-health-practice only loosely)."
+ }
+]

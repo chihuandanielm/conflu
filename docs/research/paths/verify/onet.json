@@ -1,0 +1,628 @@
+{
+ "k12-teaching": [
+  {
+   "soc": "25-2031.00",
+   "title": "25-2031.00 - Secondary School Teachers, Except Special and Career/Technical Education",
+   "wage": "(2025) $72,040 annual",
+   "growth": "(2025-2035) Little or no change",
+   "openings": "(2025-2035) 63,500",
+   "url": "https://www.onetonline.org/link/summary/25-2031.00"
+  },
+  {
+   "soc": "25-2021.00",
+   "title": "25-2021.00 - Elementary School Teachers, Except Special Education",
+   "wage": "(2025) $63,970 annual",
+   "growth": "(2025-2035) Little or no change",
+   "openings": "(2025-2035) 87,500",
+   "url": "https://www.onetonline.org/link/summary/25-2021.00"
+  },
+  {
+   "soc": "25-2052.00",
+   "title": "25-2052.00 - Special Education Teachers, Kindergarten and Elementary School",
+   "wage": null,
+   "growth": null,
+   "openings": null,
+   "url": "https://www.onetonline.org/link/summary/25-2052.00"
+  }
+ ],
+ "environmental-consulting": [
+  {
+   "soc": "19-2041.00",
+   "title": "19-2041.00 - Environmental Scientists and Specialists, Including Health",
+   "wage": "(2025) $39.53 hourly, $82,220 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 7,300",
+   "url": "https://www.onetonline.org/link/summary/19-2041.00"
+  }
+ ],
+ "libraries-archives-museums": [
+  {
+   "soc": "25-4022.00",
+   "title": "25-4022.00 - Librarians and Media Collections Specialists",
+   "wage": "(2025) $32.82 hourly, $68,270 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 12,600",
+   "url": "https://www.onetonline.org/link/summary/25-4022.00"
+  },
+  {
+   "soc": "25-4012.00",
+   "title": "25-4012.00 - Curators",
+   "wage": "(2025) $30.49 hourly, $63,420 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 1,600",
+   "url": "https://www.onetonline.org/link/summary/25-4012.00"
+  },
+  {
+   "soc": "25-4011.00",
+   "title": "25-4011.00 - Archivists",
+   "wage": "(2025) $31.03 hourly, $64,550 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 1,100",
+   "url": "https://www.onetonline.org/link/summary/25-4011.00"
+  }
+ ],
+ "performing-arts": [
+  {
+   "soc": "27-2011.00",
+   "title": "27-2011.00 - Actors",
+   "wage": "(2025) $29.05 hourly",
+   "growth": "(2025-2035) Little or no change",
+   "openings": "(2025-2035) 6,300",
+   "url": "https://www.onetonline.org/link/summary/27-2011.00"
+  },
+  {
+   "soc": "27-2042.00",
+   "title": "27-2042.00 - Musicians and Singers",
+   "wage": "(2025) $47.80 hourly",
+   "growth": "(2025-2035) Little or no change",
+   "openings": "(2025-2035) 17,400",
+   "url": "https://www.onetonline.org/link/summary/27-2042.00"
+  }
+ ],
+ "insurance-risk": [
+  {
+   "soc": "13-2053.00",
+   "title": "13-2053.00 - Insurance Underwriters",
+   "wage": "(2025) $39.12 hourly, $81,370 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 6,800",
+   "url": "https://www.onetonline.org/link/summary/13-2053.00"
+  },
+  {
+   "soc": "13-1031.00",
+   "title": "13-1031.00 - Claims Adjusters, Examiners, and Investigators",
+   "wage": "(2025) $37.50 hourly, $78,000 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 20,900",
+   "url": "https://www.onetonline.org/link/summary/13-1031.00"
+  }
+ ],
+ "sports-business": [
+  {
+   "soc": "41-3091.00",
+   "title": "41-3091.00 - Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "wage": "(2025) $33.65 hourly, $69,990 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 115,700",
+   "url": "https://www.onetonline.org/link/summary/41-3091.00"
+  },
+  {
+   "soc": "27-3031.00",
+   "title": "27-3031.00 - Public Relations Specialists",
+   "wage": "(2025) $35.94 hourly, $74,750 annual",
+   "growth": "(2025-2035) Slower than average (1% to 2%)",
+   "openings": "(2025-2035) 23,000",
+   "url": "https://www.onetonline.org/link/summary/27-3031.00"
+  }
+ ],
+ "ai-ml-engineering": [
+  {
+   "soc": "15-2051.00",
+   "title": "15-2051.00 - Data Scientists",
+   "wage": "(2025) $57.80 hourly, $120,230 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 24,800",
+   "url": "https://www.onetonline.org/link/summary/15-2051.00"
+  },
+  {
+   "soc": "15-1252.00",
+   "title": "15-1252.00 - Software Developers",
+   "wage": "(2025) $65.38 hourly, $135,980 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 95,300",
+   "url": "https://www.onetonline.org/link/summary/15-1252.00"
+  }
+ ],
+ "quantitative-finance": [
+  {
+   "soc": "13-2099.01",
+   "title": "13-2099.01 - Financial Quantitative Analysts",
+   "wage": "(2025) $38.99 hourly, $81,100 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 9,400",
+   "url": "https://www.onetonline.org/link/summary/13-2099.01"
+  },
+  {
+   "soc": "15-2041.00",
+   "title": "15-2041.00 - Statisticians",
+   "wage": "(2025) $50.79 hourly, $105,650 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 1,900",
+   "url": "https://www.onetonline.org/link/summary/15-2041.00"
+  }
+ ],
+ "clinical-research": [
+  {
+   "soc": "11-9121.01",
+   "title": "11-9121.01 - Clinical Research Coordinators",
+   "wage": "(2025) $80.39 hourly, $167,220 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 9,200",
+   "url": "https://www.onetonline.org/link/summary/11-9121.01"
+  },
+  {
+   "soc": "19-4021.00",
+   "title": "19-4021.00 - Biological Technicians",
+   "wage": "(2025) $27.65 hourly, $57,510 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 9,400",
+   "url": "https://www.onetonline.org/link/summary/19-4021.00"
+  }
+ ],
+ "food-science-industry": [
+  {
+   "soc": "19-1012.00",
+   "title": "19-1012.00 - Food Scientists and Technologists",
+   "wage": "(2025) $42.65 hourly, $88,720 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 1,000",
+   "url": "https://www.onetonline.org/link/summary/19-1012.00"
+  },
+  {
+   "soc": "19-4013.00",
+   "title": "19-4013.00 - Food Science Technicians",
+   "wage": "(2025) $25.06 hourly, $52,130 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 3,000",
+   "url": "https://www.onetonline.org/link/summary/19-4013.00"
+  }
+ ],
+ "genetic-counseling": [
+  {
+   "soc": "29-9092.00",
+   "title": "29-9092.00 - Genetic Counselors",
+   "wage": "(2025) $48.09 hourly, $100,040 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 300",
+   "url": "https://www.onetonline.org/link/summary/29-9092.00"
+  }
+ ],
+ "actuarial": [
+  {
+   "soc": "15-2011.00",
+   "title": "15-2011.00 - Actuaries",
+   "wage": "(2025) $62.50 hourly, $130,000 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 1,500",
+   "url": "https://www.onetonline.org/link/summary/15-2011.00"
+  }
+ ],
+ "graphic-brand-design": [
+  {
+   "soc": "27-1024.00",
+   "title": "27-1024.00 - Graphic Designers",
+   "wage": "(2025) $30.27 hourly, $62,960 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 16,000",
+   "url": "https://www.onetonline.org/link/summary/27-1024.00"
+  }
+ ],
+ "market-social-research": [
+  {
+   "soc": "13-1161.00",
+   "title": "13-1161.00 - Market Research Analysts and Marketing Specialists",
+   "wage": "(2025) $37.87 hourly, $78,760 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 82,000",
+   "url": "https://www.onetonline.org/link/summary/13-1161.00"
+  },
+  {
+   "soc": "19-3022.00",
+   "title": "19-3022.00 - Survey Researchers",
+   "wage": "(2025) $33.40 hourly, $69,460 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 600",
+   "url": "https://www.onetonline.org/link/summary/19-3022.00"
+  }
+ ],
+ "translation-interpreting": [
+  {
+   "soc": "27-3091.00",
+   "title": "27-3091.00 - Interpreters and Translators",
+   "wage": "(2025) $28.93 hourly, $60,170 annual",
+   "growth": "(2025-2035) Slower than average (1% to 2%)",
+   "openings": "(2025-2035) 6,000",
+   "url": "https://www.onetonline.org/link/summary/27-3091.00"
+  }
+ ],
+ "real-estate": [
+  {
+   "soc": "13-2023.00",
+   "title": "13-2023.00 - Appraisers and Assessors of Real Estate",
+   "wage": "(2025) $32.67 hourly, $67,960 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 5,200",
+   "url": "https://www.onetonline.org/link/summary/13-2023.00"
+  },
+  {
+   "soc": "41-9022.00",
+   "title": "41-9022.00 - Real Estate Sales Agents",
+   "wage": "(2025) $25.40 hourly, $52,830 annual",
+   "growth": "(2025-2035) Slower than average (1% to 2%)",
+   "openings": "(2025-2035) 32,600",
+   "url": "https://www.onetonline.org/link/summary/41-9022.00"
+  }
+ ],
+ "urban-planning": [
+  {
+   "soc": "19-3051.00",
+   "title": "19-3051.00 - Urban and Regional Planners",
+   "wage": "(2025) $42.94 hourly, $89,320 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 3,200",
+   "url": "https://www.onetonline.org/link/summary/19-3051.00"
+  }
+ ],
+ "it-infrastructure-cloud": [
+  {
+   "soc": "15-1244.00",
+   "title": "15-1244.00 - Network and Computer Systems Administrators",
+   "wage": "(2025) $47.66 hourly, $99,130 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 13,400",
+   "url": "https://www.onetonline.org/link/summary/15-1244.00"
+  },
+  {
+   "soc": "15-1232.00",
+   "title": "15-1232.00 - Computer User Support Specialists",
+   "wage": "(2025) $29.74 hourly, $61,860 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 39,700",
+   "url": "https://www.onetonline.org/link/summary/15-1232.00"
+  },
+  {
+   "soc": "15-1241.00",
+   "title": "15-1241.00 - Computer Network Architects",
+   "wage": "(2025) $64.45 hourly, $134,050 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 9,600",
+   "url": "https://www.onetonline.org/link/summary/15-1241.00"
+  }
+ ],
+ "game-interactive-media": [
+  {
+   "soc": "15-1252.00",
+   "title": "15-1252.00 - Software Developers",
+   "wage": "(2025) $65.38 hourly, $135,980 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 95,300",
+   "url": "https://www.onetonline.org/link/summary/15-1252.00"
+  },
+  {
+   "soc": "27-1014.00",
+   "title": "27-1014.00 - Special Effects Artists and Animators",
+   "wage": "(2025) $49.06 hourly, $102,030 annual",
+   "growth": "(2025-2035) Little or no change",
+   "openings": "(2025-2035) 4,200",
+   "url": "https://www.onetonline.org/link/summary/27-1014.00"
+  }
+ ],
+ "dentistry": [
+  {
+   "soc": "29-1021.00",
+   "title": "29-1021.00 - Dentists, General",
+   "wage": "(2025) $82.19 hourly, $170,950 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 4,200",
+   "url": "https://www.onetonline.org/link/summary/29-1021.00"
+  }
+ ],
+ "conservation-natural-resources": [
+  {
+   "soc": "19-1031.00",
+   "title": "19-1031.00 - Conservation Scientists",
+   "wage": "(2025) $35.10 hourly, $73,010 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 2,100",
+   "url": "https://www.onetonline.org/link/summary/19-1031.00"
+  },
+  {
+   "soc": "19-1023.00",
+   "title": "19-1023.00 - Zoologists and Wildlife Biologists",
+   "wage": "(2025) $36.91 hourly, $76,780 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 1,400",
+   "url": "https://www.onetonline.org/link/summary/19-1023.00"
+  }
+ ],
+ "nonprofit-public-management": [
+  {
+   "soc": "11-2033.00",
+   "title": "11-2033.00 - Fundraising Managers",
+   "wage": "(2025) $60.32 hourly, $125,470 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 3,700",
+   "url": "https://www.onetonline.org/link/summary/11-2033.00"
+  },
+  {
+   "soc": "21-1099.00",
+   "title": "21-1099.00 - Community and Social Service Specialists, All Other",
+   "wage": "(2025) $27.28 hourly, $56,730 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 11,600",
+   "url": "https://www.onetonline.org/link/summary/21-1099.00"
+  },
+  {
+   "soc": "13-1131.00",
+   "title": "13-1131.00 - Fundraisers",
+   "wage": "(2025) $34.88 hourly, $72,550 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 10,000",
+   "url": "https://www.onetonline.org/link/summary/13-1131.00"
+  }
+ ],
+ "publishing-editing": [
+  {
+   "soc": "27-3041.00",
+   "title": "27-3041.00 - Editors",
+   "wage": "(2025) $37.46 hourly, $77,920 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 7,900",
+   "url": "https://www.onetonline.org/link/summary/27-3041.00"
+  }
+ ],
+ "film-tv-production": [
+  {
+   "soc": "27-2012.00",
+   "title": "27-2012.00 - Producers and Directors",
+   "wage": "(2025) $43.44 hourly, $90,360 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 12,100",
+   "url": "https://www.onetonline.org/link/summary/27-2012.00"
+  },
+  {
+   "soc": "27-4032.00",
+   "title": "27-4032.00 - Film and Video Editors",
+   "wage": "(2025) $36.26 hourly, $75,420 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 3,100",
+   "url": "https://www.onetonline.org/link/summary/27-4032.00"
+  }
+ ],
+ "sales-business-development": [
+  {
+   "soc": "41-4012.00",
+   "title": "41-4012.00 - Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+   "wage": "(2025) $34.65 hourly, $72,080 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 99,800",
+   "url": "https://www.onetonline.org/link/summary/41-4012.00"
+  },
+  {
+   "soc": "41-3091.00",
+   "title": "41-3091.00 - Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "wage": "(2025) $33.65 hourly, $69,990 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 115,700",
+   "url": "https://www.onetonline.org/link/summary/41-3091.00"
+  }
+ ],
+ "corrections-probation": [
+  {
+   "soc": "21-1092.00",
+   "title": "21-1092.00 - Probation Officers and Correctional Treatment Specialists",
+   "wage": "(2025) $31.86 hourly, $66,270 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 7,900",
+   "url": "https://www.onetonline.org/link/summary/21-1092.00"
+  },
+  {
+   "soc": "33-3012.00",
+   "title": "33-3012.00 - Correctional Officers and Jailers",
+   "wage": "(2025) $28.34 hourly, $58,940 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 28,400",
+   "url": "https://www.onetonline.org/link/summary/33-3012.00"
+  }
+ ],
+ "labor-relations": [
+  {
+   "soc": "13-1075.00",
+   "title": "13-1075.00 - Labor Relations Specialists",
+   "wage": "(2025) $45.87 hourly, $95,420 annual",
+   "growth": "(2025-2035) Slower than average (1% to 2%)",
+   "openings": "(2025-2035) 4,800",
+   "url": "https://www.onetonline.org/link/summary/13-1075.00"
+  }
+ ],
+ "chemical-process-engineering": [
+  {
+   "soc": "17-2041.00",
+   "title": "17-2041.00 - Chemical Engineers",
+   "wage": "(2025) $60.12 hourly, $125,040 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 1,100",
+   "url": "https://www.onetonline.org/link/summary/17-2041.00"
+  }
+ ],
+ "physician-assistant": [
+  {
+   "soc": "29-1071.00",
+   "title": "29-1071.00 - Physician Assistants",
+   "wage": "(2025) $65.33 hourly, $135,880 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 11,500",
+   "url": "https://www.onetonline.org/link/summary/29-1071.00"
+  }
+ ],
+ "veterinary-medicine": [
+  {
+   "soc": "29-1131.00",
+   "title": "29-1131.00 - Veterinarians",
+   "wage": "(2025) $62.55 hourly, $130,100 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 3,100",
+   "url": "https://www.onetonline.org/link/summary/29-1131.00"
+  }
+ ],
+ "agriculture-agribusiness": [
+  {
+   "soc": "11-9013.00",
+   "title": "11-9013.00 - Farmers, Ranchers, and Other Agricultural Managers",
+   "wage": "(2025) $43.22 hourly, $89,900 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 70,800",
+   "url": "https://www.onetonline.org/link/summary/11-9013.00"
+  },
+  {
+   "soc": "19-1013.00",
+   "title": "19-1013.00 - Soil and Plant Scientists",
+   "wage": "(2025) $37.91 hourly, $78,850 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 1,400",
+   "url": "https://www.onetonline.org/link/summary/19-1013.00"
+  }
+ ],
+ "civil-infrastructure-engineering": [
+  {
+   "soc": "17-2051.00",
+   "title": "17-2051.00 - Civil Engineers",
+   "wage": "(2025) $48.48 hourly, $100,840 annual",
+   "growth": "(2025-2035) Faster than average (5% to 6%)",
+   "openings": "(2025-2035) 22,700",
+   "url": "https://www.onetonline.org/link/summary/17-2051.00"
+  },
+  {
+   "soc": "11-9021.00",
+   "title": "11-9021.00 - Construction Managers",
+   "wage": "(2025) $55.28 hourly, $114,990 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 49,700",
+   "url": "https://www.onetonline.org/link/summary/11-9021.00"
+  }
+ ],
+ "content-technical-writing": [
+  {
+   "soc": "27-3042.00",
+   "title": "27-3042.00 - Technical Writers",
+   "wage": "(2025) $43.46 hourly, $90,390 annual",
+   "growth": "(2025-2035) Slower than average (1% to 2%)",
+   "openings": "(2025-2035) 3,200",
+   "url": "https://www.onetonline.org/link/summary/27-3042.00"
+  },
+  {
+   "soc": "27-3043.00",
+   "title": "27-3043.00 - Writers and Authors",
+   "wage": "(2025) $36.98 hourly, $76,910 annual",
+   "growth": "(2025-2035) Little or no change",
+   "openings": "(2025-2035) 11,900",
+   "url": "https://www.onetonline.org/link/summary/27-3043.00"
+  }
+ ],
+ "animation-illustration": [
+  {
+   "soc": "27-1014.00",
+   "title": "27-1014.00 - Special Effects Artists and Animators",
+   "wage": "(2025) $49.06 hourly, $102,030 annual",
+   "growth": "(2025-2035) Little or no change",
+   "openings": "(2025-2035) 4,200",
+   "url": "https://www.onetonline.org/link/summary/27-1014.00"
+  }
+ ],
+ "commercial-banking-credit": [
+  {
+   "soc": "13-2041.00",
+   "title": "13-2041.00 - Credit Analysts",
+   "wage": "(2025) $40.15 hourly, $83,510 annual",
+   "growth": "(2025-2035) Decline (-1% or lower)",
+   "openings": "(2025-2035) 3,100",
+   "url": "https://www.onetonline.org/link/summary/13-2041.00"
+  },
+  {
+   "soc": "13-2072.00",
+   "title": "13-2072.00 - Loan Officers",
+   "wage": "(2025) $36.87 hourly, $76,690 annual",
+   "growth": "(2025-2035) Slower than average (1% to 2%)",
+   "openings": "(2025-2035) 17,100",
+   "url": "https://www.onetonline.org/link/summary/13-2072.00"
+  }
+ ],
+ "paralegal-legal-services": [
+  {
+   "soc": "23-2011.00",
+   "title": "23-2011.00 - Paralegals and Legal Assistants",
+   "wage": "(2025) $30.24 hourly, $62,890 annual",
+   "growth": "(2025-2035) Little or no change",
+   "openings": "(2025-2035) 40,800",
+   "url": "https://www.onetonline.org/link/summary/23-2011.00"
+  }
+ ],
+ "electrical-hardware-semiconductors": [
+  {
+   "soc": "17-2071.00",
+   "title": "17-2071.00 - Electrical Engineers",
+   "wage": "(2025) $58.00 hourly, $120,630 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 11,400",
+   "url": "https://www.onetonline.org/link/summary/17-2071.00"
+  },
+  {
+   "soc": "17-2061.00",
+   "title": "17-2061.00 - Computer Hardware Engineers",
+   "wage": "(2025) $77.76 hourly, $161,740 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 4,100",
+   "url": "https://www.onetonline.org/link/summary/17-2061.00"
+  }
+ ],
+ "aerospace-defense-engineering": [
+  {
+   "soc": "17-2011.00",
+   "title": "17-2011.00 - Aerospace Engineers",
+   "wage": "(2025) $64.89 hourly, $134,960 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 3,800",
+   "url": "https://www.onetonline.org/link/summary/17-2011.00"
+  }
+ ],
+ "healthcare-administration": [
+  {
+   "soc": "11-9111.00",
+   "title": "11-9111.00 - Medical and Health Services Managers",
+   "wage": "(2025) $59.55 hourly, $123,860 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 62,300",
+   "url": "https://www.onetonline.org/link/summary/11-9111.00"
+  }
+ ],
+ "registered-dietitian": [
+  {
+   "soc": "29-1031.00",
+   "title": "29-1031.00 - Dietitians and Nutritionists",
+   "wage": "(2025) $36.73 hourly, $76,400 annual",
+   "growth": "(2025-2035) Much faster than average (7% or higher)",
+   "openings": "(2025-2035) 5,700",
+   "url": "https://www.onetonline.org/link/summary/29-1031.00"
+  }
+ ],
+ "clinical-lab-science": [
+  {
+   "soc": "29-2011.00",
+   "title": "29-2011.00 - Medical and Clinical Laboratory Technologists",
+   "wage": "(2025) $30.26 hourly, $62,930 annual",
+   "growth": "(2025-2035) Average (3% to 4%)",
+   "openings": "(2025-2035) 20,800",
+   "url": "https://www.onetonline.org/link/summary/29-2011.00"
+  }
+ ]
+}

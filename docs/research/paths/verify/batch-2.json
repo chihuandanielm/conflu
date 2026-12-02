@@ -1,0 +1,617 @@
+[
+ {
+  "id": "nonprofit-public-management",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/business-and-financial/fundraisers.htm",
+    "result": "unreachable",
+    "note": "bls.gov outside session network. O*NET 13-1131.00 confirms $72,550 (2025), +6% 2025-35, 10,000 openings/yr. Education/'nonprofit experience valued' text not re-read."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/management/social-and-community-service-managers.htm",
+    "result": "unreachable",
+    "note": "O*NET 11-9151.00 confirms $80,390 (2025), +7% 2025-35, 18,500 openings/yr. The arts-humanities entry's '$78,240 May 2024' is stale."
+   },
+   {
+    "url": "https://sociology.rutgers.edu/academics/undergraduate/careers-in-sociology",
+    "result": "unreachable",
+    "note": "host not resolvable from this session"
+   },
+   {
+    "url": "https://careers46.rutgers.edu/public/new_webpage_CareerMajorsNew.cfm?major_id=7",
+    "result": "unreachable",
+    "note": "host not resolvable"
+   },
+   {
+    "url": "https://faa.illinois.edu/student-resources/career-services/arts-administration-careers",
+    "result": "unreachable",
+    "note": "host not resolvable"
+   },
+   {
+    "url": "https://nj.gov/state/assets/pdf/volunteer/FY27-28-ACNJ-formula-NOFO-flyer-final.pdf",
+    "result": "unreachable",
+    "note": "nj.gov blocked. Search: $7,395 full-time Segal award confirmed by a Michigan state release (Aug 2026); AmeriCorps says the amount equals the Pell max for the year the position was approved, so it changes yearly. Living allowance ~$20,400 not confirmed."
+   },
+   {
+    "url": "https://spaa.newark.rutgers.edu/ba",
+    "result": "unreachable",
+    "note": "host blocked (researcher also could not open it)"
+   },
+   {
+    "url": "https://spaa.newark.rutgers.edu/careers-and-salaries-pdf",
+    "result": "unreachable",
+    "note": "host blocked"
+   },
+   {
+    "url": "https://www.salisbury.edu/pace/NLA/",
+    "result": "unreachable",
+    "note": "host not resolvable; CNP not confirmed"
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "Social and community service managers median $78,240 (May 2024) [arts file]",
+    "now": "$80,390 (May 2025), +7% 2025-35, 18,500 openings/yr",
+    "url": "https://www.onetonline.org/link/summary/11-9151.00"
+   },
+   {
+    "field": "collegeMilestones (AmeriCorps)",
+    "was": "$7,395 Segal Education Award",
+    "now": "Segal award equals the Pell Grant max for the year the position is approved ($7,395 for current awards); say 'about $7,400, set yearly' and drop the unconfirmed living-allowance figure",
+    "url": "https://americorps.gov/members-volunteers/segal-americorps-education-award"
+   },
+   {
+    "field": "entryRoute (merged)",
+    "was": "two entries: CNP credential named as a credential; MPA for advancement",
+    "now": "Keep 'no license'. Drop CNP/CFRE from the site unless confirmed (CFRE needs years of fundraising work, not a student credential; CNP has no NJ campus per researcher)",
+    "url": "not confirmed"
+   },
+   {
+    "field": "evidence",
+    "was": "Rutgers dept pages used to show where grads go",
+    "now": "Rutgers program pages describe programs, not destinations; need a second outside source such as NACE/first-destination data or BLS 'how to become' text read directly",
+    "url": "n/a"
+   }
+  ],
+  "payCheck": "Fundraisers $72,550 (May 2025), +6% 2025-35; Social and community service managers $80,390 (May 2025), +7% 2025-35. O*NET https://www.onetonline.org/link/summary/13-1131.00 and https://www.onetonline.org/link/summary/11-9151.00 (BLS 2025-35 projections via https://www.onetonline.org/link/localtrends/13-1131.00)",
+  "notes": "Merge of nonprofit-advocacy and public-nonprofit-management is sound (same roles, same entry). Only BLS (via O*NET) holds up as an outside source; every Rutgers/other page was unreachable here, and those would only show programs anyway. Arts administration folded in is fine but thin. Overlap with government-policy (municipal analyst role) and social-work-practice is partial, not a merge. Keep, but lead should seek one more independent destination source (e.g., NACE or Census field-of-degree) before publishing."
+ },
+ {
+  "id": "publishing-editing",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/media-and-communication/editors.htm",
+    "result": "unreachable",
+    "note": "O*NET 27-3041.00 confirms $77,920 (2025), -1% 2025-35, 7,900 openings/yr."
+   },
+   {
+    "url": "https://careers.penguinrandomhouse.com/internships/",
+    "result": "unreachable",
+    "note": "Host not resolvable. Search (university job-board mirrors): paid ($21/hr, 28 hrs/week), remote, 10 weeks; summer 2027 deadline Dec 11, 2026; a 2025 posting says no degree or enrollment needed. 'No publishing experience required' not seen verbatim."
+   },
+   {
+    "url": "https://penguinrandomhouse.com/articles/get-into-publishing",
+    "result": "unreachable",
+    "note": "not checked; claim plausible given the internship posting text"
+   },
+   {
+    "url": "https://english.rutgers.edu/academics/undergraduate-91/internships.html",
+    "result": "unreachable",
+    "note": "host not resolvable"
+   },
+   {
+    "url": "https://camden.rutgers.edu/sites/default/files/document/English-rev.pdf",
+    "result": "ok",
+    "note": "Lists sample first jobs of Rutgers-Camden English majors: Assistant Editor of Orthopedics and Project Editor (Slack Inc.), Editor (CMJ Network). Real destination evidence."
+   },
+   {
+    "url": "https://www.amacad.org/humanities-indicators/workforce/occupations-humanities-majors-terminal-bachelors-degree",
+    "result": "unreachable",
+    "note": "host not resolvable; claim is about arts/media jobs broadly, weak support for publishing specifically"
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "collegeMilestones (PRH timing)",
+    "was": "Penguin Random House summer applications close in early October",
+    "now": "Deadline moves by year: Oct 6 for summer 2026, Dec 11, 2026 for summer 2027. Say 'apply in the fall of junior year; check the posting in September'",
+    "url": "https://englishinternships.byu.edu/internships/penguin-random-house-internships-apply-by-oct-6-for-summer-2026"
+   },
+   {
+    "field": "recruiterFocus",
+    "was": "No prior publishing experience is required for PRH internships",
+    "now": "PRH postings say no degree or enrollment is required and roles are entry level (0-2 yrs); do not claim 'no experience required' verbatim",
+    "url": "https://careers.penguinrandomhouse.com/internships/"
+   },
+   {
+    "field": "entryRoute (Columbia Publishing Course)",
+    "was": "optional post-grad route, not verified",
+    "now": "Confirmed: NY session June 15-July 23, 2026 at Columbia Journalism School; Oxford twin session reports 95% placement in publishing",
+    "url": "https://journalism.columbia.edu/sites/journalism.columbia.edu/files/content/FINAL%20CPC%202026%20NY%20BROCHURE.pdf"
+   }
+  ],
+  "payCheck": "Editors $77,920 (May 2025), -1% 2025-35, 7,900 openings/yr. O*NET https://www.onetonline.org/link/summary/27-3041.00; https://www.onetonline.org/link/localtrends/27-3041.00",
+  "notes": "Distinct from pr-media (book/magazine editorial pipeline, NYC publisher internships). Declining occupation: the site should say plainly that openings come from turnover. Evidence that holds: BLS via O*NET + Rutgers-Camden first-jobs list (Rutgers but it is destination data) + PRH employer postings."
+ },
+ {
+  "id": "film-tv-production",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm",
+    "result": "unreachable",
+    "note": "O*NET now has 2025 data: film/video editors $75,420, +4% 2025-35, 3,100 openings; camera operators $74,990, +1% 2025-35, 2,500 openings. Entry's $70,570 / +3% 2024-34 is stale."
+   },
+   {
+    "url": "https://www.bls.gov/ooh/entertainment-and-sports/producers-and-directors.htm",
+    "result": "unreachable",
+    "note": "O*NET 27-2012.00: $90,360 (2025), +4% 2025-35, 12,100 openings. Entry's $83,480 / +5% 2024-34 is stale."
+   },
+   {
+    "url": "https://www.masongross.rutgers.edu/degrees-programs/filmmaking/bfa/",
+    "result": "unreachable",
+    "note": "host not resolvable; program page only, not destination evidence"
+   },
+   {
+    "url": "https://njeda.gov/2024-film-industry-spending-breaks-yet-another-record-in-nj",
+    "result": "unreachable",
+    "note": "host not resolvable"
+   },
+   {
+    "url": "https://www.njeda.gov/netflix-studio-project-approved-for-aspire-tax-credits-by-njeda-board/",
+    "result": "unreachable",
+    "note": "Search confirms NJEDA approved up to $387M Aspire credits (Dec 19, 2024); groundbreaking May 2025; opening reported as 2027 (first stages) to 2028 (full)."
+   },
+   {
+    "url": "https://www.motionpictures.org/2014/07/on-set-the-crucial-role-of-the-production-assistant/",
+    "result": "unreachable",
+    "note": "host not resolvable; 2014 article"
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "Editors and camera operators $70,570 (May 2024), +3% 2024-34; producers/directors $83,480 (May 2024), +5% 2024-34",
+    "now": "Film and video editors $75,420 (May 2025), +4% 2025-35; camera operators $74,990, +1%; producers and directors $90,360, +4% 2025-35",
+    "url": "https://www.onetonline.org/link/summary/27-4032.00"
+   },
+   {
+    "field": "entryRoute (NJ tax credit)",
+    "was": "NJ film tax credit (up to 35%)",
+    "now": "30-35% base credit plus up to 4% diversity bonus; Netflix as a designated Studio Partner gets 40% (not stacked)",
+    "url": "https://www.njeda.gov/njeda-board-designates-netflix-as-a-studio-partner-continuing-new-jerseys-film-industry-momentum/"
+   },
+   {
+    "field": "entryRoute (Netflix)",
+    "was": "Netflix's Fort Monmouth studio (opening ~2028)",
+    "now": "Broke ground May 2025; first stages reported for 2027, full campus 2028",
+    "url": "https://www.roi-nj.com/2025/05/13/industry/netflix-studios-breaks-ground-at-fort-monmouth/"
+   }
+  ],
+  "payCheck": "Film and video editors $75,420 (2025), +4% 2025-35; camera operators $74,990, +1%; producers/directors $90,360, +4%. O*NET https://www.onetonline.org/link/summary/27-4032.00, https://www.onetonline.org/link/summary/27-4031.00, https://www.onetonline.org/link/summary/27-2012.00",
+  "notes": "Real, distinct path (reel + set work + referral hiring); overlaps pr-media only for brand/news video. Evidence is thin on where graduates go: only BLS (via O*NET) held up; the rest were unreachable or describe a Rutgers program or NJ industry growth. Needs a second outside destination source (e.g. NY Fed or Census field-of-degree for film/communications) before publishing. 'Register with NJ film office crew resources' was not verified."
+ },
+ {
+  "id": "sales-business-development",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm",
+    "result": "unreachable",
+    "note": "O*NET: technical/scientific reps $104,920 (2025), +1% 2025-35, 23,600 openings; other reps $72,080, -1%, 99,800 openings. Entry mixes 2025 and 2024 figures."
+   },
+   {
+    "url": "https://salesfoundation.org/wp-content/uploads/2025/08/2023-key-stats-sales-education.pdf",
+    "result": "unreachable",
+    "note": "host not resolvable. AACSB quotes SEF as 'more than 50 percent of business majors' start in sales, not 'college grads regardless of major'."
+   },
+   {
+    "url": "https://www.aacsb.edu/insights/articles/2025/02/sales-positions-are-stepping-stones-to-success",
+    "result": "unreachable",
+    "note": "Fetch blocked; search snippet of this page confirms the SEF 50%-of-business-majors and FSU 88%-of-marketing-majors figures."
+   },
+   {
+    "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/professional-selling-concentration",
+    "result": "ok",
+    "note": "Confirms 33:630:485 Professional Selling and 33:630:401 Sales Management required; 'Professional Selling Certification' noted on transcript; open to all RBS students."
+   },
+   {
+    "url": "https://www.business.rutgers.edu/undergraduate-newark/professional-selling-concentration",
+    "result": "ok",
+    "note": "Same structure with 29:630:485 / 29:630:401."
+   },
+   {
+    "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/leadership-management",
+    "result": "ok",
+    "note": "Says L&M grads find work in business development; sample occupations include Account Executive."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "median $76,460 (2025); technical $100,070 and other $66,780 (May 2024); 1% growth 2024-34",
+    "now": "Technical/scientific product reps $104,920 (May 2025), +1% 2025-35; other wholesale/manufacturing reps $72,080, -1% 2025-35 (about 123,000 openings a year combined)",
+    "url": "https://www.onetonline.org/link/summary/41-4011.00"
+   },
+   {
+    "field": "evidence (SEF figure)",
+    "was": "over 50% of college grads, regardless of major, start in sales",
+    "now": "over 50% of business majors start in sales (SEF, as quoted by AACSB); 88% of marketing majors (FSU Sales Institute)",
+    "url": "https://www.aacsb.edu/insights/articles/2025/02/sales-positions-are-stepping-stones-to-success"
+   },
+   {
+    "field": "collegeMilestones",
+    "was": "Take Professional Selling (33:630:485) and Sales Management (33:630:401) for the RBS Professional Selling concentration",
+    "now": "Correct for New Brunswick; Newark codes are 29:630:485 / 29:630:401. The page is RBS-only, so non-RBS majors (sciences, engineering) cannot assume access",
+    "url": "https://www.business.rutgers.edu/undergraduate-newark/professional-selling-concentration"
+   },
+   {
+    "field": "collegeMilestones (NCSC)",
+    "was": "compete in National Collegiate Sales Competition",
+    "now": "Not confirmed that Rutgers fields a team; phrase as 'a sales role-play competition if your school enters one'",
+    "url": "not confirmed"
+   }
+  ],
+  "payCheck": "Sales reps, wholesale/manufacturing: technical $104,920 (2025), +1% 2025-35; non-technical $72,080, -1% 2025-35. O*NET https://www.onetonline.org/link/summary/41-4011.00 and https://www.onetonline.org/link/summary/41-4012.00",
+  "notes": "Fills a real gap (largest first-job function for business majors). Independent sources that hold: BLS/O*NET and AACSB (citing SEF and FSU). The OOH occupation is wholesale/manufacturing; software/SaaS SDR roles are not covered by a BLS page, so pay on the site should be framed as 'wholesale and manufacturing sales reps'. Overlap with marketing-brand is partial; not a merge. Crossover majors plausible; medical/pharma sales overlaps pharma-industry."
+ },
+ {
+  "id": "corrections-probation",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm",
+    "result": "unreachable",
+    "note": "O*NET 21-1092.00: $66,270 (2025), +3% 2025-35, 7,900 openings/yr. Openings period is 2025-35, not 2024-34."
+   },
+   {
+    "url": "https://blog.umd.edu/ccjsusg/?p=1768",
+    "result": "unreachable",
+    "note": "Not resolvable. Search shows several NJ Courts probation officer postings (Hudson, Middlesex, Camden; incl. bilingual) with 'bachelor's in any area which includes or is supplemented by 24 credit hours in the behavioral or social sciences'. Confirmed."
+   },
+   {
+    "url": "https://www.nj.gov/corrections/joindoc/apply/qualifications",
+    "result": "unreachable",
+    "note": "nj.gov blocked. Search snippets of NJDOC pages: HS diploma, min age 18, US citizen, physical fitness, NJ residency (waivable), 'NOT required to take the Civil Service Exam'; academy 14-19 weeks (sources conflict). A 2024 CSC fact sheet still mentions an exam: conflicting."
+   },
+   {
+    "url": "https://www.nj.gov/parole/docs/ParoleOfficerRecruitment.pdf",
+    "result": "unreachable",
+    "note": "nj.gov blocked; parole requirements still unread"
+   },
+   {
+    "url": "https://www.njp.uscourts.gov/sites/njp/files/Vacancy%20%232026-04%20-%20U.S.%20Probation%20Officer.pdf",
+    "result": "unreachable",
+    "note": "host not resolvable"
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "$66,270 (2025); about 7,900 openings a year (2024-34)",
+    "now": "$66,270 (May 2025), +3% 2025-35, about 7,900 openings a year (2025-35). Correctional officers/jailers (for the CPO role): $58,940, -1% 2025-35",
+    "url": "https://www.onetonline.org/link/localtrends/21-1092.00"
+   },
+   {
+    "field": "entryRoute (NJDOC)",
+    "was": "high school diploma, academy, physical test, medical and psych exams, no Civil Service exam",
+    "now": "Add: minimum age 18, US citizen, NJ residency (waiver possible). Keep 'no Civil Service exam' per NJDOC but note a 2024 CSC fact sheet conflicts; re-check before publishing",
+    "url": "https://www.nj.gov/corrections/joindoc/apply/qualifications"
+   },
+   {
+    "field": "entryRoute (federal)",
+    "was": "Federal and BLS: bachelor's plus oral, written, and psychological exams",
+    "now": "Not confirmed this round (BLS and uscourts unreachable); US Probation usually wants a bachelor's and often specialized experience or a master's; do not publish federal specifics until checked",
+    "url": "not confirmed"
+   },
+   {
+    "field": "evidence",
+    "was": "NJ Courts posting via a UMD blog mirror",
+    "now": "Cite a current njcourts.gov posting or the NJ Civil Service job spec (77210 surfaced in search for this title; confirm it is the probation officer spec) instead of a third-party mirror",
+    "url": "https://info.csc.nj.gov/jobspec/77210.htm"
+   }
+  ],
+  "payCheck": "Probation officers and correctional treatment specialists $66,270 (May 2025), +3% 2025-35, 7,900 openings/yr. O*NET https://www.onetonline.org/link/summary/21-1092.00; https://www.onetonline.org/link/localtrends/21-1092.00",
+  "notes": "Distinct from federal-law-enforcement (social-service style supervision, NJ Judiciary hiring, 24-credit rule) and serves criminal-justice, sociology, psychology. Two sources hold: BLS via O*NET and the NJ Judiciary postings (employer). Bundling correctional police officer (HS diploma, academy) with probation (bachelor's) mixes two entry routes; lead may want CPO only as a mention. Parole officer facts are unverified."
+ },
+ {
+  "id": "labor-relations",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/business-and-financial/labor-relations-specialists.htm",
+    "result": "unreachable",
+    "note": "O*NET 13-1075.00: $95,420 (2025), +2% 2025-35, 4,800 openings/yr. Confirmed."
+   },
+   {
+    "url": "https://smlr.rutgers.edu/node/4937",
+    "result": "partial",
+    "note": "Page lists LER BA career options (union staff, MBA/law/MHRM later). The employer list (SEIU 1199, CWA Local 1037, NLRB, PERC, NJ School Boards Association) is for MLER master's graduates, several with prior experience, not BA grads."
+   },
+   {
+    "url": "https://www.bls.gov/news.release/union2.nr0.htm",
+    "result": "unreachable",
+    "note": "Search confirms 2025 figures: 10.0% overall, 32.9% public, 5.9% private (release delayed to Feb 18, 2026)."
+   },
+   {
+    "url": "https://aflcio.org/about-us/programs/organizing-institute",
+    "result": "unreachable",
+    "note": "Host not resolvable and one search returned nothing; researcher found it not accepting applications. Not confirmed."
+   },
+   {
+    "url": "https://afscme.org/about/careers/union-scholars",
+    "result": "unreachable",
+    "note": "Search: AFSCME pages conflict on class year (sophomores/juniors vs juniors/seniors); $4,800 living stipend, housing, plus $6,000 need-based scholarship on completion; deadline Feb 28; run with Harvard Center for Labor and a Just Economy."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "collegeMilestones",
+    "was": "apply to AFSCME Union Scholars or a Union Summer program",
+    "now": "AFSCME Union Scholars: apply by Feb 28; eligibility year differs between AFSCME pages, so tell students to check the current call. Drop 'Union Summer' (not verified)",
+    "url": "https://www.afscme.org/about/careers/union-scholars"
+   },
+   {
+    "field": "entryRoute / milestones (Organizing Institute)",
+    "was": "AFL-CIO Organizing Institute 12-week paid field training",
+    "now": "Unconfirmed and reportedly closed to applications; do not show as a step until rechecked",
+    "url": "not confirmed"
+   },
+   {
+    "field": "evidence (SMLR)",
+    "was": "SMLR graduate employers support BA outcomes",
+    "now": "Those employers are MLER (master's) graduates; does not show where BA grads go",
+    "url": "https://smlr.rutgers.edu/node/4937"
+   }
+  ],
+  "payCheck": "Labor relations specialists $95,420 (May 2025), +2% 2025-35, 4,800 openings/yr. O*NET https://www.onetonline.org/link/summary/13-1075.00; https://www.onetonline.org/link/localtrends/13-1075.00",
+  "notes": "Only BLS (via O*NET) holds up as outside evidence of graduates entering; SMLR is Rutgers and master's-level. Small occupation (66,300 jobs) with experience usually needed. Lead decision: keep as its own path for the new Labor and Employment Relations major, or fold into human-resources as a 'labor and employee relations' branch. I lean keep only if a second outside source (e.g. LERA or union hiring data) is found; otherwise merge into human-resources."
+ },
+ {
+  "id": "chemical-process-engineering",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm",
+    "result": "unreachable",
+    "note": "O*NET 17-2041.00: $125,040 (2025), +5% 2025-35, 1,100 openings/yr. Researcher's 'newer page' figures are right; the May 2024 figures should go."
+   },
+   {
+    "url": "https://cbe.rutgers.edu/undergraduate-program",
+    "result": "unreachable",
+    "note": "host not resolvable; program page"
+   },
+   {
+    "url": "https://aiche.org/resources/publications/cep/2018/february/cep-news-update/aiches-initial-placement-survey-class-2017",
+    "result": "unreachable",
+    "note": "host not resolvable; 2017 data, old"
+   },
+   {
+    "url": "https://chenected.aiche.org/2025/06/2025-aiche-salary-survey-results-are",
+    "result": "unreachable",
+    "note": "Fetch blocked; search snippet of this page confirms new-graduate median $79,000 (all degree levels, not BS-only), overall median $160,000."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "$121,860 (May 2024), +3% 2024-34 (newer: $125,040, +5%)",
+    "now": "$125,040 (May 2025), +5% 2025-35, about 1,100 openings a year",
+    "url": "https://www.onetonline.org/link/summary/17-2041.00"
+   },
+   {
+    "field": "pay (AIChE)",
+    "was": "AIChE 2025 new-grad median $79,000",
+    "now": "Keep, but say it covers new graduates at all degree levels",
+    "url": "https://www.aiche.org/resources/publications/cep/2025/june/2025-aiche-salary-survey-results"
+   }
+  ],
+  "payCheck": "Chemical engineers $125,040 (May 2025), +5% 2025-35. O*NET https://www.onetonline.org/link/summary/17-2041.00; https://www.onetonline.org/link/localtrends/17-2041.00",
+  "notes": "Clear, distinct path for the new Chemical Engineering major; ABET BS + co-op is the standard route. Sources that hold: BLS via O*NET and AIChE (professional body). Overlaps pharma-industry and packaging-cpg on employers but the entry route differs. Small occupation (21,900 jobs): site should note many ChE grads work under other titles (process, manufacturing, quality)."
+ },
+ {
+  "id": "physician-assistant",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/ooh/healthcare/physician-assistants.htm",
+    "result": "unreachable",
+    "note": "O*NET 29-1071.00: $135,880 (May 2025), +21% 2025-35, 11,500 openings/yr. Entry's $133,260 / +20% 2024-34 is stale."
+   },
+   {
+    "url": "https://www.nccpa.net/become-certified/",
+    "result": "unreachable",
+    "note": "host not resolvable; ARC-PA graduation -> PANCE is well established but not re-read"
+   },
+   {
+    "url": "https://shp.rutgers.edu/ms-physician-assistant/",
+    "result": "unreachable",
+    "note": "host not resolvable"
+   },
+   {
+    "url": "https://shp.rutgers.edu/physician-assistant/wp-content/uploads/sites/14/2018/07/Applicant-Self-Assessment-Questionnaire.pdf",
+    "result": "unreachable",
+    "note": "host not resolvable; 2018 document, figure may be stale"
+   },
+   {
+    "url": "https://www.med.unc.edu/healthsciences/unc-pa/wp-content/uploads/sites/482/2025/04/Patient-Care-Experience-Verification-Form-2026.pdf",
+    "result": "unreachable",
+    "note": "host not resolvable"
+   },
+   {
+    "url": "https://www.thepalife.com/pa-school-applicant-statistics/",
+    "result": "wrong",
+    "note": "Search snippets of this page (2024-25 CASPA, 13,195 matriculants) give biology 27.3%, public health 3.8% (2nd), human biology 2.9%. The entry's 'health science 11%, psychology 7%, exercise science 5.5%' cannot be right if public health is 2nd at 3.8%. Hours: median program minimum 500; matriculant median 3,200 (PAEA Student Report 6)."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "$133,260 (May 2024), +20% 2024-34",
+    "now": "$135,880 (May 2025), +21% 2025-35, about 11,500 openings a year",
+    "url": "https://www.onetonline.org/link/summary/29-1071.00"
+   },
+   {
+    "field": "evidence (majors)",
+    "was": "biology 27%, health science 11%, psychology 7%, exercise science 5.5%",
+    "now": "biology 27.3% is the top major; drop the other percentages (contradicted by the same source); PA programs state no major preference",
+    "url": "https://www.thepalife.com/pa-school-applicant-statistics/"
+   },
+   {
+    "field": "entryRoute (hours)",
+    "was": "many programs ask 1,000+",
+    "now": "median program minimum is about 500 hours (some require 1,000+, e.g. UNC); accepted students report a median near 3,200",
+    "url": "https://www.thepalife.com/pa-school-applicant-statistics/"
+   },
+   {
+    "field": "overlap",
+    "was": "overlapsWith allied-health",
+    "now": "allied-health already names PA in its title and description ('DPT, PA, OT'); if this path is kept, allied-health must drop PA",
+    "url": "lists.md"
+   }
+  ],
+  "payCheck": "Physician assistants $135,880 (May 2025), +21% 2025-35. O*NET https://www.onetonline.org/link/summary/29-1071.00; https://www.onetonline.org/link/localtrends/29-1071.00",
+  "notes": "CASPA, ARC-PA and PANCE as the route are correct current rules. Sources that hold: BLS via O*NET and the PAEA matriculant data (via a secondary site; PAEA itself not opened). The '27 months' program length was not confirmed. Main issue is duplication with allied-health, which explicitly lists PA: the lead must either split PA out (and rename allied-health to 'Physical therapy, OT, and allied health') or merge this into allied-health. A split is defensible: PA has its own application (CASPA), its own hours norm, and the largest pre-health cohort after medicine."
+ },
+ {
+  "id": "veterinary-medicine",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.bls.gov/OOH/healthcare/veterinarians.htm",
+    "result": "unreachable",
+    "note": "O*NET 29-1131.00 confirms $130,100 (May 2025), +9% 2025-35, 3,100 openings/yr."
+   },
+   {
+    "url": "https://www.aavmc.org/wp-content/uploads/2026/06/AAVMC-VMCAS-ApplicantGuide-2027-updated.pdf",
+    "result": "unreachable",
+    "note": "host not resolvable; appears in search results so the document exists"
+   },
+   {
+    "url": "https://animalsciences.rutgers.edu/undergraduate/vet.html",
+    "result": "unreachable",
+    "note": "host not resolvable; '>70% acceptance' is self-reported"
+   },
+   {
+    "url": "https://www.vetmed.ucdavis.edu/node/111",
+    "result": "unreachable",
+    "note": "Search snippet of this page confirms 180 veterinary experience hours minimum; class of 2024 average 1,640 vet hours."
+   },
+   {
+    "url": "https://www.vin.com/doc/?id=8147950",
+    "result": "unreachable",
+    "note": "host not resolvable"
+   },
+   {
+    "url": "https://guidebook.hppla.indiana.edu/veterinary-medicine/gre.html",
+    "result": "unreachable",
+    "note": "Not resolvable; search confirms GRE dropped at most schools (Purdue advising: only about 2-6 still require it; Oregon State, Tuskegee, Minnesota dropped it)."
+   }
+  ],
+  "independentSources": 2,
+  "corrections": [
+   {
+    "field": "entryRoute (hours)",
+    "was": "one AAVMC-cited figure puts the applicant average near 1,100 animal hours",
+    "now": "AAVMC's 2019 admissions analysis: applicants averaged about 1,800 veterinary and 2,000 animal hours; minimums range from none to about 500 (UC Davis 180)",
+    "url": "https://www.aavmc.org/wp-content/uploads/2021/03/2019-Admissions-Analysis-Monograph.pdf"
+   },
+   {
+    "field": "collegeMilestones (VMCAS timing)",
+    "was": "Summer before senior year: VMCAS opens",
+    "now": "VMCAS opens in late January (Jan 21, 2026 for this cycle) and closes mid-September (Sept 15, 2026); start the application in spring of junior year",
+    "url": "https://www.purdue.edu/prehealth/AppHub/vetapp.php"
+   },
+   {
+    "field": "entryRoute (tests)",
+    "was": "Most schools have dropped the GRE",
+    "now": "Keep, and add that some schools now require the Casper situational test (e.g. Oregon State from the 2027-28 cycle)",
+    "url": "https://vetmed.oregonstate.edu/academics/dvm-program/dvm-application-instructions"
+   },
+   {
+    "field": "entryRoute (license)",
+    "was": "national licensing exam",
+    "now": "Name it: NAVLE (not re-verified this round)",
+    "url": "not confirmed"
+   }
+  ],
+  "payCheck": "Veterinarians $130,100 (May 2025), +9% 2025-35. O*NET https://www.onetonline.org/link/summary/29-1131.00; https://www.onetonline.org/link/localtrends/29-1131.00",
+  "notes": "Distinct grad-school path; no existing path covers it. Sources that hold: BLS via O*NET, AAVMC (professional body), UC Davis admissions. Majors are plausible; Animal Science is the natural home."
+ },
+ {
+  "id": "agriculture-agribusiness",
+  "verdict": "confirm-with-corrections",
+  "sourceChecks": [
+   {
+    "url": "https://www.purdue.edu/usda/employment/",
+    "result": "unreachable",
+    "note": "host not resolvable; the key evidence that ag grads have openings is unchecked"
+   },
+   {
+    "url": "https://dafre.rutgers.edu/academic-programs/agriculture-and-food-systems",
+    "result": "unreachable",
+    "note": "host not resolvable; program page"
+   },
+   {
+    "url": "https://careers46.rutgers.edu/public/new_webpage_CareerMajorsNew.cfm?major_id=3",
+    "result": "unreachable",
+    "note": "host not resolvable"
+   },
+   {
+    "url": "https://cpe.rutgers.edu/golf-turf/alumni",
+    "result": "unreachable",
+    "note": "host not resolvable; turf certificate is a Rutgers continuing-ed program, not the BS"
+   },
+   {
+    "url": "https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm",
+    "result": "unreachable",
+    "note": "O*NET 11-9013.00: $89,900 (May 2025), -3% 2025-35, 70,800 openings/yr. Entry's $87,980 / -1% 2024-34 / 85,500 is stale."
+   },
+   {
+    "url": "https://www.bls.gov/OOH/life-physical-and-social-science/agricultural-and-food-scientists.htm",
+    "result": "unreachable",
+    "note": "O*NET: soil and plant scientists $78,850 (2025), +7% 2025-35; animal scientists $68,940, +6%. Better fit for degree holders than farm manager."
+   }
+  ],
+  "independentSources": 1,
+  "corrections": [
+   {
+    "field": "pay",
+    "was": "Farm managers $87,980 (May 2024), -1% 2024-34, 85,500 openings",
+    "now": "Farmers, ranchers, and ag managers $89,900 (May 2025), -3% 2025-35, 70,800 openings; lead with soil and plant scientists $78,850, +7% and animal scientists $68,940, +6% (2025-35), which need a bachelor's",
+    "url": "https://www.onetonline.org/link/summary/19-1013.00"
+   },
+   {
+    "field": "collegeMilestones (pesticide)",
+    "was": "Year 3: NJ pesticide applicator core exam (verify)",
+    "now": "NJ requires the CORE basic pesticide training class before the CORE exam, plus at least one category exam for commercial certification; exams now run through Rutgers (PACER), fee $135. Students usually start as a licensed pesticide operator under an applicator",
+    "url": "https://pestmanagement.rutgers.edu/pat/certlicensreq/"
+   },
+   {
+    "field": "entryRoute (CCA)",
+    "was": "Certified Crop Adviser later",
+    "now": "Not confirmed this round; leave unnamed or verify with the American Society of Agronomy",
+    "url": "not confirmed"
+   },
+   {
+    "field": "roles",
+    "was": "includes ag teacher (4+1 with GSE)",
+    "now": "Ag teaching belongs under k12-teaching; keep only a pointer here",
+    "url": "n/a"
+   }
+  ],
+  "payCheck": "Soil and plant scientists $78,850 (2025), +7%; animal scientists $68,940, +6%; farmers/ranchers/ag managers $89,900, -3% 2025-35. O*NET https://www.onetonline.org/link/summary/19-1013.00, https://www.onetonline.org/link/summary/19-1011.00, https://www.onetonline.org/link/summary/11-9013.00",
+  "notes": "Weakest in this batch. Only BLS (via O*NET) held up, and the farm-manager occupation BLS lists as high school + experience, which says little about graduates. The path bundles five sub-routes (production, turf, extension/ag ed, agribusiness sales, USDA). It is the only home for Agriculture and Food Systems, Plant Science (turf) and part of Animal Science, so keep it, but narrow the framing to 'agricultural science, agribusiness and turf' and get the USDA/Purdue employment report checked before publishing. Confidence should be low until then."
+ }
+]
