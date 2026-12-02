@@ -7,7 +7,8 @@
       "type": "professional_org",
       "scope": "national",
       "majors": [
-        "psychology"
+        "psychology",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -42,7 +43,8 @@
       "type": "professional_org",
       "scope": "national",
       "majors": [
-        "psychology"
+        "psychology",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -76,7 +78,8 @@
       "type": "professional_org",
       "scope": "national",
       "majors": [
-        "psychology"
+        "psychology",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -189,7 +192,8 @@
         "psychology",
         "exercise-science",
         "biomedical-engineering",
-        "public-health"
+        "public-health",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -227,7 +231,8 @@
         "exercise-science",
         "nursing",
         "public-health",
-        "psychology"
+        "psychology",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -268,7 +273,8 @@
         "pharmacy",
         "exercise-science",
         "public-health",
-        "biological-sciences"
+        "biological-sciences",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -855,7 +861,8 @@
       "majors": [
         "exercise-science",
         "biological-sciences",
-        "psychology"
+        "psychology",
+        "neuroscience-behavior"
       ],
       "years": [
         2,
@@ -892,7 +899,8 @@
         "public-health",
         "biological-sciences",
         "nursing",
-        "social-work"
+        "social-work",
+        "neuroscience-behavior"
       ],
       "years": [
         1,

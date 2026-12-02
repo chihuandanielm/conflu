@@ -135,6 +135,24 @@
       }
     },
     {
+      "id": "neuroscience-behavior",
+      "name": "Neuroscience and Behavior",
+      "cip": "26.1501",
+      "cluster": "health-life",
+      "industries": [
+        "research",
+        "healthcare",
+        "mental-health",
+        "biotech"
+      ],
+      "offeredAt": {
+        "newark": {
+          "school": "School of Arts and Sciences–Newark (Psychology)",
+          "url": "https://sasn.rutgers.edu/psychology/ba-neuroscience-and-behavior"
+        }
+      }
+    },
+    {
       "id": "nursing",
       "name": "Nursing",
       "cip": "51.3801",
@@ -473,7 +491,6 @@
   ],
   "alternates": [
     "Electrical and Computer Engineering",
-    "Neuroscience",
     "Mathematics",
     "English",
     "Journalism and Media Studies",

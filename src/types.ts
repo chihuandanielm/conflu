@@ -4,7 +4,8 @@ export type MajorId =
   | "computer-science" | "information-technology" | "mechanical-engineering" | "biomedical-engineering"
   | "biological-sciences" | "psychology" | "nursing" | "pharmacy" | "public-health" | "exercise-science"
   | "finance" | "accounting" | "marketing" | "supply-chain" | "economics" | "human-resource-management"
-  | "communication" | "political-science" | "criminal-justice" | "social-work" | "packaging-engineering";
+  | "communication" | "political-science" | "criminal-justice" | "social-work" | "packaging-engineering"
+  | "neuroscience-behavior";
 
 export type CampusId = "nb" | "newark" | "camden";
 

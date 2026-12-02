@@ -317,7 +317,8 @@
         "exercise-science",
         "public-health",
         "pharmacy",
-        "economics"
+        "economics",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -489,7 +490,8 @@
         "exercise-science",
         "public-health",
         "pharmacy",
-        "economics"
+        "economics",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -537,7 +539,8 @@
         "exercise-science",
         "public-health",
         "pharmacy",
-        "economics"
+        "economics",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -1720,7 +1723,8 @@
         "biological-sciences",
         "psychology",
         "social-work",
-        "nursing"
+        "nursing",
+        "neuroscience-behavior"
       ],
       "years": [
         2,
@@ -1764,7 +1768,8 @@
         "public-health",
         "exercise-science",
         "biomedical-engineering",
-        "social-work"
+        "social-work",
+        "neuroscience-behavior"
       ],
       "years": [
         1,

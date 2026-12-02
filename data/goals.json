@@ -1117,7 +1117,8 @@
         "supply-chain",
         "marketing",
         "accounting",
-        "human-resource-management"
+        "human-resource-management",
+        "neuroscience-behavior"
       ],
       "resources": [
         "kaggle"
@@ -1310,7 +1311,8 @@
         "accounting",
         "human-resource-management",
         "mechanical-engineering",
-        "biomedical-engineering"
+        "biomedical-engineering",
+        "neuroscience-behavior"
       ],
       "resources": [
         "cs50",
@@ -1372,7 +1374,8 @@
         "supply-chain",
         "marketing",
         "accounting",
-        "human-resource-management"
+        "human-resource-management",
+        "neuroscience-behavior"
       ],
       "resources": [
         "sqlbolt",
@@ -1436,7 +1439,8 @@
         "supply-chain",
         "marketing",
         "accounting",
-        "human-resource-management"
+        "human-resource-management",
+        "neuroscience-behavior"
       ],
       "resources": [
         "tableau-students",
@@ -1487,7 +1491,8 @@
         "public-health",
         "economics",
         "biological-sciences",
-        "social-work"
+        "social-work",
+        "neuroscience-behavior"
       ],
       "resources": [
         "r4ds",
@@ -1993,7 +1998,8 @@
       "majors": [
         "biological-sciences",
         "biomedical-engineering",
-        "pharmacy"
+        "pharmacy",
+        "neuroscience-behavior"
       ],
       "resources": [
         "aresty-ra",
@@ -3035,7 +3041,8 @@
         "public-health",
         "exercise-science",
         "biomedical-engineering",
-        "social-work"
+        "social-work",
+        "neuroscience-behavior"
       ],
       "resources": [
         "rutgers-health-professions-office",
@@ -3110,7 +3117,8 @@
         "pharmacy",
         "public-health",
         "exercise-science",
-        "biomedical-engineering"
+        "biomedical-engineering",
+        "neuroscience-behavior"
       ],
       "resources": [
         "scribe-jobs",
@@ -4035,7 +4043,8 @@
         "pharmacy",
         "public-health",
         "exercise-science",
-        "biomedical-engineering"
+        "biomedical-engineering",
+        "neuroscience-behavior"
       ],
       "resources": [
         "bls",
@@ -4083,7 +4092,8 @@
         "exercise-science",
         "public-health",
         "psychology",
-        "nursing"
+        "nursing",
+        "neuroscience-behavior"
       ],
       "resources": [
         "emt"
@@ -4684,7 +4694,8 @@
         "public-health",
         "biological-sciences",
         "nursing",
-        "social-work"
+        "social-work",
+        "neuroscience-behavior"
       ],
       "resources": [
         "citi-training"
