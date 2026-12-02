@@ -1,0 +1,530 @@
+{
+ "kept": [
+  {
+   "id": "k12-teaching",
+   "sources": [
+    "arts-humanities-social:k12-teaching",
+    "business-policy-education:k12-teaching",
+    "engineering-computing:stem-teaching"
+   ]
+  },
+  {
+   "id": "actuarial",
+   "sources": [
+    "engineering-computing:actuarial",
+    "business-policy-education:actuarial"
+   ]
+  },
+  {
+   "id": "nonprofit-public-management",
+   "sources": [
+    "arts-humanities-social:nonprofit-advocacy",
+    "business-policy-education:public-nonprofit-management"
+   ]
+  },
+  {
+   "id": "civil-infrastructure-engineering",
+   "sources": [
+    "engineering-computing:civil-infrastructure-engineering",
+    "engineering-computing:construction-management"
+   ]
+  },
+  {
+   "id": "environmental-consulting",
+   "sources": [
+    "life-health-environment:environmental-consulting",
+    "life-health-environment:sustainability-climate"
+   ]
+  },
+  {
+   "id": "graphic-brand-design",
+   "sources": [
+    "arts-humanities-social:graphic-brand-design"
+   ]
+  },
+  {
+   "id": "publishing-editing",
+   "sources": [
+    "arts-humanities-social:publishing-editing"
+   ]
+  },
+  {
+   "id": "content-technical-writing",
+   "sources": [
+    "arts-humanities-social:content-technical-writing"
+   ]
+  },
+  {
+   "id": "libraries-archives-museums",
+   "sources": [
+    "arts-humanities-social:libraries-archives-museums"
+   ]
+  },
+  {
+   "id": "market-social-research",
+   "sources": [
+    "arts-humanities-social:market-social-research"
+   ]
+  },
+  {
+   "id": "film-tv-production",
+   "sources": [
+    "arts-humanities-social:film-tv-production"
+   ]
+  },
+  {
+   "id": "animation-illustration",
+   "sources": [
+    "arts-humanities-social:animation-illustration"
+   ]
+  },
+  {
+   "id": "performing-arts",
+   "sources": [
+    "arts-humanities-social:performing-arts"
+   ]
+  },
+  {
+   "id": "translation-interpreting",
+   "sources": [
+    "arts-humanities-social:translation-interpreting"
+   ]
+  },
+  {
+   "id": "sales-business-development",
+   "sources": [
+    "business-policy-education:sales-business-development"
+   ]
+  },
+  {
+   "id": "commercial-banking-credit",
+   "sources": [
+    "business-policy-education:commercial-banking-credit"
+   ]
+  },
+  {
+   "id": "insurance-risk",
+   "sources": [
+    "business-policy-education:insurance-risk"
+   ]
+  },
+  {
+   "id": "real-estate",
+   "sources": [
+    "business-policy-education:real-estate"
+   ]
+  },
+  {
+   "id": "corrections-probation",
+   "sources": [
+    "business-policy-education:corrections-probation"
+   ]
+  },
+  {
+   "id": "paralegal-legal-services",
+   "sources": [
+    "business-policy-education:paralegal-legal-services"
+   ]
+  },
+  {
+   "id": "sports-business",
+   "sources": [
+    "business-policy-education:sports-business"
+   ]
+  },
+  {
+   "id": "urban-planning",
+   "sources": [
+    "business-policy-education:urban-planning"
+   ]
+  },
+  {
+   "id": "labor-relations",
+   "sources": [
+    "business-policy-education:labor-relations"
+   ]
+  },
+  {
+   "id": "electrical-hardware-semiconductors",
+   "sources": [
+    "engineering-computing:electrical-hardware-semiconductors"
+   ]
+  },
+  {
+   "id": "ai-ml-engineering",
+   "sources": [
+    "engineering-computing:ai-ml-engineering"
+   ]
+  },
+  {
+   "id": "it-infrastructure-cloud",
+   "sources": [
+    "engineering-computing:it-infrastructure-cloud"
+   ]
+  },
+  {
+   "id": "chemical-process-engineering",
+   "sources": [
+    "engineering-computing:chemical-process-engineering"
+   ]
+  },
+  {
+   "id": "aerospace-defense-engineering",
+   "sources": [
+    "engineering-computing:aerospace-defense-engineering"
+   ]
+  },
+  {
+   "id": "quantitative-finance",
+   "sources": [
+    "engineering-computing:quantitative-finance"
+   ]
+  },
+  {
+   "id": "game-interactive-media",
+   "sources": [
+    "engineering-computing:game-interactive-media"
+   ]
+  },
+  {
+   "id": "physician-assistant",
+   "sources": [
+    "life-health-environment:physician-assistant"
+   ]
+  },
+  {
+   "id": "healthcare-administration",
+   "sources": [
+    "life-health-environment:healthcare-administration"
+   ]
+  },
+  {
+   "id": "clinical-research",
+   "sources": [
+    "life-health-environment:clinical-research"
+   ]
+  },
+  {
+   "id": "dentistry",
+   "sources": [
+    "life-health-environment:dentistry"
+   ]
+  },
+  {
+   "id": "veterinary-medicine",
+   "sources": [
+    "life-health-environment:veterinary-medicine"
+   ]
+  },
+  {
+   "id": "registered-dietitian",
+   "sources": [
+    "life-health-environment:registered-dietitian"
+   ]
+  },
+  {
+   "id": "food-science-industry",
+   "sources": [
+    "life-health-environment:food-science-industry"
+   ]
+  },
+  {
+   "id": "conservation-natural-resources",
+   "sources": [
+    "life-health-environment:conservation-natural-resources"
+   ]
+  },
+  {
+   "id": "agriculture-agribusiness",
+   "sources": [
+    "life-health-environment:agriculture-agribusiness"
+   ]
+  },
+  {
+   "id": "clinical-lab-science",
+   "sources": [
+    "life-health-environment:clinical-lab-science"
+   ]
+  },
+  {
+   "id": "genetic-counseling",
+   "sources": [
+    "life-health-environment:genetic-counseling"
+   ]
+  }
+ ],
+ "folded": {
+  "management-trainee-operations": "dropped (1 source)",
+  "lab-analytical-chemistry": "folded into pharma-industry and chemical-process-engineering (low confidence)",
+  "patent-examiner-agent": "dropped (small; note under law-school)",
+  "foreign-service-international": "folded into government-policy (low confidence; State Dept hiring unsettled)",
+  "sustainability-climate": "merged into environmental-consulting",
+  "construction-management": "merged into civil-infrastructure-engineering",
+  "quality-process-improvement": "folded into supply-chain-ops (broaden)",
+  "statistics-biostatistics": "folded into data-analytics (grad-school variant)",
+  "business-systems-it-consulting": "folded into consulting and data-analytics",
+  "higher-ed-student-affairs": "dropped for now (low/medium, 3 sources)"
+ },
+ "batches": [
+  [
+   {
+    "id": "k12-teaching",
+    "sources": [
+     "arts-humanities-social:k12-teaching",
+     "business-policy-education:k12-teaching",
+     "engineering-computing:stem-teaching"
+    ]
+   },
+   {
+    "id": "environmental-consulting",
+    "sources": [
+     "life-health-environment:environmental-consulting",
+     "life-health-environment:sustainability-climate"
+    ]
+   },
+   {
+    "id": "libraries-archives-museums",
+    "sources": [
+     "arts-humanities-social:libraries-archives-museums"
+    ]
+   },
+   {
+    "id": "performing-arts",
+    "sources": [
+     "arts-humanities-social:performing-arts"
+    ]
+   },
+   {
+    "id": "insurance-risk",
+    "sources": [
+     "business-policy-education:insurance-risk"
+    ]
+   },
+   {
+    "id": "sports-business",
+    "sources": [
+     "business-policy-education:sports-business"
+    ]
+   },
+   {
+    "id": "ai-ml-engineering",
+    "sources": [
+     "engineering-computing:ai-ml-engineering"
+    ]
+   },
+   {
+    "id": "quantitative-finance",
+    "sources": [
+     "engineering-computing:quantitative-finance"
+    ]
+   },
+   {
+    "id": "clinical-research",
+    "sources": [
+     "life-health-environment:clinical-research"
+    ]
+   },
+   {
+    "id": "food-science-industry",
+    "sources": [
+     "life-health-environment:food-science-industry"
+    ]
+   },
+   {
+    "id": "genetic-counseling",
+    "sources": [
+     "life-health-environment:genetic-counseling"
+    ]
+   }
+  ],
+  [
+   {
+    "id": "actuarial",
+    "sources": [
+     "engineering-computing:actuarial",
+     "business-policy-education:actuarial"
+    ]
+   },
+   {
+    "id": "graphic-brand-design",
+    "sources": [
+     "arts-humanities-social:graphic-brand-design"
+    ]
+   },
+   {
+    "id": "market-social-research",
+    "sources": [
+     "arts-humanities-social:market-social-research"
+    ]
+   },
+   {
+    "id": "translation-interpreting",
+    "sources": [
+     "arts-humanities-social:translation-interpreting"
+    ]
+   },
+   {
+    "id": "real-estate",
+    "sources": [
+     "business-policy-education:real-estate"
+    ]
+   },
+   {
+    "id": "urban-planning",
+    "sources": [
+     "business-policy-education:urban-planning"
+    ]
+   },
+   {
+    "id": "it-infrastructure-cloud",
+    "sources": [
+     "engineering-computing:it-infrastructure-cloud"
+    ]
+   },
+   {
+    "id": "game-interactive-media",
+    "sources": [
+     "engineering-computing:game-interactive-media"
+    ]
+   },
+   {
+    "id": "dentistry",
+    "sources": [
+     "life-health-environment:dentistry"
+    ]
+   },
+   {
+    "id": "conservation-natural-resources",
+    "sources": [
+     "life-health-environment:conservation-natural-resources"
+    ]
+   }
+  ],
+  [
+   {
+    "id": "nonprofit-public-management",
+    "sources": [
+     "arts-humanities-social:nonprofit-advocacy",
+     "business-policy-education:public-nonprofit-management"
+    ]
+   },
+   {
+    "id": "publishing-editing",
+    "sources": [
+     "arts-humanities-social:publishing-editing"
+    ]
+   },
+   {
+    "id": "film-tv-production",
+    "sources": [
+     "arts-humanities-social:film-tv-production"
+    ]
+   },
+   {
+    "id": "sales-business-development",
+    "sources": [
+     "business-policy-education:sales-business-development"
+    ]
+   },
+   {
+    "id": "corrections-probation",
+    "sources": [
+     "business-policy-education:corrections-probation"
+    ]
+   },
+   {
+    "id": "labor-relations",
+    "sources": [
+     "business-policy-education:labor-relations"
+    ]
+   },
+   {
+    "id": "chemical-process-engineering",
+    "sources": [
+     "engineering-computing:chemical-process-engineering"
+    ]
+   },
+   {
+    "id": "physician-assistant",
+    "sources": [
+     "life-health-environment:physician-assistant"
+    ]
+   },
+   {
+    "id": "veterinary-medicine",
+    "sources": [
+     "life-health-environment:veterinary-medicine"
+    ]
+   },
+   {
+    "id": "agriculture-agribusiness",
+    "sources": [
+     "life-health-environment:agriculture-agribusiness"
+    ]
+   }
+  ],
+  [
+   {
+    "id": "civil-infrastructure-engineering",
+    "sources": [
+     "engineering-computing:civil-infrastructure-engineering",
+     "engineering-computing:construction-management"
+    ]
+   },
+   {
+    "id": "content-technical-writing",
+    "sources": [
+     "arts-humanities-social:content-technical-writing"
+    ]
+   },
+   {
+    "id": "animation-illustration",
+    "sources": [
+     "arts-humanities-social:animation-illustration"
+    ]
+   },
+   {
+    "id": "commercial-banking-credit",
+    "sources": [
+     "business-policy-education:commercial-banking-credit"
+    ]
+   },
+   {
+    "id": "paralegal-legal-services",
+    "sources": [
+     "business-policy-education:paralegal-legal-services"
+    ]
+   },
+   {
+    "id": "electrical-hardware-semiconductors",
+    "sources": [
+     "engineering-computing:electrical-hardware-semiconductors"
+    ]
+   },
+   {
+    "id": "aerospace-defense-engineering",
+    "sources": [
+     "engineering-computing:aerospace-defense-engineering"
+    ]
+   },
+   {
+    "id": "healthcare-administration",
+    "sources": [
+     "life-health-environment:healthcare-administration"
+    ]
+   },
+   {
+    "id": "registered-dietitian",
+    "sources": [
+     "life-health-environment:registered-dietitian"
+    ]
+   },
+   {
+    "id": "clinical-lab-science",
+    "sources": [
+     "life-health-environment:clinical-lab-science"
+    ]
+   }
+  ]
+ ]
+}

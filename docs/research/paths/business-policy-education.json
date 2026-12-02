@@ -1,0 +1,1078 @@
+[
+  {
+    "id": "k12-teaching",
+    "name": "K-12 teaching (NJ certification)",
+    "outcome": "license",
+    "roles": [
+      "Elementary teacher (K-6)",
+      "Middle school subject teacher (5-8)",
+      "High school subject teacher (math, science, English, social studies, world language)",
+      "Special education teacher (Teacher of Students with Disabilities)"
+    ],
+    "entryRoute": "Bachelor's degree plus a NJ teaching certificate. Two routes: (1) traditional: a state-approved prep program such as the Rutgers GSE 4+1 (BA/BS + Ed.M., apply spring of junior year; 2.75 GPA minimum set by NJDOE), Rutgers-Newark UTEP, or Rutgers-Camden MAT; this gives a CEAS. (2) alternate route: get a Certificate of Eligibility (CE) with the subject credits and passing Praxis subject test, get hired, then finish 350-450 hours with an approved provider (Rutgers runs one). Praxis Core is no longer required for standard certification since Jan 1, 2025 (P.L.2024, c.26); edTPA was dropped in 2022. Praxis subject tests are still required. Special ed: Rutgers 4+1 gives elementary K-6 plus TOSD K-12 together.",
+    "collegeMilestones": [
+      "First or second year: take Intro to Education with its field lab and Educational Psychology (GSE prerequisites)",
+      "Sophomore year: get classroom hours (tutoring, after-school programs, substitute teaching where allowed)",
+      "Keep GPA at or above 2.75 (state floor; the GSE is competitive above that)",
+      "Spring of junior year: apply to the Rutgers GSE 4+1 for your subject or for Special Ed + Elementary",
+      "Senior year: take the Praxis subject test for your certificate area",
+      "Fifth year: full-time student teaching in the fall, then apply to districts in spring",
+      "If not in a prep program: in senior year, check CE subject-credit rules and plan the alternate route"
+    ],
+    "recruiterFocus": "NJ districts hire on holding (or being eligible for) the right certificate and endorsement, student-teaching evaluations, and fit with the school; shortage areas (special education, math, science, world languages, ESL, computer science) are easiest to get hired in.",
+    "typicalMajors": [
+      "Special Education 5-year (#66)",
+      "Mathematics (#48)",
+      "English (#26)",
+      "History (#39)",
+      "Foreign languages (#34)",
+      "biological-sciences",
+      "Chemistry (#15)",
+      "Physics (#58)",
+      "psychology"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Statistics (#68), economics",
+        "bridge": "Enough math credits for the mathematics CE; Praxis Math subject test"
+      },
+      {
+        "major": "Sociology (#65), political-science, Anthropology (#5)",
+        "bridge": "Social studies certificate: history/geography/economics credit distribution; Praxis Social Studies"
+      },
+      {
+        "major": "computer-science, Data Science (#22)",
+        "bridge": "Computer science endorsement (a named shortage area); classroom hours via tutoring"
+      },
+      {
+        "major": "Performing arts (#55), Visual Arts (#32)",
+        "bridge": "Music or art P-12 certificate through a prep program or MAT; Praxis content test"
+      },
+      {
+        "major": "exercise-science",
+        "bridge": "Health and physical education certificate through a prep program"
+      }
+    ],
+    "pay": "BLS OOH: high school teachers median $72,040 (May 2025), little or no change 2025-35; earlier edition $64,580 (May 2024), about 66,200 openings a year. Elementary $63,970 (May 2025), little or no change. Special education $67,170 (2025), 0% change 2025-35, about 37,100 openings a year.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm",
+        "supports": "Pay, outlook, openings; bachelor's + state license",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm",
+        "supports": "Special ed pay and openings",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm",
+        "supports": "Elementary pay and outlook",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://gse.rutgers.edu/?p=6612",
+        "supports": "Rutgers GSE 5-year and post-bacc programs; apply spring junior year; all majors accepted; 2.75 GPA NJDOE minimum; subject tracks",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://gse.rutgers.edu/academic-programs/five-year-teacher-education/special-education-k-12-and-elementary-education-k-5",
+        "supports": "4+1 program gives BA/BS + Ed.M. and K-12 special ed plus K-6 elementary certificates",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://heldrich.rutgers.edu/wp-content/uploads/2026/08/New-Jerseys-Teacher-Workforce-2026-Legislative-Report.pdf",
+        "supports": "NJ: special ed hardest to staff, then math and science; math/science teacher counts down about 10%",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://njalternateroute.rutgers.edu/sites/default/files/2025-05/Certification%20101_Rutgers%20Alternate%20Route%202025.pdf",
+        "supports": "Alternate route: CE first, then provider hours",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.k12dive.com/news/new-jersey-teacher-basic-skills-exam-praxis/700982/",
+        "supports": "NJ dropped Praxis Core requirement (law effective Jan 1, 2025); subject tests still required",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.nj.gov/governor/news/news/562022/20221216a.shtml",
+        "supports": "NJ ended edTPA requirement (Dec 2022)",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.nj.gov/education/broadcasts/2026/aug/26/HESAA-TeacherLoanRedemptionProgram.pdf",
+        "supports": "NJ Teacher Loan Redemption Program for ESL, math, world languages, science, special ed, CTE",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers GSE 5-year / 4+1 Teacher Education https://gse.rutgers.edu/?p=6612",
+      "Rutgers GSE 4+1 Special Ed + Elementary https://gse.rutgers.edu/academic-programs/five-year-teacher-education/special-education-k-12-and-elementary-education-k-5",
+      "Rutgers NJ Alternate Route program https://njalternateroute.rutgers.edu/alternate-route",
+      "NJDOE alternate route eligibility https://www.nj.gov/education/certification/teachers/alternate/",
+      "NJDOE approved CE program providers https://www.nj.gov/education/certification/CEprogramproviders.shtml",
+      "NJ Teacher Loan Redemption Program (HESAA) https://www.nj.gov/education/broadcasts/2026/aug/26/HESAA-TeacherLoanRedemptionProgram.pdf",
+      "Rutgers-Camden M.A.T. (catalog) https://catalogs.rutgers.edu/generated/cam-ug_2325/pg302.html",
+      "Rutgers-Newark Urban Teacher Education Program (catalog 2018-20) https://catalogs.rutgers.edu/generated/nwk-ug_1820/pg385.html"
+    ],
+    "overlapsWith": [
+      "social-work-practice",
+      "clinical-mental-health"
+    ],
+    "confidence": "high",
+    "gaps": "Could not open nj.gov or gse.rutgers.edu directly (host blocked); details come from search snippets. Current CE GPA and subject-credit rules not confirmed for 2026. Rutgers-Newark UTEP status after 2020 unconfirmed. No by-major outcome table (NY Fed site blocked).",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "sales-business-development",
+    "name": "Sales and business development",
+    "outcome": "job",
+    "roles": [
+      "Sales development rep (SDR) / business development rep",
+      "Account executive (B2B)",
+      "Technical or medical sales rep",
+      "Sales management trainee"
+    ],
+    "entryRoute": "Bachelor's in any major. No license for most B2B sales (insurance, securities, and real estate sales need state or FINRA licenses). Technical/scientific product sales usually require a bachelor's in a related field. Hiring is often through rotational sales programs and SDR roles.",
+    "collegeMilestones": [
+      "Sophomore year: take a customer-facing job (retail, phone fundraising, campus tour guide) to show you can handle rejection",
+      "Junior year: take Professional Selling (33:630:485) and Sales Management (33:630:401) for the RBS Professional Selling concentration",
+      "Junior year: compete in a role-play sales competition (e.g. National Collegiate Sales Competition)",
+      "Summer after junior year: sales internship with a return offer",
+      "Senior fall: apply to company sales development programs"
+    ],
+    "recruiterFocus": "Sales hiring managers weigh work ethic and comfort with cold calling at entry level, plus communication in role-play interviews; consultative selling matters more for senior roles.",
+    "typicalMajors": [
+      "marketing",
+      "Leadership and Management (#12)",
+      "communication",
+      "finance",
+      "supply-chain",
+      "economics"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "biological-sciences, Chemistry (#15), Biotechnology (#10)",
+        "bridge": "Medical/lab/pharma sales: product science plus a selling course and role-play practice"
+      },
+      {
+        "major": "computer-science, information-technology, BAIT (#11)",
+        "bridge": "Sales engineer or tech SDR: CRM (Salesforce) basics, product demos"
+      },
+      {
+        "major": "mechanical-engineering, packaging-engineering, Industrial Engineering (#41)",
+        "bridge": "Technical sales; BLS notes technical sales usually needs a related bachelor's"
+      },
+      {
+        "major": "Sport Management (#67)",
+        "bridge": "Ticket sales is the main entry into team front offices (see sports-business)"
+      },
+      {
+        "major": "psychology, Philosophy (#57)",
+        "bridge": "Customer-facing job, selling course, CRM basics"
+      }
+    ],
+    "pay": "BLS OOH wholesale and manufacturing sales reps: median $76,460 (2025); technical/scientific products $100,070 and other products $66,780 (May 2024); 1% growth 2024-34 (slower than average).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm",
+        "supports": "Pay, outlook, education for technical sales",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://salesfoundation.org/wp-content/uploads/2025/08/2023-key-stats-sales-education.pdf",
+        "supports": "Sales Education Foundation: over 50% of college grads, regardless of major, start in sales (advocacy estimate, no published method)",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.aacsb.edu/insights/articles/2025/02/sales-positions-are-stepping-stones-to-success",
+        "supports": "AACSB: sales roles as early-career entry; cites 88% of marketing majors start in sales (FSU study)",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/professional-selling-concentration",
+        "supports": "RBS-NB Professional Selling concentration, noted on transcript",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.business.rutgers.edu/undergraduate-newark/professional-selling-concentration",
+        "supports": "RBS-Newark Professional Selling concentration",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/leadership-management",
+        "supports": "Leadership & Management grads go into business development and account executive roles",
+        "kind": "Rutgers"
+      }
+    ],
+    "resourceLeads": [
+      "RBS Professional Selling Concentration (NB) https://www.business.rutgers.edu/undergraduate-new-brunswick/professional-selling-concentration",
+      "RBS Professional Selling Concentration (Newark) https://www.business.rutgers.edu/undergraduate-newark/professional-selling-concentration",
+      "National Collegiate Sales Competition (Kennesaw State) https://campus.kennesaw.edu/colleges-departments/coles/centers/professional-selling/about/index.php",
+      "Sales Education Foundation student page https://salesfoundation.org/who-we-serve/students/"
+    ],
+    "overlapsWith": [
+      "marketing-brand",
+      "sports-business"
+    ],
+    "confidence": "medium",
+    "gaps": "The 50% figure is an advocacy number. Did not confirm whether Rutgers fields a team in NCSC. No BLS page for software/SaaS sales specifically.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "commercial-banking-credit",
+    "name": "Commercial banking and credit",
+    "outcome": "job",
+    "roles": [
+      "Credit analyst (commercial banking credit training program)",
+      "Commercial banking analyst / relationship associate",
+      "Branch management trainee",
+      "Loan officer"
+    ],
+    "entryRoute": "Bachelor's in business, finance, or economics is the usual route, plus on-the-job credit training (many banks run formal credit analyst programs). Commercial loan officers need no license; mortgage loan officers need an NMLS license (prelicensing course, national exam, background and credit check).",
+    "collegeMilestones": [
+      "Sophomore year: Financial Accounting and Excel; learn to read three financial statements",
+      "Junior year: corporate finance and a credit/financial statement analysis course",
+      "Summer after junior year: commercial banking or credit internship at a regional or national bank",
+      "Senior fall: apply to bank credit-analyst and commercial banking development programs"
+    ],
+    "recruiterFocus": "Banks look for accounting and financial-statement skills, Excel, and a finance-related internship; the job itself is learned in a credit training program.",
+    "typicalMajors": [
+      "finance",
+      "accounting",
+      "economics",
+      "Leadership and Management (#12)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Mathematics (#48), Statistics (#68)",
+        "bridge": "Financial accounting course plus Excel modelling; credit risk analytics roles"
+      },
+      {
+        "major": "political-science, History (#39)",
+        "bridge": "Accounting and corporate finance courses; branch trainee route"
+      },
+      {
+        "major": "supply-chain, BAIT (#11)",
+        "bridge": "Financial statement analysis course"
+      }
+    ],
+    "pay": "BLS OOH loan officers: median $74,180 (May 2024); 2% growth 2024-34 (slower than average); about 20,300 openings a year.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm",
+        "supports": "Pay, outlook; bachelor's in business/finance plus on-the-job training; commercial loan officer role; mortgage licensing",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/leadership-management",
+        "supports": "RBS lists credit manager/loan officer and branch manager; top employers JPMorgan Chase, Wells Fargo, Bank of America",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/real-estate-concentration",
+        "supports": "RBS names commercial banking as a real estate concentration career",
+        "kind": "Rutgers"
+      }
+    ],
+    "resourceLeads": [],
+    "overlapsWith": [
+      "corporate-finance",
+      "investment-banking"
+    ],
+    "confidence": "medium",
+    "gaps": "Did not find a primary source for bank credit-analyst program hiring criteria (search budget ran out). Could be folded into corporate-finance or investment-banking if the lead prefers fewer finance paths.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "public-nonprofit-management",
+    "name": "Public and nonprofit management",
+    "outcome": "job",
+    "roles": [
+      "Program coordinator / program manager at a nonprofit",
+      "Development (fundraising) associate",
+      "Grants coordinator",
+      "Municipal or county administrative analyst",
+      "Community engagement coordinator"
+    ],
+    "entryRoute": "Bachelor's degree plus related experience (internships, volunteering). Many move up with an MPA. No license; the Certified Nonprofit Professional (CNP) and, later, CFRE credentials exist.",
+    "collegeMilestones": [
+      "First year: volunteer regularly with one nonprofit",
+      "Sophomore year: grant-writing or nonprofit management course",
+      "Junior year: required SPAA internship (BA Public and Nonprofit Administration) or a government/nonprofit internship",
+      "Senior year: consider the BA/MPA option and apply to nonprofit and municipal jobs"
+    ],
+    "recruiterFocus": "Nonprofit and public employers prefer candidates with related experience from internships or volunteering, plus writing and organizational skills.",
+    "typicalMajors": [
+      "Public Administration (#61, Newark)",
+      "Public Policy (#63)",
+      "social-work",
+      "political-science",
+      "Leadership and Management (#12)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Sociology (#65), Women's and Gender Studies (#35), Anthropology (#5)",
+        "bridge": "Grant writing, a budgeting or Excel course, a nonprofit internship"
+      },
+      {
+        "major": "communication, Journalism (#44)",
+        "bridge": "Fundraising and donor communications; CRM databases"
+      },
+      {
+        "major": "public-health",
+        "bridge": "Program evaluation; community nonprofit internships"
+      },
+      {
+        "major": "accounting, finance",
+        "bridge": "Nonprofit finance/grants compliance roles"
+      }
+    ],
+    "pay": "BLS OOH fundraisers: median $72,550 (May 2025), 6% growth 2025-35 (faster than average), about 10,000 openings a year. Social and community service managers: median $80,390 (May 2025), about 18,500 openings a year.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/business-and-financial/fundraisers.htm",
+        "supports": "Fundraiser pay, outlook; bachelor's; employers prefer nonprofit internship/volunteer experience",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/management/social-and-community-service-managers.htm",
+        "supports": "Program manager pay, outlook; bachelor's plus experience",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://spaa.newark.rutgers.edu/ba",
+        "supports": "Rutgers-Newark BA in Public and Nonprofit Administration prepares for public and nonprofit careers; required internship",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://spaa.newark.rutgers.edu/careers-and-salaries-pdf",
+        "supports": "SPAA careers: philanthropy, policy analysis, government relations, community engagement",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.salisbury.edu/pace/NLA/",
+        "supports": "CNP credential requirements (course, exam, conference) at an affiliate campus",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers-Newark SPAA internships and partners https://spaa.newark.rutgers.edu/internship-partners",
+      "SPAA summer internship placement program https://spaa.newark.rutgers.edu/newsroom/spaas-ba-program-launches-summer-2025-internship-placement-program",
+      "Nonprofit Leadership Alliance CNP (no NJ affiliate found) https://www.credly.com/org/nonprofit-leadership-alliance/badge/certified-nonprofit-professional-cnp"
+    ],
+    "overlapsWith": [
+      "government-policy",
+      "social-work-practice",
+      "public-health-practice"
+    ],
+    "confidence": "medium",
+    "gaps": "spaa.newark.rutgers.edu could not be opened (host blocked); used search snippets. Did not research ICMA local government fellowships or NJ Civil Service entry exams. No NJ Nonprofit Leadership Alliance campus found.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "insurance-risk",
+    "name": "Insurance and risk management",
+    "outcome": "job",
+    "roles": [
+      "Underwriter trainee",
+      "Claims adjuster / claims representative",
+      "Broker or agency account associate",
+      "Risk analyst"
+    ],
+    "entryRoute": "Bachelor's degree, then carrier training programs. Agents/brokers need a state producer license; adjusters need a state license in many states. Industry designations (CPCU, AINS from The Institutes) are earned on the job.",
+    "collegeMilestones": [
+      "Sophomore year: join Gamma Iota Sigma or a risk/insurance club if one exists; attend an insurer info session",
+      "Junior year: risk management or insurance course; Excel",
+      "Summer after junior year: underwriting or claims internship at a carrier or broker",
+      "Senior fall: apply to underwriting/claims development programs"
+    ],
+    "recruiterFocus": "Insurers say they face retirements and a talent gap; entry programs train underwriters and adjusters, so they weigh analytical ability, communication, and a relevant internship.",
+    "typicalMajors": [
+      "finance",
+      "economics",
+      "accounting",
+      "Leadership and Management (#12)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Mathematics (#48), Statistics (#68)",
+        "bridge": "Pricing/analytics roles; see actuarial"
+      },
+      {
+        "major": "criminal-justice",
+        "bridge": "Special investigations unit (insurance fraud) via claims; claims license"
+      },
+      {
+        "major": "civil engineering (#16), Environmental Sciences (#27)",
+        "bridge": "Property/engineering risk control roles"
+      },
+      {
+        "major": "political-science, English (#26)",
+        "bridge": "Claims and broking roles; producer license"
+      }
+    ],
+    "pay": "BLS OOH insurance underwriters: median $81,370 (May 2025), -4% 2025-35; about 8,200 openings a year (2024-34). Claims adjusters/examiners: median $78,000 (May 2025), -6% 2025-35.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/business-and-financial/insurance-underwriters.htm",
+        "supports": "Underwriter pay, outlook, openings",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/business-and-financial/claims-adjusters-appraisers-examiners-and-investigators.htm",
+        "supports": "Claims pay, outlook",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://riskandinsurance.com/future-proofing-insurance-bridging-the-talent-gap-with-education-and-innovation/",
+        "supports": "Industry estimate of about 400,000 workers lost to retirement by 2026 (approximate)",
+        "kind": "other"
+      },
+      {
+        "url": "https://ar.casact.org/the-insurance-industry-and-the-future-of-talent-the-results-of-the-gamma-iota-sigma-student-recruiting-survey/",
+        "supports": "Gamma Iota Sigma student recruiting survey (CAS)",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.gammaiotasigma.org/missionvalues",
+        "supports": "Student org for insurance/risk/actuarial, ~170 campuses",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "Gamma Iota Sigma https://www.gammaiotasigma.org/missionvalues"
+    ],
+    "overlapsWith": [
+      "actuarial",
+      "corporate-finance"
+    ],
+    "confidence": "medium",
+    "gaps": "Both BLS occupations are projected to shrink, though openings remain. No Rutgers insurance program or Gamma Iota Sigma chapter confirmed. Did not confirm NJ producer/adjuster license steps.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "management-trainee-operations",
+    "name": "Management trainee and operations leadership",
+    "outcome": "job",
+    "roles": [
+      "Management trainee (rental, retail, logistics, hospitality)",
+      "Assistant store or branch manager",
+      "Area/operations manager",
+      "Business development analyst"
+    ],
+    "entryRoute": "Bachelor's degree; companies run 12-24 month management trainee programs that promote into store, branch, or area management.",
+    "collegeMilestones": [
+      "Sophomore year: part-time job with shift-lead or supervisory duties",
+      "Junior year: student org leadership role; negotiations or leadership electives",
+      "Summer after junior year: management internship at a retailer, rental, or logistics company",
+      "Senior fall: apply to management trainee programs"
+    ],
+    "recruiterFocus": "Not confirmed from employer sources; RBS describes the destinations but not what recruiters weigh.",
+    "typicalMajors": [
+      "Leadership and Management (#12)",
+      "marketing",
+      "supply-chain",
+      "human-resource-management"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Any major (e.g. History, Sociology, Sport Management)",
+        "bridge": "Supervisory work experience and a business minor"
+      }
+    ],
+    "pay": "Not researched (no BLS page opened for first-line supervisors or general managers).",
+    "evidence": [
+      {
+        "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/leadership-management",
+        "supports": "RBS Leadership & Management careers: management trainee, store or branch manager, business development; employers Amazon, Burlington, CVS Health",
+        "kind": "Rutgers"
+      }
+    ],
+    "resourceLeads": [],
+    "overlapsWith": [
+      "supply-chain-ops",
+      "human-resources",
+      "sales-business-development"
+    ],
+    "confidence": "low",
+    "gaps": "Only one source. Needs BLS (general and operations managers; first-line supervisors) and an employer trainee program page before use. Lead may prefer to merge into supply-chain-ops or sales.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "real-estate",
+    "name": "Real estate (commercial and development)",
+    "outcome": "job",
+    "roles": [
+      "Real estate investment/acquisitions analyst",
+      "Commercial brokerage associate",
+      "Development associate",
+      "Property or asset manager",
+      "Appraiser trainee"
+    ],
+    "entryRoute": "Bachelor's, often finance; RBS offers a real estate concentration (NB, Newark) and a minor for non-business students (Newark). Brokerage needs a NJ salesperson license; appraisal needs a state license with supervised hours.",
+    "collegeMilestones": [
+      "Sophomore year: Financial Management (prerequisite)",
+      "No later than fall of junior year: Real Estate Finance and Real Estate Law",
+      "Junior year: learn Excel pro forma / ARGUS-style modelling",
+      "Summer after junior year: internship with a developer, REIT, broker, or lender",
+      "Senior year: Development and Commercial Debt Markets courses; apply"
+    ],
+    "recruiterFocus": "Not confirmed from a recruiter source. RBS's Center for Real Estate gives concentration students priority for internships and links them to 70+ industry advisers.",
+    "typicalMajors": [
+      "finance",
+      "economics",
+      "accounting",
+      "Urban Planning and Design (#72)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Urban Planning and Design (#72), Civil Engineering (#16)",
+        "bridge": "Real estate finance course and Excel modelling for development roles"
+      },
+      {
+        "major": "political-science, History",
+        "bridge": "Newark real estate minor (18 credits) plus brokerage license"
+      },
+      {
+        "major": "marketing, communication",
+        "bridge": "Brokerage/leasing; NJ salesperson license"
+      }
+    ],
+    "pay": "BLS OOH property, real estate, and community association managers: median $66,700 (May 2024), about 39,000 openings a year. Appraisers and assessors: median $65,420 (May 2024), 4% growth 2024-34.",
+    "evidence": [
+      {
+        "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/real-estate-concentration",
+        "supports": "Concentration requirements and careers (investment analyst, development, brokerage, appraisal, banking, property management)",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.business.rutgers.edu/undergraduate-newark/real-estate-concentration",
+        "supports": "Newark concentration and non-RBS minor; 70+ industry advisers",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm",
+        "supports": "Property manager pay/outlook",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/business-and-financial/appraisers-and-assessors-of-real-estate.htm",
+        "supports": "Appraiser pay/outlook",
+        "kind": "BLS"
+      }
+    ],
+    "resourceLeads": [
+      "Rutgers Center for Real Estate https://realestate.business.rutgers.edu/educate",
+      "RBS real estate concentration (NB) https://www.business.rutgers.edu/undergraduate-new-brunswick/real-estate-concentration",
+      "RBS real estate concentration/minor (Newark) https://www.business.rutgers.edu/undergraduate-newark/real-estate-concentration"
+    ],
+    "overlapsWith": [
+      "investment-banking",
+      "corporate-finance",
+      "urban-planning"
+    ],
+    "confidence": "medium",
+    "gaps": "No BLS page for real estate investment analysts. A news item says Rutgers may offer a BS in real estate; the NB page says concentration only.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "corrections-probation",
+    "name": "Probation, parole, and corrections",
+    "outcome": "job",
+    "roles": [
+      "NJ Judiciary probation officer",
+      "State parole officer",
+      "Correctional treatment specialist / case manager",
+      "Correctional police officer"
+    ],
+    "entryRoute": "Probation officer (NJ Judiciary): bachelor's in any field with 24 credits in behavioral or social sciences; postings usually open once a year. Federal and BLS: bachelor's plus oral, written, and psychological exams. NJDOC correctional police officer: high school diploma, academy, physical test, medical and psych exams, no Civil Service exam.",
+    "collegeMilestones": [
+      "By junior year: have 24 credits in behavioral/social science (psychology, sociology, CJ)",
+      "Junior year: internship with probation, a reentry nonprofit, or a county jail program",
+      "Senior spring: watch njcourts.gov for the yearly probation officer posting",
+      "Keep a clean record; expect background checks"
+    ],
+    "recruiterFocus": "NJ Judiciary screens on the degree plus 24 behavioral/social science credits by the posting's closing date, then exams; bilingual candidates are sought (bilingual posting variant).",
+    "typicalMajors": [
+      "criminal-justice",
+      "psychology",
+      "Sociology (#65)",
+      "social-work"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Foreign languages (#34)",
+        "bridge": "Add 24 behavioral/social science credits; bilingual probation officer postings"
+      },
+      {
+        "major": "political-science, Philosophy (#57)",
+        "bridge": "Add psychology/sociology credits to reach 24"
+      }
+    ],
+    "pay": "BLS OOH probation officers and correctional treatment specialists: median $66,270 (2025); about 7,900 openings a year (2024-34).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm",
+        "supports": "Pay, openings; bachelor's plus exams",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://blog.umd.edu/ccjsusg/?p=1768",
+        "supports": "Copy of NJ Courts probation officer posting: bachelor's + 24 behavioral/social science credits; opens once a year",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.nj.gov/corrections/joindoc/apply/qualifications",
+        "supports": "NJDOC correctional police officer qualifications",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.nj.gov/parole/docs/ParoleOfficerRecruitment.pdf",
+        "supports": "NJ State Parole Board recruitment",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.njp.uscourts.gov/sites/njp/files/Vacancy%20%232026-04%20-%20U.S.%20Probation%20Officer.pdf",
+        "supports": "US Probation (District of NJ) officer vacancy",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "NJDOC careers https://www.nj.gov/corrections/joindoc/apply/qualifications",
+      "US Probation District of NJ vacancies https://www.njp.uscourts.gov/",
+      "NJ State Parole Board recruitment https://www.nj.gov/parole/docs/ParoleOfficerRecruitment.pdf"
+    ],
+    "overlapsWith": [
+      "federal-law-enforcement",
+      "social-work-practice"
+    ],
+    "confidence": "medium",
+    "gaps": "NJ Courts posting seen via a university mirror, not njcourts.gov. Parole officer requirements not read. BLS percent growth not captured.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "paralegal-legal-services",
+    "name": "Paralegal and legal services",
+    "outcome": "job",
+    "roles": [
+      "Paralegal / legal assistant",
+      "Litigation or corporate paralegal",
+      "Legal operations or compliance assistant",
+      "Legal services (public interest) case assistant"
+    ],
+    "entryRoute": "Usually an associate's degree or certificate in paralegal studies; some employers hire bachelor's graduates directly. In NJ, post-baccalaureate ABA-approved certificates exist (Montclair State, Mercer CCC, RCSJ Gloucester). Often taken as a 1-2 year job before law school.",
+    "collegeMilestones": [
+      "Junior year: legal writing or law-and-society course; intern at a legal services office or firm",
+      "Senior year: decide between a post-bacc ABA-approved certificate and applying directly",
+      "If law school is the plan: paralegal job doubles as LSAT/application year"
+    ],
+    "recruiterFocus": "Employers prefer a paralegal certificate or a bachelor's; some accept experience instead (BLS).",
+    "typicalMajors": [
+      "political-science",
+      "criminal-justice",
+      "English (#26)",
+      "History (#39)",
+      "Philosophy (#57)"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Labor and Employment Relations (#45)",
+        "bridge": "Employment-law paralegal; legal research course"
+      },
+      {
+        "major": "Foreign languages (#34)",
+        "bridge": "Immigration paralegal; bilingual"
+      },
+      {
+        "major": "accounting, finance",
+        "bridge": "Corporate/compliance paralegal"
+      }
+    ],
+    "pay": "BLS OOH paralegals and legal assistants: median $62,890 (May 2025); little or no change 2024-34.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm",
+        "supports": "Pay, outlook, education",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://www.montclair.edu/chss/?p=18797",
+        "supports": "Montclair State ABA-approved paralegal program, post-bacc certificate",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.mccc.edu/programs/parlgl_aas/academic_cert.shtml",
+        "supports": "Mercer County CC ABA-approved certificate",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Montclair State Paralegal Studies (ABA-approved) https://www.montclair.edu/justice-studies/?p=249",
+      "Mercer County CC paralegal certificate https://www.mccc.edu/programs/parlgl_aas/academic_cert.shtml",
+      "RCSJ paralegal program https://www.rcsj.edu/programs/paralegal/"
+    ],
+    "overlapsWith": [
+      "law-school"
+    ],
+    "confidence": "medium",
+    "gaps": "No source showing share of these majors who become paralegals. Rutgers paralegal certificate ABA status unknown. Could be a variant of law-school instead of its own path.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "sports-business",
+    "name": "Sports business",
+    "outcome": "job",
+    "roles": [
+      "Inside / ticket sales rep (team or league)",
+      "Partnerships / sponsorship coordinator",
+      "Event and facility operations coordinator",
+      "College athletics administration assistant"
+    ],
+    "entryRoute": "Bachelor's (sport management or business) plus internships. Most front-office entry jobs are ticket sales development programs (9-18 months). Rutgers Sport Management requires a 6-credit (252-hour) senior internship.",
+    "collegeMilestones": [
+      "First and second year: work game-day events for Rutgers Athletics or a local team",
+      "Junior year: sport marketing and sales courses; meet the internship rules (90 credits, 20 in major, 2.0 GPA)",
+      "Apply for the senior internship by the department deadline (e.g. Nov 1 for spring)",
+      "Senior year: 6-credit internship (01:955:490); apply to team inside-sales programs"
+    ],
+    "recruiterFocus": "Sport sales hiring managers want work ethic and cold-calling ability at entry level; ticket sales is the usual foot in the door, though turnover is high.",
+    "typicalMajors": [
+      "Sport Management (#67)",
+      "marketing",
+      "communication",
+      "exercise-science"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "finance, economics",
+        "bridge": "Team business strategy / analytics; Excel and SQL"
+      },
+      {
+        "major": "Data Science (#22), Statistics (#68)",
+        "bridge": "Sports analytics; portfolio of public sports-data projects"
+      },
+      {
+        "major": "Journalism (#44), Filmmaking (#30)",
+        "bridge": "Team content and media roles"
+      }
+    ],
+    "pay": "No BLS occupation for sports business; Teamwork Online postings show entry ticket sales roles. Pay not confirmed.",
+    "evidence": [
+      {
+        "url": "https://www.sasundergrad.rutgers.edu/welcome/majors/explore/sport-management",
+        "supports": "Rutgers Sport Management careers: sport administration, marketing, facilities, commercial sport",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://catalogs.rutgers.edu/generated/nb-ug_current/pg637.html",
+        "supports": "Required 6-credit senior internship",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://sii.indianapolis.iu.edu/Research/2019-Sports-Jobs-Report.pdf",
+        "supports": "2019 Sports Jobs Report: sales were 35% of 7,653 Teamwork Online postings",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.emerald.com/insight/content/doi/10.1108/SBM-01-2022-0001/full/html",
+        "supports": "Study of 1,122 entry ticket salespeople: 1 in 4 leave in a year; only 8% move to non-sales sport roles",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.emerald.com/insight/content/doi/10.1108/20426781211244015/full/html",
+        "supports": "Survey: entry-level sport sales hiring values work ethic and cold calling",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Teamwork Online (sports jobs board) https://www.teamworkonline.com/jobs-in-sports",
+      "Rutgers Sport Management internships https://kines.rutgers.edu/undergraduate-internships"
+    ],
+    "overlapsWith": [
+      "marketing-brand",
+      "sales-business-development"
+    ],
+    "confidence": "medium",
+    "gaps": "No BLS pay for the field. Jobs report is 2019. kines.rutgers.edu could not be opened directly.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "urban-planning",
+    "name": "Urban and regional planning",
+    "outcome": "job",
+    "roles": [
+      "Assistant / junior planner (municipal, county, regional)",
+      "Planning consultant (engineering and planning firms)",
+      "Transportation or housing planner",
+      "GIS analyst in planning"
+    ],
+    "entryRoute": "Bachelor's or master's from an accredited planning program; BLS lists a master's as typical. Rutgers offers a BS in Urban Planning and Design and a 3-1-1 BS/MCRP (five years). Certification: AICP (exam open to APA members, Candidate status on passing; experience needed later). NJ also licenses Professional Planners (PP) by exam.",
+    "collegeMilestones": [
+      "Sophomore year: GIS course and a design/graphics course",
+      "Junior year: planning studio; build a portfolio",
+      "Junior year: seek advising on the 3-1-1 MCRP and apply (GRE, letters, statement)",
+      "Summer after junior year: internship with a county planning office, NJ Transit, or a planning consultant",
+      "Senior or MCRP year: consider the AICP exam to become an AICP Candidate"
+    ],
+    "recruiterFocus": "Employers prefer or require certification and an accredited degree; GIS and graphic communication skills show up in studios and portfolios.",
+    "typicalMajors": [
+      "Urban Planning and Design (#72)",
+      "Public Policy (#63)",
+      "Environmental Studies (#28)",
+      "economics"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Civil Engineering (#16)",
+        "bridge": "Transportation planning; GIS"
+      },
+      {
+        "major": "Geography/Environmental Sciences (#27)",
+        "bridge": "GIS, environmental planning, MCRP"
+      },
+      {
+        "major": "Sociology (#65), History (#39), political-science",
+        "bridge": "Housing/community development; GIS and an MCRP"
+      },
+      {
+        "major": "Visual Arts (#32), Design (#37)",
+        "bridge": "Urban design; graphics portfolio plus planning coursework"
+      }
+    ],
+    "pay": "BLS OOH urban and regional planners: median $83,720 (May 2024); 3% growth 2024-34; about 3,400 openings a year. Rutgers MCRP class of 2025: 94.3% employed or in further study within 12 months; average salary $71,800.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm",
+        "supports": "Pay, outlook, master's typical, certification preferred",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://bloustein.rutgers.edu/undergraduate/urbanplanninganddesign/",
+        "supports": "BS prepares for entry-level public, private, nonprofit jobs and graduate study",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://bloustein.rutgers.edu/?p=51658",
+        "supports": "MCRP outcomes and employers (AECOM, NJ Transit, NJDEP, PANYNJ, Middlesex County)",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://bloustein.rutgers.edu/graduate/uppd/joint-degrees/mcrp-ba-bs/",
+        "supports": "3-1-1 BS/MCRP in five years",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://planning.org/certification/eligible",
+        "supports": "AICP exam open to APA members; experience completed later",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://www.njconsumeraffairs.gov/plan/Pages/FAQ.aspx",
+        "supports": "NJ Professional Planner license by exam",
+        "kind": "other"
+      }
+    ],
+    "resourceLeads": [
+      "Bloustein 3-1-1 BS/MCRP https://bloustein.rutgers.edu/graduate/uppd/joint-degrees/mcrp-ba-bs/",
+      "APA AICP certification https://www.planning.org/certification",
+      "NJ State Board of Professional Planners https://www.njconsumeraffairs.gov/plan/Pages/FAQ.aspx"
+    ],
+    "overlapsWith": [
+      "government-policy"
+    ],
+    "confidence": "high",
+    "gaps": "No bachelor's-level outcomes for the Rutgers BS. NJ PP education/experience thresholds not confirmed.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "labor-relations",
+    "name": "Labor relations and unions",
+    "outcome": "job",
+    "roles": [
+      "Union organizer / staff representative",
+      "Labor relations specialist (employer or agency)",
+      "Employee relations / grievance case manager",
+      "Field examiner or agency staff (NLRB, PERC)"
+    ],
+    "entryRoute": "Bachelor's in labor/industrial relations, HR, or related field; BLS notes several years of related experience may be needed for specialist roles. Organizers often enter via union summer programs or AFL-CIO Organizing Institute field training. Many go on to an MLER or law school.",
+    "collegeMilestones": [
+      "Sophomore year: labor studies courses; join a campus labor or worker-rights group",
+      "Summer after sophomore or junior year: apply to AFSCME Union Scholars or a Union Summer program",
+      "Junior year: internship with a union local, NJ PERC, or an employer labor relations team",
+      "Senior year: consider the Rutgers MLER or AFL-CIO Organizing Institute training"
+    ],
+    "recruiterFocus": "Unions value organizing experience and commitment; employer labor relations roles want knowledge of contracts and grievance handling plus HR experience.",
+    "typicalMajors": [
+      "Labor and Employment Relations (#45)",
+      "human-resource-management",
+      "political-science",
+      "economics"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Sociology (#65), History (#39), Women's and Gender Studies (#35)",
+        "bridge": "Organizing internship; labor studies minor"
+      },
+      {
+        "major": "Foreign languages (#34)",
+        "bridge": "Organizing internship; language skills for member outreach"
+      },
+      {
+        "major": "criminal-justice, Public Policy (#63)",
+        "bridge": "Labor policy and agency roles; labor law course"
+      }
+    ],
+    "pay": "BLS OOH labor relations specialists: median $95,420 (2025); 2% growth 2025-35 (slower than average). Union membership: 10.0% overall, 32.9% public sector, 5.9% private (2025).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/business-and-financial/labor-relations-specialists.htm",
+        "supports": "Pay, outlook, degree in labor/industrial relations, HR",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://smlr.rutgers.edu/node/4937",
+        "supports": "SMLR career options and graduate employers (SEIU 1199, CWA, NLRB, PERC, NJ School Boards Association)",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://www.bls.gov/news.release/union2.nr0.htm",
+        "supports": "Union membership rates 2025",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://aflcio.org/about-us/programs/organizing-institute",
+        "supports": "AFL-CIO Organizing Institute: 12-week paid field training, placement into unions",
+        "kind": "professional-body"
+      },
+      {
+        "url": "https://afscme.org/about/careers/union-scholars",
+        "supports": "AFSCME Union Scholars paid summer internship for sophomores and juniors",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "AFSCME Union Scholars https://afscme.org/about/careers/union-scholars",
+      "AFL-CIO Organizing Institute https://aflcio.org/about-us/programs/organizing-institute",
+      "Rutgers SMLR career services https://smlr.rutgers.edu/node/4937"
+    ],
+    "overlapsWith": [
+      "human-resources",
+      "law-school",
+      "government-policy"
+    ],
+    "confidence": "medium",
+    "gaps": "Organizing Institute apprenticeship was not accepting applications at last check. No undergrad outcome data for SMLR (2022 postgrad PDF exists but not opened). Could be a variant of human-resources.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "actuarial",
+    "name": "Actuarial science",
+    "outcome": "license",
+    "roles": [
+      "Actuarial analyst / assistant (insurance, pensions, consulting)"
+    ],
+    "entryRoute": "Bachelor's (math, stats, econ, finance) plus SOA or CAS exams; employers expect 1-2 exams passed before graduation and often pay for later exams.",
+    "collegeMilestones": [
+      "Sophomore year: pass SOA Exam P",
+      "Junior year: pass Exam FM; actuarial internship",
+      "Senior year: VEE courses; apply to actuarial analyst programs"
+    ],
+    "recruiterFocus": "Employers weigh exams passed, internships, and Excel/programming.",
+    "typicalMajors": [
+      "Mathematics (#48)",
+      "Statistics (#68)",
+      "economics",
+      "finance"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Data Science (#22), physics (#58)",
+        "bridge": "Exams P and FM; probability coursework"
+      }
+    ],
+    "pay": "BLS OOH actuaries: median $125,770 (May 2024); 22% growth 2024-34. A third-party site cites newer BLS figures ($130,000; 9% 2025-35), not verified.",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/math/actuaries.htm",
+        "supports": "Pay, outlook, SOA/CAS exams",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://ar.casact.org/the-insurance-industry-and-the-future-of-talent-the-results-of-the-gamma-iota-sigma-student-recruiting-survey/",
+        "supports": "CAS/Gamma Iota Sigma student recruiting survey",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "Gamma Iota Sigma https://www.gammaiotasigma.org/missionvalues"
+    ],
+    "overlapsWith": [
+      "insurance-risk",
+      "data-analytics"
+    ],
+    "confidence": "medium",
+    "gaps": "Included only for coordination: likely proposed by the engineering-computing researcher; keep theirs if better sourced. Did not open SOA pages.",
+    "area": "business-policy-education"
+  },
+  {
+    "id": "higher-ed-student-affairs",
+    "name": "Higher education and student affairs",
+    "outcome": "grad-school",
+    "roles": [
+      "Residence life / housing coordinator",
+      "Admissions counselor",
+      "Academic advisor",
+      "Career services or student activities coordinator"
+    ],
+    "entryRoute": "Entry jobs like admissions counselor take a bachelor's; most student affairs careers need a master's (e.g. Rutgers GSE Ed.M. in College Student Affairs), often with a graduate assistantship.",
+    "collegeMilestones": [
+      "Sophomore year: resident assistant, orientation leader, or peer mentor",
+      "Junior year: apply to the NASPA Undergraduate Fellows Program if eligible",
+      "Senior fall: apply to student affairs master's programs and assistantships"
+    ],
+    "recruiterFocus": "Programs look for campus leadership and student-facing work (RA, orientation, advising).",
+    "typicalMajors": [
+      "psychology",
+      "communication",
+      "Sociology (#65)",
+      "social-work"
+    ],
+    "crossoverMajors": [
+      {
+        "major": "Any major",
+        "bridge": "Campus leadership jobs; a student affairs master's"
+      }
+    ],
+    "pay": "BLS OOH postsecondary education administrators: median $104,590 (2025); 2% growth 2025-35; master's typical. Entry coordinator pay is far lower (not sourced).",
+    "evidence": [
+      {
+        "url": "https://www.bls.gov/ooh/management/postsecondary-education-administrators.htm",
+        "supports": "Pay, outlook, master's typical",
+        "kind": "BLS"
+      },
+      {
+        "url": "https://gse.rutgers.edu/degree/ed-m-in-college-student-affairs",
+        "supports": "Rutgers Ed.M. College Student Affairs (CAS-standards curriculum)",
+        "kind": "Rutgers"
+      },
+      {
+        "url": "https://naspa.org/constituent-groups/professionals/nufp",
+        "supports": "NASPA Undergraduate Fellows Program for students exploring student affairs",
+        "kind": "professional-body"
+      }
+    ],
+    "resourceLeads": [
+      "NASPA NUFP https://naspa.org/constituent-groups/professionals/nufp",
+      "Rutgers GSE Ed.M. College Student Affairs https://gse.rutgers.edu/degree/ed-m-in-college-student-affairs"
+    ],
+    "overlapsWith": [
+      "clinical-mental-health",
+      "human-resources"
+    ],
+    "confidence": "low",
+    "gaps": "BLS median reflects senior administrators (deans, registrars), not entry roles. No source on how many grads enter this field.",
+    "area": "business-policy-education"
+  }
+]
