@@ -219,4 +219,27 @@ Each item is built test-first in its phase:
   - License-only goals use `majorRule` or `needsProgram` where enrollment is required, for example the Rutgers GSE five-year program.
 ## Evidence status
 
-*Draft: the second-source pass for 11 paths with only one outside source (Teaching K-12; Libraries, archives, and museums; Insurance; Sports business; AI/ML; IT and cloud; Translation; Games; Nonprofit and public management; Film and TV; Agriculture) is still running. Its results will be added here before the owner's review.*
+- **26 paths:** at least 2 independent sources survived verification.
+- **10 more:** reached 2 sources in the second-source pass (`docs/research/paths/verify/second-sources.json`). All 10 are search-confirmed: the cited pages refuse automated requests, so the fact was read from search results that quote the page.
+  - **Stronger:**
+    - Teaching K-12: the AHA reports about 20% of history majors work in education, roughly half of them as K-12 teachers (Census survey data).
+    - Agriculture: USDA and Purdue report that graduates fill 47.8% of about 104,800 openings a year (2025–30).
+    - Games: in the IGDA survey, 16% of developers majored in computer science and 13% in game design.
+  - **Weaker:**
+    - Film and TV, Sports business, and IT and cloud: university outcome pages that name employers but give no shares.
+    - Libraries, archives, and museums: a graduate-level, archives-only figure.
+    - AI/ML: a PhD-level figure.
+    - Nonprofit and public management: an MPA-level figure.
+    - Translation: a 2016 ATA survey.
+- **1 path, Insurance and risk management:** still has one source, and that one is a licensing page. **Owner decision** (below).
+- **Pay and outlook:** every figure comes from one edition, O*NET (BLS May 2025 wages and 2025–35 projections), pulled directly by the lead. Clinical research has no BLS occupation of its own, so it shows no pay.
+
+## Decisions for the owner
+
+1. **Approve the 64 paths** above (37 new), or name ones to cut or add.
+2. **Insurance and risk management:** keep it with weak evidence, or fold it into Actuarial and Corporate finance.
+3. **News journalism:** keep it inside PR, media, and journalism, or split it out. Splitting adds one path: reporters have their own pipeline, and BLS projects their jobs to decline 6%.
+4. **Separate paths the researchers flagged as possible merges:**
+   - AI/ML engineering, and IT infrastructure and cloud: both are kept separate from Software engineering, because the build programs the owner asked for (AWS, Google, Microsoft, hackathons) map to them.
+   - Animation, separate from Graphic design.
+   - Libraries and museums, kept as one path.
