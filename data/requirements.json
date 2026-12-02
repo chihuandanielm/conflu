@@ -11524,6 +11524,250 @@
     }
    ],
    "rules": []
+  },
+  {
+   "majorId": "neuroscience-behavior",
+   "campus": "newark",
+   "degree": "B.A. in Neuroscience and Behavior",
+   "catalog": "2026–2027 Newark Undergraduate Catalog",
+   "edition": "2026–2027",
+   "checked": "2026-12-02",
+   "pageUrl": "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/neuroscience-and-behavior-706",
+   "sources": [
+    "https://newark-undergrad-26-27.catalogs.rutgers.edu/schools/school-arts-sciences-newark/programs-faculty-and-courses/neuroscience-and-behavior-706",
+    "https://sasn.rutgers.edu/psychology/ba-neuroscience-and-behavior"
+   ],
+   "sequence": "prerequisites",
+   "credits": {
+    "major": "43"
+   },
+   "rules": [
+    "A 3.0 GPA in the major is required to graduate with it.",
+    "Can be double-majored with Psychology (up to 5 shared courses), but not combined with the Neuroscience minor or Biology's neurobiology concentration."
+   ],
+   "notes": [
+    "College Algebra, General Chemistry, and its lab are prerequisites listed on the department page, not part of the 43 major credits.",
+    "In the catalog, Principles of Neurobiology is listed under its NJIT code (28:120:315); Introduction to Neuroscience (21:830:210) stands in for its Ecology and Evolution prerequisite."
+   ],
+   "items": [
+    {
+     "id": "21:640:109",
+     "year": 1,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:640:109",
+       "title": "College Algebra (or equivalent)",
+       "credits": "3"
+      }
+     ],
+     "label": "Prerequisite"
+    },
+    {
+     "id": "21:160:115",
+     "year": 1,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:160:115",
+       "title": "General Chemistry",
+       "credits": "4"
+      }
+     ],
+     "label": "Prerequisite"
+    },
+    {
+     "id": "21:160:113",
+     "year": 1,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:160:113",
+       "title": "General Chemistry Lab",
+       "credits": "1"
+      }
+     ],
+     "label": "Prerequisite"
+    },
+    {
+     "id": "21:120:200",
+     "year": 1,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:120:200",
+       "title": "Concepts in Biology",
+       "credits": "4"
+      }
+     ]
+    },
+    {
+     "id": "21:830:101",
+     "year": 1,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:830:101",
+       "title": "Principles of Psychology",
+       "credits": "3"
+      }
+     ]
+    },
+    {
+     "id": "21:830:210",
+     "year": 2,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:830:210",
+       "title": "Introduction to Neuroscience",
+       "credits": "3"
+      }
+     ]
+    },
+    {
+     "id": "21:120:201",
+     "year": 2,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:120:201",
+       "title": "Foundations of Biology: Cell and Molecular Biology",
+       "credits": "3"
+      }
+     ]
+    },
+    {
+     "id": "21:120:202",
+     "year": 2,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:120:202",
+       "title": "Cell and Molecular Biology Lab",
+       "credits": "1"
+      }
+     ]
+    },
+    {
+     "id": "21:830:301",
+     "year": 3,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:830:301",
+       "title": "Psychology Statistics",
+       "credits": "4"
+      }
+     ]
+    },
+    {
+     "id": "21:830:303",
+     "year": 3,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:830:303",
+       "title": "Neuroscience Research Methods",
+       "credits": "4"
+      }
+     ]
+    },
+    {
+     "id": "28:120:315",
+     "year": 3,
+     "kind": "course",
+     "options": [
+      {
+       "code": "28:120:315",
+       "title": "Principles of Neurobiology (taught at NJIT)",
+       "credits": "3"
+      }
+     ]
+    },
+    {
+     "id": "21:120:404|21:120:444|28:120:447|21:830:411|21:830:413|21:830:484#1",
+     "year": 4,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:120:404",
+       "title": "Neuroanatomy",
+       "credits": "4"
+      },
+      {
+       "code": "21:120:444",
+       "title": "Cell Neurobiology",
+       "credits": "3"
+      },
+      {
+       "code": "28:120:447",
+       "title": "Systems Neuroscience (taught at NJIT)",
+       "credits": "3"
+      },
+      {
+       "code": "21:830:411",
+       "title": "Cognitive Neuroscience",
+       "credits": "3"
+      },
+      {
+       "code": "21:830:413",
+       "title": "Neuropsychology",
+       "credits": "3"
+      },
+      {
+       "code": "21:830:484",
+       "title": "Behavioral Neuroscience",
+       "credits": "3"
+      }
+     ],
+     "label": "Advanced course, course 1 of 2"
+    },
+    {
+     "id": "21:120:404|21:120:444|28:120:447|21:830:411|21:830:413|21:830:484#2",
+     "year": 4,
+     "kind": "course",
+     "options": [
+      {
+       "code": "21:120:404",
+       "title": "Neuroanatomy",
+       "credits": "4"
+      },
+      {
+       "code": "21:120:444",
+       "title": "Cell Neurobiology",
+       "credits": "3"
+      },
+      {
+       "code": "28:120:447",
+       "title": "Systems Neuroscience (taught at NJIT)",
+       "credits": "3"
+      },
+      {
+       "code": "21:830:411",
+       "title": "Cognitive Neuroscience",
+       "credits": "3"
+      },
+      {
+       "code": "21:830:413",
+       "title": "Neuropsychology",
+       "credits": "3"
+      },
+      {
+       "code": "21:830:484",
+       "title": "Behavioral Neuroscience",
+       "credits": "3"
+      }
+     ],
+     "label": "Advanced course, course 2 of 2"
+    },
+    {
+     "id": "neuro-electives",
+     "year": 4,
+     "kind": "elective",
+     "text": "Four electives (12 credits) from the major's elective list, such as Psychology of Learning, Brain and Language, Drugs and the Brain, AI and the Brain, Neuroendocrinology, or up to 6 credits of Research in Neuroscience (21:830:495)."
+    }
+   ]
   }
  ]
 }

@@ -317,7 +317,8 @@
         "exercise-science",
         "public-health",
         "pharmacy",
-        "economics"
+        "economics",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -384,9 +385,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-02",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -488,7 +490,8 @@
         "exercise-science",
         "public-health",
         "pharmacy",
-        "economics"
+        "economics",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -536,7 +539,8 @@
         "exercise-science",
         "public-health",
         "pharmacy",
-        "economics"
+        "economics",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -1719,7 +1723,8 @@
         "biological-sciences",
         "psychology",
         "social-work",
-        "nursing"
+        "nursing",
+        "neuroscience-behavior"
       ],
       "years": [
         2,
@@ -1763,7 +1768,8 @@
         "public-health",
         "exercise-science",
         "biomedical-engineering",
-        "social-work"
+        "social-work",
+        "neuroscience-behavior"
       ],
       "years": [
         1,

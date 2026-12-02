@@ -140,3 +140,25 @@ test("part-time students are told the plan assumes a full-time pace; full-time s
   const key = (p: Plan) => p.terms.map((t) => t.items.map((i) => i.goalId).join(",")).join("|");
   assert.equal(key(partTime), key(buildPlan(base, data)));
 });
+
+test("Neuroscience and Behavior is a Newark-only major with its catalog requirements (data 2026.12.02-1)", () => {
+  const m = majors.find((x) => x.id === "neuroscience-behavior");
+  assert.ok(m, "the major exists");
+  assert.deepEqual(Object.keys(m!.offeredAt), ["newark"]);
+  const tracks = JSON.parse(readFileSync(join(here, "../data/tracks.json"), "utf8")).tracks as { id: string; suggestedMajors: string[] }[];
+  for (const id of ["research-phd", "medicine", "clinical-mental-health"])
+    assert.ok(tracks.find((t) => t.id === id)!.suggestedMajors.includes("neuroscience-behavior"), id);
+  const reqs = JSON.parse(readFileSync(join(here, "../data/requirements.json"), "utf8")).requirements as
+    { majorId: string; campus: string; credits: { major: string }; items: { options?: { code: string }[] }[] }[];
+  const r = reqs.find((x) => x.majorId === "neuroscience-behavior" && x.campus === "newark");
+  assert.ok(r, "requirements entry");
+  assert.equal(r!.credits.major, "43");
+  const codes = r!.items.flatMap((i) => (i.options ?? []).map((o) => o.code));
+  for (const c of ["21:120:200", "21:830:210", "21:830:101", "21:830:303"]) assert.ok(codes.includes(c), c);
+  // A Newark plan for each suggested path builds and stays on Newark's offices.
+  for (const trackId of ["research-phd", "medicine", "clinical-mental-health"]) {
+    const p = buildPlan({ ...base, majorId: "neuroscience-behavior" as PlanInput["majorId"], trackId, school: "rutgers-newark" }, data);
+    assert.ok(p.terms.some((t) => t.items.length > 0), trackId);
+    assert.ok(shown(p).every((x) => usableAt(x, "newark")), trackId);
+  }
+});

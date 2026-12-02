@@ -242,7 +242,8 @@
         "mechanical-engineering",
         "exercise-science",
         "public-health",
-        "pharmacy"
+        "pharmacy",
+        "neuroscience-behavior"
       ],
       "years": [
         1
@@ -364,7 +365,8 @@
         "psychology",
         "economics",
         "exercise-science",
-        "public-health"
+        "public-health",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -410,7 +412,8 @@
         "mechanical-engineering",
         "computer-science",
         "pharmacy",
-        "exercise-science"
+        "exercise-science",
+        "neuroscience-behavior"
       ],
       "years": [
         2,
@@ -1022,7 +1025,8 @@
         "public-health",
         "exercise-science",
         "psychology",
-        "computer-science"
+        "computer-science",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -1070,7 +1074,8 @@
         "public-health",
         "biomedical-engineering",
         "pharmacy",
-        "nursing"
+        "nursing",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -1785,7 +1790,8 @@
       ],
       "majors": [
         "psychology",
-        "biological-sciences"
+        "biological-sciences",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -2194,10 +2200,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-02",
-        "httpStatus": 405,
-        "note": "Site refused the automated check (HTTP 405); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },

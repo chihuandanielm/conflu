@@ -12,7 +12,8 @@
         "mechanical-engineering",
         "computer-science",
         "psychology",
-        "pharmacy"
+        "pharmacy",
+        "neuroscience-behavior"
       ],
       "years": [
         2,
@@ -269,7 +270,8 @@
         "exercise-science",
         "public-health",
         "pharmacy",
-        "economics"
+        "economics",
+        "neuroscience-behavior"
       ],
       "years": [
         4,
@@ -314,7 +316,8 @@
         "public-health",
         "pharmacy",
         "economics",
-        "political-science"
+        "political-science",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -360,7 +363,8 @@
         "pharmacy",
         "economics",
         "political-science",
-        "communication"
+        "communication",
+        "neuroscience-behavior"
       ],
       "years": [
         2,
@@ -400,7 +404,8 @@
         "biological-sciences",
         "biomedical-engineering",
         "pharmacy",
-        "psychology"
+        "psychology",
+        "neuroscience-behavior"
       ],
       "years": [
         2,
@@ -443,7 +448,8 @@
         "exercise-science",
         "biomedical-engineering",
         "social-work",
-        "computer-science"
+        "computer-science",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -468,9 +474,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-02",
-        "httpStatus": 200
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -600,7 +607,8 @@
         "mechanical-engineering",
         "biomedical-engineering",
         "biological-sciences",
-        "psychology"
+        "psychology",
+        "neuroscience-behavior"
       ],
       "years": [
         1,

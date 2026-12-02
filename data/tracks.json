@@ -315,7 +315,8 @@
         "psychology",
         "biomedical-engineering",
         "computer-science",
-        "economics"
+        "economics",
+        "neuroscience-behavior"
       ],
       "description": "Academic or industry research careers that start with a PhD.",
       "recruiterFocus": "PhD committees weigh research experience and strong letters from faculty who saw your research above grades and test scores.",
@@ -367,7 +368,8 @@
         "psychology",
         "exercise-science",
         "biomedical-engineering",
-        "public-health"
+        "public-health",
+        "neuroscience-behavior"
       ],
       "description": "MD or DO programs: clinical experience, research, service, and the MCAT.",
       "recruiterFocus": "Medical schools look at the MCAT and GPA first, then clinical experience, shadowing, service and letters that show you know what the work is.",
@@ -596,7 +598,8 @@
       "name": "Clinical psychology and counseling",
       "suggestedMajors": [
         "psychology",
-        "social-work"
+        "social-work",
+        "neuroscience-behavior"
       ],
       "description": "Counseling, therapy, and clinical research; usually needs a master's or doctorate.",
       "recruiterFocus": "Clinical psychology programs rank research experience first, then letters from research mentors and relevant clinical exposure.",

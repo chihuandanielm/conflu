@@ -506,7 +506,8 @@
         "psychology",
         "biological-sciences",
         "supply-chain",
-        "marketing"
+        "marketing",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -552,7 +553,8 @@
         "biological-sciences",
         "supply-chain",
         "marketing",
-        "human-resource-management"
+        "human-resource-management",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -599,7 +601,8 @@
         "supply-chain",
         "marketing",
         "accounting",
-        "human-resource-management"
+        "human-resource-management",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -1053,7 +1056,8 @@
         "biomedical-engineering",
         "public-health",
         "economics",
-        "computer-science"
+        "computer-science",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -1095,7 +1099,8 @@
         "public-health",
         "economics",
         "computer-science",
-        "pharmacy"
+        "pharmacy",
+        "neuroscience-behavior"
       ],
       "years": [
         1,
@@ -1174,7 +1179,8 @@
         "psychology",
         "exercise-science",
         "public-health",
-        "biomedical-engineering"
+        "biomedical-engineering",
+        "neuroscience-behavior"
       ],
       "years": [
         2,
