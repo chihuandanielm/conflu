@@ -234,12 +234,12 @@ Each item is built test-first in its phase:
 - **1 path, Insurance and risk management:** still has one source, and that one is a licensing page. **Owner decision** (below).
 - **Pay and outlook:** every figure comes from one edition, O*NET (BLS May 2025 wages and 2025–35 projections), pulled directly by the lead. Clinical research has no BLS occupation of its own, so it shows no pay.
 
-## Decisions for the owner
+## Owner decisions (2026-12-02)
 
-1. **Approve the 64 paths** above (37 new), or name ones to cut or add.
-2. **Insurance and risk management:** keep it with weak evidence, or fold it into Actuarial and Corporate finance.
-3. **News journalism:** keep it inside PR, media, and journalism, or split it out. Splitting adds one path: reporters have their own pipeline, and BLS projects their jobs to decline 6%.
-4. **Separate paths the researchers flagged as possible merges:**
-   - AI/ML engineering, and IT infrastructure and cloud: both are kept separate from Software engineering, because the build programs the owner asked for (AWS, Google, Microsoft, hackathons) map to them.
-   - Animation, separate from Graphic design.
-   - Libraries and museums, kept as one path.
+1. **The shortlist is approved.**
+2. **Insurance and risk management is folded** into Actuarial and Corporate finance, as a note on carrier trainee programs.
+3. **News journalism is split out** of PR, media, and journalism, as its own path in the Arts, media, and writing area. Its pipeline is clips, the student paper, and newsroom fellowships. BLS projects reporter jobs to fall 6% (2025–35), and the plan says so.
+4. **AI/ML engineering, IT and cloud, Animation, and Libraries and museums** stay as listed.
+5. **Phase 2 (majors and course lists) starts now,** alongside the review of this PR.
+
+Result: **64 paths** (27 existing + 37 new).
