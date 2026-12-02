@@ -1,0 +1,67 @@
+# Expansion plan: majors, career paths, resources (started 2026-12-02)
+
+The owner's goals: about 71 majors (49 new), about 60–70 career paths (27 now), and 800+ resources (420 now). The resources especially need more networks and programs where students build real projects (AWS Builder Center, IBM SkillsBuild, hackathons, fellowships, national societies). Majors don't define students: any student can pick any path.
+
+## Owner decisions
+
+| Question | Decision |
+|---|---|
+| Off-major paths | Any path for any major. Paths that usually fit the student's major are listed first. An off-major plan adds **bridge steps** for the skills the major doesn't give and drops steps only a degree program can give. |
+| Number of paths | Medium grain, about 60–70 in total, grouped by area in the intake. |
+| What counts as a resource | Networks, project-building programs, and events, whether paid or free; company programs; paid programs and fees, with the cost shown; Rutgers student clubs, with a re-check date; and in-person events anywhere in the US. Each one must be real, current, and link-checked. |
+| Reviews | One checkpoint per phase. The owner approves the path shortlist before it's built. |
+
+## Team and checks
+
+- **Lead (main session):** writes the briefs, approves or rejects agent output, merges into `data/`, runs every check, opens the PRs.
+- **Path researchers (4, by area):** propose paths with entry routes, college milestones, recruiter priorities, typical and crossover majors, and BLS pay. Every path needs 2+ independent sources: BLS OOH, NY Fed by-major, Census ACS, professional bodies, Rutgers or NACE outcomes. LinkedIn and Glassdoor count only through their public pages or reports.
+- **Verifiers:** a verifier checks work it didn't write, re-checking every claim and URL. Disagreements go to the lead, and anything unresolved is dropped or marked low confidence.
+- **Resource scouts (by kind, not by major):**
+  - build events and hackathons
+  - cloud, developer, and company programs
+  - national societies and their student chapters
+  - scholarships and fellowships
+  - competitions
+  - networking and career-pipeline programs
+  - diversity and identity organizations
+  - New Jersey and Rutgers programs and clubs
+
+  Scouts write to a staging file. Nothing reaches `data/` until it passes the link checker (`scripts/check-links.mjs`), duplicate removal against existing ids and URLs, a schema check (`npm run validate`), and a verifier's spot check of at least 1 in 5.
+- **QA:** builds a plan for every major × path × year × campus, and flags empty plans, steps with no resource, repeats, off-major plans that don't bridge, and resource counts that are way off.
+
+## How the algorithm has to change
+
+1. **Bridge steps (engine change, test-first).** A track gets `bridge`: goal weights applied only when the student's major isn't in `suggestedMajors` (for data analytics: Python, SQL, a portfolio project). Today a goal tagged with certain majors already crosses majors when the path boosts it (`engine.ts`, the goal loop), but its **resources** are still filtered by the student's own major (`rankResources`). So a psychology student on the data path gets "Learn Python" with fewer resources than they should. Fix: a resource also passes when its majors overlap the path's `suggestedMajors`. Goals with `majorRule: "only"` keep their current behaviour.
+2. **Path areas.** Each track gets an `area` field. The intake groups the path list by area, with the student's major's paths first, and gets a search box.
+3. **Path-specific goals.** New paths need steps the current 112 goals don't have, for example:
+   - an SOA exam (actuarial)
+   - Praxis and student teaching (teaching)
+   - veterinary experience hours (pre-vet)
+   - a dietetic internship (dietitian)
+   - the FE exam for civil engineering (extend `majors` on the existing goal)
+   - a portfolio review (arts)
+   - auditions (performing arts)
+
+   Every new goal needs `steps`, `doneWhen`, `why`, timing, and at least one real resource or guide (engine 0.15.0 rule).
+4. **800+ resources.**
+   - Each step still shows at most 4 cards (`rankResources`).
+   - Annual events (hackathons, competitions) carry `season` and `typicalDeadline` so they land in the right semester.
+   - Ended programs drop out.
+   - Rutgers clubs get a re-check date.
+   - Paid programs show the cost.
+5. **Tests and versions.**
+   - The pinned New Brunswick plans (`test/fixtures/nb-plans-baseline.json`) will change on purpose. Re-pin only after reviewing the diff.
+   - Engine changes bump `ENGINE_VERSION`; data changes bump `data/version.json`.
+   - ALGORITHM.md is updated with each one.
+
+## Phases and checkpoints
+
+| Phase | Work | Checkpoint |
+|---|---|---|
+| 0 | Ground rules, briefs, staging format | (this file) |
+| 1 | Path discovery and verification: shortlist with evidence (`docs/CAREER_PATHS_RESEARCH.md`) | **Owner approves the shortlist** |
+| 2 | Add the 49 majors and their 81 course lists | PR |
+| 3 | Add the approved paths, their areas, and path-specific goals (test-first) | PR |
+| 4 | Engine: bridge steps, resource crossover, path grouping in the intake | PR |
+| 5 | Resource scouting to 800+, staged, verified, link-checked | PR per batch of categories |
+| 6 | QA simulation across every combination, full link check, docs | Owner review |
