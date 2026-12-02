@@ -232,6 +232,17 @@ for (const phone of [false, true]) {
     const rows = await story.locator("[data-story-step]").evaluateAll((els) => els.map((el) => (el as HTMLElement).offsetHeight / innerHeight));
     expect(rows.reduce((a, b) => a + b, 0)).toBeLessThan(phone ? 4.4 : 3.4);
     const map = step(3).locator("[inert]");
+    // Step 1's question screens fit their window's width (on a phone they once ran 540px wide in a 324px window).
+    expect(await step(1).evaluate((s) => {
+      const win = s.querySelector(".win")!.getBoundingClientRect().width;
+      return [...s.querySelectorAll(".story-sheet")].every((q) => q.getBoundingClientRect().width <= win);
+    })).toBe(true);
+    // Step 3's corner marks frame the goal where the map draws it (beside the dot on a phone, centred on a laptop).
+    await expect.poll(() => step(3).evaluate((s) => {
+      const lines = [...s.querySelectorAll('svg > text[font-weight="700"]')].map((t) => t.getBoundingClientRect());
+      const c = [...s.querySelectorAll(".sa-snap")].pop()!.getBoundingClientRect();
+      return lines.length > 0 && lines.every((r) => r.left >= c.left && r.right <= c.right && r.top >= c.top && r.bottom <= c.bottom);
+    })).toBe(true);
     // Steps 2 to 4 are never cut off: each window is as tall as its screen (a phone showed step 4 cut mid-list).
     for (const n of [2, 3, 4]) expect(await step(n).locator("[inert]").evaluate((w) => w.scrollHeight - w.clientHeight)).toBeLessThanOrEqual(1);
     if (!phone) {
