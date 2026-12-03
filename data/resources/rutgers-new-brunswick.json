@@ -2200,10 +2200,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-03",
-        "httpStatus": 405,
-        "note": "Site refused the automated check (HTTP 405); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2480,9 +2479,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-03",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     }

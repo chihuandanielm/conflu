@@ -525,8 +525,7 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-03",
-        "httpStatus": 200,
-        "finalUrl": "https://dca.njoag.gov/pels/"
+        "httpStatus": 200
       },
       "tags": []
     },
