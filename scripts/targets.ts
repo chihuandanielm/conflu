@@ -16,9 +16,15 @@ export function measure(data: Dataset) {
   const res = new Map(data.resources.map((r) => [r.id, r]));
   const goal = new Map(data.goals.map((g) => [g.id, g]));
   const paths = data.tracks.filter((t) => t.id !== "exploring");
-  const pathGoals = (t: (typeof paths)[number]) => new Set([...Object.keys(t.boosts), ...t.gates, ...Object.keys(t.bridge?.goals ?? {})]);
+  // A path's steps: its own (boosts, gates, bridge) plus every step its students' plans hold (joining a club, a conference).
+  const planned: Record<string, Set<string>> = {};
+  const plans = (t: (typeof paths)[number]) => t.suggestedMajors.flatMap((majorId) => ["rutgers-nb", "rutgers-newark", "rutgers-camden"].flatMap((school) => [1, 3].map((year) =>
+    buildPlan({ status: "college-student", majorId, year, semester: 1, trackId: t.id, school, horizon: "graduation", today: "2026-10-01", weeklyHours: 8, summer: "full", location: "nj" } as never, data))));
+  const all = new Map(paths.map((t) => [t.id, plans(t)]));
+  for (const t of paths) planned[t.id] = new Set(all.get(t.id)!.flatMap((p) => p.terms.flatMap((x) => x.items.map((i) => i.goalId.split("@")[0]!))));
+  const pathGoals = (t: (typeof paths)[number]) => new Set([...Object.keys(t.boosts), ...t.gates, ...Object.keys(t.bridge?.goals ?? {}), ...planned[t.id]!]);
 
-  // 1. Opportunity resources that belong to each path: named for it, or tagged for its usual majors, on its own steps.
+  // 1. Opportunity resources that belong to each path: named for it, or tagged for its usual majors, on its steps.
   const own: Record<string, number> = {};
   for (const t of paths) {
     const ids = new Set([...pathGoals(t)].flatMap((g) => goal.get(g)?.resources ?? []));
@@ -28,8 +34,7 @@ export function measure(data: Dataset) {
 
   // 2–4. What plans show.
   let opp = 0, opp3 = 0, steps = 0, genericOnly = 0, howto = 0, howto2 = 0;
-  for (const t of paths) for (const majorId of t.suggestedMajors) for (const school of ["rutgers-nb", "rutgers-newark", "rutgers-camden"]) for (const year of [1, 3]) {
-    const p = buildPlan({ status: "college-student", majorId, year, semester: 1, trackId: t.id, school, horizon: "graduation", today: "2026-10-01", weeklyHours: 8, summer: "full", location: "nj" } as never, data);
+  for (const t of paths) for (const p of all.get(t.id)!) {
     for (const it of p.terms.flatMap((x) => x.items)) {
       const cards = it.resources.map((r) => res.get(r.id)!);
       // Generic cards are right for a resume step; on an opportunity step (an internship, a society, a competition)
