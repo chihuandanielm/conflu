@@ -108,3 +108,9 @@ test("every new path builds a plan for its own majors and for a major outside it
     }
   }
 });
+
+test("with news journalism its own path, PR and media is named for what it covers (data 2026.12.03-3)", () => {
+  const t = byId.get("pr-media")!;
+  assert.equal(t.name, "Public relations and communications");
+  assert.doesNotMatch(`${t.name} ${(t as unknown as { description: string }).description}`, /journalism|newsroom/i);
+});
