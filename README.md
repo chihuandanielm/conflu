@@ -81,8 +81,8 @@ Saved state lives only in the browser: `cpm.intake.v1` (answers in progress), `c
 
 ## The data
 
-- **420 resources** (including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
-- **111 career goals** and **28 career tracks** (including Packaging Engineering) that the engine turns into a semester-by-semester roadmap.
+- **527 resources** (including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
+- **150 career goals** and **65 career paths** in 8 areas (including Packaging Engineering) that the engine turns into a semester-by-semester roadmap.
 
 ## Why JSON files
 
@@ -100,7 +100,7 @@ data/
   campuses.json      the three Rutgers campuses and the intake value for each
   majors.json        74 majors with CIP codes (for joining to O*NET occupations); offeredAt lists the campuses and program pages
   goals.json         111 milestones: competencies, weights, hours, time windows, prerequisites, linked resources, steps, done-when, guides
-  tracks.json        28 career targets: per-goal weight boosts, must-do gates, suppressed goals, timing overrides
+  tracks.json        65 career paths, each with an area: per-goal weight boosts, must-do gates, suppressed goals, timing overrides
   intake.json        intake questions and which goals each answer marks done
   vocab.json         allowed values for type, scope, status, years, pay, season, identity
   version.json       data version stamped into every plan
@@ -120,6 +120,11 @@ data/
     guides.json                               34  how-to guides, tagged by year (MIT CAPD, LinkedIn Help, StudentAid.gov, AAMC, ETS, Purdue OWL, others)
     majors-packaging.json                      9  Rutgers packaging program, co-op, certificate; IoPP, PMMI, competitions
     skills-tools-basics.json                  12  free certs, FAFSA, O*NET, job boards
+    careers-tech-engineering.json             16  AI, cloud, games, hardware, civil, chemical, aerospace
+    careers-health.json                       20  PA, dentistry, vet, dietetics, genetic counseling, lab science, health admin
+    careers-science-business.json             29  clinical research, food, environment, agriculture, actuarial, banking, sales, sports
+    careers-law-education.json                19  planning, nonprofits, corrections, teaching, libraries and museums
+    careers-arts-media.json                   23  design, animation, film, performing arts, publishing, writing, translation, news
 src/types.ts         TypeScript resource types + a forStudent(resources, major, year) filter
 src/engine/          planning engine: types.ts, engine.ts (buildPlan), load.ts
 test/engine.test.ts  invariant tests

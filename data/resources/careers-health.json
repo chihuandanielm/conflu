@@ -1,0 +1,853 @@
+{
+  "_about": "Resources for the career paths in health care, added with those paths in phase 3 (docs/EXPANSION_PLAN.md).",
+  "resources": [
+    {
+      "id": "caspa",
+      "name": "CASPA (Centralized Application Service for Physician Assistants)",
+      "type": "tool",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "exercise-science",
+        "psychology",
+        "public-health",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "nutritional-sciences",
+        "biochemistry"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "late April (cycle opens); program deadlines vary",
+      "summary": "The application most PA programs use, run by PAEA. The 2026-27 cycle opened April 30, 2026; each program sets its own deadline. Fees are charged per program; check the help center for current amounts.",
+      "url": "https://help.liaisonedu.com/CASPA_Applicant_Help_Center/Starting_Your_CASPA_Application/Getting_Started_with_Your_CASPA_Application/2_CASPA_Application_Cycle_Dates",
+      "applyUrl": null,
+      "contact": {
+        "how": "Don't open a new account before the cycle starts; reuse your account if you reapply."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Liaison's CASPA help center page lists the 2026-27 cycle opening April 30, 2026; program pages (Stanford, USC) confirm."
+      },
+      "tags": []
+    },
+    {
+      "id": "nccpa-pance",
+      "name": "NCCPA: PANCE certification exam",
+      "type": "certification",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "exercise-science",
+        "psychology",
+        "public-health",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "nutritional-sciences",
+        "biochemistry"
+      ],
+      "years": [
+        4,
+        "grad",
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The national PA certifying exam. Only graduates of ARC-PA accredited programs can sit for it; states license PAs after it.",
+      "url": "https://www.nccpa.net/become-certified/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it to check a program's accreditation before you apply."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed NCCPA's become-certified page: eligibility requires graduating from an ARC-PA accredited program."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-shp-pa",
+      "name": "Rutgers School of Health Professions: MS Physician Assistant",
+      "type": "program",
+      "scope": "rutgers",
+      "majors": [
+        "biological-sciences",
+        "exercise-science",
+        "psychology",
+        "public-health",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "nutritional-sciences",
+        "biochemistry"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers' PA master's program. It requires direct patient-contact experience but sets no minimum number of hours; the most competitive applicants document hands-on work with patients.",
+      "url": "https://shp.rutgers.edu/ms-physician-assistant/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the SHP PA pages: patient contact required, no set minimum of hours, holistic review."
+      },
+      "tags": [],
+      "campuses": [
+        "all"
+      ]
+    },
+    {
+      "id": "rutgers-ba-ms-pa",
+      "name": "Rutgers BA/MS Physician Assistant (3+3)",
+      "type": "program",
+      "scope": "rutgers",
+      "majors": [
+        "biological-sciences",
+        "exercise-science",
+        "psychology",
+        "public-health",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "nutritional-sciences",
+        "biochemistry"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Joint program where Rutgers undergraduates apply to finish the bachelor's and PA master's in six years. Patient-contact experience is required; meet the Health Professions Office before applying.",
+      "url": "https://hpo.rutgers.edu/special-programs/academic-programs/ba-ms-physician-assistant",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the HPO 3+3 page: patient contact required, no hours minimum, advising appointment advised before applying."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "ada-dat",
+      "name": "ADA: Dental Admission Test (DAT)",
+      "type": "requirement",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The admission test U.S. dental schools require. It moved to a 200-600 score scale in March 2025. The ADA's Candidate Guide lists the current fee, retest rules, and partial fee waivers.",
+      "url": "https://www.ada.org/en/education-careers/dental-admission-test",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read the current DAT Guide before you register."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the ADA DAT pages, including the DAT Guide, score information, and fee waiver page; the 200-600 scale since March 2025 was confirmed."
+      },
+      "tags": []
+    },
+    {
+      "id": "adea-aadsas",
+      "name": "ADEA AADSAS (dental school application)",
+      "type": "tool",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "mid-May (opens); school deadlines vary",
+      "summary": "The central application for U.S. dental schools. The 2026-27 cycle opened May 12, 2026 and closes February 5, 2027; each school sets its own deadline. Fees are charged per school.",
+      "url": "https://www.adea.org/godental/Apply/apply-to-adea-aadsas",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed ADEA GoDental's Apply to ADEA AADSAS page; the cycle opened May 12, 2026 and closes Feb 5, 2027."
+      },
+      "tags": []
+    },
+    {
+      "id": "vmcas",
+      "name": "VMCAS (Veterinary Medical College Application Service)",
+      "type": "tool",
+      "scope": "national",
+      "majors": [
+        "animal-science",
+        "biological-sciences",
+        "biochemistry",
+        "genetics",
+        "biotechnology",
+        "agriculture-food-systems",
+        "marine-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "mid-September",
+      "summary": "AAVMC's central application for vet schools. The 2026-27 cycle opened January 21, 2026, schools could be selected from May 7, and the usual deadline is September 15. Fees are charged per school.",
+      "url": "https://help.liaisonedu.com/VMCAS_Applicant_Help_Center/Starting_Your_VMCAS_Application/Getting_Started_with_Your_VMCAS_Application/00_VMCAS_Quick_Start_Guide",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the VMCAS applicant quick start guide on Liaison's help center and school pages giving the Jan 21, 2026 opening and Sept 15 deadline."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-prevet",
+      "name": "Rutgers Animal Sciences: pre-veterinary advising and Preveterinary Medicine & Research option",
+      "type": "program",
+      "scope": "rutgers",
+      "majors": [
+        "animal-science",
+        "biological-sciences",
+        "biochemistry",
+        "genetics",
+        "biotechnology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Pre-vet advising and the Animal Sciences option (067E) with practicums in swine, horse, and lab animals. Any Rutgers student can take vet-school prerequisites; most pre-vet students are Animal Science majors at SEBS.",
+      "url": "https://animalsciences.rutgers.edu/undergraduate/vet.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Animal Sciences pre-vet page and the 067E option checklist (revised 8/20/25)."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "dicas",
+      "name": "DICAS (dietetics centralized application) and ACEND application process",
+      "type": "tool",
+      "scope": "national",
+      "majors": [
+        "nutritional-sciences",
+        "exercise-science",
+        "public-health",
+        "food-science",
+        "biological-sciences",
+        "biochemistry",
+        "psychology"
+      ],
+      "years": [
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "early to mid January (spring cycle)",
+      "summary": "The Academy of Nutrition and Dietetics' application for dietetic internships, coordinated programs, graduate programs, and ISPPs. One application goes to several programs; DICAS charges a submission fee and programs may add their own.",
+      "url": "https://www.eatrightpro.org/acend/students-and-advancing-education/application-process-for-students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed eatrightpro's ACEND application-process-for-students page and computer matching page; program pages list spring 2027 deadlines in early to mid January."
+      },
+      "tags": []
+    },
+    {
+      "id": "cdr-graduate-degree",
+      "name": "CDR: graduate degree requirement for the RDN exam",
+      "type": "requirement",
+      "scope": "national",
+      "majors": [
+        "nutritional-sciences",
+        "exercise-science",
+        "public-health",
+        "food-science",
+        "biological-sciences",
+        "biochemistry",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health",
+        "nutrition"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Since January 1, 2024, the Commission on Dietetic Registration requires a graduate degree (in any field, from an accredited school) to take the RDN exam, along with accredited coursework and supervised practice.",
+      "url": "https://www.cdrnet.org/graduatedegree",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it before you plan the years after your bachelor's."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed CDR's graduate degree page and FAQs: graduate degree required from Jan 1, 2024; any field."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-dietetics-option",
+      "name": "Rutgers Nutritional Sciences: Dietetics option (DPD)",
+      "type": "program",
+      "scope": "rutgers",
+      "majors": [
+        "nutritional-sciences",
+        "exercise-science",
+        "public-health",
+        "food-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health",
+        "nutrition"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers' ACEND-accredited Didactic Program in Dietetics. Graduates receive a DPD Verification Statement and can apply to accredited dietetic internships and graduate programs; the DPD director advises on applications.",
+      "url": "https://nutrition.rutgers.edu/dietetics-option/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Dietetics option and steps-to-RDN pages and the 2026 course list."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "rutgers-dietetic-internship",
+      "name": "Rutgers Dietetic Internship",
+      "type": "program",
+      "scope": "rutgers",
+      "majors": [
+        "nutritional-sciences"
+      ],
+      "years": [
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health",
+        "nutrition"
+      ],
+      "pay": null,
+      "season": "fall",
+      "typicalDeadline": "mid-January",
+      "summary": "Rutgers' ACEND-accredited supervised practice program, applied to through DICAS. The spring 2027 deadline is January 15, 2027, with notification March 1, 2027.",
+      "url": "https://nutrition.rutgers.edu/dietetic-internship/application-process.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Rutgers dietetic internship application process page listing a Jan 15, 2027 deadline and Mar 1, 2027 notification."
+      },
+      "tags": [],
+      "campuses": [
+        "all"
+      ]
+    },
+    {
+      "id": "gc-admissions-match",
+      "name": "Genetic Counseling Admissions Match (National Matching Services)",
+      "type": "tool",
+      "scope": "national",
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "psychology",
+        "biochemistry",
+        "biotechnology",
+        "public-health",
+        "social-work"
+      ],
+      "years": [
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "early April (rank list)",
+      "summary": "Accredited genetic counseling master's programs fill seats through this match. Register before applying (fee $100; waivers available), then certify a rank list; the 2027 Match Day is expected in mid-April.",
+      "url": "https://natmatch.com/gcadmissions/applicants/index.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed NMS's GC admissions applicant overview, rankings, and results pages; program pages give a $100 registration fee and April 2027 rank-list and Match Day dates."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-gc-certificate",
+      "name": "Rutgers Genetic Counseling Certificate Program (GCCP)",
+      "type": "certificate_program",
+      "scope": "rutgers",
+      "majors": [
+        "genetics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "A selective 15-credit certificate open only to declared Genetics majors who have finished Genetic Analysis I and are taking Genetic Analysis II; 3.2 GPA minimum (3.4 preferred) and an interview with the director. It does not replace the master's.",
+      "url": "https://genetics.rutgers.edu/academics/undergraduate/certificates/genetic-counseling",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Rutgers Genetics certificate page and Rutgers News: declared Genetics majors only, 3.2 minimum GPA, 3.4 preferred, interview."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "rutgers-gcmp",
+      "name": "Rutgers Genetic Counseling Master's Program",
+      "type": "program",
+      "scope": "rutgers",
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "psychology",
+        "biochemistry",
+        "biotechnology",
+        "public-health",
+        "social-work"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers' accredited genetic counseling MS in New Brunswick. No minimum GPA; the most competitive applicants have 3.2 or higher. Its FAQ lists prerequisites and how to apply.",
+      "url": "https://gcmp.rutgers.edu/about-us/faqs",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the GCMP FAQ: no GPA minimum, competitive applicants 3.2+."
+      },
+      "tags": [],
+      "campuses": [
+        "all"
+      ]
+    },
+    {
+      "id": "uab-gc-virtual-shadowing",
+      "name": "UAB online genetic counseling shadowing",
+      "type": "tool",
+      "scope": "national",
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "psychology",
+        "biochemistry",
+        "biotechnology",
+        "public-health",
+        "social-work"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The University of Alabama at Birmingham's genetic counseling program offers an online shadowing experience of eight cases across clinical specialties, for prospective students without local counselors to shadow.",
+      "url": "https://www.uab.edu/shp/cds/genetic-counseling/students/prospective-students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use it if you can't find a genetic counselor to shadow near you."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed UAB's prospective-students page describing an online shadowing experience of eight cases."
+      },
+      "tags": []
+    },
+    {
+      "id": "ascp-boc-mls",
+      "name": "ASCP Board of Certification: Medical Laboratory Scientist, MLS(ASCP)",
+      "type": "certification",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry",
+        "public-health",
+        "cell-biology-neuroscience"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health",
+        "lab"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The certification hospital labs ask for. Route 1 needs a bachelor's with 16 semester hours each of biology (including microbiology) and chemistry, plus a NAACLS-accredited MLS program finished within the last five years. There is an exam fee.",
+      "url": "https://www.ascp.org/boc/explore-credentials/view-all-credentials/MLS",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed ASCP BOC's MLS credential page with route 1 requirements (bachelor's plus NAACLS-accredited program within 5 years; 16 hours biology and chemistry)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-shp-mls",
+      "name": "Rutgers School of Health Professions: BS in Medical Laboratory Science",
+      "type": "program",
+      "scope": "rutgers",
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry",
+        "public-health",
+        "cell-biology-neuroscience"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "pre-health",
+        "lab"
+      ],
+      "pay": null,
+      "season": "spring",
+      "typicalDeadline": "February 15",
+      "summary": "Rutgers' NAACLS-accredited MLS program. Applications open November 1 and close February 15; about 50 students are admitted a year, with first consideration for students from partner schools. Ask the program which route fits a Rutgers major.",
+      "url": "https://shp.rutgers.edu/bs-medical-laboratory-science/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the SHP MLS page: deadline Feb 15, applications open Nov 1, about 50 admitted yearly, collaborating institutions get first consideration."
+      },
+      "tags": [],
+      "campuses": [
+        "all"
+      ]
+    },
+    {
+      "id": "ache-student-membership",
+      "name": "American College of Healthcare Executives: Student Associate membership",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "health-administration",
+        "public-health",
+        "nursing",
+        "public-administration",
+        "leadership-management",
+        "finance",
+        "business-analytics-it"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4,
+        "grad"
+      ],
+      "identity": [],
+      "interests": [
+        "health-administration"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Membership for students in health services administration or related programs, $75 a year, with career resources, a job board, and access to local chapters such as ACHE-NJ.",
+      "url": "https://ache.org/membership/student-resources",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed ACHE's student resources and application pages: Student Associate dues $75 a year, for undergraduate or graduate students in health administration or related fields."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-bloustein-ha-internship",
+      "name": "Bloustein School undergraduate internships (Health Administration Professional Practice Internship)",
+      "type": "credit_program",
+      "scope": "rutgers",
+      "majors": [
+        "health-administration",
+        "public-health",
+        "public-policy"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "health-administration"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Health Administration majors take a 6-credit Professional Practice Internship (10:775:499) in a health care setting after 100 credits and the listed prerequisites, with an approved internship contract before hours begin.",
+      "url": "https://www.policy.rutgers.edu/undergraduate/undergraduate-internships/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Bloustein undergraduate internships page and Rutgers catalog listing 775:499 (6 credits, majors only, 100 credits minimum)."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    }
+  ]
+}

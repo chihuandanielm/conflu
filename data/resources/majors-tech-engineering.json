@@ -560,7 +560,8 @@
       "scope": "national",
       "majors": [
         "mechanical-engineering",
-        "biomedical-engineering"
+        "biomedical-engineering",
+        "civil-engineering"
       ],
       "years": [
         4
@@ -597,7 +598,9 @@
         "packaging-engineering",
         "agriculture-food-systems",
         "industrial-engineering",
-        "leadership-management"
+        "leadership-management",
+        "business-analytics-it",
+        "information-systems"
       ],
       "years": [
         3,

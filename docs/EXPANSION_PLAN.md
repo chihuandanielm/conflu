@@ -61,7 +61,7 @@ The owner's goals: about 71 majors (49 new), about 60–70 career paths (27 now)
 | 0 | Ground rules, briefs, staging format | (this file) |
 | 1 | Path discovery and verification: shortlist with evidence (`docs/CAREER_PATHS_RESEARCH.md`) | **Owner approves the shortlist** |
 | 2 | Add the majors and their course lists. **Done in data 2026.12.02-2:** 52 majors, Social Work at Newark, 84 new course lists (128 in all) | PR |
-| 3 | Add the approved paths, their areas, and path-specific goals (test-first) | PR |
+| 3 | Add the approved paths, their areas, and path-specific goals (test-first). **Done in data 2026.12.02-3, engine 0.16.0:** 37 paths (65 tracks with "still exploring"), 8 areas, 38 new goals, 107 new resources (527), the changes to existing paths; insurance folded into actuarial and corporate finance. Bridge drafts for phase 4 are in `docs/research/paths/bridges.json` | PR |
 | 4 | Engine: bridge steps, resource crossover, path grouping in the intake | PR |
 | 5 | Resource scouting to 800+, staged, verified, link-checked | PR per batch of categories |
 | 6 | QA simulation across every combination, full link check, docs | Owner review |

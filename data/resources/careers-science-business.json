@@ -1,0 +1,1164 @@
+{
+  "_about": "Resources for the career paths in science, food, environment, and business, added with those paths in phase 3 (docs/EXPANSION_PLAN.md).",
+  "resources": [
+    {
+      "id": "acrp",
+      "name": "Association of Clinical Research Professionals (ACRP)",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "public-health",
+        "psychology",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "nutritional-sciences",
+        "genetics",
+        "exercise-science",
+        "health-administration"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Professional body for clinical research staff; runs the CCRC certification, which needs 3,000 hours of paid research work, so students use it for training and job resources.",
+      "url": "https://acrpnet.org/certification/crc-certification",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed ACRP's CCRC page: 3,000 hours of verifiable work experience to sit for the exam."
+      },
+      "tags": []
+    },
+    {
+      "id": "socra-ccrp",
+      "name": "SOCRA Certified Clinical Research Professional (CCRP)",
+      "type": "certification",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "public-health",
+        "psychology",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "nutritional-sciences",
+        "genetics",
+        "exercise-science",
+        "health-administration"
+      ],
+      "years": [
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Certification for working research staff; the usual route needs two years of full-time clinical research work (or 3,500 part-time hours) in the last five years. Plan for it after your first job.",
+      "url": "https://www.socra.org/certification/ccrp-certification-exam/candidate-eligibility",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed SOCRA's candidate eligibility page: two years full-time within five years, or 3,500 part-time hours."
+      },
+      "tags": []
+    },
+    {
+      "id": "fspca-pcqi-nsf",
+      "name": "FSPCA Preventive Controls for Human Food (PCQI) training, NSF",
+      "type": "certificate_program",
+      "scope": "national",
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "agriculture-food-systems",
+        "biochemistry",
+        "biotechnology",
+        "chemistry",
+        "biological-sciences"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The standard PCQI course under the federal food-safety rules, about 2.5 days; NSF lists it at $999 regular price, and other providers charge less.",
+      "url": "https://www.nsf.org/training/series/fspca-preventive-controls-for-human-food-pcqi-training",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed NSF's FSPCA PCHF/PCQI training page with $999 regular pricing."
+      },
+      "tags": []
+    },
+    {
+      "id": "fspca-pcqi-unl",
+      "name": "FSPCA Preventive Controls for Human Food online course, University of Nebraska Food Processing Center",
+      "type": "certificate_program",
+      "scope": "national",
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "agriculture-food-systems",
+        "biochemistry",
+        "biotechnology",
+        "chemistry",
+        "biological-sciences"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Online FSPCA PCQI course from a university food processing center; listed at $700 plus about $80 for the manual and workbook.",
+      "url": "https://fpc.unl.edu/events-workshops/fspca-preventive-controls-human-food/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed UNL's FSPCA Preventive Controls for Human Food online listing ($700 per person, manual bought separately)."
+      },
+      "tags": []
+    },
+    {
+      "id": "iftsa-product-development",
+      "name": "IFTSA product development competitions",
+      "type": "competition",
+      "scope": "national",
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "agriculture-food-systems",
+        "biochemistry",
+        "biotechnology",
+        "chemistry",
+        "packaging-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "spring",
+      "typicalDeadline": "February 1",
+      "summary": "Team competitions run by the IFT Student Association (Mars Snacking, Smart Snacks for Kids, Developing Solutions for Developing Countries); preliminary applications are due February 1, 2027, and finals are at IFT FIRST in July.",
+      "url": "https://www.ift.org/community/students/competitions-and-awards/product-development-challenge",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed IFT competition pages and 2026-2027 rules: preliminary applications close February 1, 2027; finals at IFT FIRST, July 11-14, 2027."
+      },
+      "tags": []
+    },
+    {
+      "id": "ift-student-chapters",
+      "name": "IFT Student Association chapters and student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "agriculture-food-systems",
+        "biochemistry",
+        "biotechnology",
+        "chemistry"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The Institute of Food Technologists' student association: campus chapters, student membership, competitions, and the IFT career report.",
+      "url": "https://www.ift.org/community/students/student-chapters",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed IFT's student chapters page; chapter officers must be IFT student members."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-food-science-club",
+      "name": "Rutgers Undergraduate Food Science Club",
+      "type": "club",
+      "scope": "rutgers",
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "agriculture-food-systems",
+        "biochemistry",
+        "biotechnology",
+        "chemistry"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student club tied to the IFT Student Association; runs panels and an annual alumni speed-networking night with the Food Science department.",
+      "url": "https://foodsci.rutgers.edu/Undergraduate/Club",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Food Science department's club page and a December 2025 Rutgers story on the alumni and student speed networking event."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "qgis-training-manual",
+      "name": "QGIS Training Manual",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free official course for QGIS, the open-source GIS program: maps, vector and raster analysis, with sample data.",
+      "url": "https://docs.qgis.org/3.44/en/docs/training_manual/foreword/foreword.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Download QGIS, then work through the modules in order."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the official QGIS Training Manual on docs.qgis.org (3.44 edition, CC BY 4.0)."
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "rutgers-geography-gis-certificate",
+      "name": "Rutgers Geography: Certificate in Geospatial Information Science",
+      "type": "certificate_program",
+      "scope": "rutgers",
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "urban-planning-design",
+        "plant-science",
+        "agriculture-food-systems",
+        "biological-sciences",
+        "data-science",
+        "civil-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "tuition",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Open to all Rutgers students: cartography and advanced GIS courses with a B or better; ask the Geography undergraduate director for a review in your last semester.",
+      "url": "https://geography.rutgers.edu/academics/undergraduate-program/certificates",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Geography department's certificates page: open to all Rutgers students; courses 450:355, 450:356, 450:421."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "rutgers-environmental-geomatics-certificate",
+      "name": "Rutgers SEBS: Certificate in Environmental Geomatics",
+      "type": "certificate_program",
+      "scope": "rutgers",
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "plant-science",
+        "agriculture-food-systems",
+        "urban-planning-design",
+        "animal-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "tuition",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "19-credit SEBS certificate in GIS, remote sensing, and spatial data, run through the Environmental Planning and Design curriculum.",
+      "url": "https://deenr.rutgers.edu/undergrad/environmental_geomatics_certificate.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the DEENR environmental geomatics certificate page and the 2025-26 catalog listing (19 credits)."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "rutgers-sph-hazwoper",
+      "name": "Rutgers School of Public Health: 40-hour HAZWOPER course",
+      "type": "certificate_program",
+      "scope": "new_jersey",
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "civil-engineering",
+        "chemical-engineering",
+        "public-health"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Five-day, 40-hour hazardous waste site worker course in Somerset, NJ, open to the public; a December 2025 session cost $850. An annual refresher is offered too.",
+      "url": "https://rutgerstraining.sph.rutgers.edu/wconnect/ShowSchedule.awp",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Rutgers SPH training schedule with a 40-Hour Health and Safety for Hazardous Waste Site Personnel session (December 2025, $850); 2026 dates not confirmed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rwfm-tamu-job-board",
+      "name": "Texas A&M Natural Resources Job Board",
+      "type": "job_board",
+      "scope": "national",
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "biological-sciences",
+        "animal-science",
+        "plant-science",
+        "agriculture-food-systems",
+        "data-science",
+        "statistics"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free national listing of wildlife, fisheries, ecology, and conservation jobs, including many seasonal technician and field crew postings.",
+      "url": "https://jobs.rwfm.tamu.edu",
+      "applyUrl": null,
+      "contact": {
+        "how": "Filter by job type (seasonal, internship) and set a weekly reminder from December to March."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the board run by Texas A&M's Department of Rangeland, Wildlife and Fisheries Management, with seasonal technician postings."
+      },
+      "tags": []
+    },
+    {
+      "id": "tws-certification",
+      "name": "The Wildlife Society: Associate Wildlife Biologist certification",
+      "type": "certification",
+      "scope": "national",
+      "majors": [
+        "environmental-sciences",
+        "biological-sciences",
+        "animal-science",
+        "marine-sciences",
+        "environmental-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Coursework standards (wildlife biology, ecology, quantitative sciences, and more) that track federal wildlife biologist requirements; check your courses against them early. Applicants must be TWS members with a bachelor's.",
+      "url": "https://wildlife.org/tws-certifications/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed TWS's certifications page, the AWB form (Mar 2025) and the 2026 certification manual."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-gardens-internship",
+      "name": "Rutgers Gardens paid summer internship",
+      "type": "internship",
+      "scope": "rutgers",
+      "majors": [
+        "agriculture-food-systems",
+        "plant-science",
+        "animal-science",
+        "environmental-sciences",
+        "environmental-studies",
+        "food-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Paid 15-week summer internship (35 hours a week) in Horticulture and Landscape Management or Sustainable Agriculture on the student farm; Rutgers students only. The 2027 application is announced in winter.",
+      "url": "https://rutgersgardens.rutgers.edu/internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Rutgers Gardens internships page: paid summer internship May 18-August 28, 2026; 2027 application to be announced."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "nj-pesticide-pacer",
+      "name": "New Jersey pesticide applicator exams (Rutgers PACER)",
+      "type": "certification",
+      "scope": "new_jersey",
+      "majors": [
+        "agriculture-food-systems",
+        "plant-science",
+        "animal-science",
+        "environmental-sciences",
+        "environmental-studies"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "New Jersey's pesticide license exams, run by Rutgers for NJDEP: take the CORE basic training class, then the closed-book CORE exam (NJDEP lists $135); commercial applicators also pass a category exam.",
+      "url": "https://pacer.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed pacer.rutgers.edu and NJDEP's exam sign-up page: Rutgers administers all NJ pesticide exams; CORE class certificate required before the CORE exam."
+      },
+      "tags": []
+    },
+    {
+      "id": "soa-exams",
+      "name": "Society of Actuaries exams (P, FM, and the ASA pathway)",
+      "type": "certification",
+      "scope": "national",
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science",
+        "physics",
+        "industrial-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "SOA's actuarial exams. Exams P and FM are computer-based with several windows a year and cost $275 each in the U.S.; the January 2027 Exam P registration deadline is December 15, 2026.",
+      "url": "https://soa.org/education/overview",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed SOA's 2026-27 Exam P registration forms ($275 Tier 1; January 2027 CBT deadline December 15, 2026) and the Global Access exam pricing page."
+      },
+      "tags": []
+    },
+    {
+      "id": "soa-asa-pathway",
+      "name": "SOA: ASA pathway and transition guide",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science",
+        "physics",
+        "industrial-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The SOA's page on the Associate (ASA) pathway: Exams P, FM, FAM, ALTAM or ASTAM, SRM, and PA, plus three VEE topics and e-learning modules.",
+      "url": "https://www.soa.org/education/general-info/asa-changes-transition/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it once to plan your exam order."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed SOA's ASA pathway changes page mapping LTAM/STAM to FAM plus ALTAM or ASTAM."
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "soa-vee-rutgers",
+      "name": "SOA listing for Rutgers–New Brunswick (approved VEE courses)",
+      "type": "requirement",
+      "scope": "rutgers",
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "SOA's page for Rutgers–New Brunswick lists the topics with approved VEE coursework and Rutgers exam prep; course lists change, so check before you register.",
+      "url": "https://www.soa.org/institutions/rutgers-university-new-brunswick-campus/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed SOA's Rutgers-New Brunswick page listing approved VEE coursework."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "rutgers-actuarial-club",
+      "name": "Rutgers Actuarial Club",
+      "type": "club",
+      "scope": "rutgers",
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student club for actuarial careers: exam prep, a fall career fair, resume and interview help, and a table of which Rutgers courses match which exams.",
+      "url": "https://math.rutgers.edu/people/student-groups/rutgers-actuarial-club",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the club page in the Rutgers math department: exam prep, fall career fair, VEE requirements section."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "gamma-iota-sigma",
+      "name": "Gamma Iota Sigma",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "accounting",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "National student organization for insurance, risk management, and actuarial science, with chapters on about 170 campuses and a career center.",
+      "url": "https://www.gammaiotasigma.org/missionvalues",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "unverified",
+        "checkedOn": null
+      },
+      "tags": []
+    },
+    {
+      "id": "citizens-commercial-banker-program",
+      "name": "Citizens Commercial Banker Development Program and summer internship",
+      "type": "employer_program",
+      "scope": "national",
+      "majors": [
+        "finance",
+        "accounting",
+        "economics",
+        "leadership-management",
+        "mathematics",
+        "statistics"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "salary",
+      "season": "summer",
+      "typicalDeadline": "opens in August",
+      "summary": "10-week summer internship with commercial credit training that feeds a 12-month rotational program leading to a credit analyst role; applications open as early as August, and postings ask for a 3.2 GPA (3.5 preferred).",
+      "url": "https://jobs.citizensbank.com/Commercial-Banker-Program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed Citizens' Commercial Banker Program page and a 2027 associate posting with a 3.2 minimum GPA."
+      },
+      "tags": []
+    },
+    {
+      "id": "bofa-enterprise-credit-summer-analyst",
+      "name": "Bank of America Enterprise Credit Summer Analyst Program",
+      "type": "internship",
+      "scope": "national",
+      "majors": [
+        "finance",
+        "accounting",
+        "economics",
+        "leadership-management",
+        "mathematics",
+        "statistics"
+      ],
+      "years": [
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "late September",
+      "summary": "10-week credit internship with formal training and mentoring; tracks include Global Commercial Banking Credit. The 2027 posting closed September 30, 2026, so watch for the next one in summer.",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/14392/enterprise-credit-summer-analyst-program-2027-multiple-locations-esomprank-cynokuimoa-13",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the 2027 Enterprise Credit Summer Analyst posting on Bank of America careers; a university board listed it closing September 30, 2026."
+      },
+      "tags": []
+    },
+    {
+      "id": "qualtrics-xm-basecamp",
+      "name": "Qualtrics XM Basecamp",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "sociology",
+        "anthropology",
+        "psychology",
+        "economics",
+        "marketing",
+        "communication",
+        "political-science",
+        "statistics",
+        "womens-gender-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced training for Qualtrics, the survey tool most campuses license; the Platform Essentials certification exam is extra ($100, with a university discount).",
+      "url": "https://basecamp.qualtrics.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign in with your school's Qualtrics account if it has one, then start the Platform Essentials journey."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed XM Basecamp (basecamp.qualtrics.com), the Platform Essentials certification journey, and its $100 exam."
+      },
+      "tags": []
+    },
+    {
+      "id": "insights-association",
+      "name": "Insights Association (student membership)",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "sociology",
+        "anthropology",
+        "psychology",
+        "economics",
+        "marketing",
+        "communication",
+        "political-science",
+        "statistics",
+        "womens-gender-studies"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The U.S. market research trade association; free membership for full-time students in insights-focused programs, plus a career center and a remote apprenticeship for entry-level talent.",
+      "url": "https://www.insightsassociation.org/Membership/Become-a-Member/Educators-Students-and-Job-Seekers",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Insights Association's students and job seekers page offering complimentary student membership."
+      },
+      "tags": []
+    },
+    {
+      "id": "ncsc-sales-competition",
+      "name": "National Collegiate Sales Competition (Kennesaw State)",
+      "type": "competition",
+      "scope": "national",
+      "majors": [
+        "marketing",
+        "leadership-management",
+        "communication",
+        "finance",
+        "supply-chain",
+        "economics",
+        "sport-management"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "spring",
+      "typicalDeadline": "schools register in the fall",
+      "summary": "Annual role-play sales competition in March for teams sent by university sales programs, with a speed-selling round and employer career fair.",
+      "url": "https://ncsc-ksu.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "unverified",
+        "checkedOn": null
+      },
+      "tags": []
+    },
+    {
+      "id": "rbs-professional-selling",
+      "name": "Rutgers Business School Professional Selling concentration",
+      "type": "certificate_program",
+      "scope": "rutgers",
+      "majors": [
+        "marketing",
+        "leadership-management",
+        "finance",
+        "supply-chain",
+        "economics",
+        "accounting",
+        "business-analytics-it"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "tuition",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "9-credit RBS concentration (Professional Selling and Sales Management plus an elective) noted on the transcript; at New Brunswick and Newark, for RBS students.",
+      "url": "https://www.business.rutgers.edu/undergraduate-new-brunswick/professional-selling-concentration",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the RBS New Brunswick and Newark Professional Selling concentration pages (two required courses, transcript notation)."
+      },
+      "tags": [],
+      "campuses": [
+        "nb",
+        "newark"
+      ]
+    },
+    {
+      "id": "teamwork-online",
+      "name": "TeamWork Online",
+      "type": "job_board",
+      "scope": "national",
+      "majors": [
+        "sport-management",
+        "marketing",
+        "communication",
+        "exercise-science",
+        "finance",
+        "economics",
+        "data-science",
+        "journalism",
+        "filmmaking",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The main job board for pro and college sports and live events: internships, game-day staff, and entry ticket sales jobs from leagues, teams, and venues.",
+      "url": "https://www.teamworkonline.com/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Make a profile, post your resume, and set alerts for internships and event staff in your region."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed teamworkonline.com and its intern listings page, recommended by several university career centers."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-athletics-employment",
+      "name": "Rutgers Athletics employment and game-day staff",
+      "type": "job",
+      "scope": "rutgers",
+      "majors": [
+        "sport-management",
+        "marketing",
+        "communication",
+        "exercise-science",
+        "journalism",
+        "filmmaking"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "Paid seasonal game-day roles with Scarlet Knights athletics, such as ticket operations staff (August to May) and marketing and production assistants; check the page and jobs.rutgers.edu for current openings.",
+      "url": "https://scarletknights.com/sports/2017/6/28/employment",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Scarlet Knights employment page (ticket operations game day staff) and Rutgers game-day marketing and production assistant postings."
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "rutgers-sport-management-internship",
+      "name": "Rutgers Sport Management internship (01:955:490)",
+      "type": "requirement",
+      "scope": "rutgers",
+      "majors": [
+        "sport-management"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Required 6-credit senior internship for Sport Management majors; needs 90 credits, a 2.0 GPA overall and in the major, and department permission, with an application deadline the term before.",
+      "url": "https://kines.rutgers.edu/undergraduate-courses/course-descriptions/374-sport-management-955/1422-01-955-490-internship-in-sport-management-6",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "unverified",
+        "checkedOn": null
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    }
+  ]
+}

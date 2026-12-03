@@ -1,0 +1,1334 @@
+{
+  "_about": "Crossover majors and bridge steps per new path, drafted in phase 3 for the phase 4 engine change (bridge goals). Not used by the site yet.",
+  "bridges": {
+    "ai-ml-engineering": [
+      {
+        "major": "cognitive-science",
+        "bridge": "Python, linear algebra and an ML course; strongest for NLP and human-AI interaction work",
+        "goals": {
+          "s-python": 0.85,
+          "e-personal-project": 0.75,
+          "p-kaggle": 0.7
+        }
+      },
+      {
+        "major": "physics",
+        "bridge": "Python, ML coursework and a software portfolio; physics modeling carries over to scientific ML",
+        "goals": {
+          "s-python": 0.8,
+          "e-personal-project": 0.75,
+          "s-git": 0.5
+        }
+      },
+      {
+        "major": "industrial-engineering",
+        "bridge": "Optimization plus ML projects and software skills",
+        "goals": {
+          "s-python": 0.8,
+          "p-kaggle": 0.7,
+          "s-dsa": 0.5
+        }
+      }
+    ],
+    "it-infrastructure-cloud": [
+      {
+        "major": "electrical-computer-engineering",
+        "bridge": "Networking courses and a cloud certification",
+        "goals": {
+          "c-cloud": 0.8,
+          "e-personal-project": 0.5
+        }
+      },
+      {
+        "major": "digital-studies",
+        "bridge": "Web hosting and Linux skills, an IT certification, and a help desk job",
+        "goals": {
+          "c-cloud": 0.7,
+          "c-google-cert": 0.65,
+          "e-part-time-job": 0.6
+        }
+      },
+      {
+        "major": "criminal-justice",
+        "bridge": "IT support plus Security+ toward security operations",
+        "goals": {
+          "c-security-plus": 0.8,
+          "c-google-cert": 0.6
+        }
+      }
+    ],
+    "game-interactive-media": [
+      {
+        "major": "filmmaking",
+        "bridge": "Real-time engines, animation and a playable portfolio",
+        "goals": {
+          "p-game-jam": 0.8,
+          "p-portfolio-site": 0.7
+        }
+      },
+      {
+        "major": "music",
+        "bridge": "Game audio tools and a portfolio of game soundtracks made in jams",
+        "goals": {
+          "p-game-jam": 0.75,
+          "p-portfolio-site": 0.6
+        }
+      },
+      {
+        "major": "cognitive-science",
+        "bridge": "Games user research and playtesting projects",
+        "goals": {
+          "p-game-jam": 0.6,
+          "s-figma-ux": 0.6,
+          "e-personal-project": 0.5
+        }
+      }
+    ],
+    "electrical-hardware-semiconductors": [
+      {
+        "major": "physics",
+        "bridge": "Electronics labs, Python or C, and device or optics electives; process and test roles hire physicists",
+        "goals": {
+          "e-hardware-project": 0.8,
+          "s-python": 0.6
+        }
+      },
+      {
+        "major": "computer-science",
+        "bridge": "Computer architecture, embedded systems and digital logic electives for firmware or verification roles",
+        "goals": {
+          "e-hardware-project": 0.75,
+          "s-git": 0.4
+        }
+      },
+      {
+        "major": "chemical-engineering",
+        "bridge": "Materials electives and a fab internship for semiconductor process engineering",
+        "goals": {
+          "e-coop": 0.65,
+          "e-research-assistant": 0.5
+        }
+      },
+      {
+        "major": "mechanical-engineering",
+        "bridge": "Controls and mechatronics electives for robotics and electromechanical roles",
+        "goals": {
+          "e-hardware-project": 0.7,
+          "e-design-team": 0.6
+        }
+      }
+    ],
+    "civil-infrastructure-engineering": [
+      {
+        "major": "mechanical-engineering",
+        "bridge": "Structures and fluids electives, the FE exam and a consulting-firm internship",
+        "goals": {
+          "c-fe": 0.7,
+          "e-internship-target": 0.6
+        }
+      },
+      {
+        "major": "environmental-sciences",
+        "bridge": "GIS and hydrology courses for environmental and compliance roles next to engineers (no PE without an engineering degree)",
+        "goals": {
+          "e-internship-target": 0.6,
+          "n-professional-society": 0.5
+        }
+      },
+      {
+        "major": "urban-planning-design",
+        "bridge": "Transportation planning, GIS and traffic data alongside engineers (no PE)",
+        "goals": {
+          "e-government-internship": 0.6,
+          "n-professional-society": 0.4
+        }
+      },
+      {
+        "major": "industrial-engineering",
+        "bridge": "Scheduling and project management plus a construction field internship",
+        "goals": {
+          "e-internship-target": 0.65,
+          "s-excel-core": 0.4
+        }
+      }
+    ],
+    "chemical-process-engineering": [
+      {
+        "major": "chemistry",
+        "bridge": "Thermodynamics and transport electives and a process-chemistry internship for scale-up roles",
+        "goals": {
+          "e-internship-target": 0.7,
+          "e-research-assistant": 0.5
+        }
+      },
+      {
+        "major": "biomedical-engineering",
+        "bridge": "Bioprocess electives for biologics manufacturing",
+        "goals": {
+          "e-coop": 0.6,
+          "c-lean": 0.4
+        }
+      },
+      {
+        "major": "food-science",
+        "bridge": "Food process engineering courses and a plant internship",
+        "goals": {
+          "e-internship-target": 0.65,
+          "c-lean": 0.4
+        }
+      }
+    ],
+    "aerospace-defense-engineering": [
+      {
+        "major": "physics",
+        "bridge": "Controls, orbital mechanics or optics electives for systems and test roles",
+        "goals": {
+          "e-design-team": 0.7,
+          "s-matlab": 0.6
+        }
+      },
+      {
+        "major": "computer-science",
+        "bridge": "Embedded and real-time software for defense software roles (clearance needs US citizenship)",
+        "goals": {
+          "e-design-team": 0.6,
+          "ap-federal": 0.5
+        }
+      },
+      {
+        "major": "mathematics",
+        "bridge": "Modeling and simulation in MATLAB or Python toward operations research analyst roles at DoD",
+        "goals": {
+          "s-matlab": 0.7,
+          "ap-federal": 0.5
+        }
+      }
+    ],
+    "physician-assistant": [
+      {
+        "major": "health-administration",
+        "bridge": "Add the PA science prerequisites (chemistry with lab, anatomy and physiology, microbiology) and a paid clinical job such as EMT or scribe",
+        "goals": {
+          "e-pa-patient-care": 0.9,
+          "c-emt": 0.7,
+          "e-shadowing": 0.8
+        }
+      },
+      {
+        "major": "sociology",
+        "bridge": "Science prerequisites alongside the major or as a post-bacc, plus paid patient-care hours",
+        "goals": {
+          "e-pa-patient-care": 0.9,
+          "c-emt": 0.7,
+          "e-shadowing": 0.8
+        }
+      },
+      {
+        "major": "anthropology",
+        "bridge": "Science prerequisites alongside the major or as a post-bacc, plus paid patient-care hours",
+        "goals": {
+          "e-pa-patient-care": 0.9,
+          "c-emt": 0.7,
+          "e-shadowing": 0.8
+        }
+      },
+      {
+        "major": "nursing",
+        "bridge": "RN work counts as strong patient-care experience, usually after a few years at the bedside",
+        "goals": {
+          "e-pa-patient-care": 0.7,
+          "e-shadowing": 0.8,
+          "a-caspa": 0.8
+        }
+      }
+    ],
+    "dentistry": [
+      {
+        "major": "art",
+        "bridge": "Complete the science prerequisites as a minor or post-bacc; studio work builds the manual dexterity dental schools look for",
+        "goals": {
+          "a-dat": 0.9,
+          "e-shadowing": 0.9
+        }
+      },
+      {
+        "major": "psychology",
+        "bridge": "Add organic chemistry, physics and biochemistry, plus DAT prep and dental shadowing",
+        "goals": {
+          "a-dat": 0.9,
+          "e-shadowing": 0.9
+        }
+      },
+      {
+        "major": "public-health",
+        "bridge": "Add organic chemistry, physics and biochemistry, plus DAT prep and dental shadowing",
+        "goals": {
+          "a-dat": 0.9,
+          "e-shadowing": 0.9
+        }
+      },
+      {
+        "major": "exercise-science",
+        "bridge": "Add organic chemistry, physics and biochemistry, plus DAT prep and dental shadowing",
+        "goals": {
+          "a-dat": 0.9,
+          "e-shadowing": 0.9
+        }
+      },
+      {
+        "major": "finance",
+        "bridge": "Science prerequisites as a post-bacc; business training helps later in running a practice",
+        "goals": {
+          "a-dat": 0.85,
+          "e-shadowing": 0.85
+        }
+      }
+    ],
+    "veterinary-medicine": [
+      {
+        "major": "agriculture-food-systems",
+        "bridge": "Add organic chemistry, biochemistry and physics; large-animal farm experience is a strength",
+        "goals": {
+          "e-vet-hours": 0.9,
+          "a-vmcas": 0.85
+        }
+      },
+      {
+        "major": "marine-sciences",
+        "bridge": "Aquatic animal work counts as animal hours; add vet-supervised hours and the prerequisites",
+        "goals": {
+          "e-vet-hours": 0.9,
+          "a-vmcas": 0.85
+        }
+      },
+      {
+        "major": "psychology",
+        "bridge": "Animal behavior research plus the prerequisites and clinic hours",
+        "goals": {
+          "e-vet-hours": 0.9,
+          "e-research-assistant": 0.6
+        }
+      },
+      {
+        "major": "neuroscience-behavior",
+        "bridge": "Animal behavior research plus the prerequisites and clinic hours",
+        "goals": {
+          "e-vet-hours": 0.9,
+          "e-research-assistant": 0.6
+        }
+      }
+    ],
+    "registered-dietitian": [
+      {
+        "major": "biological-sciences",
+        "bridge": "Finish the DPD courses alongside the major or after it, or enter a graduate program that includes the DPD",
+        "goals": {
+          "a-dietetics-apps": 0.85,
+          "e-volunteer": 0.6
+        }
+      },
+      {
+        "major": "biochemistry",
+        "bridge": "Finish the DPD courses alongside the major or after it, or enter a graduate program that includes the DPD",
+        "goals": {
+          "a-dietetics-apps": 0.85,
+          "e-volunteer": 0.6
+        }
+      },
+      {
+        "major": "psychology",
+        "bridge": "DPD coursework plus counseling skills; fits eating-disorder and behavioral nutrition work",
+        "goals": {
+          "a-dietetics-apps": 0.85,
+          "e-volunteer": 0.6
+        }
+      },
+      {
+        "major": "food-science",
+        "bridge": "Add the DPD courses and food-service or clinical nutrition work",
+        "goals": {
+          "a-dietetics-apps": 0.85,
+          "e-part-time-job": 0.6
+        }
+      },
+      {
+        "major": "nursing",
+        "bridge": "A graduate nutrition program; used mostly for diabetes education",
+        "goals": {
+          "a-dietetics-apps": 0.7
+        }
+      }
+    ],
+    "genetic-counseling": [
+      {
+        "major": "social-work",
+        "bridge": "Add genetics, biochemistry and statistics, plus genetics-lab or clinic exposure; the Rutgers certificate is closed to non-Genetics majors",
+        "goals": {
+          "e-gc-experience": 0.9,
+          "a-gc-apps": 0.85
+        }
+      },
+      {
+        "major": "biochemistry",
+        "bridge": "Add psychology or counseling coursework, statistics, and a sustained advocacy role",
+        "goals": {
+          "e-gc-experience": 0.9,
+          "a-gc-apps": 0.85
+        }
+      },
+      {
+        "major": "biotechnology",
+        "bridge": "Add psychology or counseling coursework, statistics, and a sustained advocacy role",
+        "goals": {
+          "e-gc-experience": 0.9,
+          "a-gc-apps": 0.85
+        }
+      },
+      {
+        "major": "public-health",
+        "bridge": "Human genetics and biochemistry coursework; fits population screening and lab-based genetic counseling roles",
+        "goals": {
+          "e-gc-experience": 0.9,
+          "a-gc-apps": 0.85
+        }
+      }
+    ],
+    "clinical-lab-science": [
+      {
+        "major": "public-health",
+        "bridge": "Microbiology and chemistry prerequisites, then a post-bacc MLS program; public health lab roles",
+        "goals": {
+          "a-mls-program": 0.85,
+          "s-lab-techniques": 0.7
+        }
+      },
+      {
+        "major": "cell-biology-neuroscience",
+        "bridge": "A post-bacc MLS program; molecular diagnostics is a good fit",
+        "goals": {
+          "a-mls-program": 0.85,
+          "c-ascp-mls": 0.8
+        }
+      }
+    ],
+    "healthcare-administration": [
+      {
+        "major": "finance",
+        "bridge": "A hospital finance or revenue cycle internship, plus payer and reimbursement basics",
+        "goals": {
+          "e-internship-target": 0.9,
+          "n-ache": 0.6
+        }
+      },
+      {
+        "major": "business-analytics-it",
+        "bridge": "A SQL and dashboard project on public CMS hospital data; aim at health informatics or decision-support analyst roles",
+        "goals": {
+          "s-sql": 0.8,
+          "s-data-viz": 0.8,
+          "e-internship-target": 0.85
+        }
+      },
+      {
+        "major": "biological-sciences",
+        "bridge": "A hospital operations job plus coursework in health policy and management; many pre-health students who change course land here",
+        "goals": {
+          "e-part-time-job": 0.8,
+          "s-excel-core": 0.8,
+          "n-ache": 0.6
+        }
+      },
+      {
+        "major": "supply-chain",
+        "bridge": "A hospital supply chain or materials management internship",
+        "goals": {
+          "e-internship-target": 0.9,
+          "c-lean": 0.6
+        }
+      }
+    ],
+    "clinical-research": [
+      {
+        "major": "health-administration",
+        "bridge": "Regulatory and study start-up coordinator roles: human-subjects training and a research-office job",
+        "goals": {
+          "c-citi": 0.8,
+          "e-research-assistant": 0.8
+        }
+      },
+      {
+        "major": "statistics",
+        "bridge": "Clinical data coordinator or data manager roles: human-subjects training and R",
+        "goals": {
+          "c-citi": 0.7,
+          "s-r-stats": 0.7,
+          "e-research-assistant": 0.7
+        }
+      },
+      {
+        "major": "data-science",
+        "bridge": "Clinical data coordinator roles: human-subjects training, SQL, and research-assistant work",
+        "goals": {
+          "c-citi": 0.7,
+          "s-sql": 0.6,
+          "e-research-assistant": 0.7
+        }
+      },
+      {
+        "major": "spanish",
+        "bridge": "Bilingual coordinators recruit and consent Spanish-speaking participants; add science courses and human-subjects training",
+        "goals": {
+          "c-citi": 0.75,
+          "e-research-assistant": 0.75,
+          "e-volunteer": 0.5
+        }
+      }
+    ],
+    "food-science-industry": [
+      {
+        "major": "packaging-engineering",
+        "bridge": "Shelf-life and package-product interaction projects; a food-safety course",
+        "goals": {
+          "c-food-safety": 0.6,
+          "e-food-product-competition": 0.5
+        }
+      },
+      {
+        "major": "chemical-engineering",
+        "bridge": "Process development and scale-up roles; a food processing elective and food-safety training",
+        "goals": {
+          "c-food-safety": 0.6,
+          "e-internship-target": 0.8
+        }
+      },
+      {
+        "major": "biological-sciences",
+        "bridge": "Food microbiology and HACCP/PCQI for QA and micro lab roles",
+        "goals": {
+          "c-food-safety": 0.7,
+          "s-lab-techniques": 0.7
+        }
+      },
+      {
+        "major": "marketing",
+        "bridge": "Food science courses or minor; aim at commercialization and product launch roles",
+        "goals": {
+          "e-food-product-competition": 0.6,
+          "a-certificate-minor": 0.6
+        }
+      },
+      {
+        "major": "supply-chain",
+        "bridge": "Food-safety training for sourcing and supplier quality roles",
+        "goals": {
+          "c-food-safety": 0.65
+        }
+      }
+    ],
+    "environmental-consulting": [
+      {
+        "major": "civil-engineering",
+        "bridge": "Remediation and water projects; environmental electives and HAZWOPER",
+        "goals": {
+          "c-hazwoper": 0.6,
+          "c-gis": 0.6
+        }
+      },
+      {
+        "major": "chemical-engineering",
+        "bridge": "Remediation and process compliance; HAZWOPER and an environmental elective",
+        "goals": {
+          "c-hazwoper": 0.6,
+          "e-internship-target": 0.8
+        }
+      },
+      {
+        "major": "urban-planning-design",
+        "bridge": "GIS certificate and an environmental regulations course; environmental planning and NEPA roles",
+        "goals": {
+          "c-gis": 0.85
+        }
+      },
+      {
+        "major": "public-health",
+        "bridge": "Environmental health: toxicology and industrial hygiene coursework, HAZWOPER",
+        "goals": {
+          "c-hazwoper": 0.6,
+          "c-gis": 0.5
+        }
+      },
+      {
+        "major": "public-policy",
+        "bridge": "Compliance and environmental policy roles; chemistry and environmental law courses",
+        "goals": {
+          "s-professional-writing": 0.6,
+          "c-gis": 0.5
+        }
+      }
+    ],
+    "conservation-natural-resources": [
+      {
+        "major": "data-science",
+        "bridge": "GIS and remote sensing for habitat mapping; add ecology courses",
+        "goals": {
+          "c-gis": 0.85,
+          "e-field-season": 0.6
+        }
+      },
+      {
+        "major": "statistics",
+        "bridge": "Population and fisheries modeling in R, usually with a master's",
+        "goals": {
+          "s-r-stats": 0.8,
+          "e-research-assistant": 0.7
+        }
+      },
+      {
+        "major": "communication",
+        "bridge": "Environmental education and outreach at parks and nonprofits; natural science courses and volunteer field work",
+        "goals": {
+          "e-volunteer": 0.7,
+          "e-field-season": 0.6
+        }
+      },
+      {
+        "major": "journalism",
+        "bridge": "Science and outreach writing for agencies and nonprofits; volunteer field work",
+        "goals": {
+          "e-volunteer": 0.6,
+          "e-field-season": 0.5
+        }
+      }
+    ],
+    "agriculture-agribusiness": [
+      {
+        "major": "economics",
+        "bridge": "Agricultural business and food systems courses; ag lending and commodity roles",
+        "goals": {
+          "e-farm-experience": 0.6,
+          "s-excel-core": 0.7
+        }
+      },
+      {
+        "major": "finance",
+        "bridge": "Ag lending and agribusiness finance; a season of farm work and agribusiness courses",
+        "goals": {
+          "e-farm-experience": 0.55,
+          "s-excel-modeling": 0.6
+        }
+      },
+      {
+        "major": "data-science",
+        "bridge": "Precision agriculture: sensor and yield data and remote sensing",
+        "goals": {
+          "c-gis": 0.8,
+          "e-farm-experience": 0.6
+        }
+      },
+      {
+        "major": "biological-sciences",
+        "bridge": "Plant breeding and seed company technician roles",
+        "goals": {
+          "e-farm-experience": 0.7,
+          "s-lab-techniques": 0.6
+        }
+      },
+      {
+        "major": "biotechnology",
+        "bridge": "Plant breeding and seed company lab roles",
+        "goals": {
+          "e-farm-experience": 0.6,
+          "s-lab-techniques": 0.7
+        }
+      }
+    ],
+    "actuarial": [
+      {
+        "major": "data-science",
+        "bridge": "Probability and financial math courses, then Exams P and FM",
+        "goals": {
+          "a-soa-p": 0.85,
+          "a-soa-fm": 0.7
+        }
+      },
+      {
+        "major": "industrial-engineering",
+        "bridge": "Probability coursework is a strong base; Exams P and FM and VEE economics",
+        "goals": {
+          "a-soa-p": 0.8,
+          "a-vee": 0.6
+        }
+      },
+      {
+        "major": "physics",
+        "bridge": "Exams P and FM, VEE coursework, Excel and SQL",
+        "goals": {
+          "a-soa-p": 0.8,
+          "a-soa-fm": 0.65,
+          "s-excel-core": 0.6
+        }
+      }
+    ],
+    "commercial-banking-credit": [
+      {
+        "major": "mathematics",
+        "bridge": "Financial accounting course plus Excel modeling; credit risk analytics roles",
+        "goals": {
+          "s-excel-modeling": 0.8,
+          "s-excel-core": 0.7
+        }
+      },
+      {
+        "major": "statistics",
+        "bridge": "Financial accounting course plus Excel modeling; credit risk analytics roles",
+        "goals": {
+          "s-excel-modeling": 0.8,
+          "s-sql": 0.6
+        }
+      },
+      {
+        "major": "supply-chain",
+        "bridge": "Financial statement analysis course and Excel modeling",
+        "goals": {
+          "s-excel-modeling": 0.75
+        }
+      },
+      {
+        "major": "business-analytics-it",
+        "bridge": "Financial statement analysis course and Excel modeling",
+        "goals": {
+          "s-excel-modeling": 0.75,
+          "s-financial-markets": 0.5
+        }
+      }
+    ],
+    "market-social-research": [
+      {
+        "major": "womens-gender-studies",
+        "bridge": "Methods and statistics courses; policy and advocacy research and polling",
+        "goals": {
+          "s-r-stats": 0.8,
+          "e-research-assistant": 0.75
+        }
+      },
+      {
+        "major": "political-science",
+        "bridge": "Methods and statistics courses; polling and policy research",
+        "goals": {
+          "s-r-stats": 0.8,
+          "e-research-assistant": 0.75
+        }
+      },
+      {
+        "major": "english",
+        "bridge": "A statistics course plus Excel and Qualtrics; qualitative interview work",
+        "goals": {
+          "s-r-stats": 0.7,
+          "s-excel-core": 0.75,
+          "e-research-project": 0.6
+        }
+      },
+      {
+        "major": "philosophy",
+        "bridge": "A statistics course plus Excel and Qualtrics; qualitative interview work",
+        "goals": {
+          "s-r-stats": 0.7,
+          "s-excel-core": 0.75
+        }
+      },
+      {
+        "major": "statistics",
+        "bridge": "Survey sampling and weighting on a real survey; write up findings for a non-technical reader",
+        "goals": {
+          "e-research-assistant": 0.8,
+          "s-professional-writing": 0.6
+        }
+      }
+    ],
+    "sales-business-development": [
+      {
+        "major": "biological-sciences",
+        "bridge": "Medical, lab, and pharma sales: product science plus a selling course and role-play practice",
+        "goals": {
+          "e-sales-competition": 0.6,
+          "s-public-speaking": 0.6,
+          "e-part-time-job": 0.6
+        }
+      },
+      {
+        "major": "chemistry",
+        "bridge": "Lab and chemical sales: a selling course and role-play practice",
+        "goals": {
+          "e-sales-competition": 0.6,
+          "e-part-time-job": 0.55
+        }
+      },
+      {
+        "major": "computer-science",
+        "bridge": "Sales engineer or tech SDR: CRM basics and product demos",
+        "goals": {
+          "e-sales-competition": 0.55,
+          "s-public-speaking": 0.6
+        }
+      },
+      {
+        "major": "mechanical-engineering",
+        "bridge": "Technical sales, which BLS says usually needs a related bachelor's",
+        "goals": {
+          "e-sales-competition": 0.55,
+          "f-elevator-pitch": 0.55
+        }
+      },
+      {
+        "major": "psychology",
+        "bridge": "A customer-facing job, a selling course, and CRM basics",
+        "goals": {
+          "e-part-time-job": 0.7,
+          "e-sales-competition": 0.6
+        }
+      }
+    ],
+    "sports-business": [
+      {
+        "major": "finance",
+        "bridge": "Team business strategy and analytics; Excel and SQL",
+        "goals": {
+          "s-excel-core": 0.75,
+          "s-sql": 0.6
+        }
+      },
+      {
+        "major": "economics",
+        "bridge": "Team business strategy and analytics; Excel and SQL",
+        "goals": {
+          "s-excel-core": 0.75,
+          "s-sql": 0.6
+        }
+      },
+      {
+        "major": "data-science",
+        "bridge": "Sports analytics: a portfolio of public sports-data projects",
+        "goals": {
+          "s-data-viz": 0.7,
+          "e-personal-project": 0.7
+        }
+      },
+      {
+        "major": "journalism",
+        "bridge": "Team content and media roles; student media and game-day work",
+        "goals": {
+          "e-student-media": 0.75,
+          "e-sports-event-staff": 0.6
+        }
+      },
+      {
+        "major": "filmmaking",
+        "bridge": "Team video and broadcast roles; game-day production work",
+        "goals": {
+          "e-sports-event-staff": 0.65,
+          "e-student-media": 0.6
+        }
+      }
+    ],
+    "nonprofit-public-management": [
+      {
+        "major": "sociology",
+        "bridge": "Grant writing, a budgeting or Excel skill, and a nonprofit internship",
+        "goals": {
+          "s-grant-writing": 0.8,
+          "s-excel-core": 0.5,
+          "e-internship-target": 0.6
+        }
+      },
+      {
+        "major": "womens-gender-studies",
+        "bridge": "Grant writing and a nonprofit or advocacy internship",
+        "goals": {
+          "s-grant-writing": 0.8,
+          "e-internship-target": 0.6
+        }
+      },
+      {
+        "major": "communication",
+        "bridge": "Donor communications and grant writing",
+        "goals": {
+          "s-grant-writing": 0.7,
+          "s-digital-marketing": 0.4
+        }
+      },
+      {
+        "major": "public-health",
+        "bridge": "Program evaluation data and community nonprofit work",
+        "goals": {
+          "s-grant-writing": 0.6,
+          "s-excel-core": 0.5,
+          "e-volunteer": 0.6
+        }
+      },
+      {
+        "major": "accounting",
+        "bridge": "Nonprofit finance and grants compliance; volunteer with a nonprofit's finance team",
+        "goals": {
+          "e-volunteer": 0.6,
+          "s-grant-writing": 0.4
+        }
+      }
+    ],
+    "urban-planning": [
+      {
+        "major": "civil-engineering",
+        "bridge": "GIS and a transportation or land-use planning internship",
+        "goals": {
+          "c-gis": 0.8,
+          "e-planning-internship": 0.75
+        }
+      },
+      {
+        "major": "environmental-sciences",
+        "bridge": "GIS and environmental planning experience",
+        "goals": {
+          "c-gis": 0.8,
+          "e-planning-internship": 0.75
+        }
+      },
+      {
+        "major": "sociology",
+        "bridge": "GIS, data charts, and housing or community development work",
+        "goals": {
+          "c-gis": 0.75,
+          "s-data-viz": 0.5,
+          "e-planning-internship": 0.7
+        }
+      },
+      {
+        "major": "political-science",
+        "bridge": "GIS and a local government planning internship",
+        "goals": {
+          "c-gis": 0.75,
+          "e-planning-internship": 0.7
+        }
+      },
+      {
+        "major": "art",
+        "bridge": "Urban design graphics portfolio plus GIS",
+        "goals": {
+          "p-portfolio-site": 0.7,
+          "c-gis": 0.6,
+          "e-planning-internship": 0.6
+        }
+      }
+    ],
+    "corrections-probation": [
+      {
+        "major": "spanish",
+        "bridge": "Add psychology or sociology courses to reach 24 behavioral/social science credits; bilingual probation postings",
+        "goals": {
+          "e-corrections-field": 0.7,
+          "e-justice-exposure": 0.6
+        }
+      },
+      {
+        "major": "political-science",
+        "bridge": "Add psychology or sociology credits to reach 24, plus a probation or reentry placement",
+        "goals": {
+          "e-corrections-field": 0.7,
+          "e-justice-exposure": 0.5
+        }
+      },
+      {
+        "major": "philosophy",
+        "bridge": "Add psychology or sociology credits to reach 24, plus a probation or reentry placement",
+        "goals": {
+          "e-corrections-field": 0.65,
+          "e-justice-exposure": 0.6
+        }
+      }
+    ],
+    "k12-teaching": [
+      {
+        "major": "sociology",
+        "bridge": "Enough history and social science credits for a social studies certificate, the Praxis subject test, and classroom hours",
+        "goals": {
+          "a-praxis-subject": 0.7,
+          "e-classroom-experience": 0.7
+        }
+      },
+      {
+        "major": "psychology",
+        "bridge": "Elementary or special education certification route and classroom hours",
+        "goals": {
+          "e-classroom-experience": 0.8,
+          "a-praxis-subject": 0.5
+        }
+      },
+      {
+        "major": "computer-science",
+        "bridge": "Computer science or math certification through a prep program or the alternate route; tutoring hours",
+        "goals": {
+          "e-classroom-experience": 0.7,
+          "a-praxis-subject": 0.6
+        }
+      },
+      {
+        "major": "communication",
+        "bridge": "English endorsement credit count and classroom hours",
+        "goals": {
+          "e-classroom-experience": 0.6,
+          "a-praxis-subject": 0.6
+        }
+      },
+      {
+        "major": "exercise-science",
+        "bridge": "Health and physical education certificate through a prep program",
+        "goals": {
+          "e-classroom-experience": 0.7,
+          "a-praxis-subject": 0.6
+        }
+      }
+    ],
+    "libraries-archives-museums": [
+      {
+        "major": "information-technology",
+        "bridge": "Digital collections, metadata, and systems librarian roles; an MI with a technology concentration",
+        "goals": {
+          "e-archives-experience": 0.7,
+          "a-mlis-apps": 0.6
+        }
+      },
+      {
+        "major": "digital-studies",
+        "bridge": "Digitization and digital collections work",
+        "goals": {
+          "e-archives-experience": 0.7,
+          "a-mlis-apps": 0.6
+        }
+      },
+      {
+        "major": "biological-sciences",
+        "bridge": "Science museum and natural history collections; museum education",
+        "goals": {
+          "e-archives-experience": 0.6
+        }
+      },
+      {
+        "major": "art",
+        "bridge": "Gallery and exhibition preparation work",
+        "goals": {
+          "e-archives-experience": 0.7
+        }
+      },
+      {
+        "major": "chemistry",
+        "bridge": "Art conservation graduate programs want chemistry plus hands-on collections or studio work",
+        "goals": {
+          "e-archives-experience": 0.55
+        }
+      }
+    ],
+    "graphic-brand-design": [
+      {
+        "major": "marketing",
+        "bridge": "Typography and layout courses, Adobe and Figma, and a portfolio of campaign work",
+        "goals": {
+          "p-design-portfolio": 0.8,
+          "s-figma-ux": 0.6
+        }
+      },
+      {
+        "major": "communication",
+        "bridge": "Typography and layout courses, Adobe and Figma, and a portfolio of campaign work",
+        "goals": {
+          "p-design-portfolio": 0.8,
+          "s-figma-ux": 0.5
+        }
+      },
+      {
+        "major": "art-history",
+        "bridge": "Studio design courses and a portfolio; museum and publishing design roles fit",
+        "goals": {
+          "p-design-portfolio": 0.85,
+          "a-certificate-minor": 0.5
+        }
+      },
+      {
+        "major": "journalism",
+        "bridge": "News design and data-graphics skills",
+        "goals": {
+          "p-design-portfolio": 0.75,
+          "s-data-viz": 0.55
+        }
+      },
+      {
+        "major": "information-technology",
+        "bridge": "Visual design fundamentals to move toward UI and web design",
+        "goals": {
+          "p-design-portfolio": 0.75,
+          "s-figma-ux": 0.7
+        }
+      }
+    ],
+    "animation-illustration": [
+      {
+        "major": "computer-science",
+        "bridge": "Technical artist and tools roles: 3D pipelines and Python scripting in Maya or Blender",
+        "goals": {
+          "p-demo-reel": 0.8,
+          "s-python": 0.6
+        }
+      },
+      {
+        "major": "english",
+        "bridge": "Story and writing roles in animation; storyboarding practice",
+        "goals": {
+          "p-demo-reel": 0.6,
+          "p-design-portfolio": 0.5
+        }
+      },
+      {
+        "major": "art-history",
+        "bridge": "Studio courses and a portfolio; concept-art research",
+        "goals": {
+          "p-design-portfolio": 0.75,
+          "a-certificate-minor": 0.5
+        }
+      }
+    ],
+    "film-tv-production": [
+      {
+        "major": "english",
+        "bridge": "Screenwriting and development: writers'-assistant and script-reader work and a finished script sample",
+        "goals": {
+          "e-film-set": 0.7,
+          "p-writing-portfolio": 0.6
+        }
+      },
+      {
+        "major": "art",
+        "bridge": "Motion graphics, editing, and art department work",
+        "goals": {
+          "e-film-set": 0.75,
+          "p-demo-reel": 0.7
+        }
+      },
+      {
+        "major": "graphic-design",
+        "bridge": "Motion graphics, editing, and art department work",
+        "goals": {
+          "e-film-set": 0.7,
+          "p-demo-reel": 0.75
+        }
+      },
+      {
+        "major": "theater",
+        "bridge": "Production and stage-management skills transfer to set work",
+        "goals": {
+          "e-film-set": 0.85,
+          "p-demo-reel": 0.5
+        }
+      },
+      {
+        "major": "marketing",
+        "bridge": "Brand video and social content production",
+        "goals": {
+          "e-film-set": 0.6,
+          "p-demo-reel": 0.65
+        }
+      }
+    ],
+    "performing-arts": [
+      {
+        "major": "english",
+        "bridge": "Dramaturgy and playwriting; literary-office internships",
+        "goals": {
+          "p-writing-portfolio": 0.65,
+          "e-internship-target": 0.55
+        }
+      },
+      {
+        "major": "mechanical-engineering",
+        "bridge": "Theater technology, automation, and scenic systems",
+        "goals": {
+          "a-auditions": 0.6,
+          "n-professional-society": 0.6
+        }
+      },
+      {
+        "major": "electrical-computer-engineering",
+        "bridge": "Lighting, sound, and show-control systems",
+        "goals": {
+          "a-auditions": 0.6,
+          "n-professional-society": 0.6
+        }
+      },
+      {
+        "major": "marketing",
+        "bridge": "Company management and arts administration",
+        "goals": {
+          "e-internship-target": 0.7,
+          "ap-internship-target": 0.65
+        }
+      }
+    ],
+    "publishing-editing": [
+      {
+        "major": "art-history",
+        "bridge": "Art book and museum publications; production and design roles",
+        "goals": {
+          "e-student-media": 0.65,
+          "e-internship-target": 0.7
+        }
+      },
+      {
+        "major": "biological-sciences",
+        "bridge": "Science and medical editing and journals; take an editing course",
+        "goals": {
+          "p-writing-portfolio": 0.65,
+          "a-certificate-minor": 0.5
+        }
+      },
+      {
+        "major": "marketing",
+        "bridge": "Publisher marketing and publicity departments",
+        "goals": {
+          "e-internship-target": 0.75,
+          "p-writing-portfolio": 0.55
+        }
+      },
+      {
+        "major": "philosophy",
+        "bridge": "Academic presses; build editing samples",
+        "goals": {
+          "p-writing-portfolio": 0.65,
+          "e-student-media": 0.6
+        }
+      },
+      {
+        "major": "religion",
+        "bridge": "Academic and religious presses; build editing samples",
+        "goals": {
+          "p-writing-portfolio": 0.65,
+          "e-student-media": 0.6
+        }
+      }
+    ],
+    "content-technical-writing": [
+      {
+        "major": "computer-science",
+        "bridge": "Developer documentation and API docs; writing samples",
+        "goals": {
+          "p-writing-portfolio": 0.8,
+          "p-open-source-pr": 0.6
+        }
+      },
+      {
+        "major": "information-technology",
+        "bridge": "Developer documentation and help content; writing samples",
+        "goals": {
+          "p-writing-portfolio": 0.8,
+          "p-open-source-pr": 0.55
+        }
+      },
+      {
+        "major": "biological-sciences",
+        "bridge": "Medical and regulatory writing; learn clinical document basics",
+        "goals": {
+          "p-writing-portfolio": 0.75,
+          "s-professional-writing": 0.6
+        }
+      },
+      {
+        "major": "cognitive-science",
+        "bridge": "UX writing and content design; Figma and usability-testing basics",
+        "goals": {
+          "p-writing-portfolio": 0.7,
+          "s-figma-ux": 0.7
+        }
+      },
+      {
+        "major": "spanish",
+        "bridge": "Localization and multilingual content",
+        "goals": {
+          "p-writing-portfolio": 0.7,
+          "a-certificate-minor": 0.5
+        }
+      }
+    ],
+    "translation-interpreting": [
+      {
+        "major": "nursing",
+        "bridge": "Medical interpreting or bilingual clinical roles (for heritage speakers)",
+        "goals": {
+          "c-medical-interpreter": 0.8,
+          "s-language": 0.6
+        }
+      },
+      {
+        "major": "public-health",
+        "bridge": "Medical and community interpreting (for heritage speakers)",
+        "goals": {
+          "c-medical-interpreter": 0.8,
+          "s-language": 0.6
+        }
+      },
+      {
+        "major": "biological-sciences",
+        "bridge": "Medical interpreting (for heritage speakers)",
+        "goals": {
+          "c-medical-interpreter": 0.75,
+          "s-language": 0.6
+        }
+      },
+      {
+        "major": "criminal-justice",
+        "bridge": "Court interpreting through the NJ Judiciary exams",
+        "goals": {
+          "s-language": 0.7,
+          "a-certificate-minor": 0.5
+        }
+      },
+      {
+        "major": "political-science",
+        "bridge": "Court interpreting through the NJ Judiciary exams",
+        "goals": {
+          "s-language": 0.65,
+          "a-certificate-minor": 0.5
+        }
+      }
+    ],
+    "news-journalism": [
+      {
+        "major": "economics",
+        "bridge": "Business and economics reporting",
+        "goals": {
+          "e-student-media": 0.75,
+          "p-writing-portfolio": 0.75,
+          "s-data-viz": 0.55
+        }
+      },
+      {
+        "major": "statistics",
+        "bridge": "Data journalism: clips built on your own analysis",
+        "goals": {
+          "e-student-media": 0.7,
+          "p-writing-portfolio": 0.7
+        }
+      },
+      {
+        "major": "spanish",
+        "bridge": "Spanish-language and bilingual newsrooms",
+        "goals": {
+          "e-student-media": 0.75,
+          "p-writing-portfolio": 0.7
+        }
+      },
+      {
+        "major": "history",
+        "bridge": "Reporting and long-form research; build clips at the student paper",
+        "goals": {
+          "e-student-media": 0.75,
+          "p-writing-portfolio": 0.75
+        }
+      }
+    ]
+  }
+}

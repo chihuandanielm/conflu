@@ -232,7 +232,10 @@
         "nursing",
         "public-health",
         "psychology",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "nutritional-sciences"
       ],
       "years": [
         1,
@@ -901,7 +904,11 @@
         "biological-sciences",
         "nursing",
         "social-work",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "exercise-science",
+        "genetics",
+        "nutritional-sciences"
       ],
       "years": [
         1,

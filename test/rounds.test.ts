@@ -93,3 +93,28 @@ test("not answering leaves grad-school timing as before", () => {
   const b = plan({ trackId: "research-phd", year: 4, semester: 1, today: "2026-10-01", experience: ["research"], gradApps: "not-sure" });
   assert.deepEqual(a.terms.map((t) => t.items.map((i) => i.goalId)), b.terms.map((t) => t.items.map((i) => i.goalId)));
 });
+
+test("a path with its own application step (CASPA, VMCAS) moves that step with the gap-year answer (engine 0.16.0)", () => {
+  // Several goals can be gradStep "apply"; the path's own one (a gate or boost it doesn't suppress) is the one timed.
+  const applies = data.goals.filter((g) => g.gradStep === "apply").map((g) => g.id);
+  for (const id of ["ap-grad-apps", "a-caspa", "a-vmcas"]) assert.ok(applies.includes(id), id);
+  for (const [trackId, majorId, id] of [["physician-assistant", "biological-sciences", "a-caspa"], ["veterinary-medicine", "animal-science", "a-vmcas"]] as const) {
+    // As in the ap-grad-apps test above: what applications need is done, so only the answer decides when they happen.
+    const ready = { trackId, majorId, year: 4 as const, semester: 1 as const, today: "2026-10-01",
+      completedGoals: ["a-personal-statement", "a-grad-list", "a-letters", "a-test-prep", "e-pa-patient-care", "e-vet-hours", "e-shadowing", "e-clinical-hours"] };
+    const gap = plan({ ...ready, gradApps: "after-gap" });
+    assert.ok(placed(gap, id).every((c) => c === "G1" || c === "G2") && placed(gap, id).length, `${trackId}: ${id} after graduation, got ${placed(gap, id)}`);
+    assert.deepEqual(placed(gap, "ap-grad-apps"), [], `${trackId}: the generic step stays out`);
+  }
+  // Applying this cycle: the statement is timed against the path's own application (CASPA opens in the spring of
+  // junior year), not the generic fall-of-senior-year one.
+  const pa = plan({ trackId: "physician-assistant", majorId: "biological-sciences", year: 3, semester: 1, today: "2026-10-01", gradApps: "this-cycle" });
+  const caspa = placed(pa, "a-caspa"), ps = placed(pa, "a-personal-statement");
+  assert.ok(caspa.length && ps.length, `planned: CASPA ${caspa}, statement ${ps}`);
+  assert.ok(ix(ps[ps.length - 1]) <= ix(caspa[0]), `statement in ${ps}, CASPA in ${caspa}`);
+});
+
+test("a senior applying this cycle after their path's usual start still gets the steps applications need (engine 0.16.0)", () => {
+  const p = plan({ trackId: "physician-assistant", majorId: "biological-sciences", year: 4, semester: 1, today: "2026-10-01", gradApps: "this-cycle" });
+  assert.ok(placed(p, "a-personal-statement").length, "the personal statement is still planned");
+});

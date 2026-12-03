@@ -687,7 +687,10 @@
         "public-health",
         "exercise-science",
         "biological-sciences",
-        "social-work"
+        "social-work",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "nutritional-sciences"
       ],
       "years": [
         2,
@@ -729,7 +732,10 @@
         "nursing",
         "public-health",
         "exercise-science",
-        "social-work"
+        "social-work",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "nutritional-sciences"
       ],
       "years": [
         2,

@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.15.0";
+export const ENGINE_VERSION = "0.16.0";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -247,7 +247,11 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   };
   // Engine 0.11.0: grad-school timing. "this-cycle": applications happen by the end of the final year, and what they
   // need finishes by the time they start. "after-gap": applications move to the fall after graduation.
-  const applyGoal = data.goals.find((x) => x.gradStep === "apply");
+  // Engine 0.16.0: several goals can be the application step (CASPA, VMCAS, the genetic counseling Match). The path's
+  // own one, a gate or boost it doesn't suppress, is timed by the answer; otherwise the generic one (ap-grad-apps).
+  const applies = data.goals.filter((x) => x.gradStep === "apply");
+  const applyGoal = applies.find((x) => (track.gates.includes(x.id) || x.id in track.boosts) && !track.suppress.includes(x.id) && x.id !== "ap-grad-apps")
+    ?? applies.find((x) => x.id === "ap-grad-apps") ?? applies[0];
   const gradMode = track.outcome === "grad-school" && (input.gradApps === "this-cycle" || input.gradApps === "after-gap") ? input.gradApps : null;
   const winOf = (g: Goal) => {
     const w = baseWin(g);
@@ -256,7 +260,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     if (g.gradStep === "apply") return { ...w, l: Math.max(w.b, Math.min(w.l, w.b + 1, gradIdx)) };
     const apply = applyGoal ? baseWin(applyGoal) : null;
     if (!apply) return w;
-    const l = Math.max(w.e, Math.min(w.l, apply.a));
+    const l = Math.max(w.e, Math.min(w.l, Math.max(apply.a, nowIdx))); // its usual start may have passed: then by now
     return { e: w.e, a: Math.min(w.a, l), b: Math.min(w.b, l), l };
   };
   // Applying this cycle leaves no room to do the steps late.

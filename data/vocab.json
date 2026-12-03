@@ -124,5 +124,40 @@
     "newark",
     "camden",
     "all"
-  ]
+  ],
+  "areas": [
+    {
+      "id": "tech-data",
+      "name": "Technology and data"
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering"
+    },
+    {
+      "id": "health-care",
+      "name": "Health care"
+    },
+    {
+      "id": "science-environment",
+      "name": "Science, food, and environment"
+    },
+    {
+      "id": "business-finance",
+      "name": "Business and finance"
+    },
+    {
+      "id": "law-government",
+      "name": "Law, government, and public service"
+    },
+    {
+      "id": "education",
+      "name": "Education"
+    },
+    {
+      "id": "arts-media",
+      "name": "Arts, media, and writing"
+    }
+  ],
+  "_areasNote": "Career path areas (tracks.json area). The intake groups the path list by these, in this order."
 }

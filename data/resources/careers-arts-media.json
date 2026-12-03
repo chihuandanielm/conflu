@@ -1,0 +1,894 @@
+{
+  "_about": "Resources for the career paths in arts, media, and writing, added with those paths in phase 3 (docs/EXPANSION_PLAN.md).",
+  "resources": [
+    {
+      "id": "aiga",
+      "name": "AIGA (professional association for design): student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "graphic-design",
+        "art",
+        "digital-studies",
+        "marketing"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "design",
+        "portfolio"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Design's main professional association. Student membership is about $50 a year through a school's AIGA student group and includes job and internship listings, the member portfolio gallery, and chapter events such as student portfolio reviews.",
+      "url": "https://aiga.org/join",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed AIGA's join page and its student group guide ($50 a year for student members, member gallery, job listings); chapters list student portfolio reviews."
+      },
+      "tags": []
+    },
+    {
+      "id": "penn-design-portfolio-guide",
+      "name": "Penn Weitzman School of Design: Portfolio guide for design students",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How to choose and lay out portfolio projects, including showing process work such as sketches and studies, not only the final piece.",
+      "url": "https://www.design.upenn.edu/sites/default/files/uploads/CAREER/Porfolio%20Guide%20for%20Design%20Students.pdf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed Penn's design portfolio guide PDF, which recommends including process work."
+      },
+      "tags": []
+    },
+    {
+      "id": "blender",
+      "name": "Blender (free 3D and animation software)",
+      "type": "tool",
+      "scope": "national",
+      "majors": [
+        "art",
+        "graphic-design",
+        "filmmaking",
+        "digital-studies",
+        "computer-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "animation",
+        "3d"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free, open-source software for modeling, animation, rendering, compositing, and video editing on Windows, macOS, and Linux.",
+      "url": "https://www.blender.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed blender.org as the official site of the free, GPL-licensed 3D suite."
+      },
+      "tags": []
+    },
+    {
+      "id": "asifa-east",
+      "name": "ASIFA-East (animation society, New York)",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "art",
+        "graphic-design",
+        "filmmaking",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "animation"
+      ],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "New York animation society with screenings, events, and a yearly member-juried festival that has undergraduate and graduate student categories; one recent call took student films only from the Northeast.",
+      "url": "https://asifaeast.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed asifaeast.com membership pages and the festival's FilmFreeway rules with undergraduate and graduate student categories."
+      },
+      "tags": []
+    },
+    {
+      "id": "society-illustrators-student-competition",
+      "name": "Society of Illustrators Student Scholarship Competition",
+      "type": "competition",
+      "scope": "national",
+      "majors": [
+        "art",
+        "graphic-design",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "illustration",
+        "animation"
+      ],
+      "pay": "prize",
+      "season": "spring",
+      "typicalDeadline": "early May",
+      "summary": "Yearly national competition for U.S. undergraduates in illustration and animation; entries go through your instructor or department, and winners get scholarships and an exhibition in New York.",
+      "url": "https://societyillustrators.org/studentcall-for-entries",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Society's student call for entries; the 2026 round opened April 8, with instructors notifying the Society by May 1 and student items due May 8."
+      },
+      "tags": []
+    },
+    {
+      "id": "cgchannel-demo-reel-tips",
+      "name": "CG Channel: 10 tips for crafting an animation demo reel",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Advice from industry animators on reel length, opening with your best shot, cutting weaker work, and fitting the reel to the studio.",
+      "url": "https://www.cgchannel.com/2023/09/10-tips-for-crafting-an-animation-demo-reel/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the CG Channel article (Sept 2023) on animation demo reels."
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-film-commission-internship",
+      "name": "NJ Motion Picture and Television Commission internship",
+      "type": "internship",
+      "scope": "new_jersey",
+      "majors": [
+        "filmmaking",
+        "journalism",
+        "communication",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "film",
+        "production"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Internship for New Jersey residents in college or graduate school: work with Commission staff on production requests and location scouting, and visit film sets in the state.",
+      "url": "https://www.nj.gov/njfilm/opportunities-intern.shtml",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Commission's internship page and brochure describing the college internship for NJ residents."
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-film-opportunities",
+      "name": "NJ Motion Picture and Television Commission: opportunities and crew directory",
+      "type": "job_board",
+      "scope": "new_jersey",
+      "majors": [
+        "filmmaking",
+        "journalism",
+        "communication",
+        "digital-studies",
+        "theater"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "film",
+        "production"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Lists casting calls and production jobs filming in New Jersey and hosts the Production Services Directory of local crew and vendors. The Commission has also run free two-day production assistant bootcamps; check for current dates.",
+      "url": "https://www.nj.gov/njfilm/opportunities.shtml",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Commission's opportunities page (casting and production jobs, Production Services Directory) and past PA bootcamp announcements (2018–2022)."
+      },
+      "tags": []
+    },
+    {
+      "id": "setc-auditions",
+      "name": "SETC professional and summer outdoor theatre auditions",
+      "type": "event",
+      "scope": "national",
+      "majors": [
+        "theater",
+        "music",
+        "dance"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "theater",
+        "auditions"
+      ],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "mid-January",
+      "summary": "Southeastern Theatre Conference's unified auditions, where many theaters cast summer and season companies at once. College students go through a screening first; the Summer Outdoor Theatre Auditions take current students and recent graduates (2027: register Nov 30, 2026–Jan 15, 2027, $55 fee; audition Jan 23).",
+      "url": "https://www.setc.org/events/auditions/summer-outdoor-theatre-auditions/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed SETC's Summer Outdoor Theatre Auditions page (registration Nov 30, 2026 to Jan 15, 2027, $55) and its 2027 Professional Auditions page (March 4–6, 2027, Lexington, KY)."
+      },
+      "tags": []
+    },
+    {
+      "id": "usitt",
+      "name": "USITT (theater design and technology association): student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "theater",
+        "music",
+        "dance",
+        "mechanical-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "theater",
+        "technical-theater"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Association for theater designers, technicians, and stage managers. Student membership is open to full-time students; the annual conference has portfolio reviews with working professionals and a Stage Management Mentor Project.",
+      "url": "https://usitt.org/membership",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed USITT's membership page (student membership for full-time students), student chapters, conference portfolio reviews, and the 2026 Stage Management Mentor Project."
+      },
+      "tags": []
+    },
+    {
+      "id": "actors-equity-open-access",
+      "name": "Actors' Equity Association: Open Access membership",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "theater",
+        "music",
+        "dance"
+      ],
+      "years": [
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "theater"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The stage actors' and stage managers' union. Anyone who has been paid to work as an actor or stage manager in U.S. theater can join with a contract and proof of pay; the join page lists an initial payment of at least $600.",
+      "url": "https://actorsequity.org/join/openaccess",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed Equity's Open Access page and press release making it permanent (2023); the EMC program is being phased out and is not listed."
+      },
+      "tags": []
+    },
+    {
+      "id": "usitt-tech-portfolio-guide",
+      "name": "USITT: Technical production portfolio suggestions",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "USITT's advice for theater technicians preparing a portfolio review, such as focusing on one complete, realized production.",
+      "url": "https://www.usitt.org/sites/default/files/2025-02/Technical%20Production%20Portfolio%20Suggestions_0.pdf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed USITT's technical production portfolio suggestions PDF (2025)."
+      },
+      "tags": []
+    },
+    {
+      "id": "prh-internships",
+      "name": "Penguin Random House internship program",
+      "type": "internship",
+      "scope": "national",
+      "majors": [
+        "english",
+        "journalism",
+        "communication",
+        "spanish",
+        "french",
+        "history",
+        "marketing"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "publishing"
+      ],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "early fall (check in September)",
+      "summary": "Paid, remote internships at the largest U.S. book publisher, in editorial, production, publicity, marketing, and more (recent postings: 10 weeks, 28 hours a week, $21 an hour). The summer deadline moves by year (October 6 for summer 2026), so check the page in September.",
+      "url": "https://careers.penguinrandomhouse.com/internships/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed PRH's internships page and university postings of its program ($21/hour, 28 hours/week, remote; summer 2026 deadline Oct 6)."
+      },
+      "tags": []
+    },
+    {
+      "id": "aces-editing",
+      "name": "ACES: The Society for Editing (student membership and scholarships)",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "english",
+        "journalism",
+        "communication"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "editing",
+        "publishing",
+        "journalism"
+      ],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": null,
+      "summary": "Professional society for editors. Student membership is $70 a year; its Education Fund gives student scholarships each year to juniors, seniors, and graduate students who plan to edit, with applications opening in August.",
+      "url": "https://aceseditors.org/awards/aces-scholarships/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed ACES's scholarships page (applications open in August, for juniors, seniors and grad students) and membership page (student $70/year)."
+      },
+      "tags": []
+    },
+    {
+      "id": "google-tech-writing",
+      "name": "Google Technical Writing courses (free)",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "english",
+        "journalism",
+        "communication",
+        "computer-science",
+        "information-technology",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "writing",
+        "technical-writing"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free courses from Google's technical writers on clear, concise documentation: self-paced pre-class material plus occasional live online sessions. No certificate.",
+      "url": "https://developers.google.com/tech-writing",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed developers.google.com/tech-writing (Technical Writing One and Two, free, self-paced material plus scheduled live sessions, no certificates)."
+      },
+      "tags": []
+    },
+    {
+      "id": "write-the-docs",
+      "name": "Write the Docs (documentation community)",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "english",
+        "journalism",
+        "communication",
+        "computer-science",
+        "information-technology",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "writing",
+        "technical-writing"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free community for people who write software documentation: guides, meetups, conferences, and a Slack with an active job-posts channel.",
+      "url": "https://www.writethedocs.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed writethedocs.org and its community updates (free Slack; the old job board was replaced by job posts in Slack in 2025)."
+      },
+      "tags": []
+    },
+    {
+      "id": "cchi",
+      "name": "CCHI (Certification Commission for Healthcare Interpreters)",
+      "type": "certification",
+      "scope": "national",
+      "majors": [
+        "spanish",
+        "french",
+        "nursing",
+        "public-health",
+        "biological-sciences"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "interpreting",
+        "healthcare"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "National healthcare interpreter certification. Eligibility: age 18, a high school diploma, 40 hours of healthcare interpreter training, and proficiency in English and another language. CoreCHI is the written knowledge exam; the CHI adds a language-specific performance exam. Exam fees apply; check CCHI's current fee list.",
+      "url": "https://cchicertification.org/certifications/eligibility",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed CCHI's eligibility page (18+, diploma, 40 hours of training, language proficiency) and its rule since Jan 1, 2025 that CoreCHI lasts two years pending the performance exam."
+      },
+      "tags": []
+    },
+    {
+      "id": "nbcmi",
+      "name": "NBCMI Certified Medical Interpreter (CMI)",
+      "type": "certification",
+      "scope": "national",
+      "majors": [
+        "spanish",
+        "french",
+        "nursing",
+        "public-health",
+        "biological-sciences"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "interpreting",
+        "healthcare"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "National medical interpreter certification: a written exam in English for any language (the Hub-CMI credential), then an oral exam offered in six languages (Cantonese, Korean, Mandarin, Russian, Spanish, Vietnamese). Exam fees apply.",
+      "url": "https://www.certifiedmedicalinterpreters.org/nbcmi-program-cmi",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed NBCMI's CMI credential and prerequisites pages (written exam first, oral exam in six languages, ACTFL Advanced Mid accepted as a language prerequisite)."
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-courts-interpreter",
+      "name": "NJ Judiciary: becoming a court interpreter",
+      "type": "state_program",
+      "scope": "new_jersey",
+      "majors": [
+        "spanish",
+        "french",
+        "criminal-justice",
+        "political-science"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "interpreting",
+        "law"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The NJ Courts' Court Interpreter Approval Program: a written exam (offered about three days a year), an orientation seminar, and a language-specific oral exam that needs 70% or more in every section. The Judiciary reports that 89% of oral-exam takers fail.",
+      "url": "https://www.njcourts.gov/faq/what-are-possible-outcomes-interpreter-test",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed NJ Courts pages: the interpreter-test outcomes FAQ, written exam overview, and the oral exam application (89% fail; 70% written score required first)."
+      },
+      "tags": []
+    },
+    {
+      "id": "cchi-interpreter-training",
+      "name": "CCHI: What counts as healthcare interpreter training",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "CCHI's rules for the 40 hours of training you need before certification: instructor-led courses count, and work experience does not replace training.",
+      "url": "https://cchicertification.org/certifications/eligibility/interpreter-training",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed CCHI's interpreter-training page and eligibility FAQ."
+      },
+      "tags": []
+    },
+    {
+      "id": "njpf-internship",
+      "name": "New Jersey Press Foundation summer internship",
+      "type": "internship",
+      "scope": "new_jersey",
+      "majors": [
+        "journalism",
+        "communication",
+        "english",
+        "political-science"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [
+        "journalism"
+      ],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "late December",
+      "summary": "Paid summer internships in New Jersey Press Association member newsrooms for college students, including NJ residents at out-of-state schools; recent forms were open to first-years, sophomores, and juniors who are U.S. citizens or permanent residents. Check njpa.org for this year's form and deadline (past rounds closed around December 31).",
+      "url": "https://njpa.org/foundation/internships.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the NJ Press Foundation internships page and its 2026 Summer Internship Application Form (placements at NJPA-member media companies)."
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-civic-info-internship",
+      "name": "NJ Civic Information Consortium newsroom internships",
+      "type": "internship",
+      "scope": "new_jersey",
+      "majors": [
+        "journalism",
+        "communication",
+        "english",
+        "political-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "journalism"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Places students from the consortium's partner universities in New Jersey local newsrooms; check the page to see whether your school is a partner.",
+      "url": "https://njcivicinfo.org/internship/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the consortium's internship page describing newsroom internships for students from its partner universities."
+      },
+      "tags": []
+    },
+    {
+      "id": "arizona-clip-advice",
+      "name": "University of Arizona School of Journalism: Internship clip advice",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "What newsroom recruiters want in clips and an online portfolio, and how to pick which stories to send.",
+      "url": "https://journalism.arizona.edu/sites/journalism.arizona.edu/files/Internship%20clip%20advice.pdf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-02",
+        "note": "Search showed the Arizona journalism school's clip advice PDF, which says recruiters treat clips or an online portfolio as the most important part of an application."
+      },
+      "tags": []
+    }
+  ]
+}

@@ -516,7 +516,10 @@
         "information-systems",
         "mathematics",
         "physics",
-        "statistics"
+        "statistics",
+        "anthropology",
+        "electrical-computer-engineering",
+        "sociology"
       ],
       "years": [
         1,
@@ -906,7 +909,10 @@
         "finance",
         "accounting",
         "economics",
-        "mathematics"
+        "mathematics",
+        "leadership-management",
+        "physics",
+        "statistics"
       ],
       "years": [
         1,
@@ -1216,7 +1222,10 @@
         "exercise-science",
         "public-health",
         "biomedical-engineering",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "nutritional-sciences"
       ],
       "years": [
         2,

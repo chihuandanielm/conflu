@@ -607,7 +607,12 @@
         "biomedical-engineering",
         "biological-sciences",
         "psychology",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "aerospace-engineering",
+        "electrical-computer-engineering",
+        "civil-engineering",
+        "chemical-engineering",
+        "industrial-engineering"
       ],
       "years": [
         1,
@@ -621,7 +626,7 @@
       "interests": [],
       "pay": "tuition",
       "season": null,
-      "typicalDeadline": null,
+      "typicalDeadline": "first Friday of December",
       "summary": "Full tuition, stipend, and summer internships in exchange for civilian Defense Department employment after graduation.",
       "url": "https://www.smartscholarship.org/smart",
       "applyUrl": null,
