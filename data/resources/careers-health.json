@@ -369,8 +369,8 @@
       "pay": "fee",
       "season": "fall",
       "typicalDeadline": "early to mid January (spring cycle)",
-      "summary": "The Academy of Nutrition and Dietetics' application for dietetic internships, coordinated programs, graduate programs, and ISPPs. One application goes to several programs; DICAS charges a submission fee and programs may add their own.",
-      "url": "https://www.eatrightpro.org/acend/students-and-advancing-education/application-process-for-students",
+      "summary": "The centralized application for dietetic internships, coordinated programs, graduate programs, and ISPPs, run by Liaison for the Academy of Nutrition and Dietetics. One application goes to several programs; it costs $50 for the first program and $25 for each one after, and programs may add their own fee. Not every program uses it, so check each program's page.",
+      "url": "https://dicas.cas.myliaison.com/",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -378,11 +378,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-03",
-        "httpStatus": 404,
-        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "Liaison's DICAS Applicant Help Center in search results points applicants to dicas.cas.myliaison.com; the old ACEND page returned 404."
       },
       "tags": []
     },

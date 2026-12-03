@@ -8107,9 +8107,7 @@
         "Audition, follow up with every theater that calls you back, and keep a log of each audition and result."
       ],
       "doneWhen": "You've auditioned or interviewed at a unified or summer-theater audition and your materials are ready to reuse.",
-      "guides": [
-        "usitt-tech-portfolio-guide"
-      ],
+      "guides": [],
       "cycle": {
         "opens": 11,
         "closes": 3

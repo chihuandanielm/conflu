@@ -179,8 +179,8 @@
       "pay": null,
       "season": null,
       "typicalDeadline": null,
-      "summary": "Internships at a New Jersey nonprofit that works on land use, redevelopment, and planning policy across the state.",
-      "url": "https://www.njfuture.org/?p=8343",
+      "summary": "Internships at a New Jersey nonprofit that works on land use, redevelopment, and planning policy across the state, usually for a summer or a semester. Openings are posted on this page; none were listed at the last check.",
+      "url": "https://www.njfuture.org/about-njf/employment-rfps/internships/",
       "applyUrl": null,
       "contact": {
         "how": "Check the internship page for open roles and how to apply."
@@ -188,10 +188,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-03",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New Jersey Future's Internships page in search results; it said no internships were open at that time."
       },
       "tags": []
     },
@@ -348,7 +347,7 @@
     },
     {
       "id": "rutgers-gse-five-year",
-      "name": "Rutgers GSE 5-year and post-bacc teacher education",
+      "name": "Rutgers GSE 4+1 (formerly 5-year) and post-bacc teacher education",
       "type": "program",
       "scope": "rutgers",
       "majors": [
@@ -380,7 +379,7 @@
       "season": "spring",
       "typicalDeadline": "Spring of junior year",
       "summary": "Bachelor's plus Ed.M. in five years with a recommendation for NJ certification. Tracks include English, world languages, math, sciences, agricultural science, dance, elementary (with a grades 5–8 specialization, including social studies), and special education with elementary; there is no K-12 social studies track. Apply in spring of junior year after pre-admission courses and field placements; student teaching is in the fall of year five.",
-      "url": "https://gse.rutgers.edu/?p=6612",
+      "url": "https://gse.rutgers.edu/teacher-education-rutgers/teacher-education-program-information/",
       "applyUrl": null,
       "contact": {
         "how": "Read your track's page, then contact the GSE Office of Student and Academic Services with questions."
@@ -388,10 +387,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-03",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "Rutgers GSE program information page in search results: the joint bachelor's, master's, and certification program, now called 4+1, formerly the 5-Year Program."
       },
       "tags": [],
       "campuses": [

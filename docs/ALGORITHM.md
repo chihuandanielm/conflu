@@ -37,7 +37,7 @@ All files live in `data/`. `scripts/validate.mjs` enforces every cross-reference
 | `goals.json` | Milestones the engine schedules | 150 |
 | `tracks.json` | Career targets ("end goals") that reweight goals: 64 paths plus "still exploring" | 65 |
 | `intake.json` | Intake questions and how each answer maps to goals | 44 experience, 18 skills, 15 credentials |
-| `resources/*.json` | Programs, orgs, tools, and offices attached to goals. Every `scope: "rutgers"` resource lists the `campuses` whose students can use it (`nb`, `newark`, `camden`, or `all`). `guides.json` holds 30 how-to guides | 527 |
+| `resources/*.json` | Programs, orgs, tools, and offices attached to goals. Every `scope: "rutgers"` resource lists the `campuses` whose students can use it (`nb`, `newark`, `camden`, or `all`). `guides.json` holds 30 how-to guides | 526 |
 | `vocab.json` | Allowed values for resource fields | — |
 | `version.json` | Data version stamped into every plan | — |
 

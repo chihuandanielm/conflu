@@ -380,7 +380,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Association for theater designers, technicians, and stage managers. Student membership is open to full-time students; the annual conference has portfolio reviews with working professionals and a Stage Management Mentor Project.",
-      "url": "https://usitt.org/membership",
+      "url": "https://www.usitt.org/membership/become-a-member",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -388,10 +388,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-03",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "USITT's Become a Member page in search results: student membership for full-time students, $36 a year or $4 a month."
       },
       "tags": []
     },
@@ -428,41 +427,6 @@
         "state": "link-checked",
         "checkedOn": "2026-12-03",
         "httpStatus": 200
-      },
-      "tags": []
-    },
-    {
-      "id": "usitt-tech-portfolio-guide",
-      "name": "USITT: Technical production portfolio suggestions",
-      "type": "guide",
-      "scope": "national",
-      "majors": [
-        "all"
-      ],
-      "years": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "identity": [],
-      "interests": [],
-      "pay": null,
-      "season": null,
-      "typicalDeadline": null,
-      "summary": "USITT's advice for theater technicians preparing a portfolio review, such as focusing on one complete, realized production.",
-      "url": "https://www.usitt.org/sites/default/files/2025-02/Technical%20Production%20Portfolio%20Suggestions_0.pdf",
-      "applyUrl": null,
-      "contact": {
-        "how": "Use the contact or apply page on the home site."
-      },
-      "status": "active",
-      "statusNote": null,
-      "verification": {
-        "state": "broken",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
