@@ -1,0 +1,648 @@
+{
+  "_about": "Resources for the career paths in technology and engineering, added with those paths in phase 3 (docs/EXPANSION_PLAN.md).",
+  "resources": [
+    {
+      "id": "google-ml-crash-course",
+      "name": "Google Machine Learning Crash Course",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "data-science",
+        "mathematics",
+        "statistics",
+        "electrical-computer-engineering",
+        "cognitive-science",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "ai",
+        "data"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free, self-paced intro to machine learning (regression, classification, neural networks, embeddings, LLMs) with browser exercises in Colab. Expects basic Python, NumPy and pandas.",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "applyUrl": null,
+      "contact": {
+        "how": "Do the prework page first, then one module a week."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "huggingface-learn",
+      "name": "Hugging Face Learn (free LLM, agents and other AI courses)",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "data-science",
+        "mathematics",
+        "statistics",
+        "electrical-computer-engineering",
+        "cognitive-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "ai"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free courses from Hugging Face on large language models, agents, computer vision and more, with notebooks you can run; each LLM chapter is about a week of 6-8 hours.",
+      "url": "https://huggingface.co/learn",
+      "applyUrl": null,
+      "contact": {
+        "how": "Start with the LLM Course chapter 1, then pick a project to build."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "cisco-netacad",
+      "name": "Cisco Networking Academy (free networking courses and Packet Tracer)",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "information-technology",
+        "information-systems",
+        "business-analytics-it",
+        "computer-science",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "it"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced courses in networking, cybersecurity, operating systems and programming, plus the free Packet Tracer network simulator for enrolled students.",
+      "url": "https://www.netacad.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Make a free account and start with Networking Basics."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "professor-messer",
+      "name": "Professor Messer: free CompTIA A+, Network+ and Security+ videos",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "information-technology",
+        "information-systems",
+        "business-analytics-it",
+        "computer-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "it"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free video courses for the CompTIA exams, with no sign-up needed. Check you're on the current exam code (A+ 220-1201/1202, Network+ N10-009).",
+      "url": "https://www.professormesser.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Pick the course for your exam code and watch a section a week."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "global-game-jam",
+      "name": "Global Game Jam",
+      "type": "event",
+      "scope": "international",
+      "majors": [
+        "computer-science",
+        "digital-studies",
+        "graphic-design",
+        "art",
+        "filmmaking",
+        "music"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "games"
+      ],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "late January (jam weekend)",
+      "summary": "Yearly game jam held at local sites and online around the world over one weekend in late January; anyone can join and teams form on site. Free at most sites.",
+      "url": "https://globalgamejam.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Find a site near you (or online) on the site map and register as a jammer."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "blocked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
+      },
+      "tags": []
+    },
+    {
+      "id": "itch-io-jams",
+      "name": "itch.io game jams",
+      "type": "directory",
+      "scope": "international",
+      "majors": [
+        "computer-science",
+        "digital-studies",
+        "graphic-design",
+        "art",
+        "filmmaking",
+        "music"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "games"
+      ],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Calendar of online game jams that run all year, many open to beginners, and a free place to publish your games.",
+      "url": "https://itch.io/jams",
+      "applyUrl": null,
+      "contact": {
+        "how": "Filter for upcoming jams with a theme and length you can manage."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "igda",
+      "name": "IGDA (International Game Developers Association)",
+      "type": "professional_org",
+      "scope": "international",
+      "majors": [
+        "computer-science",
+        "digital-studies",
+        "graphic-design",
+        "art",
+        "filmmaking",
+        "music"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "games"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Nonprofit membership group for people who make games, with local chapters, special-interest groups and jams. Check igda.org for current student membership cost.",
+      "url": "https://igda.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Look for a local chapter's meetups and the student membership option."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "arduino-docs",
+      "name": "Arduino Documentation (getting started, examples, tutorials)",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "electrical-computer-engineering",
+        "physics",
+        "mechanical-engineering",
+        "aerospace-engineering",
+        "biomedical-engineering",
+        "computer-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "engineering",
+        "hardware"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Official Arduino guides: a getting-started intro to the boards, IDE and API, built-in example sketches, and a searchable tutorial library.",
+      "url": "https://docs.arduino.cc/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Start with Getting Started with Arduino, then the Built-in Examples."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "kicad",
+      "name": "KiCad (free circuit and PCB design software)",
+      "type": "tool",
+      "scope": "international",
+      "majors": [
+        "electrical-computer-engineering",
+        "physics",
+        "mechanical-engineering",
+        "aerospace-engineering",
+        "biomedical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "engineering",
+        "hardware"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free, open-source schematic and printed-circuit-board design suite for Windows, macOS and Linux; exports the Gerber files board makers need.",
+      "url": "https://www.kicad.org/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Download it and follow the getting-started guide in the docs."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "hdlbits",
+      "name": "HDLBits (free Verilog practice problems)",
+      "type": "tool",
+      "scope": "international",
+      "majors": [
+        "electrical-computer-engineering",
+        "computer-science",
+        "physics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "engineering",
+        "hardware"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "About 180 small Verilog circuit problems, from tutorial level up, checked in the browser by simulation against a reference solution.",
+      "url": "https://hdlbits.01xz.net",
+      "applyUrl": null,
+      "contact": {
+        "how": "Work the Verilog Language and Circuits sections side by side."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://hdlbits.01xz.net/wiki/Main_Page"
+      },
+      "tags": []
+    },
+    {
+      "id": "asce-student",
+      "name": "ASCE student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "civil-engineering",
+        "environmental-sciences",
+        "urban-planning-design"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "engineering",
+        "infrastructure"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free national student membership in the American Society of Civil Engineers; members can enter the student symposium competitions (concrete canoe, steel bridge) and use its job board and scholarships. Local chapters may charge small dues.",
+      "url": "https://www.asce.org/communities/student-members",
+      "applyUrl": null,
+      "contact": {
+        "how": "Join your school's ASCE student chapter and register as a national student member."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "osha-outreach",
+      "name": "OSHA Outreach Training (10-hour and 30-hour construction cards)",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "civil-engineering",
+        "mechanical-engineering",
+        "industrial-engineering",
+        "chemical-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "engineering",
+        "construction"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Construction safety classes taught by OSHA-authorized trainers, ending in a 10-hour or 30-hour card; the 30-hour class is for people with some safety responsibility. Trainers set the fee.",
+      "url": "https://www.osha.gov/training/outreach",
+      "applyUrl": null,
+      "contact": {
+        "how": "Find an authorized trainer or OTI Education Center through OSHA's course listings."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-pels",
+      "name": "New Jersey Board of Professional Engineers and Land Surveyors",
+      "type": "requirement",
+      "scope": "new_jersey",
+      "majors": [
+        "civil-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering",
+        "chemical-engineering",
+        "aerospace-engineering",
+        "biomedical-engineering",
+        "industrial-engineering"
+      ],
+      "years": [
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "engineering",
+        "licensure"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "NJ licensing board for engineers. You register for the FE and PE directly with NCEES (no board approval first); NJ requires four years of engineering experience before the PE exam.",
+      "url": "https://njconsumeraffairs.gov/pels",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read the FAQ, then apply for licensure here after you pass the exams."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://dca.njoag.gov/pels/"
+      },
+      "tags": []
+    },
+    {
+      "id": "aiche-student",
+      "name": "AIChE student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "chemical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "engineering"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free membership for undergraduates in the American Institute of Chemical Engineers (sponsor-funded), with scholarships, up to two divisions, and regional and annual student conferences. Graduate students pay a yearly fee.",
+      "url": "https://www.aiche.org/community/students/student-membership",
+      "applyUrl": null,
+      "contact": {
+        "how": "Join online, then join your school's AIChE student chapter."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "chem-e-car",
+      "name": "AIChE Chem-E-Car Competition",
+      "type": "competition",
+      "scope": "national",
+      "majors": [
+        "chemical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "engineering"
+      ],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "Student teams build a car powered and stopped by a chemical reaction; it must stop within three meters of a target distance set on the day. Regionals in spring qualify teams for finals at the AIChE Annual Student Conference in the fall.",
+      "url": "https://www.aiche.org/students/chem-e-car-competition",
+      "applyUrl": null,
+      "contact": {
+        "how": "Ask your AIChE chapter whether it has a team, and read the current rules."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "aiaa-dbf",
+      "name": "AIAA Design/Build/Fly competition",
+      "type": "competition",
+      "scope": "international",
+      "majors": [
+        "aerospace-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "aerospace",
+        "engineering"
+      ],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "late October (proposal)",
+      "summary": "University teams design, build and fly a radio-controlled aircraft to a new mission each year. Proposals are due around October 31; invited teams send a design report in February and fly off in April.",
+      "url": "https://aiaa.org/get-involved/university-students/dbf/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Join or start your school's DBF team in early fall, before the proposal is due."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    }
+  ]
+}

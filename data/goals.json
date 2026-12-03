@@ -990,7 +990,13 @@
         "mechanical-engineering",
         "biomedical-engineering",
         "marketing",
-        "communication"
+        "communication",
+        "graphic-design",
+        "art",
+        "digital-studies",
+        "filmmaking",
+        "english",
+        "journalism"
       ],
       "resources": [
         "github-pages",
@@ -1045,11 +1051,18 @@
         "public-health",
         "economics",
         "psychology",
-        "marketing"
+        "marketing",
+        "journalism",
+        "english",
+        "history",
+        "philosophy",
+        "digital-studies"
       ],
       "resources": [
         "muck-rack",
-        "daily-targum"
+        "daily-targum",
+        "google-tech-writing",
+        "write-the-docs"
       ],
       "splittable": true,
       "lateOk": true,
@@ -1136,7 +1149,9 @@
         "Publish it publicly and link it from your resume or GitHub."
       ],
       "doneWhen": "You have a public notebook or a competition submission you can link to.",
-      "guides": []
+      "guides": [
+        "google-ml-crash-course"
+      ]
     },
     {
       "id": "p-research-profile",
@@ -1253,7 +1268,10 @@
       "majors": [
         "finance",
         "accounting",
-        "economics"
+        "economics",
+        "leadership-management",
+        "mathematics",
+        "statistics"
       ],
       "resources": [
         "cfi-free",
@@ -1312,7 +1330,9 @@
         "human-resource-management",
         "mechanical-engineering",
         "biomedical-engineering",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "mathematics",
+        "statistics"
       ],
       "resources": [
         "cs50",
@@ -1375,7 +1395,12 @@
         "marketing",
         "accounting",
         "human-resource-management",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "health-administration",
+        "anthropology",
+        "mathematics",
+        "sociology",
+        "statistics"
       ],
       "resources": [
         "sqlbolt",
@@ -1440,7 +1465,12 @@
         "marketing",
         "accounting",
         "human-resource-management",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "health-administration",
+        "public-administration",
+        "sociology",
+        "anthropology",
+        "communication"
       ],
       "resources": [
         "tableau-students",
@@ -1492,7 +1522,16 @@
         "economics",
         "biological-sciences",
         "social-work",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "animal-science",
+        "anthropology",
+        "communication",
+        "environmental-sciences",
+        "marine-sciences",
+        "marketing",
+        "mathematics",
+        "sociology",
+        "statistics"
       ],
       "resources": [
         "r4ds",
@@ -1754,7 +1793,9 @@
         "psychology",
         "marketing",
         "communication",
-        "computer-science"
+        "computer-science",
+        "graphic-design",
+        "digital-studies"
       ],
       "resources": [
         "figma-education",
@@ -1999,7 +2040,16 @@
         "biological-sciences",
         "biomedical-engineering",
         "pharmacy",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry",
+        "cell-biology-neuroscience",
+        "animal-science",
+        "food-science",
+        "nutritional-sciences"
       ],
       "resources": [
         "aresty-ra",
@@ -2097,7 +2147,8 @@
       "majors": [
         "finance",
         "economics",
-        "accounting"
+        "accounting",
+        "leadership-management"
       ],
       "resources": [
         "bloomberg-bmc"
@@ -2144,7 +2195,8 @@
       "resources": [
         "rutgers-getinvolved",
         "rutgers-newark-raiderlink",
-        "rutgers-camden-involvement"
+        "rutgers-camden-involvement",
+        "rutgers-food-science-club"
       ],
       "splittable": true,
       "lateOk": false,
@@ -2274,7 +2326,8 @@
         "handshake",
         "rutgers-ces",
         "rutgers-newark-career",
-        "rutgers-camden-career"
+        "rutgers-camden-career",
+        "teamwork-online"
       ],
       "splittable": true,
       "lateOk": true,
@@ -2371,7 +2424,9 @@
         "google-scholar",
         "rutgers-newark-research",
         "rutgers-camden-research",
-        "rutgers-camden-cs-research-academy"
+        "rutgers-camden-cs-research-academy",
+        "socra-ccrp",
+        "eagleton-poll"
       ],
       "splittable": true,
       "lateOk": false,
@@ -2559,7 +2614,8 @@
         "aresty-funding",
         "rutgers-camden-research-grants",
         "rutgers-newark-honors-college",
-        "rutgers-camden-honors-college"
+        "rutgers-camden-honors-college",
+        "qualtrics-xm-basecamp"
       ],
       "splittable": false,
       "lateOk": false,
@@ -2631,7 +2687,8 @@
       "doneWhen": "Your project is live or usable by others and documented on GitHub.",
       "guides": [
         "github-skills-intro",
-        "github-education-apply"
+        "github-education-apply",
+        "google-ml-crash-course"
       ],
       "phases": {
         "start": [
@@ -2929,7 +2986,10 @@
         "handshake",
         "rutgers-ces",
         "rutgers-newark-career",
-        "rutgers-camden-career"
+        "rutgers-camden-career",
+        "rutgers-sport-management-internship",
+        "teamwork-online",
+        "prh-internships"
       ],
       "splittable": false,
       "lateOk": true,
@@ -3042,7 +3102,14 @@
         "exercise-science",
         "biomedical-engineering",
         "social-work",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry",
+        "animal-science",
+        "nutritional-sciences"
       ],
       "resources": [
         "rutgers-health-professions-office",
@@ -3118,7 +3185,10 @@
         "public-health",
         "exercise-science",
         "biomedical-engineering",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "genetics",
+        "nutritional-sciences"
       ],
       "resources": [
         "scribe-jobs",
@@ -3326,7 +3396,11 @@
       "majors": [
         "communication",
         "political-science",
-        "marketing"
+        "marketing",
+        "journalism",
+        "english",
+        "filmmaking",
+        "digital-studies"
       ],
       "resources": [
         "daily-targum",
@@ -3430,7 +3504,9 @@
       "majors": [
         "criminal-justice",
         "social-work",
-        "political-science"
+        "political-science",
+        "sociology",
+        "psychology"
       ],
       "resources": [
         "nj-step"
@@ -3899,7 +3975,15 @@
         "wicys",
         "awis",
         "lesbians-who-tech",
-        "onet-associations"
+        "onet-associations",
+        "acrp",
+        "ift-student-chapters",
+        "tws-certification",
+        "gamma-iota-sigma",
+        "insights-association",
+        "aiga",
+        "aces-editing",
+        "usitt"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4044,7 +4128,10 @@
         "public-health",
         "exercise-science",
         "biomedical-engineering",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "nutritional-sciences"
       ],
       "resources": [
         "bls",
@@ -4093,7 +4180,10 @@
         "public-health",
         "psychology",
         "nursing",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "nutritional-sciences"
       ],
       "resources": [
         "emt"
@@ -4383,7 +4473,9 @@
         "Schedule and pass the exam, then add it to your resume."
       ],
       "doneWhen": "You hold Security+ or ISC2 CC.",
-      "guides": []
+      "guides": [
+        "professor-messer"
+      ]
     },
     {
       "id": "c-cloud",
@@ -4409,7 +4501,12 @@
       "repeat": null,
       "majors": [
         "computer-science",
-        "information-technology"
+        "information-technology",
+        "information-systems",
+        "business-analytics-it",
+        "data-science",
+        "electrical-computer-engineering",
+        "digital-studies"
       ],
       "resources": [
         "aws-educate",
@@ -4548,7 +4645,12 @@
       "repeat": null,
       "majors": [
         "mechanical-engineering",
-        "biomedical-engineering"
+        "biomedical-engineering",
+        "civil-engineering",
+        "chemical-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering",
+        "industrial-engineering"
       ],
       "resources": [
         "fe-exam"
@@ -4595,7 +4697,8 @@
       "majors": [
         "supply-chain",
         "mechanical-engineering",
-        "biomedical-engineering"
+        "biomedical-engineering",
+        "health-administration"
       ],
       "resources": [
         "lean-six-sigma"
@@ -4695,7 +4798,14 @@
         "biological-sciences",
         "nursing",
         "social-work",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "anthropology",
+        "cell-biology-neuroscience",
+        "exercise-science",
+        "genetics",
+        "health-administration",
+        "nutritional-sciences",
+        "sociology"
       ],
       "resources": [
         "citi-training"
@@ -4789,7 +4899,9 @@
       "deadline": null,
       "repeat": null,
       "majors": null,
-      "resources": [],
+      "resources": [
+        "rbs-professional-selling"
+      ],
       "splittable": false,
       "lateOk": false,
       "integrated": false,
@@ -5545,7 +5657,9 @@
         "rutgers-newark-handshake",
         "rutgers-camden-handshake",
         "rbs-newark-career-management",
-        "rsbc-seed-internships"
+        "rsbc-seed-internships",
+        "citizens-commercial-banker-program",
+        "bofa-enterprise-credit-summer-analyst"
       ],
       "splittable": true,
       "lateOk": false,
@@ -5916,6 +6030,2214 @@
       "guides": [],
       "minTermsLeft": 3,
       "needsProgram": true
+    },
+    {
+      "id": "p-game-jam",
+      "title": "Ship a game in a game jam",
+      "category": "presence",
+      "competencies": {
+        "tech": 0.6,
+        "team": 0.6,
+        "crit": 0.3
+      },
+      "baseWeight": 0.3,
+      "hours": 30,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "1F",
+        "ideal": [
+          "1S",
+          "3S"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "computer-science",
+        "digital-studies",
+        "graphic-design",
+        "art",
+        "filmmaking",
+        "music"
+      ],
+      "resources": [
+        "global-game-jam",
+        "itch-io-jams",
+        "igda"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "A finished, playable game is what studios ask to see, and a jam makes you finish one.",
+      "steps": [
+        "Pick a jam: Global Game Jam (held once a year) or an open jam on itch.io's jam calendar.",
+        "Learn the basics of one engine (Unity, Unreal or Godot) with a short tutorial before the jam starts.",
+        "Join or form a small team and agree on one role each (code, art, design, sound).",
+        "Scope the game to one mechanic you can finish in the time limit, and submit a build that runs.",
+        "Post the game on itch.io with screenshots and a note on what you did, and add it to your portfolio."
+      ],
+      "doneWhen": "You've submitted a playable game to a jam and it's on your portfolio.",
+      "guides": []
+    },
+    {
+      "id": "e-hardware-project",
+      "title": "Build a hardware project (microcontroller, FPGA, or circuit board)",
+      "category": "experience",
+      "competencies": {
+        "tech": 0.7,
+        "crit": 0.5,
+        "csd": 0.2
+      },
+      "baseWeight": 0.35,
+      "hours": 40,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "1S",
+        "ideal": [
+          "2F",
+          "3F"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "electrical-computer-engineering",
+        "physics",
+        "mechanical-engineering",
+        "aerospace-engineering",
+        "biomedical-engineering",
+        "computer-science"
+      ],
+      "resources": [
+        "kicad",
+        "hdlbits"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Hardware interviewers ask what you built and measured; a working board answers that.",
+      "steps": [
+        "Pick a small device you'd use (a sensor logger, a motor controller) and write down the 3 things it must do.",
+        "Prototype it on a microcontroller board, starting from Arduino's getting-started guide and built-in examples.",
+        "Draw the schematic, and if you can, lay out a simple circuit board in KiCad.",
+        "If you're aiming at digital design, write and simulate a small Verilog module (HDLBits has free practice problems).",
+        "Test it with a multimeter or oscilloscope, fix what fails, and post the schematic, code and photos on GitHub.",
+        "Add it to your resume with what you measured and what you'd change."
+      ],
+      "doneWhen": "You have a working hardware build documented with a schematic, code and photos.",
+      "guides": [
+        "arduino-docs"
+      ],
+      "phases": {
+        "start": [
+          0,
+          1
+        ],
+        "continue": [
+          2,
+          3
+        ],
+        "finish": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "e-pa-patient-care",
+      "title": "Log 500+ hours of paid, hands-on patient care",
+      "category": "experience",
+      "competencies": {
+        "comm": 0.5,
+        "prof": 0.5,
+        "equity": 0.4,
+        "team": 0.3
+      },
+      "baseWeight": 0.35,
+      "hours": 500,
+      "spanTerms": 4,
+      "window": {
+        "earliest": "1S",
+        "ideal": [
+          "2F",
+          "4F"
+        ],
+        "latest": "G2"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "biological-sciences",
+        "exercise-science",
+        "psychology",
+        "public-health",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "nutritional-sciences",
+        "biochemistry"
+      ],
+      "resources": [
+        "emt",
+        "scribe-jobs",
+        "employer-rwjbarnabas",
+        "employer-hackensack-meridian"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [
+        "e-clinical-hours"
+      ],
+      "requires": [],
+      "why": "PA programs screen on paid, hands-on patient care; minimums are around 500 hours and admitted students usually have far more.",
+      "steps": [
+        "Pick a paid role with direct patient contact: EMT, CNA, patient-care technician, medical assistant, or phlebotomist (scribe work counts at some programs, not all).",
+        "Earn the certification the role needs, such as EMT-B or CNA, and apply for part-time shifts.",
+        "Work a steady schedule through the school year and full-time in summers if you can.",
+        "Keep a dated log of hours, settings, and supervisors, and note what each target program counts as patient care.",
+        "Shadow a PA separately; shadowing does not count as patient-care hours."
+      ],
+      "doneWhen": "You've logged 500+ paid patient-care hours, or the minimum your target programs set if higher.",
+      "guides": [],
+      "phases": {
+        "start": [
+          0,
+          1,
+          2
+        ],
+        "continue": [
+          2,
+          3
+        ],
+        "finish": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "a-caspa",
+      "title": "Submit your CASPA application",
+      "category": "applications",
+      "competencies": {
+        "comm": 0.5,
+        "prof": 0.3
+      },
+      "baseWeight": 0.3,
+      "hours": 40,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "3U",
+        "ideal": [
+          "3U",
+          "4F"
+        ],
+        "latest": "G2"
+      },
+      "prereqs": [
+        "a-personal-statement",
+        "a-letters"
+      ],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": null,
+      "resources": [
+        "caspa",
+        "rutgers-shp-pa",
+        "rutgers-health-professions-office"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Most PA programs admit on a rolling basis through CASPA, so an early, complete application has better odds.",
+      "steps": [
+        "Check each program's CASPA deadline, prerequisites, and patient-care minimum; deadlines vary widely, from summer into winter.",
+        "Open your CASPA account as soon as the new cycle opens each spring, and enter coursework and every transcript.",
+        "Enter patient-care, shadowing, and volunteer hours from your log, with supervisor contacts.",
+        "Request letters through CASPA, including one from a PA if you can, and add your personal statement.",
+        "Submit early so verification (which can take weeks) finishes well before each program's deadline."
+      ],
+      "doneWhen": "Your CASPA application is submitted and verified for every program on your list.",
+      "guides": [],
+      "cycle": {
+        "opens": 4,
+        "closes": 12
+      },
+      "gradStep": "apply"
+    },
+    {
+      "id": "a-dat",
+      "title": "Prepare for and take the DAT",
+      "category": "academics",
+      "competencies": {
+        "crit": 0.7
+      },
+      "baseWeight": 0.35,
+      "hours": 200,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "2S",
+        "ideal": [
+          "3S",
+          "3U"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "resources": [
+        "ada-dat",
+        "adea-aadsas",
+        "rutgers-health-professions-office"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Dental schools weigh the DAT with science GPA, and you want scores in hand before AADSAS opens each spring.",
+      "steps": [
+        "Finish general chemistry, organic chemistry, and biology first; the DAT tests them along with perceptual ability, reading, and quantitative reasoning.",
+        "Read the ADA's DAT Guide for current rules, the 200–600 score scale now in use, and retest limits.",
+        "Take a full practice test for a baseline, then study 2-3 months, giving extra time to the Perceptual Ability section.",
+        "Check the ADA's partial fee waiver before you register, then book a date that leaves time for a retest before you apply."
+      ],
+      "doneWhen": "You've taken the DAT with scores in your target schools' range, or you're registered with practice scores there.",
+      "guides": [],
+      "phases": {
+        "start": [
+          0,
+          1,
+          2
+        ],
+        "continue": [
+          2
+        ],
+        "finish": [
+          3
+        ]
+      },
+      "gradStep": "prep"
+    },
+    {
+      "id": "e-vet-hours",
+      "title": "Log veterinary and animal hours in at least two settings",
+      "category": "experience",
+      "competencies": {
+        "prof": 0.5,
+        "comm": 0.3,
+        "team": 0.4
+      },
+      "baseWeight": 0.35,
+      "hours": 500,
+      "spanTerms": 4,
+      "window": {
+        "earliest": "1F",
+        "ideal": [
+          "1U",
+          "3U"
+        ],
+        "latest": "G2"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "animal-science",
+        "biological-sciences",
+        "biochemistry",
+        "genetics",
+        "biotechnology",
+        "agriculture-food-systems",
+        "marine-sciences"
+      ],
+      "resources": [
+        "rutgers-prevet",
+        "vmcas"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Vet schools look at how many hours you have under a veterinarian and how varied they are; admitted students average about 1,800 veterinary and 2,000 animal hours.",
+      "steps": [
+        "Find paid or volunteer work under a veterinarian: a small-animal clinic, an emergency hospital, a shelter's vet staff, or a farm or equine practice.",
+        "Add a second setting, such as large animal, lab animal, wildlife, or research, so your experience isn't all one kind.",
+        "Keep a log that separates veterinary hours (supervised by a DVM) from animal hours (husbandry, farm, shelter work), the way VMCAS asks.",
+        "Note each supervisor's contact details, and ask the veterinarian you work with longest for a letter later.",
+        "Check each target school's minimum hours, which range from none to about 500."
+      ],
+      "doneWhen": "You've logged veterinary hours in at least two settings and met every target school's minimum.",
+      "guides": [],
+      "phases": {
+        "start": [
+          0,
+          2,
+          4
+        ],
+        "continue": [
+          1,
+          2
+        ],
+        "finish": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "a-vmcas",
+      "title": "Submit your VMCAS application",
+      "category": "applications",
+      "competencies": {
+        "comm": 0.5,
+        "prof": 0.3
+      },
+      "baseWeight": 0.3,
+      "hours": 40,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "3S",
+        "ideal": [
+          "3U",
+          "4F"
+        ],
+        "latest": "G2"
+      },
+      "prereqs": [
+        "a-personal-statement",
+        "a-letters"
+      ],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": null,
+      "resources": [
+        "vmcas",
+        "rutgers-prevet",
+        "rutgers-health-professions-office"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Most U.S. vet schools take applications only through VMCAS, which opens each winter and closes the following fall (VMCAS posts each cycle's dates).",
+      "steps": [
+        "Create your VMCAS account as soon as the cycle opens and start entering coursework and experience hours.",
+        "Check each school's prerequisites and whether it wants the GRE (most have dropped it) or the Casper test.",
+        "Request at least three letters through VMCAS, including one from a veterinarian.",
+        "Write your essays, add schools once the school list opens, and finish any supplemental questions.",
+        "Submit well before the deadline and send transcripts early."
+      ],
+      "doneWhen": "Your VMCAS application is submitted with letters and transcripts in before the deadline.",
+      "guides": [],
+      "cycle": {
+        "opens": 1,
+        "closes": 9
+      },
+      "phases": {
+        "start": [
+          0,
+          1
+        ],
+        "continue": [
+          2,
+          3
+        ],
+        "finish": [
+          3,
+          4
+        ]
+      },
+      "gradStep": "apply"
+    },
+    {
+      "id": "a-dietetics-apps",
+      "title": "Apply to dietetic internships or graduate dietetics programs",
+      "category": "applications",
+      "competencies": {
+        "comm": 0.5,
+        "csd": 0.3
+      },
+      "baseWeight": 0.3,
+      "hours": 40,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "4F",
+        "ideal": [
+          "4F",
+          "4S"
+        ],
+        "latest": "G2"
+      },
+      "prereqs": [
+        "a-personal-statement",
+        "a-letters"
+      ],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "nutritional-sciences",
+        "exercise-science",
+        "public-health",
+        "food-science",
+        "biological-sciences",
+        "biochemistry",
+        "psychology"
+      ],
+      "resources": [
+        "dicas",
+        "cdr-graduate-degree",
+        "rutgers-dietetics-option",
+        "rutgers-dietetic-internship"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "The RDN exam needs ACEND-accredited supervised practice (at least 1,000 hours) and, since 2024, a graduate degree; most programs take applications through DICAS.",
+      "steps": [
+        "Decide between a combined master's with supervised practice and a separate dietetic internship plus a master's, and list programs of each kind.",
+        "Check each program's deadline; for the spring cycle many fall in early to mid January.",
+        "Ask your DPD director how and when you'll receive your DPD Verification Statement or declaration of intent.",
+        "Request letters and write your personal statement in DICAS, then submit to each program and pay its own fee if it has one.",
+        "Register for computer matching if your programs use it, and rank them by the deadline."
+      ],
+      "doneWhen": "Your DICAS applications (and any computer-matching rankings) are submitted.",
+      "guides": [],
+      "cycle": {
+        "opens": 9,
+        "closes": 2
+      },
+      "gradStep": "apply"
+    },
+    {
+      "id": "e-gc-experience",
+      "title": "Build advocacy experience and learn the work from genetic counselors",
+      "category": "experience",
+      "competencies": {
+        "comm": 0.5,
+        "equity": 0.5,
+        "csd": 0.4
+      },
+      "baseWeight": 0.35,
+      "hours": 100,
+      "spanTerms": 3,
+      "window": {
+        "earliest": "1S",
+        "ideal": [
+          "2F",
+          "3S"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "psychology",
+        "biochemistry",
+        "biotechnology",
+        "public-health",
+        "social-work"
+      ],
+      "resources": [
+        "uab-gc-virtual-shadowing",
+        "rutgers-gc-certificate",
+        "rutgers-gcmp"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Most genetic counseling programs expect sustained advocacy experience and evidence that you know what genetic counselors do.",
+      "steps": [
+        "Start a sustained advocacy role and keep it for a year or more: a crisis or support hotline, a camp or program for people with disabilities, or peer counseling.",
+        "Ask genetics faculty and your health professions office for genetic counselors you could interview or shadow; if none are local, use an online shadowing program.",
+        "Do at least two informational interviews with genetic counselors in different settings (prenatal, cancer, pediatric, or lab).",
+        "Plan the usual prerequisites: genetics, biochemistry, statistics, and psychology.",
+        "Keep a log of hours and what you learned; your statement will draw on it."
+      ],
+      "doneWhen": "You've held an advocacy role for at least a year and talked with or shadowed at least two genetic counselors.",
+      "guides": [],
+      "phases": {
+        "start": [
+          0,
+          1,
+          3
+        ],
+        "continue": [
+          0,
+          2
+        ],
+        "finish": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "a-gc-apps",
+      "title": "Register for the Match and apply to genetic counseling programs",
+      "category": "applications",
+      "competencies": {
+        "comm": 0.5,
+        "csd": 0.3
+      },
+      "baseWeight": 0.3,
+      "hours": 40,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "4F",
+        "ideal": [
+          "4F",
+          "4F"
+        ],
+        "latest": "G2"
+      },
+      "prereqs": [
+        "a-personal-statement",
+        "a-letters"
+      ],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": null,
+      "resources": [
+        "gc-admissions-match",
+        "rutgers-gcmp"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Accredited genetic counseling programs fill their seats through the Genetic Counseling Admissions Match run by National Matching Services.",
+      "steps": [
+        "Register with National Matching Services before you apply to programs; the fee is $100 and fee waivers are available.",
+        "Apply to each program by its own deadline through the application it names, and send transcripts and letters early.",
+        "Prepare for interviews by reviewing your advocacy and counselor experiences.",
+        "Certify your rank order list in the NMS system before the April deadline; results come out on Match Day in mid-April."
+      ],
+      "doneWhen": "You're registered for the Match, your applications are in, and your rank list is certified.",
+      "guides": [],
+      "cycle": {
+        "opens": 9,
+        "closes": 1
+      },
+      "gradStep": "apply"
+    },
+    {
+      "id": "a-mls-program",
+      "title": "Apply to an accredited medical laboratory science (MLS) program",
+      "category": "applications",
+      "competencies": {
+        "csd": 0.4,
+        "comm": 0.3
+      },
+      "baseWeight": 0.35,
+      "hours": 20,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2F",
+        "ideal": [
+          "2S",
+          "4S"
+        ],
+        "latest": "G2"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry",
+        "public-health",
+        "cell-biology-neuroscience"
+      ],
+      "resources": [
+        "rutgers-shp-mls",
+        "ascp-boc-mls"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "The usual route to ASCP MLS certification is a bachelor's plus a NAACLS-accredited MLS program completed within the last five years.",
+      "steps": [
+        "Decide on a route: a joint bachelor's where your last year or so is clinical training, or a post-bacc MLS program after your science degree.",
+        "Check the program's prerequisites; ASCP's route asks for 16 semester hours each of biology (with microbiology) and chemistry.",
+        "Confirm the program is NAACLS-accredited before you apply.",
+        "Apply by the deadline; Rutgers SHP's BS in Medical Laboratory Science takes applications over the fall and winter (its page lists the dates), and gives first consideration to students from its partner schools."
+      ],
+      "doneWhen": "You've applied to (or been accepted into) a NAACLS-accredited MLS program.",
+      "guides": [],
+      "cycle": {
+        "opens": 11,
+        "closes": 2
+      }
+    },
+    {
+      "id": "c-ascp-mls",
+      "title": "Pass the ASCP BOC Medical Laboratory Scientist exam",
+      "category": "credentials",
+      "competencies": {
+        "tech": 0.5,
+        "prof": 0.5
+      },
+      "baseWeight": 0.35,
+      "hours": 80,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "4S",
+        "ideal": [
+          "4S",
+          "G1"
+        ],
+        "latest": "G2"
+      },
+      "prereqs": [
+        "a-mls-program"
+      ],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry",
+        "public-health",
+        "cell-biology-neuroscience"
+      ],
+      "resources": [
+        "ascp-boc-mls"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Most hospital and reference labs require ASCP MLS certification; New Jersey doesn't license lab staff, so this is the gate.",
+      "steps": [
+        "Confirm your route on the ASCP BOC MLS page (route 1: a bachelor's and a NAACLS-accredited MLS program within the last five years).",
+        "Apply to the BOC near the end of your program and send the documents it asks for.",
+        "Study with the BOC content outline, focusing on your weakest areas from rotations (blood bank, microbiology, chemistry, hematology).",
+        "Schedule and pass the exam, then apply for a New York license too if you want New York jobs."
+      ],
+      "doneWhen": "You hold MLS(ASCP) certification.",
+      "guides": []
+    },
+    {
+      "id": "n-ache",
+      "title": "Join ACHE as a student associate and attend ACHE-NJ events",
+      "category": "network",
+      "competencies": {
+        "csd": 0.4,
+        "prof": 0.3,
+        "lead": 0.2
+      },
+      "baseWeight": 0.3,
+      "hours": 8,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "1S",
+        "ideal": [
+          "2F",
+          "3F"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "health-administration",
+        "public-health",
+        "nursing",
+        "public-administration",
+        "leadership-management"
+      ],
+      "resources": [
+        "ache-student-membership",
+        "rutgers-bloustein-ha-internship"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "ACHE is the main society for health care executives; its New Jersey chapter is where students meet hospital managers and hear about internships.",
+      "steps": [
+        "Check that you qualify: students in a four-year health services administration or related program can join as Student Associates ($75 a year).",
+        "Join, and use the career resources and job board on ache.org.",
+        "Go to at least one ACHE-NJ event a year; ask your Health Administration program director about student rates.",
+        "Follow up with two people you meet there and ask about their first jobs."
+      ],
+      "doneWhen": "You're an ACHE Student Associate and have attended an ACHE-NJ event.",
+      "guides": [],
+      "minTermsLeft": 2
+    },
+    {
+      "id": "c-food-safety",
+      "title": "Complete an FSPCA Preventive Controls (PCQI) course",
+      "category": "credentials",
+      "competencies": {
+        "tech": 0.4,
+        "prof": 0.4
+      },
+      "baseWeight": 0.3,
+      "hours": 24,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2U",
+        "ideal": [
+          "3F",
+          "4F"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "agriculture-food-systems",
+        "biochemistry",
+        "biotechnology",
+        "chemistry"
+      ],
+      "resources": [
+        "fspca-pcqi-nsf",
+        "fspca-pcqi-unl"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Federal food-safety rules require a Preventive Controls Qualified Individual at each plant, so the course helps for QA roles.",
+      "steps": [
+        "Ask your department, internship employer, or a summer job whether they can cover the course; many companies pay for it.",
+        "Pick an FSPCA Preventive Controls for Human Food course (about 20–24 hours, online or in person); providers charge roughly $300–$1,000.",
+        "Buy the FSPCA participant manual if the fee doesn't include it, and review basic food microbiology and HACCP first.",
+        "Attend every session and complete the exercises to receive the FSPCA certificate.",
+        "Add the certificate to your resume and LinkedIn under certifications."
+      ],
+      "doneWhen": "You hold an FSPCA Preventive Controls for Human Food certificate.",
+      "guides": []
+    },
+    {
+      "id": "e-food-product-competition",
+      "title": "Enter an IFTSA product development competition",
+      "category": "experience",
+      "competencies": {
+        "team": 0.6,
+        "crit": 0.5,
+        "tech": 0.4,
+        "comm": 0.4
+      },
+      "baseWeight": 0.3,
+      "hours": 60,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2F",
+        "ideal": [
+          "3F",
+          "3S"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": "spring",
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "agriculture-food-systems",
+        "biochemistry",
+        "biotechnology",
+        "chemistry"
+      ],
+      "resources": [
+        "iftsa-product-development",
+        "ift-student-chapters",
+        "rutgers-food-science-club"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Teams design, formulate, and pitch a real product; food companies sponsor and judge these competitions.",
+      "steps": [
+        "Read this year's IFTSA competition rules (Mars Snacking, Smart Snacks for Kids, Developing Solutions for Developing Countries) and pick one; a product can enter only one.",
+        "Form a team through your food science club, with a faculty advisor and at least one IFT student member by the late-January deadline.",
+        "Develop the concept and build a prototype in a teaching or pilot-plant lab: formulation, shelf life, cost, and labeling.",
+        "Submit the preliminary application by early February.",
+        "If you're named a finalist, write the full proposal for spring and present at IFT FIRST in July."
+      ],
+      "doneWhen": "Your team has submitted a preliminary application to an IFTSA product development competition.",
+      "guides": [],
+      "cycle": {
+        "opens": 9,
+        "closes": 2
+      }
+    },
+    {
+      "id": "c-gis",
+      "title": "Learn GIS and finish a mapping project",
+      "category": "credentials",
+      "competencies": {
+        "tech": 0.7,
+        "crit": 0.4
+      },
+      "baseWeight": 0.35,
+      "hours": 90,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "1S",
+        "ideal": [
+          "2F",
+          "3S"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "plant-science",
+        "agriculture-food-systems",
+        "animal-science",
+        "biological-sciences",
+        "urban-planning-design",
+        "civil-engineering"
+      ],
+      "resources": [
+        "rutgers-geography-gis-certificate",
+        "rutgers-environmental-geomatics-certificate"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Environmental, conservation, planning, and agriculture postings ask for GIS (ArcGIS or QGIS) more than any other software.",
+      "steps": [
+        "Take an introductory GIS course in geography, environmental science, or planning.",
+        "Install QGIS (free) and work through the official QGIS Training Manual modules on vector and raster data.",
+        "Look at your school's GIS or geomatics certificate and whether its courses fit your schedule.",
+        "Make one map project from public data that answers a real question in your field, such as wetland loss or flood risk.",
+        "Add the map and the tools you used to your resume and portfolio."
+      ],
+      "doneWhen": "You've finished a GIS course and a map project you can show in an interview.",
+      "guides": [
+        "qgis-training-manual"
+      ]
+    },
+    {
+      "id": "c-hazwoper",
+      "title": "Complete OSHA 40-hour HAZWOPER training",
+      "category": "credentials",
+      "competencies": {
+        "prof": 0.5,
+        "tech": 0.3
+      },
+      "baseWeight": 0.25,
+      "hours": 40,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2U",
+        "ideal": [
+          "3U",
+          "4F"
+        ],
+        "latest": "G1"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "civil-engineering",
+        "chemical-engineering",
+        "public-health"
+      ],
+      "resources": [
+        "rutgers-sph-hazwoper"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Field jobs at hazardous-waste sites need it; employers often pay for it after hiring, so take it yourself only when a job asks.",
+      "steps": [
+        "Read the postings you want: note whether HAZWOPER is required, preferred, or provided after hiring.",
+        "If you need it before a summer job, ask the employer whether they will pay or send you to their course.",
+        "Pick a 40-hour course that meets OSHA 29 CFR 1910.120(e) and includes the hands-on session; in-person courses cost several hundred dollars.",
+        "Finish all 40 hours and the hands-on skills check, and keep the certificate.",
+        "Put the date on your resume and plan the 8-hour refresher every year to keep it current."
+      ],
+      "doneWhen": "You hold a current 40-hour HAZWOPER certificate.",
+      "guides": [],
+      "findOnCampus": "your school's environmental health and safety office or public health training center"
+    },
+    {
+      "id": "e-field-season",
+      "title": "Work a seasonal field technician job or field crew",
+      "category": "experience",
+      "competencies": {
+        "tech": 0.5,
+        "team": 0.5,
+        "prof": 0.5,
+        "crit": 0.3
+      },
+      "baseWeight": 0.35,
+      "hours": 400,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "1U",
+        "ideal": [
+          "2U",
+          "3U"
+        ],
+        "latest": "G1"
+      },
+      "prereqs": [],
+      "season": "summer",
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "biological-sciences",
+        "animal-science",
+        "plant-science",
+        "agriculture-food-systems"
+      ],
+      "resources": [
+        "rwfm-tamu-job-board",
+        "usajobs",
+        "federal-pathways",
+        "nsf-reu"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [
+        "e-internship-target"
+      ],
+      "requires": [],
+      "why": "Seasons worked, species handled, and methods used are what agencies and labs read first; a funded master's usually comes after.",
+      "steps": [
+        "In fall, list crews to apply to: your state's fish and wildlife agency, federal land and wildlife agencies, nonprofits and land trusts, and university field labs.",
+        "Build the basics crews ask for: local species ID, GPS and data sheets, a driver's license, and comfort working outdoors for long days.",
+        "Apply over the winter, when most seasonal crews hire, on natural resources job boards and USAJOBS; federal hiring changed in 2025, so don't count on federal postings alone.",
+        "Ask a professor or volunteer supervisor to be a reference before you apply.",
+        "During the season, log dates, species, methods, and equipment so your resume can list them."
+      ],
+      "doneWhen": "You've finished a field season and logged the species, methods, and hours.",
+      "guides": []
+    },
+    {
+      "id": "e-farm-experience",
+      "title": "Work a season on a farm, greenhouse, or golf course",
+      "category": "experience",
+      "competencies": {
+        "tech": 0.5,
+        "prof": 0.5,
+        "team": 0.4
+      },
+      "baseWeight": 0.35,
+      "hours": 300,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "1U",
+        "ideal": [
+          "1U",
+          "2U"
+        ],
+        "latest": "3U"
+      },
+      "prereqs": [],
+      "season": "summer",
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "agriculture-food-systems",
+        "plant-science",
+        "animal-science",
+        "environmental-sciences"
+      ],
+      "resources": [
+        "rutgers-gardens-internship",
+        "nj-pesticide-pacer",
+        "usda-hep-camp"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Agricultural employers hire people who have done the work: planting, animal care, equipment, and long days in season.",
+      "steps": [
+        "Pick the setting that matches your goal: a vegetable or livestock farm, a greenhouse or nursery, a golf course for turf, or a campus research farm.",
+        "Apply in winter and early spring; campus gardens and research farms announce paid summer roles then.",
+        "If the job involves pesticides, ask whether you can work as a pesticide operator under a licensed applicator (in New Jersey that starts with the CORE training class and exam).",
+        "Keep a log of crops or animals, equipment, and tasks you handled.",
+        "Ask your supervisor for a reference before the season ends."
+      ],
+      "doneWhen": "You've worked a full season of hands-on agricultural work and have a supervisor reference.",
+      "guides": [],
+      "findOnCampus": "your school's research farm, campus garden, or agriculture department job listings"
+    },
+    {
+      "id": "a-soa-p",
+      "title": "Pass SOA Exam P (Probability)",
+      "category": "credentials",
+      "competencies": {
+        "crit": 0.7,
+        "tech": 0.5
+      },
+      "baseWeight": 0.35,
+      "hours": 150,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "1S",
+        "ideal": [
+          "2S",
+          "3F"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science"
+      ],
+      "resources": [
+        "soa-exams",
+        "rutgers-actuarial-club"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Exams passed are the first screen for actuarial internships and jobs; P is the usual first exam.",
+      "steps": [
+        "Finish calculus and a calculus-based probability course first.",
+        "Read the SOA Exam P syllabus and work the official sample questions to find your gaps.",
+        "Study for 2–3 months with a study manual and timed practice exams.",
+        "Register before the deadline for a computer-based window (about $275 in the U.S.; registration closes weeks before the window).",
+        "Take the exam and add the result to your resume as soon as it posts."
+      ],
+      "doneWhen": "You've passed SOA Exam P.",
+      "guides": [
+        "soa-asa-pathway"
+      ],
+      "minTermsLeft": 1
+    },
+    {
+      "id": "a-soa-fm",
+      "title": "Pass SOA Exam FM (Financial Mathematics)",
+      "category": "credentials",
+      "competencies": {
+        "crit": 0.7,
+        "tech": 0.5
+      },
+      "baseWeight": 0.3,
+      "hours": 150,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "2F",
+        "ideal": [
+          "3F",
+          "3S"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science"
+      ],
+      "resources": [
+        "soa-exams",
+        "rutgers-actuarial-club"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "A second passed exam before graduation is what many employers expect; FM also counts toward the CAS track.",
+      "steps": [
+        "Take your school's interest theory or financial mathematics course first.",
+        "Read the SOA Exam FM syllabus and work the official sample questions.",
+        "Study for 2–3 months with a study manual and timed practice exams.",
+        "Register for a computer-based window before its deadline (about $275 in the U.S.).",
+        "Take the exam and update your resume and internship applications."
+      ],
+      "doneWhen": "You've passed SOA Exam FM.",
+      "guides": [
+        "soa-asa-pathway"
+      ],
+      "minTermsLeft": 1
+    },
+    {
+      "id": "a-vee",
+      "title": "Earn VEE credit in economics, accounting and finance, and mathematical statistics",
+      "category": "academics",
+      "competencies": {
+        "crit": 0.4,
+        "tech": 0.3
+      },
+      "baseWeight": 0.25,
+      "hours": 10,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2F",
+        "ideal": [
+          "3S",
+          "4S"
+        ],
+        "latest": "G1"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science"
+      ],
+      "resources": [
+        "soa-vee-rutgers"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": true,
+      "satisfies": [],
+      "requires": [],
+      "why": "The ASA pathway needs three VEE topics on top of the exams (P, FM, FAM, ALTAM or ASTAM, SRM, PA); approved college courses cover them.",
+      "steps": [
+        "Look up your school on SOA's list of approved VEE courses for economics, accounting and finance, and mathematical statistics.",
+        "Fit those courses in alongside your major requirements.",
+        "Earn the grade SOA requires in each approved course.",
+        "Apply to SOA for VEE credit with your transcript and pay its fee once grades post.",
+        "Check your SOA account to confirm each VEE topic shows as credited."
+      ],
+      "doneWhen": "Your SOA record shows VEE credit for all three topics, or the approved courses are on your schedule.",
+      "guides": [
+        "soa-asa-pathway"
+      ]
+    },
+    {
+      "id": "e-sales-competition",
+      "title": "Compete in a sales role-play competition",
+      "category": "experience",
+      "competencies": {
+        "comm": 0.7,
+        "prof": 0.5,
+        "crit": 0.3
+      },
+      "baseWeight": 0.3,
+      "hours": 30,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2F",
+        "ideal": [
+          "3F",
+          "3S"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "marketing",
+        "leadership-management",
+        "communication",
+        "finance",
+        "supply-chain",
+        "economics",
+        "sport-management"
+      ],
+      "resources": [
+        "ncsc-sales-competition",
+        "rbs-professional-selling"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Role-play rounds mirror sales interviews, and sponsoring employers recruit at the national events.",
+      "steps": [
+        "Ask your selling course instructor or sales club whether your school sends a team to a national or regional competition, or runs an internal one.",
+        "Take a professional selling course before or alongside it, if your school offers one.",
+        "Prepare like a real call: research the case buyer, write discovery questions, and practice handling objections and asking for the next step.",
+        "Record two or three practice role-plays and get feedback from a coach or a working salesperson.",
+        "Compete, and use the employer events attached to the competition to meet recruiters."
+      ],
+      "doneWhen": "You've competed in a sales role-play competition, on campus or beyond.",
+      "guides": [],
+      "findOnCampus": "your school's professional selling program, sales club, or marketing department"
+    },
+    {
+      "id": "e-sports-event-staff",
+      "title": "Work game-day events for a team or athletics department",
+      "category": "experience",
+      "competencies": {
+        "prof": 0.5,
+        "team": 0.5,
+        "comm": 0.4
+      },
+      "baseWeight": 0.3,
+      "hours": 80,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "1F",
+        "ideal": [
+          "1F",
+          "2S"
+        ],
+        "latest": "3S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "sport-management",
+        "marketing",
+        "communication",
+        "exercise-science"
+      ],
+      "resources": [
+        "rutgers-athletics-employment",
+        "teamwork-online"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Game-day work is how most students first get inside a sports organization, and front offices hire people they've seen work events.",
+      "steps": [
+        "Apply for your athletics department's game-day jobs (ticket operations, marketing, event staff) or part-time event staff with a local pro or minor-league team.",
+        "Work a full season of home events, not just one or two games.",
+        "Ask to rotate across ticketing, promotions, and operations so you see how each part runs.",
+        "Get to know the full-time staff and ask one or two how they got their jobs.",
+        "Write down the events, crowd sizes, and tasks you handled for your resume."
+      ],
+      "doneWhen": "You've worked a full season of game-day events and know at least two staff members by name.",
+      "guides": [],
+      "findOnCampus": "your school's athletics department student employment or event staff page"
+    },
+    {
+      "id": "s-grant-writing",
+      "title": "Write a grant proposal section for a real nonprofit",
+      "category": "skills",
+      "competencies": {
+        "comm": 0.6,
+        "crit": 0.4,
+        "prof": 0.3
+      },
+      "baseWeight": 0.3,
+      "hours": 30,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2F",
+        "ideal": [
+          "2S",
+          "3S"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "public-administration",
+        "public-policy",
+        "social-work",
+        "political-science",
+        "leadership-management",
+        "sociology",
+        "womens-gender-studies",
+        "communication",
+        "english"
+      ],
+      "resources": [
+        "candid-learning",
+        "idealist-volunteer"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "A grant or appeal you wrote shows a nonprofit you can already do part of the job.",
+      "steps": [
+        "Take a free introductory proposal-writing course, such as Candid's self-paced one.",
+        "Ask a nonprofit you volunteer with, or a professor's community partner, if you can draft one section of a grant: the need statement, program description, or budget narrative.",
+        "Read the funder's guidelines, and a past funded proposal if the organization will share one.",
+        "Draft the section, get edits from the organization's staff or your campus writing center, and revise.",
+        "Save a copy with private details removed to use as a writing sample."
+      ],
+      "doneWhen": "You've drafted a grant section or proposal for a real organization and have a cleaned-up copy to show.",
+      "guides": []
+    },
+    {
+      "id": "e-planning-internship",
+      "title": "Intern with a planning office, agency, or planning firm",
+      "category": "experience",
+      "competencies": {
+        "prof": 0.5,
+        "tech": 0.4,
+        "comm": 0.4
+      },
+      "baseWeight": 0.35,
+      "hours": 150,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2U",
+        "ideal": [
+          "2U",
+          "3U"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "urban-planning-design",
+        "public-policy",
+        "environmental-studies",
+        "environmental-sciences",
+        "economics",
+        "civil-engineering"
+      ],
+      "resources": [
+        "nj-dca-government-internship",
+        "nj-caigp",
+        "nj-future-internships",
+        "apa-aicp-one-path",
+        "apa-planning-students",
+        "idealist"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [
+        "e-internship-target"
+      ],
+      "requires": [],
+      "why": "Planning offices hire people who have already worked on real plans, maps, and public meetings.",
+      "steps": [
+        "List the planning departments of your town and county, your regional planning agency, transit agencies, and planning or engineering consulting firms near you.",
+        "Check postings in fall and winter; many summer planning internships close by early spring.",
+        "Apply with a resume, a short writing sample, and two or three maps or graphics from class or studio work.",
+        "During the internship, save copies of maps, memos, and reports you can show later (with your supervisor's OK).",
+        "Ask your supervisor how they got certified and what planning experience counts toward AICP."
+      ],
+      "doneWhen": "You've completed an internship in a planning office, planning agency, or planning firm.",
+      "guides": [
+        "mit-internship-search",
+        "mit-cover-letter"
+      ]
+    },
+    {
+      "id": "e-corrections-field",
+      "title": "Intern with probation, parole, or a reentry program",
+      "category": "experience",
+      "competencies": {
+        "prof": 0.5,
+        "equity": 0.5,
+        "comm": 0.4
+      },
+      "baseWeight": 0.35,
+      "hours": 120,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2U",
+        "ideal": [
+          "3F",
+          "3U"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "criminal-justice",
+        "psychology",
+        "sociology",
+        "social-work"
+      ],
+      "resources": [
+        "nj-judiciary-probation-officer",
+        "nj-parole-internships",
+        "us-pretrial-nj-internship",
+        "nj-caigp",
+        "vera"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [
+        "e-internship-target"
+      ],
+      "requires": [],
+      "why": "Probation and parole offices know their former interns, and a placement shows you whether the work fits you.",
+      "steps": [
+        "Ask your department's internship coordinator which probation, parole, jail, and reentry placements past students used, and whether you can earn credit.",
+        "Contact the Superior Court human resources office in your county about probation internships; each county court posts its own paid and unpaid openings.",
+        "Also look at the State Parole Board's internship program, the federal pretrial services and probation offices, and reentry nonprofits.",
+        "Expect a background check, and have two references ready.",
+        "During the placement, shadow officers on supervision and case management and ask them how they were hired."
+      ],
+      "doneWhen": "You've completed an internship or semester-long placement with probation, parole, corrections, or a reentry program.",
+      "guides": [
+        "mit-cover-letter"
+      ],
+      "findOnCampus": "your criminal justice or sociology department's internship coordinator, or your county Superior Court's human resources office"
+    },
+    {
+      "id": "e-classroom-experience",
+      "title": "Get classroom hours: tutor, coach, or assist in a K-12 school",
+      "category": "experience",
+      "competencies": {
+        "comm": 0.5,
+        "equity": 0.4,
+        "team": 0.3
+      },
+      "baseWeight": 0.35,
+      "hours": 60,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "1F",
+        "ideal": [
+          "1S",
+          "2S"
+        ],
+        "latest": "3S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "english",
+        "history",
+        "spanish",
+        "french",
+        "art",
+        "music",
+        "dance",
+        "theater",
+        "mathematics",
+        "special-education",
+        "biological-sciences",
+        "physics",
+        "chemistry"
+      ],
+      "resources": [
+        "rutgers-volunteer-engagement",
+        "rutgers-newark-community-engagement",
+        "rutgers-camden-community-engagement",
+        "idealist-volunteer"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Prep programs and districts want proof you've worked with students, and it tells you which grades you want to teach.",
+      "steps": [
+        "Find a weekly tutoring, after-school, or coaching spot through your campus volunteer office or a local school district.",
+        "Choose the age group and subject you think you want to teach, so you can test that choice.",
+        "Ask whether the school needs a background check before you start; many do, so begin early.",
+        "Keep a log of your hours, the grades, and what you taught, and ask a supervising teacher to keep you in mind for a reference.",
+        "If you plan to apply to a five-year program, take its required field-placement course before you apply."
+      ],
+      "doneWhen": "You've logged 40 or more hours working with K-12 students in a school or tutoring program.",
+      "guides": [],
+      "findOnCampus": "your school's education department or community service office, which can point you to school tutoring placements"
+    },
+    {
+      "id": "a-praxis-subject",
+      "title": "Pass the Praxis subject test for your teaching field",
+      "category": "academics",
+      "competencies": {
+        "crit": 0.6,
+        "prof": 0.3
+      },
+      "baseWeight": 0.35,
+      "hours": 60,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "3F",
+        "ideal": [
+          "3S",
+          "4F"
+        ],
+        "latest": "G1"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": null,
+      "resources": [
+        "nj-praxis-requirements",
+        "ets-praxis-nj",
+        "nj-gpa-praxis-flex",
+        "nj-alternate-route"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Most NJ subject teaching certificates need a passing Praxis subject score, whether you go through a prep program or the alternate route.",
+      "steps": [
+        "Look up the Praxis subject test and passing score for your certificate area on the NJDOE testing requirements page; a few fields have no subject test.",
+        "Know the rules: Praxis Core has not been required for standard NJ certificates since Jan 1, 2025, but the Limited CE/CEAS pilot still requires it, and Praxis subject tests are still required.",
+        "Check your GPA: NJ requires a 3.0, or 2.75–2.99 only with a Praxis subject score 10% above the passing score.",
+        "Register with ETS for a date that leaves time for a retake before student teaching or job applications, and study with ETS's materials for your test code.",
+        "If you aren't in a prep program, read NJDOE's alternate route (Certificate of Eligibility) rules, since a passing subject score is part of them."
+      ],
+      "doneWhen": "You've passed the Praxis subject test for your certificate area, or confirmed your area has none.",
+      "guides": []
+    },
+    {
+      "id": "a-teacher-prep-apply",
+      "title": "Apply to the Rutgers GSE five-year teacher education program",
+      "category": "applications",
+      "competencies": {
+        "comm": 0.4,
+        "prof": 0.4
+      },
+      "baseWeight": 0.35,
+      "hours": 25,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "3S",
+        "ideal": [
+          "3S",
+          "3S"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [
+        "e-classroom-experience"
+      ],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "english",
+        "history",
+        "spanish",
+        "french",
+        "mathematics",
+        "biological-sciences",
+        "physics",
+        "chemistry",
+        "chemical-engineering",
+        "mechanical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "dance",
+        "agriculture-food-systems",
+        "special-education"
+      ],
+      "resources": [
+        "rutgers-gse-five-year"
+      ],
+      "splittable": false,
+      "lateOk": false,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "The five-year program gives you a bachelor's, an Ed.M., and a recommendation for NJ certification, and you apply in spring of junior year.",
+      "steps": [
+        "Read the GSE page for your subject's five-year program and list its pre-admission courses and field placements; finish them in sophomore and junior years.",
+        "Check that your major fits a track: there is no K-12 social studies track, so history and social science majors look at elementary (grades 5–8 social studies), the post-bacc Ed.M., or the alternate route.",
+        "Keep your GPA at 3.0 or higher: NJ certification requires a 3.0, or 2.75–2.99 only with a Praxis subject score 10% above the passing score.",
+        "Apply through Rutgers graduate admissions in spring of your junior year, with your statement and recommendations.",
+        "If you're a transfer or unsure which track fits, meet with a GSE counselor before you apply."
+      ],
+      "doneWhen": "You've submitted your application to a GSE five-year program.",
+      "guides": [],
+      "cycle": {
+        "opens": 1,
+        "closes": 5
+      },
+      "minTermsLeft": 2,
+      "needsProgram": true
+    },
+    {
+      "id": "e-archives-experience",
+      "title": "Work or volunteer in a library, archive, or museum collection",
+      "category": "experience",
+      "competencies": {
+        "prof": 0.5,
+        "tech": 0.3,
+        "crit": 0.3
+      },
+      "baseWeight": 0.35,
+      "hours": 120,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "1S",
+        "ideal": [
+          "2F",
+          "3U"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion",
+        "spanish",
+        "french"
+      ],
+      "resources": [
+        "zimmerli-internships",
+        "saa-student-membership",
+        "aam-museum-careers",
+        "idealist-volunteer"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Graduate programs and employers in this field weigh hands-on collections experience most.",
+      "steps": [
+        "Apply for a student job in your campus library or its special collections; circulation and shelving jobs are a fine start.",
+        "Ask your campus art museum or gallery, or a local historical society, about volunteer or credit internships in collections, registration, or education.",
+        "Learn the basics on the job: cataloging, finding aids, digitization, and handling objects.",
+        "Aim for a summer internship in an archive, library, or museum before you apply to MLIS programs.",
+        "Keep a record of the collections, systems, and projects you worked on for your applications."
+      ],
+      "doneWhen": "You've done at least 100 hours of library, archive, or museum work, paid or volunteer.",
+      "guides": [],
+      "findOnCampus": "your campus library's student jobs page, your campus art museum or gallery, or a local historical society"
+    },
+    {
+      "id": "a-mlis-apps",
+      "title": "Choose ALA-accredited MLIS (or MA) programs and plan your applications",
+      "category": "academics",
+      "competencies": {
+        "crit": 0.4,
+        "csd": 0.4
+      },
+      "baseWeight": 0.3,
+      "hours": 20,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "3S",
+        "ideal": [
+          "3U",
+          "4F"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion",
+        "spanish",
+        "french"
+      ],
+      "resources": [
+        "ala-accredited-programs",
+        "rutgers-sci-mi",
+        "saa-student-membership"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [
+        "a-grad-list"
+      ],
+      "requires": [],
+      "why": "Most librarian jobs ask for an ALA-accredited master's, so the program you pick decides what you can apply for.",
+      "steps": [
+        "Use ALA's directory to list accredited MLIS or Master of Information programs; check each one's concentrations.",
+        "Pick a direction: public, academic, or school libraries, archives, or digital collections. Curator and some archivist jobs look for an MA in art history, history, or museum studies instead.",
+        "Compare cost, online or in-person options, and graduate assistantships in libraries that help pay tuition.",
+        "Write down each program's deadline, whether it asks for the GRE, and how many letters it needs.",
+        "If you want to be a school librarian, ask how the program's school library track leads to NJ certification."
+      ],
+      "doneWhen": "You have a list of 4–8 programs with deadlines, costs, and funding options.",
+      "guides": [
+        "mit-grad-school"
+      ],
+      "gradStep": "prep"
+    },
+    {
+      "id": "p-design-portfolio",
+      "title": "Build a design portfolio and get it reviewed by a working designer",
+      "category": "presence",
+      "competencies": {
+        "comm": 0.6,
+        "crit": 0.4,
+        "tech": 0.4
+      },
+      "baseWeight": 0.35,
+      "hours": 40,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "2F",
+        "ideal": [
+          "3F",
+          "4F"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "graphic-design",
+        "art",
+        "digital-studies",
+        "art-history"
+      ],
+      "resources": [
+        "aiga",
+        "behance"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Design employers judge the portfolio before the resume.",
+      "steps": [
+        "Pick 6–10 of your strongest projects, including at least one made for a real client such as a campus group, publication, or event.",
+        "For each project, show the brief, your sketches and drafts, and the final piece, with a few lines on the choices you made.",
+        "Put it on one site (Behance or your own) and save a PDF version you can email.",
+        "Get it reviewed by a professor and at least one working designer, for example at an AIGA chapter student portfolio review, and revise it.",
+        "Cut a version for each kind of job you apply to, leading with the work closest to that job."
+      ],
+      "doneWhen": "Your portfolio of 6–10 projects is online, a working designer has reviewed it, and it is linked from your resume.",
+      "guides": [
+        "penn-design-portfolio-guide"
+      ],
+      "phases": {
+        "start": [
+          0,
+          1
+        ],
+        "continue": [
+          1,
+          2
+        ],
+        "finish": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "p-demo-reel",
+      "title": "Cut a 1–2 minute demo reel of your best work",
+      "category": "presence",
+      "competencies": {
+        "tech": 0.5,
+        "comm": 0.4,
+        "crit": 0.3
+      },
+      "baseWeight": 0.35,
+      "hours": 60,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "2S",
+        "ideal": [
+          "3S",
+          "4F"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "art",
+        "graphic-design",
+        "filmmaking",
+        "digital-studies"
+      ],
+      "resources": [
+        "blender",
+        "asifa-east",
+        "society-illustrators-student-competition"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Studios and crews hire from the reel; most viewers decide in the first seconds.",
+      "steps": [
+        "Pick the job you want first (2D or 3D animation, motion graphics, effects, editing, or camera) and watch reels from people who do it.",
+        "Finish 3–5 short pieces in that area, using a free tool like Blender if you don't have studio software.",
+        "Cut a reel of 1–2 minutes that starts and ends with your strongest shot, and drop anything weaker.",
+        "Add a title card with your name, role, and contact, and a shot list saying what you did on each shot.",
+        "Get feedback from a professor or working professional, then post it on your portfolio site and enter a student festival or competition."
+      ],
+      "doneWhen": "Your 1–2 minute reel and shot list are online and linked from your resume.",
+      "guides": [
+        "cgchannel-demo-reel-tips"
+      ],
+      "phases": {
+        "start": [
+          0,
+          1
+        ],
+        "continue": [
+          1
+        ],
+        "finish": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "e-film-set",
+      "title": "Work on a film or video set as a production assistant",
+      "category": "experience",
+      "competencies": {
+        "team": 0.6,
+        "prof": 0.5,
+        "tech": 0.3
+      },
+      "baseWeight": 0.35,
+      "hours": 80,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "1S",
+        "ideal": [
+          "2S",
+          "3U"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "filmmaking",
+        "journalism",
+        "communication",
+        "digital-studies"
+      ],
+      "resources": [
+        "nj-film-commission-internship",
+        "nj-film-opportunities"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Crews hire people they have worked with; most careers start as a production assistant.",
+      "steps": [
+        "Crew on student films every semester in any role, and take the jobs nobody else wants.",
+        "Learn set basics: reading a call sheet, radio etiquette, holding a lockup, and arriving early.",
+        "Apply for the NJ Motion Picture and Television Commission's college internship, or watch its opportunities page for production jobs.",
+        "Ask the people you work with to keep you in mind for paid PA days, and keep a list of crew contacts.",
+        "After each job, write down your credit and ask your department head if you can use them as a reference."
+      ],
+      "doneWhen": "You've worked several days as a PA on a professional shoot and have crew who would call you again.",
+      "guides": [],
+      "findOnCampus": "your school's film or TV production program, or its student TV station"
+    },
+    {
+      "id": "a-auditions",
+      "title": "Prepare your audition book or portfolio and go to a unified audition",
+      "category": "applications",
+      "competencies": {
+        "comm": 0.6,
+        "prof": 0.5,
+        "csd": 0.3
+      },
+      "baseWeight": 0.35,
+      "hours": 40,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2F",
+        "ideal": [
+          "3F",
+          "3S"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "theater",
+        "music",
+        "dance"
+      ],
+      "resources": [
+        "setc-auditions",
+        "usitt",
+        "actors-equity-open-access"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Most performing and summer-theater work is cast or hired at auditions and portfolio reviews.",
+      "steps": [
+        "Get your materials ready: a current headshot and one-page performance resume, or, for technicians and stage managers, a portfolio of one or two finished productions.",
+        "Prepare an audition book of contrasting pieces (monologues, 16- and 32-bar song cuts, or a solo or combination) and work it with a teacher.",
+        "Pick one or two unified or summer-theater auditions for the coming season, such as SETC's, and note their registration deadlines, which are often months ahead.",
+        "Do a mock audition or portfolio review with faculty, then register, and ask about fee help before you pay.",
+        "Audition, follow up with every theater that calls you back, and keep a log of each audition and result."
+      ],
+      "doneWhen": "You've auditioned or interviewed at a unified or summer-theater audition and your materials are ready to reuse.",
+      "guides": [],
+      "cycle": {
+        "opens": 11,
+        "closes": 3
+      }
+    },
+    {
+      "id": "c-medical-interpreter",
+      "title": "Train as a medical interpreter and pass the CCHI or NBCMI written exam",
+      "category": "credentials",
+      "competencies": {
+        "comm": 0.6,
+        "prof": 0.5,
+        "equity": 0.5
+      },
+      "baseWeight": 0.35,
+      "hours": 80,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "2F",
+        "ideal": [
+          "3F",
+          "4F"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "spanish",
+        "french",
+        "nursing",
+        "public-health",
+        "biological-sciences"
+      ],
+      "resources": [
+        "cchi",
+        "nbcmi",
+        "nj-courts-interpreter"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Healthcare employers hire interpreters who hold a national certification.",
+      "steps": [
+        "Check your level in both languages; a formal rating such as an ACTFL oral proficiency interview documents it (NBCMI accepts Advanced Mid).",
+        "Complete at least 40 hours of instructor-led healthcare interpreter training, which CCHI requires before you can apply.",
+        "Practice by volunteering as a supervised interpreter at a clinic or community organization.",
+        "Apply for and pass a written exam: CCHI's CoreCHI or NBCMI's written exam (Hub-CMI).",
+        "If your language has an oral or performance exam (CCHI's CHI, or NBCMI's CMI in six languages), schedule it; since 2025 the CoreCHI credential lasts two years, and you must pass the performance exam within that time."
+      ],
+      "doneWhen": "You've finished 40 hours of training and passed the CoreCHI or Hub-CMI written exam.",
+      "guides": [
+        "cchi-interpreter-training"
+      ],
+      "minTermsLeft": 2,
+      "phases": {
+        "start": [
+          0,
+          1
+        ],
+        "continue": [
+          1,
+          2
+        ],
+        "finish": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "e-newsroom-internship",
+      "title": "Land a newsroom internship or fellowship",
+      "category": "experience",
+      "competencies": {
+        "comm": 0.7,
+        "prof": 0.5,
+        "team": 0.4,
+        "crit": 0.4
+      },
+      "baseWeight": 0.35,
+      "hours": 300,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2U",
+        "ideal": [
+          "2U",
+          "3U"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [],
+      "season": "summer",
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "journalism",
+        "communication",
+        "english",
+        "political-science"
+      ],
+      "resources": [
+        "dow-jones-news-fund",
+        "njpf-internship",
+        "nj-civic-info-internship",
+        "nabj",
+        "nahj",
+        "aaja"
+      ],
+      "splittable": true,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Editors hire from clips and from people they've worked with; a newsroom internship gives you both.",
+      "steps": [
+        "Early in the fall, list 15–20 newsrooms (local papers, public radio, digital outlets) and fellowship programs such as the Dow Jones News Fund, and write down each deadline, since some close months before summer.",
+        "Pick your 5–8 best and most varied clips from the student paper or freelance work.",
+        "Write a short cover letter with 2–3 story ideas for each outlet, and ask an editor at your student paper to be a reference.",
+        "Apply widely, including small and local newsrooms and, if they fit you, programs run by journalist associations such as NABJ, NAHJ, and AAJA.",
+        "During the internship, pitch your own stories and save every published link for your clip file."
+      ],
+      "doneWhen": "You've completed a newsroom internship or fellowship and have professional clips from it.",
+      "guides": [
+        "arizona-clip-advice"
+      ]
     }
   ]
 }

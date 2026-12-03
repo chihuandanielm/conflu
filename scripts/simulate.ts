@@ -118,7 +118,9 @@ function check(input: PlanInput, p: Plan, label: string) {
   const gradTrack = track.outcome === "grad-school";
   if (yearOf(T[nowIdx]) === 4 && !gradTrack && (input.horizon === "graduation" || input.horizon === "after-graduation") && !(track.suppress ?? []).includes("ap-fulltime") && !p.terms.some((t) => t.items.some((i) => i.goalId === "ap-fulltime"))) add("R19 senior without the job search", input.trackId);
   const reachesGrad = input.horizon === "graduation" || input.horizon === "after-graduation";
-  if (yearOf(T[nowIdx]) === 4 && gradTrack && reachesGrad && !p.terms.some((t) => t.items.some((i) => i.goalId === "ap-grad-apps")) && !p.backlog.some((b) => b.goalId === "ap-grad-apps" && (b.kind === "continues" || (b.kind === "next" && /^Comes after/.test(b.reason))))) add("R19 grad-school senior without applications", input.trackId);
+  // The path's own application step (CASPA, VMCAS, the Match), else the generic one, as the engine picks it (0.16.0).
+  const applyId = data.goals.find((x) => x.gradStep === "apply" && x.id !== "ap-grad-apps" && (track.gates.includes(x.id) || x.id in track.boosts) && !track.suppress.includes(x.id))?.id ?? "ap-grad-apps";
+  if (yearOf(T[nowIdx]) === 4 && gradTrack && reachesGrad && !p.terms.some((t) => t.items.some((i) => i.goalId === applyId)) && !p.backlog.some((b) => b.goalId === applyId && (b.kind === "continues" || (b.kind === "next" && /^Comes after/.test(b.reason))))) add("R19 grad-school senior without applications", input.trackId);
   // R20: notices that contradict the plan ("window has passed" for a scheduled goal).
   for (const w of p.warnings) { const m = w.match(/^"(.+?)" is usually required .* has passed/); if (m && p.terms.some((t) => t.items.some((i) => i.title === m[1]))) add("R20 notice contradicts the plan", m[1]); }
   // R21: backward-looking notices ("you missed this").

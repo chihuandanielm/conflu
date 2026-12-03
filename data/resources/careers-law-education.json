@@ -1,0 +1,734 @@
+{
+  "_about": "Resources for the career paths in law, government, public service, and education, added with those paths in phase 3 (docs/EXPANSION_PLAN.md).",
+  "resources": [
+    {
+      "id": "candid-learning",
+      "name": "Candid Learning (free proposal-writing courses)",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "public-administration",
+        "public-policy",
+        "social-work",
+        "political-science",
+        "sociology",
+        "communication",
+        "english"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "nonprofit",
+        "fundraising"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Nonprofit and fundraising courses from Candid. 'Crafting compelling grant proposals' is free and self-paced (about 4–5 hours) and walks through a full proposal and a letter of inquiry; some live boot camps may charge, so check each listing.",
+      "url": "https://learning.candid.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Make a free account, then search the proposal-writing topic."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-caigp",
+      "name": "NJ Career Accelerator Internship Grant Program (paid internships)",
+      "type": "state_program",
+      "scope": "new_jersey",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "grad"
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "New Jersey funds paid internships at employers around the state, including nonprofits and public agencies. Students at New Jersey colleges, and NJ residents at colleges elsewhere, apply directly to the host employers; the state publishes the list of opportunities.",
+      "url": "https://www.nj.gov/highereducation/caigp-students.shtml",
+      "applyUrl": null,
+      "contact": {
+        "email": "CAIGP@oshe.nj.gov",
+        "how": "Find the current list of host internships on the student page and apply to each employer directly."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "apa-aicp-one-path",
+      "name": "APA One Path to AICP (planner certification)",
+      "type": "certification",
+      "scope": "national",
+      "majors": [
+        "urban-planning-design",
+        "public-policy",
+        "environmental-studies"
+      ],
+      "years": [
+        4,
+        "grad",
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "planning"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The American Planning Association's certification for planners. Under the 2026 One Path to AICP, APA members can take the AICP exam and become AICP Candidates, then earn full AICP after qualifying planning experience. APA membership and exam fees apply; check the site for current costs and the next exam window.",
+      "url": "https://planning.org/certification",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read the One Path page and FAQ, then check the next exam window."
+      },
+      "status": "active",
+      "statusNote": "The 2026 exam windows have closed; check for 2027 dates.",
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "apa-planning-students",
+      "name": "APA Students and New Planners",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "urban-planning-design",
+        "public-policy",
+        "environmental-studies",
+        "environmental-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "planning"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The American Planning Association's page for students: student membership, chapter Young Planners Groups, mentors, scholarships, and writing competitions.",
+      "url": "https://planning.org/ep",
+      "applyUrl": null,
+      "contact": {
+        "how": "Join as a student member, then look up the New Jersey chapter's events."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://planning.org/students/"
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-future-internships",
+      "name": "New Jersey Future internship program",
+      "type": "internship",
+      "scope": "new_jersey",
+      "majors": [
+        "urban-planning-design",
+        "public-policy",
+        "environmental-studies",
+        "economics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "planning",
+        "public-policy"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Internships at a New Jersey nonprofit that works on land use, redevelopment, and planning policy across the state, usually for a summer or a semester. Openings are posted on this page; none were listed at the last check.",
+      "url": "https://www.njfuture.org/about-njf/employment-rfps/internships/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the internship page for open roles and how to apply."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://www.njfuture.org/get-involved/internships/"
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-dca-government-internship",
+      "name": "NJ Department of Community Affairs Government Internship Program",
+      "type": "internship",
+      "scope": "new_jersey",
+      "majors": [
+        "urban-planning-design",
+        "public-policy",
+        "public-administration",
+        "political-science",
+        "economics"
+      ],
+      "years": [
+        3,
+        4,
+        "grad"
+      ],
+      "identity": [],
+      "interests": [
+        "public-service",
+        "planning"
+      ],
+      "pay": null,
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "Internships in the state agency for local government, housing, and community development. Interns work in person at least 12 hours a week during the school year; juniors, seniors, and graduate students get preference.",
+      "url": "https://www.nj.gov/dca/home/Internships.shtml",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read the program description and apply as the page explains."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-judiciary-probation-officer",
+      "name": "NJ Judiciary probation officer careers",
+      "type": "job",
+      "scope": "new_jersey",
+      "majors": [
+        "criminal-justice",
+        "psychology",
+        "sociology",
+        "social-work"
+      ],
+      "years": [
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "justice"
+      ],
+      "pay": "salary",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How the NJ courts hire probation officers: a bachelor's degree in any field that includes or is supplemented by 24 credits in behavioral or social sciences, met by the posting's closing date. The application window generally opens once a year, online through NeoGov; students near graduation may apply.",
+      "url": "https://www.njcourts.gov/sites/default/files/forms/12365_career_probation.pdf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Watch njcourts.gov for the yearly probation officer posting and apply online before it closes."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-parole-internships",
+      "name": "NJ State Parole Board internship program",
+      "type": "internship",
+      "scope": "new_jersey",
+      "majors": [
+        "criminal-justice",
+        "psychology",
+        "sociology",
+        "social-work"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "justice"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The State Parole Board's description of its student internship program and the placements it offers.",
+      "url": "https://www.nj.gov/parole/docs/DescriptionofIPProgramAvailableInternships.pdf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read the program description and follow its application instructions."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "us-pretrial-nj-internship",
+      "name": "U.S. Pretrial Services, District of New Jersey: internship program",
+      "type": "internship",
+      "scope": "new_jersey",
+      "majors": [
+        "criminal-justice",
+        "psychology",
+        "sociology",
+        "social-work"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "justice"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student internships with the federal pretrial services office for New Jersey; check the page for eligibility, dates, and the background check.",
+      "url": "https://www.njpt.uscourts.gov/internship-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read the internship page and apply as it describes."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-gse-five-year",
+      "name": "Rutgers GSE 4+1 (formerly 5-year) and post-bacc teacher education",
+      "type": "program",
+      "scope": "rutgers",
+      "majors": [
+        "english",
+        "history",
+        "spanish",
+        "french",
+        "mathematics",
+        "biological-sciences",
+        "physics",
+        "chemistry",
+        "chemical-engineering",
+        "mechanical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "dance",
+        "agriculture-food-systems",
+        "special-education"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [
+        "teaching"
+      ],
+      "pay": "tuition",
+      "season": "spring",
+      "typicalDeadline": "Spring of junior year",
+      "summary": "Bachelor's plus Ed.M. in five years with a recommendation for NJ certification. Tracks include English, world languages, math, sciences, agricultural science, dance, elementary (with a grades 5–8 specialization, including social studies), and special education with elementary; there is no K-12 social studies track. Apply in spring of junior year after pre-admission courses and field placements; student teaching is in the fall of year five.",
+      "url": "https://gse.rutgers.edu/teacher-education-rutgers/teacher-education-program-information/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read your track's page, then contact the GSE Office of Student and Academic Services with questions."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "nj-praxis-requirements",
+      "name": "NJDOE testing requirements for teacher certification",
+      "type": "requirement",
+      "scope": "new_jersey",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "teaching"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The state's list of which Praxis subject tests each NJ certificate area needs and the passing scores. Praxis Core is no longer required for standard certificates (since Jan 1, 2025) but still is for the Limited CE/CEAS pilot.",
+      "url": "https://www.nj.gov/education/certification/testing/req/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Find your certificate area and note the test codes and passing scores."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "ets-praxis-nj",
+      "name": "ETS Praxis: New Jersey testing overview",
+      "type": "tool",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "teaching"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "ETS's page for New Jersey test takers: which Praxis Subject Assessments NJ uses, registration, and study materials. Each test has a registration fee; check ETS for the current amount and any fee reduction.",
+      "url": "https://praxis.ets.org/state-requirements/newjersey-overview.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Create an ETS account to register, and use the study materials for your test code."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-gpa-praxis-flex",
+      "name": "NJDOE GPA and Praxis flexibility rule",
+      "type": "requirement",
+      "scope": "new_jersey",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "teaching"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "NJ certification requires a 3.0 cumulative GPA. A 2.75–2.99 GPA is accepted only with a Praxis subject score 10% above the passing score.",
+      "url": "https://www.nj.gov/education/certification/testing/flex",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read the table to see what score your GPA would require."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-alternate-route",
+      "name": "NJDOE alternate route to teaching (Certificate of Eligibility)",
+      "type": "requirement",
+      "scope": "new_jersey",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "teaching"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How degree holders who didn't finish a teacher prep program get a Certificate of Eligibility, get hired, and complete training with an approved provider while teaching.",
+      "url": "https://www.nj.gov/education/certification/teachers/alternate/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the CE eligibility rules for your subject, then the list of approved providers."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "ala-accredited-programs",
+      "name": "ALA directory of accredited library and information studies programs",
+      "type": "directory",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        3,
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "libraries"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The American Library Association's searchable list of accredited master's programs in the U.S., Canada, and Puerto Rico, by state, with each program's concentrations and accreditation status.",
+      "url": "https://www.ala.org/educationcareers/accreditedprograms/directory/search",
+      "applyUrl": null,
+      "contact": {
+        "how": "Search by state or browse the list, then go to each program's own site for admissions."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "saa-student-membership",
+      "name": "Society of American Archivists student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "grad"
+      ],
+      "identity": [],
+      "interests": [
+        "archives"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The national archivists' association; student membership is open to people in degree programs, with yearly student dues (check the current rate). Student chapters are listed on the site.",
+      "url": "https://www2.archivists.org/membership/student",
+      "applyUrl": null,
+      "contact": {
+        "how": "Join online as a student member and check the student chapter directory."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "aam-museum-careers",
+      "name": "American Alliance of Museums",
+      "type": "professional_org",
+      "scope": "national",
+      "majors": [
+        "art-history",
+        "history",
+        "anthropology"
+      ],
+      "years": [
+        2,
+        3,
+        4,
+        "grad"
+      ],
+      "identity": [],
+      "interests": [
+        "museums"
+      ],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The national museum association, with a museum job board (JobHQ) and career resources.",
+      "url": "https://www.aam-us.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Browse the career resources and job board on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "zimmerli-internships",
+      "name": "Zimmerli Art Museum internships",
+      "type": "internship",
+      "scope": "rutgers",
+      "majors": [
+        "art-history",
+        "history",
+        "art",
+        "anthropology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "museums"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Credit internships at Rutgers' art museum, in areas such as collections, registration, and communications.",
+      "url": "https://zimmerli.rutgers.edu/learn/internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read the internships page for open areas and how to apply."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": [],
+      "campuses": [
+        "nb"
+      ]
+    },
+    {
+      "id": "rutgers-sci-mi",
+      "name": "Rutgers Master of Information (ALA-accredited)",
+      "type": "program",
+      "scope": "rutgers",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        4,
+        "alumni"
+      ],
+      "identity": [],
+      "interests": [
+        "libraries",
+        "archives"
+      ],
+      "pay": "tuition",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers School of Communication and Information's ALA-accredited master's, with concentrations including archives and preservation and school librarianship.",
+      "url": "https://sci.rutgers.edu/academics/graduate-programs/master-information",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read the program page for concentrations, deadlines, and funding."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
+      },
+      "tags": [],
+      "campuses": [
+        "all"
+      ]
+    }
+  ]
+}

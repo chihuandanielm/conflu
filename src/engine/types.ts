@@ -70,6 +70,8 @@ export type Timing = "early" | "on-time" | "late" | "last-chance" | "after-grad"
 export interface Track {
   id: string;
   name: string;
+  /** Career area (data/vocab.json areas, data 2026.12.02-3); the intake groups paths by it. "Still exploring" has none. */
+  area?: string;
   suggestedMajors: string[];
   description: string;
   /** What this field's recruiters or admissions committees weigh most, in one sentence (data 2026.11.17-1). */

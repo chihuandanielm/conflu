@@ -31,10 +31,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-02",
-        "httpStatus": 200,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -69,7 +68,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 999,
         "note": "Site refused the automated check (HTTP 999); open it by hand."
       },
@@ -107,7 +106,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -148,7 +147,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -186,7 +185,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -223,7 +222,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -260,7 +259,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -298,7 +297,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -335,7 +334,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -372,7 +371,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -410,7 +409,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -451,7 +450,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -488,7 +487,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -516,7 +515,10 @@
         "information-systems",
         "mathematics",
         "physics",
-        "statistics"
+        "statistics",
+        "anthropology",
+        "electrical-computer-engineering",
+        "sociology"
       ],
       "years": [
         1,
@@ -541,7 +543,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -588,7 +590,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -636,7 +638,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -673,7 +675,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -710,7 +712,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -749,7 +751,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -786,7 +788,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -823,7 +825,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -857,7 +859,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -892,7 +894,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -906,7 +908,10 @@
         "finance",
         "accounting",
         "economics",
-        "mathematics"
+        "mathematics",
+        "leadership-management",
+        "physics",
+        "statistics"
       ],
       "years": [
         1,
@@ -931,7 +936,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -971,7 +976,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -1009,7 +1014,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -1048,7 +1053,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -1117,7 +1122,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -1159,10 +1164,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-02",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1200,7 +1204,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -1216,7 +1220,10 @@
         "exercise-science",
         "public-health",
         "biomedical-engineering",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "nutritional-sciences"
       ],
       "years": [
         2,
@@ -1241,7 +1248,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -1278,7 +1285,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -1316,7 +1323,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -1354,7 +1361,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -1390,7 +1397,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },

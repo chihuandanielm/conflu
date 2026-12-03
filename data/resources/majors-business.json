@@ -34,7 +34,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -48,7 +48,9 @@
         "finance",
         "economics",
         "accounting",
-        "mathematics"
+        "mathematics",
+        "physics",
+        "statistics"
       ],
       "years": [
         1,
@@ -72,10 +74,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-02",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://professional.bloomberg.com/products/bloomberg-terminal/education/"
       },
       "tags": []
     },
@@ -110,7 +112,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -145,7 +147,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -179,7 +181,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": [
@@ -217,7 +219,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -251,7 +253,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -285,7 +287,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": [
@@ -322,7 +324,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -362,7 +364,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -401,7 +403,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -435,7 +437,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -470,7 +472,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -504,7 +506,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200,
         "finalUrl": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10",
         "note": "Site refused the automated check (bot wall); open it by hand."
@@ -546,7 +548,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -580,7 +582,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -613,7 +615,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -650,7 +652,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -685,7 +687,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -721,7 +723,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -761,7 +763,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []

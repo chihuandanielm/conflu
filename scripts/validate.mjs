@@ -80,6 +80,7 @@ for (const t of tracks) {
   for (const k of [...Object.keys(t.boosts), ...t.gates, ...t.suppress, ...Object.keys(t.windowOverrides ?? {})]) if (!goalIds.has(k)) errors.push(`tracks › ${t.id}: unknown goal ${k}`);
   for (const m of t.suggestedMajors) if (!majorIds.has(m)) errors.push(`tracks › ${t.id}: unknown major ${m}`);
   for (const g of t.gates) if (t.suppress.includes(g)) errors.push(`tracks › ${t.id}: ${g} is both a gate and suppressed`);
+  if (t.id !== "exploring" && !(vocab.areas ?? []).some((x) => x.id === t.area)) errors.push(`tracks › ${t.id}: unknown or missing area "${t.area}"`);
 }
 const intake = JSON.parse(readFileSync(join(root, "data/intake.json"), "utf8"));
 for (const o of [...intake.experience, ...intake.skills, ...intake.credentials]) for (const c of o.completes) if (!goalIds.has(c.goal)) errors.push(`intake › ${o.id}: unknown goal ${c.goal}`);
@@ -91,7 +92,7 @@ for (const o of intake.experience) {
 }
 for (const id of grouped) if (!intake.experience.some((o) => o.id === id)) errors.push(`ui/intake › unknown experience option ${id}`);
 // Every goal says what to do: 3–6 steps, a done-when line, and guides any campus can open (test/goals.test.ts checks the same).
-if (goals.filter((g) => g.gradStep === "apply").length > 1) errors.push("goals › only one goal can be gradStep apply");
+if (!goals.some((g) => g.id === "ap-grad-apps" && g.gradStep === "apply")) errors.push("goals › ap-grad-apps must be the generic gradStep apply goal");
 for (const g of goals) {
   if (!Array.isArray(g.steps) || g.steps.length < 3 || g.steps.length > 6) errors.push(`goals › ${g.id}: needs 3–6 steps`);
   if (typeof g.doneWhen !== "string" || g.doneWhen.length < 15) errors.push(`goals › ${g.id}: needs a doneWhen line`);

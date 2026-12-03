@@ -36,7 +36,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -69,7 +69,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -107,7 +107,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -144,7 +144,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -179,7 +179,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -212,7 +212,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "note": "Confirmed by search; automated check was refused (timed out).",
         "httpStatus": null
       },
@@ -250,7 +250,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -295,7 +295,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -341,7 +341,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -390,7 +390,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -429,7 +429,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -475,7 +475,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -512,7 +512,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -553,7 +553,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -590,7 +590,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -607,7 +607,12 @@
         "biomedical-engineering",
         "biological-sciences",
         "psychology",
-        "neuroscience-behavior"
+        "neuroscience-behavior",
+        "aerospace-engineering",
+        "electrical-computer-engineering",
+        "civil-engineering",
+        "chemical-engineering",
+        "industrial-engineering"
       ],
       "years": [
         1,
@@ -621,7 +626,7 @@
       "interests": [],
       "pay": "tuition",
       "season": null,
-      "typicalDeadline": null,
+      "typicalDeadline": "first Friday of December",
       "summary": "Full tuition, stipend, and summer internships in exchange for civilian Defense Department employment after graduation.",
       "url": "https://www.smartscholarship.org/smart",
       "applyUrl": null,
@@ -632,7 +637,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -672,7 +677,7 @@
       "statusNote": "Renamed in 2026. In April 2026 CISA canceled its CyberCorps summer internships during a DHS funding lapse. Check whether your school participates.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -708,7 +713,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -749,7 +754,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -789,7 +794,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -827,7 +832,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -869,7 +874,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -902,7 +907,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -934,7 +939,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -966,7 +971,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -1006,7 +1011,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -1044,7 +1049,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []
@@ -1084,7 +1089,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": []

@@ -6,9 +6,9 @@ describe("browser dataset", () => {
   it("loads every data file", () => {
     expect(majors).toHaveLength(74);
     expect(campuses.map((c) => c.school)).toEqual(["rutgers-nb", "rutgers-newark", "rutgers-camden"]);
-    expect(dataset.goals).toHaveLength(112);
-    expect(dataset.tracks).toHaveLength(28);
-    expect(resources).toHaveLength(420); // every file in data/resources, including student-tools.json
+    expect(dataset.goals).toHaveLength(150);
+    expect(dataset.tracks).toHaveLength(65);
+    expect(resources).toHaveLength(526); // every file in data/resources, including student-tools.json
     expect(new Set(resources.map((r) => r.id)).size).toBe(resources.length);
     expect(uiIntake.experienceGroups.flatMap((g) => g.options)).toHaveLength(dataset.intake.experience.length);
   });
