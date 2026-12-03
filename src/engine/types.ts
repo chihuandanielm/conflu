@@ -40,6 +40,9 @@ export interface Goal {
   /** Engine 0.10.0: fall and spring terms that must remain before graduation, counting the start term, for the goal to be
    *  finished and to pay off (a thesis 2, a minor 3). It never starts with fewer. */
   minTermsLeft?: number;
+  /** Engine 0.17.0: planned only for a student whose major isn't one of the path's usual majors (mapping the courses
+   * the path needs), and always shown as a bridge step. */
+  bridgeOnly?: boolean;
   /** Engine 0.10.0: goals that make this one pointless once they're done or their ideal window has opened (a practice
    *  career fair after a target internship). A career path that boosts this goal keeps it. */
   supersededBy?: string[];
@@ -83,6 +86,10 @@ export interface Track {
   gates: string[];
   suppress: string[];
   recruitingNote: string | null;
+  /** Engine 0.17.0: steps for a student whose major isn't in `suggestedMajors`. `goals` raise those goals' weights (never
+   * lower them) and let them cross major restrictions like boosts do (not `majorRule: "only"`); `majors` adds a note and
+   * steps for one major; `note` is a plain fact for every student from another major (prerequisite courses, a degree). */
+  bridge?: { goals: Record<string, number>; note?: string; majors?: Record<string, { note: string; goals: Record<string, number> }> };
   outcome?: "job" | "grad-school"; // what the track leads to; decides the final-year must-do (engine 0.8.0)
   recruitingNoteUntil?: TermCode;  // last term the note applies to (engine 0.8.0); missing = always
   windowOverrides?: Record<string, string>; // goalId -> "E I1-I2 L" term codes
@@ -153,6 +160,8 @@ export interface PlanItem {
   score: ScoreBreakdown; why: string[]; resources: { id: string; name: string; url: string; note?: string }[];
   /** A timing variant's wording is in use (engine 0.12.0; 0.7.0 set it for `late` wording only). */
   late?: boolean;
+  /** Engine 0.17.0: a bridge step, planned because the student's major doesn't usually cover it for this path. */
+  bridge?: true;
   /** Engine 0.14.0: share of the goal the student has already done (0–1, from their answers), when they've started it. */
   started?: number;
   /** Engine 0.15.0: the goal's `findOnCampus`, for a student at another school or with no resource listed. */

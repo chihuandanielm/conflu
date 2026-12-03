@@ -3,7 +3,7 @@
 import type { Goal, PlanInput, Track } from "../../engine/types.ts";
 import { CALENDAR, campusOf } from "../../engine/engine.ts";
 import type { Major } from "../../types.ts";
-import { dataset, intake, majors, tracks, uiIntake } from "../data/dataset.ts";
+import { areas, dataset, intake, majors, tracks, uiIntake } from "../data/dataset.ts";
 
 export type Horizon = PlanInput["horizon"];
 export type Summer = NonNullable<PlanInput["summer"]>;
@@ -183,6 +183,31 @@ export function tracksForMajor(majorId: string | undefined): { suggested: Track[
   const suggested = majorId ? all.filter((t) => t.suggestedMajors.includes(majorId)) : [];
   const ids = new Set(suggested.map((t) => t.id));
   return { suggested, others: all.filter((t) => !ids.has(t.id)), exploring: tracks.find((t) => t.id === EXPLORING) };
+}
+
+/**
+ * The path list (phase 4): the major's own paths first, then, behind "See all paths" or while searching, every other
+ * path grouped by area in the vocab order, and "Still exploring" last. Search matches the start of any word in a path's
+ * name, description, or area; every word typed must match.
+ */
+export function pathChoices(majorId: string | undefined, query: string, showAll: boolean): { choices: { id: string; track: Track; section: string }[]; hidden: number } {
+  const { suggested, others, exploring } = tracksForMajor(majorId);
+  const words = query.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  const areaName = (t: Track) => areas.find((a) => a.id === t.area)?.name ?? "";
+  const hit = (t: Track) => {
+    const have = `${t.name} ${t.description} ${areaName(t)}`.toLowerCase().split(/[^a-z0-9]+/);
+    return words.every((w) => have.some((h) => h.startsWith(w)));
+  };
+  const open = showAll || words.length > 0;
+  const rest = open ? areas.flatMap((a) => others.filter((t) => t.area === a.id && hit(t)).map((t) => ({ id: t.id, track: t, section: a.name }))) : [];
+  return {
+    choices: [
+      ...suggested.filter(hit).map((t) => ({ id: t.id, track: t, section: "Common for your major" })),
+      ...rest,
+      ...(exploring ? [{ id: exploring.id, track: exploring, section: "Not sure yet" }] : []),
+    ],
+    hidden: open ? 0 : others.length,
+  };
 }
 
 // ---------- checklist relevance ----------

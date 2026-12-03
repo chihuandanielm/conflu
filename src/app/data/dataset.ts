@@ -8,6 +8,7 @@ import intakeFile from "../../../data/intake.json";
 import majorsFile from "../../../data/majors.json";
 import campusesFile from "../../../data/campuses.json";
 import versionFile from "../../../data/version.json";
+import vocabFile from "../../../data/vocab.json";
 import uiIntakeFile from "../../../data/ui/intake.json";
 
 const resourceFiles = import.meta.glob<{ resources: Resource[] }>("../../../data/resources/*.json", { eager: true, import: "default" });
@@ -21,6 +22,8 @@ export const tracks = tracksFile.tracks as unknown as Track[];
 export const intake = intakeFile;
 export const uiIntake = uiIntakeFile;
 export const dataVersion: string = versionFile.version;
+/** Career areas, in the order the path list shows them (data 2026.12.02-3). */
+export const areas = (vocabFile as unknown as { areas: { id: string; name: string }[] }).areas;
 export const competencyNames = goalsFile.competencies as unknown as Record<string, string>;
 
 export const dataset: Dataset = {

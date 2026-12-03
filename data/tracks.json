@@ -55,6 +55,14 @@
         "e-shadowing",
         "e-clinical-hours"
       ],
+      "bridge": {
+        "goals": {
+          "s-python": 0.95,
+          "s-dsa": 0.95,
+          "e-personal-project": 0.9,
+          "a-certificate-minor": 0.6
+        }
+      },
       "recruitingNote": "Big tech opens internship applications in mid to late summer for the following summer, about a year ahead.",
       "windowOverrides": {},
       "recruitingNoteUntil": "3F",
@@ -116,6 +124,14 @@
         "s-sql"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-sql": 0.95,
+          "s-python": 0.85,
+          "p-kaggle": 0.75,
+          "s-r-stats": 0.65
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -160,6 +176,14 @@
         "c-security-plus"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-security-practice": 0.95,
+          "c-security-plus": 0.9,
+          "s-python": 0.75,
+          "c-google-cert": 0.6
+        }
+      },
       "recruitingNote": "Federal and defense roles need long background checks; apply early.",
       "windowOverrides": {},
       "outcome": "job"
@@ -208,6 +232,13 @@
         "s-figma-ux"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-figma-ux": 0.95,
+          "p-portfolio-site": 0.95,
+          "e-personal-project": 0.8
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -255,6 +286,13 @@
         "s-cad"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-cad": 0.95,
+          "e-design-team": 0.9,
+          "s-matlab": 0.7
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -302,6 +340,13 @@
       },
       "gates": [],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-lab-techniques": 0.85,
+          "e-research-assistant": 0.8,
+          "s-cad": 0.6
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -349,6 +394,12 @@
       },
       "gates": [],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-lab-techniques": 0.85,
+          "e-research-assistant": 0.8
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -428,6 +479,13 @@
         "ap-fulltime",
         "ap-negotiate"
       ],
+      "bridge": {
+        "goals": {
+          "e-research-assistant": 0.98,
+          "e-summer-research": 0.95,
+          "s-r-stats": 0.75
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "grad-school"
@@ -488,6 +546,14 @@
         "e-internship-target",
         "ap-negotiate"
       ],
+      "bridge": {
+        "goals": {
+          "e-clinical-hours": 0.98,
+          "e-shadowing": 0.9,
+          "n-faculty-relationships": 0.85
+        },
+        "note": "Medical schools accept any major but require biology, general and organic chemistry, physics, and usually biochemistry; plan them with a pre-health advisor."
+      },
       "recruitingNote": "AMCAS opens each spring; with no gap year, you apply the summer before your last year.",
       "windowOverrides": {
         "a-test-prep": "2F 3F-3S 3U",
@@ -543,6 +609,13 @@
         "ap-internship-target",
         "e-internship-target"
       ],
+      "bridge": {
+        "goals": {
+          "e-clinical-hours": 0.95,
+          "e-shadowing": 0.95
+        },
+        "note": "PT, OT, and athletic training programs each list prerequisite courses, often anatomy and physiology, biology, chemistry, physics, psychology, and statistics; check the programs you want."
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "grad-school"
@@ -587,6 +660,13 @@
         "e-internship-target",
         "s-dsa"
       ],
+      "bridge": {
+        "goals": {
+          "c-bls": 0.9,
+          "e-volunteer": 0.7
+        },
+        "note": "Nurses need a nursing degree to take the NCLEX; from another major, the usual route is an accelerated BSN after you graduate."
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -629,6 +709,13 @@
         "ap-internship-target",
         "e-internship-target"
       ],
+      "bridge": {
+        "goals": {
+          "c-pharm-tech": 0.8,
+          "e-volunteer": 0.6
+        },
+        "note": "Pharmacists need a PharmD; from another major, take the science prerequisites and apply to a PharmD program."
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -672,6 +759,13 @@
       },
       "gates": [],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-professional-writing": 0.8,
+          "s-r-stats": 0.7,
+          "s-data-viz": 0.6
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -717,6 +811,14 @@
         "ap-internship-target",
         "e-internship-target"
       ],
+      "bridge": {
+        "goals": {
+          "e-research-assistant": 0.95,
+          "s-r-stats": 0.7,
+          "c-citi": 0.6
+        },
+        "note": "Psychology and counseling graduate programs usually expect psychology courses, including statistics and research methods."
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "grad-school"
@@ -763,6 +865,12 @@
         "e-internship-target",
         "s-dsa"
       ],
+      "bridge": {
+        "goals": {
+          "e-volunteer": 0.9,
+          "n-professional-society": 0.6
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -810,6 +918,13 @@
         "n-info-interviews"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-excel-modeling": 0.95,
+          "n-info-interviews": 0.95,
+          "s-financial-markets": 0.8
+        }
+      },
       "recruitingNote": "Banks recruit for the summer before your last year as early as sophomore winter and spring, so network as soon as you can.",
       "windowOverrides": {},
       "recruitingNoteUntil": "2S",
@@ -849,6 +964,13 @@
       },
       "gates": [],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-excel-modeling": 0.9,
+          "s-financial-markets": 0.7,
+          "c-excel-mos": 0.6
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -888,6 +1010,12 @@
         "a-cpa-plan"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-excel-core": 0.85
+        },
+        "note": "The CPA needs 150 credits with set accounting and business hours; from another major, plan accounting courses or a master's in accounting."
+      },
       "recruitingNote": "Accounting firms recruit for internships about a year ahead, through the fall before the summer you want.",
       "windowOverrides": {},
       "recruitingNoteUntil": "3F",
@@ -931,6 +1059,13 @@
       },
       "gates": [],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-digital-marketing": 0.9,
+          "s-data-viz": 0.6,
+          "p-portfolio-site": 0.6
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -977,6 +1112,13 @@
       },
       "gates": [],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-excel-core": 0.95,
+          "s-sql": 0.7,
+          "c-lean": 0.7
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -1027,6 +1169,13 @@
         "f-mock-interview"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "e-case-competition": 0.9,
+          "s-excel-core": 0.85,
+          "s-excel-modeling": 0.6
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -1066,13 +1215,20 @@
       },
       "gates": [],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "c-aphr": 0.75,
+          "s-excel-core": 0.75,
+          "n-professional-society": 0.75
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
     },
     {
       "id": "pr-media",
-      "name": "PR, media, and journalism",
+      "name": "Public relations and communications",
       "area": "arts-media",
       "suggestedMajors": [
         "communication",
@@ -1081,7 +1237,7 @@
         "english",
         "journalism"
       ],
-      "description": "Public relations, newsrooms, broadcasting, and content.",
+      "description": "Public relations, corporate and agency communications, social media, and content.",
       "recruiterFocus": "PR employers ask for writing samples and media experience first, usually through internships and student media.",
       "recruiterSources": [
         "https://www.5wpr.com/new/pr-entry-level-job-guide/",
@@ -1109,6 +1265,13 @@
         "p-writing-portfolio"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "p-writing-portfolio": 0.95,
+          "e-student-media": 0.9,
+          "s-professional-writing": 0.8
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -1161,6 +1324,13 @@
       },
       "gates": [],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "e-government-internship": 0.95,
+          "s-professional-writing": 0.85,
+          "s-data-viz": 0.5
+        }
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "job"
@@ -1217,6 +1387,12 @@
         "ap-internship-target",
         "e-internship-target"
       ],
+      "bridge": {
+        "goals": {
+          "s-professional-writing": 0.9
+        },
+        "note": "Law schools admit any major; the LSAT, your GPA, and your writing carry the most weight."
+      },
       "recruitingNote": null,
       "windowOverrides": {},
       "outcome": "grad-school"
@@ -1256,6 +1432,12 @@
       },
       "gates": [],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "e-justice-exposure": 0.8,
+          "s-language": 0.6
+        }
+      },
       "recruitingNote": "Federal internships require background checks that take months; apply 9–12 months ahead.",
       "windowOverrides": {},
       "outcome": "job"
@@ -1299,6 +1481,13 @@
         "e-internship-target"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-cad": 0.85,
+          "e-pack-competition": 0.85,
+          "a-packaging-certificate": 0.75
+        }
+      },
       "recruitingNote": "Packaging co-ops and summer internships at consumer products, food, and pharma companies are posted in early fall; Rutgers packaging students usually plan a co-op semester in junior year.",
       "windowOverrides": {},
       "recruitingNoteUntil": "3F",
@@ -1352,6 +1541,39 @@
         "e-shadowing",
         "e-clinical-hours"
       ],
+      "bridge": {
+        "goals": {
+          "s-python": 0.85,
+          "e-personal-project": 0.75,
+          "p-kaggle": 0.7
+        },
+        "majors": {
+          "cognitive-science": {
+            "note": "Python, linear algebra and an ML course; strongest for NLP and human-AI interaction work.",
+            "goals": {
+              "s-python": 0.85,
+              "e-personal-project": 0.75,
+              "p-kaggle": 0.7
+            }
+          },
+          "physics": {
+            "note": "Python, ML coursework and a software portfolio; physics modeling carries over to scientific ML.",
+            "goals": {
+              "s-python": 0.8,
+              "e-personal-project": 0.75,
+              "s-git": 0.5
+            }
+          },
+          "industrial-engineering": {
+            "note": "Optimization plus ML projects and software skills.",
+            "goals": {
+              "s-python": 0.8,
+              "p-kaggle": 0.7,
+              "s-dsa": 0.5
+            }
+          }
+        }
+      },
       "recruitingNote": "Many modeling and research roles prefer a master's, so decide between a BS/MS, research, or direct entry by junior spring.",
       "recruitingNoteUntil": "3S",
       "windowOverrides": {},
@@ -1392,7 +1614,8 @@
         "c-google-cert": 0.6,
         "c-security-plus": 0.55,
         "s-git": 0.5,
-        "n-info-sessions": 0.5
+        "n-info-sessions": 0.5,
+        "c-it-fundamentals": 0.8
       },
       "gates": [
         "c-cloud"
@@ -1401,6 +1624,36 @@
         "e-shadowing",
         "e-clinical-hours"
       ],
+      "bridge": {
+        "goals": {
+          "c-cloud": 0.8,
+          "c-google-cert": 0.65
+        },
+        "majors": {
+          "electrical-computer-engineering": {
+            "note": "Networking courses and a cloud certification.",
+            "goals": {
+              "c-cloud": 0.8,
+              "e-personal-project": 0.5
+            }
+          },
+          "digital-studies": {
+            "note": "Web hosting and Linux skills, an IT certification, and a help desk job.",
+            "goals": {
+              "c-cloud": 0.7,
+              "c-google-cert": 0.65,
+              "e-part-time-job": 0.6
+            }
+          },
+          "criminal-justice": {
+            "note": "IT support plus Security+ toward security operations.",
+            "goals": {
+              "c-security-plus": 0.8,
+              "c-google-cert": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "BLS projects sysadmin and computer support jobs to decline 3–4% from 2025 to 2035, so pair support experience with cloud and scripting skills.",
       "windowOverrides": {},
       "outcome": "job"
@@ -1449,6 +1702,36 @@
         "e-shadowing",
         "e-clinical-hours"
       ],
+      "bridge": {
+        "goals": {
+          "p-game-jam": 0.8,
+          "p-portfolio-site": 0.7
+        },
+        "majors": {
+          "filmmaking": {
+            "note": "Real-time engines, animation and a playable portfolio.",
+            "goals": {
+              "p-game-jam": 0.8,
+              "p-portfolio-site": 0.7
+            }
+          },
+          "music": {
+            "note": "Game audio tools and a portfolio of game soundtracks made in jams.",
+            "goals": {
+              "p-game-jam": 0.75,
+              "p-portfolio-site": 0.6
+            }
+          },
+          "cognitive-science": {
+            "note": "Games user research and playtesting projects.",
+            "goals": {
+              "p-game-jam": 0.6,
+              "s-figma-ux": 0.6,
+              "e-personal-project": 0.5
+            }
+          }
+        }
+      },
       "recruitingNote": "Games is a small, volatile field (ESA counts about 250,000 US jobs created and supported in 2025), and BLS expects little or no change in animator jobs through 2035, so keep a second path in view.",
       "windowOverrides": {},
       "outcome": "job"
@@ -1495,6 +1778,41 @@
         "e-shadowing",
         "e-clinical-hours"
       ],
+      "bridge": {
+        "goals": {
+          "e-hardware-project": 0.8
+        },
+        "majors": {
+          "physics": {
+            "note": "Electronics labs, Python or C, and device or optics electives; process and test roles hire physicists.",
+            "goals": {
+              "e-hardware-project": 0.8,
+              "s-python": 0.6
+            }
+          },
+          "computer-science": {
+            "note": "Computer architecture, embedded systems and digital logic electives for firmware or verification roles.",
+            "goals": {
+              "e-hardware-project": 0.75,
+              "s-git": 0.4
+            }
+          },
+          "chemical-engineering": {
+            "note": "Materials electives and a fab internship for semiconductor process engineering.",
+            "goals": {
+              "e-coop": 0.65,
+              "e-research-assistant": 0.5
+            }
+          },
+          "mechanical-engineering": {
+            "note": "Controls and mechatronics electives for robotics and electromechanical roles.",
+            "goals": {
+              "e-hardware-project": 0.7,
+              "e-design-team": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "If you want chip design (ASIC, FPGA, VLSI), decide on a BS/MS by junior spring, since many of those teams prefer a master's.",
       "recruitingNoteUntil": "3S",
       "windowOverrides": {},
@@ -1533,7 +1851,8 @@
         "e-coop": 0.6,
         "s-cad": 0.55,
         "e-government-internship": 0.5,
-        "s-professional-writing": 0.5
+        "s-professional-writing": 0.5,
+        "c-osha-30": 0.4
       },
       "gates": [
         "c-fe"
@@ -1542,6 +1861,38 @@
         "e-shadowing",
         "e-clinical-hours"
       ],
+      "bridge": {
+        "goals": {
+          "n-professional-society": 0.5
+        },
+        "majors": {
+          "mechanical-engineering": {
+            "note": "Structures and fluids electives, the FE exam and a consulting-firm internship.",
+            "goals": {
+              "c-fe": 0.7
+            }
+          },
+          "environmental-sciences": {
+            "note": "GIS and hydrology courses for environmental and compliance roles next to engineers (no PE without an engineering degree)",
+            "goals": {
+              "n-professional-society": 0.5
+            }
+          },
+          "urban-planning-design": {
+            "note": "Transportation planning, GIS and traffic data alongside engineers (no PE)",
+            "goals": {
+              "e-government-internship": 0.6,
+              "n-professional-society": 0.4
+            }
+          },
+          "industrial-engineering": {
+            "note": "Scheduling and project management plus a construction field internship.",
+            "goals": {
+              "s-excel-core": 0.4
+            }
+          }
+        }
+      },
       "recruitingNote": "The FE exam is computer-based and offered year-round (register with NCEES; NJ needs no board approval first), and New Jersey requires four years of engineering experience before the PE exam.",
       "windowOverrides": {},
       "outcome": "job"
@@ -1587,6 +1938,32 @@
         "e-shadowing",
         "e-clinical-hours"
       ],
+      "bridge": {
+        "goals": {
+          "c-lean": 0.4
+        },
+        "majors": {
+          "chemistry": {
+            "note": "Thermodynamics and transport electives and a process-chemistry internship for scale-up roles.",
+            "goals": {
+              "e-research-assistant": 0.5
+            }
+          },
+          "biomedical-engineering": {
+            "note": "Bioprocess electives for biologics manufacturing.",
+            "goals": {
+              "e-coop": 0.6,
+              "c-lean": 0.4
+            }
+          },
+          "food-science": {
+            "note": "Food process engineering courses and a plant internship.",
+            "goals": {
+              "c-lean": 0.4
+            }
+          }
+        }
+      },
       "recruitingNote": "Chemical engineer is a small job title (about 1,100 openings a year), and many graduates are hired as process, manufacturing or quality engineers, so search under those titles too.",
       "windowOverrides": {},
       "outcome": "job"
@@ -1634,6 +2011,33 @@
         "e-shadowing",
         "e-clinical-hours"
       ],
+      "bridge": {
+        "goals": {
+          "e-design-team": 0.7,
+          "s-matlab": 0.7
+        },
+        "majors": {
+          "physics": {
+            "note": "Controls, orbital mechanics or optics electives for systems and test roles.",
+            "goals": {
+              "e-design-team": 0.7,
+              "s-matlab": 0.6
+            }
+          },
+          "computer-science": {
+            "note": "Embedded and real-time software for defense software roles (clearance needs US citizenship)",
+            "goals": {
+              "e-design-team": 0.6
+            }
+          },
+          "mathematics": {
+            "note": "Modeling and simulation in MATLAB or Python toward operations research analyst roles at DoD.",
+            "goals": {
+              "s-matlab": 0.7
+            }
+          }
+        }
+      },
       "recruitingNote": "The DoD SMART scholarship closes before the end of each fall term and requires civilian DoD work after graduation; defense clearances require US citizenship.",
       "windowOverrides": {},
       "outcome": "job"
@@ -1692,6 +2096,46 @@
         "ap-grad-apps",
         "e-clinical-hours"
       ],
+      "bridge": {
+        "goals": {
+          "e-pa-patient-care": 0.9,
+          "e-shadowing": 0.8,
+          "c-emt": 0.7
+        },
+        "majors": {
+          "health-administration": {
+            "note": "Add the PA science prerequisites (chemistry with lab, anatomy and physiology, microbiology) and a paid clinical job such as EMT or scribe.",
+            "goals": {
+              "e-pa-patient-care": 0.9,
+              "c-emt": 0.7,
+              "e-shadowing": 0.8
+            }
+          },
+          "sociology": {
+            "note": "Science prerequisites alongside the major or as a post-bacc, plus paid patient-care hours.",
+            "goals": {
+              "e-pa-patient-care": 0.9,
+              "c-emt": 0.7,
+              "e-shadowing": 0.8
+            }
+          },
+          "anthropology": {
+            "note": "Science prerequisites alongside the major or as a post-bacc, plus paid patient-care hours.",
+            "goals": {
+              "e-pa-patient-care": 0.9,
+              "c-emt": 0.7,
+              "e-shadowing": 0.8
+            }
+          },
+          "nursing": {
+            "note": "RN work counts as strong patient-care experience, usually after a few years at the bedside.",
+            "goals": {
+              "e-pa-patient-care": 0.7,
+              "e-shadowing": 0.8
+            }
+          }
+        }
+      },
       "recruitingNote": "Program minimums for patient-care hours are around 500, but admitted students report a median near 3,200, and many apply after one or two gap years; CASPA opens each spring.",
       "windowOverrides": {
         "a-letters": "3F 3S-3S 4F",
@@ -1750,6 +2194,49 @@
         "e-internship-target",
         "a-test-prep"
       ],
+      "bridge": {
+        "goals": {
+          "a-dat": 0.9,
+          "e-shadowing": 0.9
+        },
+        "majors": {
+          "art": {
+            "note": "Complete the science prerequisites as a minor or post-bacc; studio work builds the manual dexterity dental schools look for.",
+            "goals": {
+              "a-dat": 0.9,
+              "e-shadowing": 0.9
+            }
+          },
+          "psychology": {
+            "note": "Add organic chemistry, physics and biochemistry, plus DAT prep and dental shadowing.",
+            "goals": {
+              "a-dat": 0.9,
+              "e-shadowing": 0.9
+            }
+          },
+          "public-health": {
+            "note": "Add organic chemistry, physics and biochemistry, plus DAT prep and dental shadowing.",
+            "goals": {
+              "a-dat": 0.9,
+              "e-shadowing": 0.9
+            }
+          },
+          "exercise-science": {
+            "note": "Add organic chemistry, physics and biochemistry, plus DAT prep and dental shadowing.",
+            "goals": {
+              "a-dat": 0.9,
+              "e-shadowing": 0.9
+            }
+          },
+          "finance": {
+            "note": "Science prerequisites as a post-bacc; business training helps later in running a practice.",
+            "goals": {
+              "a-dat": 0.85,
+              "e-shadowing": 0.85
+            }
+          }
+        }
+      },
       "recruitingNote": "ADEA AADSAS opens each spring and many schools review on a rolling basis, so plan to take the DAT by the spring of junior year and apply early in the cycle.",
       "recruitingNoteUntil": "3S",
       "windowOverrides": {
@@ -1809,6 +2296,40 @@
         "e-internship-target",
         "ap-grad-apps"
       ],
+      "bridge": {
+        "goals": {
+          "e-vet-hours": 0.9,
+          "e-research-assistant": 0.6
+        },
+        "majors": {
+          "agriculture-food-systems": {
+            "note": "Add organic chemistry, biochemistry and physics; large-animal farm experience is a strength.",
+            "goals": {
+              "e-vet-hours": 0.9
+            }
+          },
+          "marine-sciences": {
+            "note": "Aquatic animal work counts as animal hours; add vet-supervised hours and the prerequisites.",
+            "goals": {
+              "e-vet-hours": 0.9
+            }
+          },
+          "psychology": {
+            "note": "Animal behavior research plus the prerequisites and clinic hours.",
+            "goals": {
+              "e-vet-hours": 0.9,
+              "e-research-assistant": 0.6
+            }
+          },
+          "neuroscience-behavior": {
+            "note": "Animal behavior research plus the prerequisites and clinic hours.",
+            "goals": {
+              "e-vet-hours": 0.9,
+              "e-research-assistant": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "VMCAS opens each winter and closes the following fall, so start the application in the spring of junior year; admitted students average about 1,800 veterinary and 2,000 animal hours.",
       "recruitingNoteUntil": "3U",
       "windowOverrides": {
@@ -1864,6 +2385,41 @@
         "e-internship-target",
         "ap-grad-apps"
       ],
+      "bridge": {
+        "goals": {
+          "e-volunteer": 0.6
+        },
+        "majors": {
+          "biological-sciences": {
+            "note": "Finish the DPD courses alongside the major or after it, or enter a graduate program that includes the DPD.",
+            "goals": {
+              "e-volunteer": 0.6
+            }
+          },
+          "biochemistry": {
+            "note": "Finish the DPD courses alongside the major or after it, or enter a graduate program that includes the DPD.",
+            "goals": {
+              "e-volunteer": 0.6
+            }
+          },
+          "psychology": {
+            "note": "DPD coursework plus counseling skills; fits eating-disorder and behavioral nutrition work.",
+            "goals": {
+              "e-volunteer": 0.6
+            }
+          },
+          "food-science": {
+            "note": "Add the DPD courses and food-service or clinical nutrition work.",
+            "goals": {
+              "e-part-time-job": 0.6
+            }
+          },
+          "nursing": {
+            "note": "A graduate nutrition program that includes the DPD courses; nurses often use it for diabetes education.",
+            "goals": {}
+          }
+        }
+      },
       "recruitingNote": "Since 2024 you need a graduate degree to sit for the RDN exam, so plan a master's with 1,000+ supervised practice hours after college; New Jersey passed a licensing law in 2019 but is not issuing licenses yet.",
       "windowOverrides": {
         "a-grad-list": "3S 3U-4F 4F"
@@ -1919,6 +2475,37 @@
         "e-internship-target",
         "ap-grad-apps"
       ],
+      "bridge": {
+        "goals": {
+          "e-gc-experience": 0.9
+        },
+        "majors": {
+          "social-work": {
+            "note": "Add genetics, biochemistry and statistics, plus genetics-lab or clinic exposure; the Rutgers certificate is closed to non-Genetics majors.",
+            "goals": {
+              "e-gc-experience": 0.9
+            }
+          },
+          "biochemistry": {
+            "note": "Add psychology or counseling coursework, statistics, and a sustained advocacy role.",
+            "goals": {
+              "e-gc-experience": 0.9
+            }
+          },
+          "biotechnology": {
+            "note": "Add psychology or counseling coursework, statistics, and a sustained advocacy role.",
+            "goals": {
+              "e-gc-experience": 0.9
+            }
+          },
+          "public-health": {
+            "note": "Human genetics and biochemistry coursework; fits population screening and lab-based genetic counseling roles.",
+            "goals": {
+              "e-gc-experience": 0.9
+            }
+          }
+        }
+      },
       "recruitingNote": "The Rutgers Genetic Counseling Certificate is open only to declared Genetics majors who have finished Genetic Analysis I (3.2 GPA minimum, interview); other majors prepare with genetics, biochemistry, and statistics courses plus advocacy work.",
       "windowOverrides": {},
       "outcome": "grad-school"
@@ -1971,6 +2558,27 @@
         "a-test-prep",
         "ap-grad-apps"
       ],
+      "bridge": {
+        "goals": {
+          "a-mls-program": 0.85
+        },
+        "majors": {
+          "public-health": {
+            "note": "Microbiology and chemistry prerequisites, then a post-bacc MLS program; public health lab roles.",
+            "goals": {
+              "a-mls-program": 0.85,
+              "s-lab-techniques": 0.7
+            }
+          },
+          "cell-biology-neuroscience": {
+            "note": "A post-bacc MLS program; molecular diagnostics is a good fit.",
+            "goals": {
+              "a-mls-program": 0.85,
+              "c-ascp-mls": 0.8
+            }
+          }
+        }
+      },
       "recruitingNote": "New Jersey licenses labs, not lab staff, so ASCP certification is the gate here; New York does license lab staff, which matters for New York City jobs.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2020,6 +2628,40 @@
         "e-internship-target"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "n-ache": 0.6
+        },
+        "majors": {
+          "finance": {
+            "note": "A hospital finance or revenue cycle internship, plus payer and reimbursement basics.",
+            "goals": {
+              "n-ache": 0.6
+            }
+          },
+          "business-analytics-it": {
+            "note": "A SQL and dashboard project on public CMS hospital data; aim at health informatics or decision-support analyst roles.",
+            "goals": {
+              "s-sql": 0.8,
+              "s-data-viz": 0.8
+            }
+          },
+          "biological-sciences": {
+            "note": "A hospital operations job plus coursework in health policy and management; many pre-health students who change course land here.",
+            "goals": {
+              "e-part-time-job": 0.8,
+              "s-excel-core": 0.8,
+              "n-ache": 0.6
+            }
+          },
+          "supply-chain": {
+            "note": "A hospital supply chain or materials management internship.",
+            "goals": {
+              "c-lean": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "The $123,860 median pay is for managers; first jobs are coordinator and analyst roles that pay much less, and executive tracks and administrative fellowships usually expect a master's (MHA, MPH, or MBA).",
       "windowOverrides": {},
       "outcome": "job"
@@ -2075,6 +2717,45 @@
         "p-github-consistent",
         "p-open-source-pr"
       ],
+      "bridge": {
+        "goals": {
+          "c-citi": 0.8,
+          "e-research-assistant": 0.8
+        },
+        "majors": {
+          "health-administration": {
+            "note": "Regulatory and study start-up coordinator roles: human-subjects training and a research-office job.",
+            "goals": {
+              "c-citi": 0.8,
+              "e-research-assistant": 0.8
+            }
+          },
+          "statistics": {
+            "note": "Clinical data coordinator or data manager roles: human-subjects training and R.",
+            "goals": {
+              "c-citi": 0.7,
+              "s-r-stats": 0.7,
+              "e-research-assistant": 0.7
+            }
+          },
+          "data-science": {
+            "note": "Clinical data coordinator roles: human-subjects training, SQL, and research-assistant work.",
+            "goals": {
+              "c-citi": 0.7,
+              "s-sql": 0.6,
+              "e-research-assistant": 0.7
+            }
+          },
+          "spanish": {
+            "note": "Bilingual coordinators recruit and consent Spanish-speaking participants; add science courses and human-subjects training.",
+            "goals": {
+              "c-citi": 0.75,
+              "e-research-assistant": 0.75,
+              "e-volunteer": 0.5
+            }
+          }
+        }
+      },
       "recruitingNote": "Coordinator certification (ACRP's CCRC or SOCRA's CCRP) needs paid work first, 3,000 hours for ACRP and usually two years for SOCRA, so it isn't something to pay for in college.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2127,6 +2808,47 @@
         "e-shadowing",
         "s-dsa"
       ],
+      "bridge": {
+        "goals": {
+          "c-food-safety": 0.7,
+          "e-food-product-competition": 0.6
+        },
+        "majors": {
+          "packaging-engineering": {
+            "note": "Shelf-life and package-product interaction projects; a food-safety course.",
+            "goals": {
+              "c-food-safety": 0.6,
+              "e-food-product-competition": 0.5
+            }
+          },
+          "chemical-engineering": {
+            "note": "Process development and scale-up roles; a food processing elective and food-safety training.",
+            "goals": {
+              "c-food-safety": 0.6
+            }
+          },
+          "biological-sciences": {
+            "note": "Food microbiology and HACCP/PCQI for QA and micro lab roles.",
+            "goals": {
+              "c-food-safety": 0.7,
+              "s-lab-techniques": 0.7
+            }
+          },
+          "marketing": {
+            "note": "Food science courses or minor; aim at commercialization and product launch roles.",
+            "goals": {
+              "e-food-product-competition": 0.6,
+              "a-certificate-minor": 0.6
+            }
+          },
+          "supply-chain": {
+            "note": "Food-safety training for sourcing and supplier quality roles.",
+            "goals": {
+              "c-food-safety": 0.65
+            }
+          }
+        }
+      },
       "recruitingNote": "Food scientist is a small occupation (about 1,000 openings a year nationally), so many graduates start in quality assurance, food-safety, or regulatory roles at food makers.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2180,6 +2902,47 @@
         "e-shadowing",
         "s-dsa"
       ],
+      "bridge": {
+        "goals": {
+          "c-gis": 0.85,
+          "c-hazwoper": 0.6
+        },
+        "majors": {
+          "civil-engineering": {
+            "note": "Remediation and water projects; environmental electives and HAZWOPER.",
+            "goals": {
+              "c-hazwoper": 0.6,
+              "c-gis": 0.6
+            }
+          },
+          "chemical-engineering": {
+            "note": "Remediation and process compliance; HAZWOPER and an environmental elective.",
+            "goals": {
+              "c-hazwoper": 0.6
+            }
+          },
+          "urban-planning-design": {
+            "note": "GIS certificate and an environmental regulations course; environmental planning and NEPA roles.",
+            "goals": {
+              "c-gis": 0.85
+            }
+          },
+          "public-health": {
+            "note": "Environmental health: toxicology and industrial hygiene coursework, HAZWOPER.",
+            "goals": {
+              "c-hazwoper": 0.6,
+              "c-gis": 0.5
+            }
+          },
+          "public-policy": {
+            "note": "Compliance and environmental policy roles; chemistry and environmental law courses.",
+            "goals": {
+              "s-professional-writing": 0.6,
+              "c-gis": 0.5
+            }
+          }
+        }
+      },
       "recruitingNote": "Most first jobs are field technician, lab analyst, or staff scientist roles; sustainability and ESG jobs have no wage data of their own, and entry-level openings lag mid-level ones.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2233,6 +2996,42 @@
         "s-dsa",
         "e-case-competition"
       ],
+      "bridge": {
+        "goals": {
+          "e-volunteer": 0.7,
+          "e-field-season": 0.6
+        },
+        "majors": {
+          "data-science": {
+            "note": "GIS and remote sensing for habitat mapping; add ecology courses.",
+            "goals": {
+              "c-gis": 0.85,
+              "e-field-season": 0.6
+            }
+          },
+          "statistics": {
+            "note": "Population and fisheries modeling in R, usually with a master's.",
+            "goals": {
+              "s-r-stats": 0.8,
+              "e-research-assistant": 0.7
+            }
+          },
+          "communication": {
+            "note": "Environmental education and outreach at parks and nonprofits; natural science courses and volunteer field work.",
+            "goals": {
+              "e-volunteer": 0.7,
+              "e-field-season": 0.6
+            }
+          },
+          "journalism": {
+            "note": "Science and outreach writing for agencies and nonprofits; volunteer field work.",
+            "goals": {
+              "e-volunteer": 0.6,
+              "e-field-season": 0.5
+            }
+          }
+        }
+      },
       "recruitingNote": "Most people start with one to three seasonal technician jobs, and most permanent wildlife and fisheries biologist jobs need a master's; summer field crews hire in winter.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2283,6 +3082,49 @@
         "e-shadowing",
         "s-dsa"
       ],
+      "bridge": {
+        "goals": {
+          "e-farm-experience": 0.7,
+          "s-lab-techniques": 0.7
+        },
+        "majors": {
+          "economics": {
+            "note": "Agricultural business and food systems courses; ag lending and commodity roles.",
+            "goals": {
+              "e-farm-experience": 0.6,
+              "s-excel-core": 0.7
+            }
+          },
+          "finance": {
+            "note": "Ag lending and agribusiness finance; a season of farm work and agribusiness courses.",
+            "goals": {
+              "e-farm-experience": 0.55,
+              "s-excel-modeling": 0.6
+            }
+          },
+          "data-science": {
+            "note": "Precision agriculture: sensor and yield data and remote sensing.",
+            "goals": {
+              "c-gis": 0.8,
+              "e-farm-experience": 0.6
+            }
+          },
+          "biological-sciences": {
+            "note": "Plant breeding and seed company technician roles.",
+            "goals": {
+              "e-farm-experience": 0.7,
+              "s-lab-techniques": 0.6
+            }
+          },
+          "biotechnology": {
+            "note": "Plant breeding and seed company lab roles.",
+            "goals": {
+              "e-farm-experience": 0.6,
+              "s-lab-techniques": 0.7
+            }
+          }
+        }
+      },
       "recruitingNote": "BLS projects farm manager jobs to decline (2025–35); the openings that need a degree are mostly in soil, plant, and animal science, agribusiness, and USDA, and agricultural teaching goes through the K-12 teaching path.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2333,6 +3175,36 @@
         "e-clinical-hours",
         "e-shadowing"
       ],
+      "bridge": {
+        "goals": {
+          "a-soa-p": 0.85,
+          "a-soa-fm": 0.7
+        },
+        "majors": {
+          "data-science": {
+            "note": "Probability and financial math courses, then Exams P and FM.",
+            "goals": {
+              "a-soa-p": 0.85,
+              "a-soa-fm": 0.7
+            }
+          },
+          "industrial-engineering": {
+            "note": "Probability coursework is a strong base; Exams P and FM and VEE economics.",
+            "goals": {
+              "a-soa-p": 0.8,
+              "a-vee": 0.6
+            }
+          },
+          "physics": {
+            "note": "Exams P and FM, VEE coursework, Excel and SQL.",
+            "goals": {
+              "a-soa-p": 0.8,
+              "a-soa-fm": 0.65,
+              "s-excel-core": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "Employers expect one or two SOA exams passed by graduation; insurers also run underwriting and claims trainee programs for business majors, though BLS projects those jobs to decline (2025–35).",
       "windowOverrides": {},
       "outcome": "job"
@@ -2383,6 +3255,40 @@
         "e-shadowing",
         "s-dsa"
       ],
+      "bridge": {
+        "goals": {
+          "s-excel-modeling": 0.8
+        },
+        "majors": {
+          "mathematics": {
+            "note": "Financial accounting course plus Excel modeling; credit risk analytics roles.",
+            "goals": {
+              "s-excel-modeling": 0.8,
+              "s-excel-core": 0.7
+            }
+          },
+          "statistics": {
+            "note": "Financial accounting course plus Excel modeling; credit risk analytics roles.",
+            "goals": {
+              "s-excel-modeling": 0.8,
+              "s-sql": 0.6
+            }
+          },
+          "supply-chain": {
+            "note": "Financial statement analysis course and Excel modeling.",
+            "goals": {
+              "s-excel-modeling": 0.75
+            }
+          },
+          "business-analytics-it": {
+            "note": "Financial statement analysis course and Excel modeling.",
+            "goals": {
+              "s-excel-modeling": 0.75,
+              "s-financial-markets": 0.5
+            }
+          }
+        }
+      },
       "recruitingNote": "Bank credit programs hire a year ahead (summer internships open as early as August for the next summer), and BLS projects credit analyst jobs to decline (2025–35).",
       "recruitingNoteUntil": "3F",
       "windowOverrides": {},
@@ -2439,6 +3345,51 @@
         "e-shadowing",
         "s-dsa"
       ],
+      "bridge": {
+        "goals": {
+          "s-r-stats": 0.8,
+          "e-research-assistant": 0.8,
+          "s-excel-core": 0.75
+        },
+        "majors": {
+          "womens-gender-studies": {
+            "note": "Methods and statistics courses; policy and advocacy research and polling.",
+            "goals": {
+              "s-r-stats": 0.8,
+              "e-research-assistant": 0.75
+            }
+          },
+          "political-science": {
+            "note": "Methods and statistics courses; polling and policy research.",
+            "goals": {
+              "s-r-stats": 0.8,
+              "e-research-assistant": 0.75
+            }
+          },
+          "english": {
+            "note": "A statistics course plus Excel and Qualtrics; qualitative interview work.",
+            "goals": {
+              "s-r-stats": 0.7,
+              "s-excel-core": 0.75,
+              "e-research-project": 0.6
+            }
+          },
+          "philosophy": {
+            "note": "A statistics course plus Excel and Qualtrics; qualitative interview work.",
+            "goals": {
+              "s-r-stats": 0.7,
+              "s-excel-core": 0.75
+            }
+          },
+          "statistics": {
+            "note": "Survey sampling and weighting on a real survey; write up findings for a non-technical reader.",
+            "goals": {
+              "e-research-assistant": 0.8,
+              "s-professional-writing": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "Market research analyst jobs are growing much faster than average, but survey researcher jobs are projected to decline (2025–35) and usually want a master's.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2492,6 +3443,51 @@
         "e-shadowing",
         "s-dsa"
       ],
+      "bridge": {
+        "goals": {
+          "e-part-time-job": 0.7,
+          "e-sales-competition": 0.6,
+          "s-public-speaking": 0.6
+        },
+        "majors": {
+          "biological-sciences": {
+            "note": "Medical, lab, and pharma sales: product science plus a selling course and role-play practice.",
+            "goals": {
+              "e-sales-competition": 0.6,
+              "s-public-speaking": 0.6,
+              "e-part-time-job": 0.6
+            }
+          },
+          "chemistry": {
+            "note": "Lab and chemical sales: a selling course and role-play practice.",
+            "goals": {
+              "e-sales-competition": 0.6,
+              "e-part-time-job": 0.55
+            }
+          },
+          "computer-science": {
+            "note": "Sales engineer or tech SDR: CRM basics and product demos.",
+            "goals": {
+              "e-sales-competition": 0.55,
+              "s-public-speaking": 0.6
+            }
+          },
+          "mechanical-engineering": {
+            "note": "Technical sales, which BLS says usually needs a related bachelor's.",
+            "goals": {
+              "e-sales-competition": 0.55,
+              "f-elevator-pitch": 0.55
+            }
+          },
+          "psychology": {
+            "note": "A customer-facing job, a selling course, and CRM basics.",
+            "goals": {
+              "e-part-time-job": 0.7,
+              "e-sales-competition": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "BLS projects jobs for non-technical wholesale and manufacturing sales reps to decline slightly (2025–35), though turnover keeps openings near 100,000 a year; technical sales usually needs a degree in a related field.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2543,6 +3539,51 @@
         "e-shadowing",
         "s-dsa"
       ],
+      "bridge": {
+        "goals": {
+          "s-excel-core": 0.75,
+          "e-student-media": 0.75,
+          "e-sports-event-staff": 0.65,
+          "s-sql": 0.6
+        },
+        "majors": {
+          "finance": {
+            "note": "Team business strategy and analytics; Excel and SQL.",
+            "goals": {
+              "s-excel-core": 0.75,
+              "s-sql": 0.6
+            }
+          },
+          "economics": {
+            "note": "Team business strategy and analytics; Excel and SQL.",
+            "goals": {
+              "s-excel-core": 0.75,
+              "s-sql": 0.6
+            }
+          },
+          "data-science": {
+            "note": "Sports analytics: a portfolio of public sports-data projects.",
+            "goals": {
+              "s-data-viz": 0.7,
+              "e-personal-project": 0.7
+            }
+          },
+          "journalism": {
+            "note": "Team content and media roles; student media and game-day work.",
+            "goals": {
+              "e-student-media": 0.75,
+              "e-sports-event-staff": 0.6
+            }
+          },
+          "filmmaking": {
+            "note": "Team video and broadcast roles; game-day production work.",
+            "goals": {
+              "e-sports-event-staff": 0.65,
+              "e-student-media": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "Most front-office careers start in ticket sales, where one study found a quarter of new sellers leave within a year and only 8% move into other sport roles.",
       "windowOverrides": {
         "e-internship-target": "3U 3U-4F 4S"
@@ -2593,6 +3634,50 @@
         "s-grant-writing"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "s-grant-writing": 0.8,
+          "e-volunteer": 0.6,
+          "s-excel-core": 0.5
+        },
+        "majors": {
+          "sociology": {
+            "note": "Grant writing, a budgeting or Excel skill, and a nonprofit internship.",
+            "goals": {
+              "s-grant-writing": 0.8,
+              "s-excel-core": 0.5
+            }
+          },
+          "womens-gender-studies": {
+            "note": "Grant writing and a nonprofit or advocacy internship.",
+            "goals": {
+              "s-grant-writing": 0.8
+            }
+          },
+          "communication": {
+            "note": "Donor communications and grant writing.",
+            "goals": {
+              "s-grant-writing": 0.7,
+              "s-digital-marketing": 0.4
+            }
+          },
+          "public-health": {
+            "note": "Program evaluation data and community nonprofit work.",
+            "goals": {
+              "s-grant-writing": 0.6,
+              "s-excel-core": 0.5,
+              "e-volunteer": 0.6
+            }
+          },
+          "accounting": {
+            "note": "Nonprofit finance and grants compliance; volunteer with a nonprofit's finance team.",
+            "goals": {
+              "e-volunteer": 0.6,
+              "s-grant-writing": 0.4
+            }
+          }
+        }
+      },
       "recruitingNote": "AmeriCorps is a common first step after graduation: a year of paid service that earns an education award of about $7,400 (the amount is set yearly).",
       "windowOverrides": {},
       "outcome": "job"
@@ -2639,6 +3724,51 @@
         "e-planning-internship"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "c-gis": 0.8,
+          "e-planning-internship": 0.75
+        },
+        "majors": {
+          "civil-engineering": {
+            "note": "GIS and a transportation or land-use planning internship.",
+            "goals": {
+              "c-gis": 0.8,
+              "e-planning-internship": 0.75
+            }
+          },
+          "environmental-sciences": {
+            "note": "GIS and environmental planning experience.",
+            "goals": {
+              "c-gis": 0.8,
+              "e-planning-internship": 0.75
+            }
+          },
+          "sociology": {
+            "note": "GIS, data charts, and housing or community development work.",
+            "goals": {
+              "c-gis": 0.75,
+              "s-data-viz": 0.5,
+              "e-planning-internship": 0.7
+            }
+          },
+          "political-science": {
+            "note": "GIS and a local government planning internship.",
+            "goals": {
+              "c-gis": 0.75,
+              "e-planning-internship": 0.7
+            }
+          },
+          "art": {
+            "note": "Urban design graphics portfolio plus GIS.",
+            "goals": {
+              "p-portfolio-site": 0.7,
+              "c-gis": 0.6,
+              "e-planning-internship": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "AICP moved to APA's 2026 \"One Path\": APA members can take the AICP exam and become AICP Candidates, then earn full AICP after planning work experience.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2683,6 +3813,35 @@
         "e-corrections-field"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "e-corrections-field": 0.7,
+          "e-justice-exposure": 0.6
+        },
+        "majors": {
+          "spanish": {
+            "note": "Add psychology or sociology courses to reach 24 behavioral/social science credits; bilingual probation postings.",
+            "goals": {
+              "e-corrections-field": 0.7,
+              "e-justice-exposure": 0.6
+            }
+          },
+          "political-science": {
+            "note": "Add psychology or sociology credits to reach 24, plus a probation or reentry placement.",
+            "goals": {
+              "e-corrections-field": 0.7,
+              "e-justice-exposure": 0.5
+            }
+          },
+          "philosophy": {
+            "note": "Add psychology or sociology credits to reach 24, plus a probation or reentry placement.",
+            "goals": {
+              "e-corrections-field": 0.65,
+              "e-justice-exposure": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "The NJ Judiciary usually opens probation officer applications only once a year, and you must meet the 24-credit rule by the closing date; correctional officer jobs are projected to decline (2025–35).",
       "windowOverrides": {},
       "outcome": "job"
@@ -2735,6 +3894,49 @@
         "ap-internship-target",
         "e-internship-target"
       ],
+      "bridge": {
+        "goals": {
+          "e-classroom-experience": 0.8,
+          "a-praxis-subject": 0.7
+        },
+        "majors": {
+          "sociology": {
+            "note": "Enough history and social science credits for a social studies certificate, the Praxis subject test, and classroom hours.",
+            "goals": {
+              "a-praxis-subject": 0.7,
+              "e-classroom-experience": 0.7
+            }
+          },
+          "psychology": {
+            "note": "Elementary or special education certification route and classroom hours.",
+            "goals": {
+              "e-classroom-experience": 0.8,
+              "a-praxis-subject": 0.5
+            }
+          },
+          "computer-science": {
+            "note": "Computer science or math certification through a prep program or the alternate route; tutoring hours.",
+            "goals": {
+              "e-classroom-experience": 0.7,
+              "a-praxis-subject": 0.6
+            }
+          },
+          "communication": {
+            "note": "English endorsement credit count and classroom hours.",
+            "goals": {
+              "e-classroom-experience": 0.6,
+              "a-praxis-subject": 0.6
+            }
+          },
+          "exercise-science": {
+            "note": "Health and physical education certificate through a prep program.",
+            "goals": {
+              "e-classroom-experience": 0.7,
+              "a-praxis-subject": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "Rutgers GSE five-year students apply in spring of junior year (there is no K-12 social studies five-year track), and Rutgers–Camden certifies teachers only through its graduate M.A.T.",
       "recruitingNoteUntil": "3S",
       "windowOverrides": {},
@@ -2788,6 +3990,46 @@
         "ap-internship-target",
         "e-internship-target"
       ],
+      "bridge": {
+        "goals": {
+          "e-archives-experience": 0.7,
+          "a-mlis-apps": 0.6
+        },
+        "majors": {
+          "information-technology": {
+            "note": "Digital collections, metadata, and systems librarian roles; an MI with a technology concentration.",
+            "goals": {
+              "e-archives-experience": 0.7,
+              "a-mlis-apps": 0.6
+            }
+          },
+          "digital-studies": {
+            "note": "Digitization and digital collections work.",
+            "goals": {
+              "e-archives-experience": 0.7,
+              "a-mlis-apps": 0.6
+            }
+          },
+          "biological-sciences": {
+            "note": "Science museum and natural history collections; museum education.",
+            "goals": {
+              "e-archives-experience": 0.6
+            }
+          },
+          "art": {
+            "note": "Gallery and exhibition preparation work.",
+            "goals": {
+              "e-archives-experience": 0.7
+            }
+          },
+          "chemistry": {
+            "note": "Art conservation graduate programs want chemistry plus hands-on collections or studio work.",
+            "goals": {
+              "e-archives-experience": 0.55
+            }
+          }
+        }
+      },
       "recruitingNote": "Most librarian, archivist, and curator jobs need a master's (an ALA-accredited MLIS for librarians), and archives and museums are a small field, so expect competition for jobs.",
       "windowOverrides": {},
       "outcome": "grad-school"
@@ -2832,6 +4074,49 @@
         "p-design-portfolio"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "p-design-portfolio": 0.85,
+          "s-figma-ux": 0.7
+        },
+        "majors": {
+          "marketing": {
+            "note": "Typography and layout courses, Adobe and Figma, and a portfolio of campaign work.",
+            "goals": {
+              "p-design-portfolio": 0.8,
+              "s-figma-ux": 0.6
+            }
+          },
+          "communication": {
+            "note": "Typography and layout courses, Adobe and Figma, and a portfolio of campaign work.",
+            "goals": {
+              "p-design-portfolio": 0.8,
+              "s-figma-ux": 0.5
+            }
+          },
+          "art-history": {
+            "note": "Studio design courses and a portfolio; museum and publishing design roles fit.",
+            "goals": {
+              "p-design-portfolio": 0.85,
+              "a-certificate-minor": 0.5
+            }
+          },
+          "journalism": {
+            "note": "News design and data-graphics skills.",
+            "goals": {
+              "p-design-portfolio": 0.75,
+              "s-data-viz": 0.55
+            }
+          },
+          "information-technology": {
+            "note": "Visual design fundamentals to move toward UI and web design.",
+            "goals": {
+              "p-design-portfolio": 0.75,
+              "s-figma-ux": 0.7
+            }
+          }
+        }
+      },
       "recruitingNote": "BLS projects graphic designer jobs to fall about 2% (2025–35), so most openings come from people leaving the field and the portfolio does the sorting.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2875,6 +4160,35 @@
         "p-demo-reel"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "p-demo-reel": 0.8,
+          "p-design-portfolio": 0.75
+        },
+        "majors": {
+          "computer-science": {
+            "note": "Technical artist and tools roles: 3D pipelines and Python scripting in Maya or Blender.",
+            "goals": {
+              "p-demo-reel": 0.8,
+              "s-python": 0.6
+            }
+          },
+          "english": {
+            "note": "Story and writing roles in animation; storyboarding practice.",
+            "goals": {
+              "p-demo-reel": 0.6,
+              "p-design-portfolio": 0.5
+            }
+          },
+          "art-history": {
+            "note": "Studio courses and a portfolio; concept-art research.",
+            "goals": {
+              "p-design-portfolio": 0.75,
+              "a-certificate-minor": 0.5
+            }
+          }
+        }
+      },
       "recruitingNote": "BLS projects little or no change in animator and effects-artist jobs (2025–35) and much of the work is freelance or by project; the $102,030 median (BLS, 2025) is for salaried animators, and freelance illustrators usually earn far less.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2920,6 +4234,49 @@
         "e-film-set"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "e-film-set": 0.85,
+          "p-demo-reel": 0.75
+        },
+        "majors": {
+          "english": {
+            "note": "Screenwriting and development: writers'-assistant and script-reader work and a finished script sample.",
+            "goals": {
+              "e-film-set": 0.7,
+              "p-writing-portfolio": 0.6
+            }
+          },
+          "art": {
+            "note": "Motion graphics, editing, and art department work.",
+            "goals": {
+              "e-film-set": 0.75,
+              "p-demo-reel": 0.7
+            }
+          },
+          "graphic-design": {
+            "note": "Motion graphics, editing, and art department work.",
+            "goals": {
+              "e-film-set": 0.7,
+              "p-demo-reel": 0.75
+            }
+          },
+          "theater": {
+            "note": "Production and stage-management skills transfer to set work.",
+            "goals": {
+              "e-film-set": 0.85,
+              "p-demo-reel": 0.5
+            }
+          },
+          "marketing": {
+            "note": "Brand video and social content production.",
+            "goals": {
+              "e-film-set": 0.6,
+              "p-demo-reel": 0.65
+            }
+          }
+        }
+      },
       "recruitingNote": "Most people start as production assistants hired by referral, and much of the work is freelance from one project to the next, so pay between jobs is irregular.",
       "windowOverrides": {},
       "outcome": "job"
@@ -2964,6 +4321,38 @@
         "a-auditions"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "a-auditions": 0.6,
+          "n-professional-society": 0.6
+        },
+        "majors": {
+          "english": {
+            "note": "Dramaturgy and playwriting; literary-office internships.",
+            "goals": {
+              "p-writing-portfolio": 0.65
+            }
+          },
+          "mechanical-engineering": {
+            "note": "Theater technology, automation, and scenic systems.",
+            "goals": {
+              "a-auditions": 0.6,
+              "n-professional-society": 0.6
+            }
+          },
+          "electrical-computer-engineering": {
+            "note": "Lighting, sound, and show-control systems.",
+            "goals": {
+              "a-auditions": 0.6,
+              "n-professional-society": 0.6
+            }
+          },
+          "marketing": {
+            "note": "Company management and arts administration.",
+            "goals": {}
+          }
+        }
+      },
       "recruitingNote": "Performing work is mostly part-time and freelance, paid by the hour or the gig, so income is irregular: actors' median was $29.05 an hour (BLS, 2025), with little or no job growth projected for 2025–35.",
       "windowOverrides": {},
       "outcome": "job"
@@ -3009,6 +4398,47 @@
         "e-internship-target"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "e-student-media": 0.65,
+          "p-writing-portfolio": 0.65
+        },
+        "majors": {
+          "art-history": {
+            "note": "Art book and museum publications; production and design roles.",
+            "goals": {
+              "e-student-media": 0.65
+            }
+          },
+          "biological-sciences": {
+            "note": "Science and medical editing and journals; take an editing course.",
+            "goals": {
+              "p-writing-portfolio": 0.65,
+              "a-certificate-minor": 0.5
+            }
+          },
+          "marketing": {
+            "note": "Publisher marketing and publicity departments.",
+            "goals": {
+              "p-writing-portfolio": 0.55
+            }
+          },
+          "philosophy": {
+            "note": "Academic presses; build editing samples.",
+            "goals": {
+              "p-writing-portfolio": 0.65,
+              "e-student-media": 0.6
+            }
+          },
+          "religion": {
+            "note": "Academic and religious presses; build editing samples.",
+            "goals": {
+              "p-writing-portfolio": 0.65,
+              "e-student-media": 0.6
+            }
+          }
+        }
+      },
       "recruitingNote": "BLS projects editor jobs to fall about 1% (2025–35), so most openings come from turnover, and big publishers' paid summer internships close in the fall, about nine months ahead, so check postings as soon as the school year starts.",
       "windowOverrides": {},
       "outcome": "job"
@@ -3048,12 +4478,53 @@
         "s-professional-writing": 0.6,
         "s-git": 0.5,
         "s-figma-ux": 0.45,
-        "n-info-interviews": 0.5
+        "n-info-interviews": 0.5,
+        "p-docs-sample": 0.9
       },
       "gates": [
         "p-writing-portfolio"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "p-writing-portfolio": 0.8
+        },
+        "majors": {
+          "computer-science": {
+            "note": "Developer documentation and API docs; writing samples.",
+            "goals": {
+              "p-writing-portfolio": 0.8
+            }
+          },
+          "information-technology": {
+            "note": "Developer documentation and help content; writing samples.",
+            "goals": {
+              "p-writing-portfolio": 0.8
+            }
+          },
+          "biological-sciences": {
+            "note": "Medical and regulatory writing; learn clinical document basics.",
+            "goals": {
+              "p-writing-portfolio": 0.75,
+              "s-professional-writing": 0.6
+            }
+          },
+          "cognitive-science": {
+            "note": "UX writing and content design; Figma and usability-testing basics.",
+            "goals": {
+              "p-writing-portfolio": 0.7,
+              "s-figma-ux": 0.7
+            }
+          },
+          "spanish": {
+            "note": "Localization and multilingual content.",
+            "goals": {
+              "p-writing-portfolio": 0.7,
+              "a-certificate-minor": 0.5
+            }
+          }
+        }
+      },
       "recruitingNote": "BLS projects technical writer jobs to grow only about 1% (2025–35), and content writing has no BLS category of its own, so the pay and outlook figures cover technical writers only.",
       "windowOverrides": {},
       "outcome": "job"
@@ -3097,6 +4568,50 @@
         "c-medical-interpreter"
       ],
       "suppress": [],
+      "bridge": {
+        "goals": {
+          "c-medical-interpreter": 0.8,
+          "s-language": 0.7,
+          "a-certificate-minor": 0.5
+        },
+        "majors": {
+          "nursing": {
+            "note": "Medical interpreting or bilingual clinical roles (for heritage speakers)",
+            "goals": {
+              "c-medical-interpreter": 0.8,
+              "s-language": 0.6
+            }
+          },
+          "public-health": {
+            "note": "Medical and community interpreting (for heritage speakers)",
+            "goals": {
+              "c-medical-interpreter": 0.8,
+              "s-language": 0.6
+            }
+          },
+          "biological-sciences": {
+            "note": "Medical interpreting (for heritage speakers)",
+            "goals": {
+              "c-medical-interpreter": 0.75,
+              "s-language": 0.6
+            }
+          },
+          "criminal-justice": {
+            "note": "Court interpreting through the NJ Judiciary exams.",
+            "goals": {
+              "s-language": 0.7,
+              "a-certificate-minor": 0.5
+            }
+          },
+          "political-science": {
+            "note": "Court interpreting through the NJ Judiciary exams.",
+            "goals": {
+              "s-language": 0.65,
+              "a-certificate-minor": 0.5
+            }
+          }
+        }
+      },
       "recruitingNote": "BLS projects interpreter and translator jobs to grow only about 2% (2025–35), and NJ court interpreting is hard to enter: the oral exam needs 70% in every section after a 70% written score, and the Judiciary reports that 89% of oral-exam takers fail.",
       "windowOverrides": {},
       "outcome": "job"
@@ -3145,6 +4660,43 @@
         "ap-internship-target",
         "e-internship-target"
       ],
+      "bridge": {
+        "goals": {
+          "e-student-media": 0.75,
+          "p-writing-portfolio": 0.75
+        },
+        "majors": {
+          "economics": {
+            "note": "Business and economics reporting.",
+            "goals": {
+              "e-student-media": 0.75,
+              "p-writing-portfolio": 0.75,
+              "s-data-viz": 0.55
+            }
+          },
+          "statistics": {
+            "note": "Data journalism: clips built on your own analysis.",
+            "goals": {
+              "e-student-media": 0.7,
+              "p-writing-portfolio": 0.7
+            }
+          },
+          "spanish": {
+            "note": "Spanish-language and bilingual newsrooms.",
+            "goals": {
+              "e-student-media": 0.75,
+              "p-writing-portfolio": 0.7
+            }
+          },
+          "history": {
+            "note": "Reporting and long-form research; build clips at the student paper.",
+            "goals": {
+              "e-student-media": 0.75,
+              "p-writing-portfolio": 0.75
+            }
+          }
+        }
+      },
       "recruitingNote": "BLS projects reporter jobs to fall about 6% (2025–35), so most openings come from people leaving, and editors pick the applicants with the strongest clips.",
       "windowOverrides": {},
       "outcome": "job"

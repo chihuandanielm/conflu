@@ -238,7 +238,7 @@ Each item is built test-first in its phase:
 
 1. **The shortlist is approved.**
 2. **Insurance and risk management is folded** into Actuarial and Corporate finance, as a note on carrier trainee programs.
-3. **News journalism is split out** of PR, media, and journalism, as its own path in the Arts, media, and writing area. Its pipeline is clips, the student paper, and newsroom fellowships. BLS projects reporter jobs to fall 6% (2025–35), and the plan says so.
+3. **News journalism is split out** of PR, media, and journalism (renamed "Public relations and communications" in data 2026.12.03-3, owner's decision), as its own path in the Arts, media, and writing area. Its pipeline is clips, the student paper, and newsroom fellowships. BLS projects reporter jobs to fall 6% (2025–35), and the plan says so.
 4. **AI/ML engineering, IT and cloud, Animation, and Libraries and museums** stay as listed.
 5. **Phase 2 (majors and course lists) starts now,** alongside the review of this PR.
 

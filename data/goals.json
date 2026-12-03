@@ -4772,7 +4772,7 @@
     },
     {
       "id": "c-citi",
-      "title": "Complete CITI human-subjects training",
+      "title": "Complete CITI human-subjects training (and Good Clinical Practice for clinical research)",
       "category": "credentials",
       "competencies": {
         "prof": 0.4
@@ -4819,11 +4819,160 @@
       "steps": [
         "Ask your lab or IRB which CITI courses you need, usually human subjects research.",
         "Log in to CITI through your school.",
-        "Complete the modules and quizzes.",
-        "Save the completion certificate and send it to your lab."
+        "Complete the modules and quizzes; for clinical trials work, also take CITI's Good Clinical Practice (GCP) course.",
+        "Save the completion certificates and send them to your lab."
       ],
-      "doneWhen": "You've completed the required CITI training and shared the certificate.",
+      "doneWhen": "You've completed the required CITI training (and GCP, for clinical trials) and shared the certificates.",
       "guides": []
+    },
+    {
+      "id": "c-osha-30",
+      "title": "Take OSHA 30-hour construction safety training",
+      "category": "credentials",
+      "competencies": {
+        "prof": 0.4,
+        "lead": 0.2
+      },
+      "baseWeight": 0.25,
+      "hours": 30,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "2S",
+        "ideal": [
+          "3S",
+          "3U"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "civil-engineering",
+        "industrial-engineering",
+        "mechanical-engineering"
+      ],
+      "resources": [
+        "osha-outreach"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Construction and site roles often expect the OSHA 30 card, and it shows you're ready for a job site.",
+      "steps": [
+        "Find an OSHA-authorized 30-hour construction course on OSHA's Outreach Training page; many run online.",
+        "Ask the firm you intern with whether it pays for the course or runs one on site.",
+        "Complete the modules and the course quizzes.",
+        "Add the completion card to your resume."
+      ],
+      "doneWhen": "You have your OSHA 30-hour construction completion card.",
+      "guides": []
+    },
+    {
+      "id": "p-docs-sample",
+      "title": "Write a documentation sample: a how-to, an API guide, or a help article",
+      "category": "presence",
+      "competencies": {
+        "comm": 0.6,
+        "tech": 0.3
+      },
+      "baseWeight": 0.3,
+      "hours": 15,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "1S",
+        "ideal": [
+          "2F",
+          "3F"
+        ],
+        "latest": "4S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "english",
+        "journalism",
+        "communication",
+        "computer-science",
+        "information-technology",
+        "digital-studies"
+      ],
+      "resources": [
+        "write-the-docs",
+        "google-tech-writing"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Technical writing hiring managers ask for documentation samples, not essays or news clips.",
+      "steps": [
+        "Pick a real tool, open-source project, or campus process whose instructions are missing or confusing.",
+        "Take Google's free technical writing course to learn audience, structure, and plain style.",
+        "Write a how-to guide, an API reference page, or a help article for it, with steps a newcomer can follow.",
+        "Have someone new to the tool follow it, fix what confused them, and publish it on your portfolio site or GitHub."
+      ],
+      "doneWhen": "One finished documentation sample is public and linked from your portfolio.",
+      "guides": []
+    },
+    {
+      "id": "c-it-fundamentals",
+      "title": "Earn CompTIA A+ or Network+",
+      "category": "credentials",
+      "competencies": {
+        "tech": 0.6,
+        "prof": 0.2
+      },
+      "baseWeight": 0.3,
+      "hours": 40,
+      "spanTerms": 2,
+      "window": {
+        "earliest": "1S",
+        "ideal": [
+          "2F",
+          "2S"
+        ],
+        "latest": "4F"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": [
+        "information-technology",
+        "information-systems",
+        "business-analytics-it",
+        "computer-science",
+        "electrical-computer-engineering",
+        "digital-studies"
+      ],
+      "resources": [
+        "comptia",
+        "cisco-netacad"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "Help desk and IT support employers screen entry-level applicants for A+ or Network+.",
+      "steps": [
+        "Pick A+ for help desk and support jobs or Network+ for networking roles, and read the exam objectives on CompTIA's site.",
+        "Work through a free video course and practice questions, such as Professor Messer's, a few hours a week.",
+        "Practice hands-on: set up a home network, build or repair a PC, or use Cisco Networking Academy labs.",
+        "Ask your school about student exam pricing, then schedule the exam once your practice scores are steady."
+      ],
+      "doneWhen": "You've passed A+ (both core exams) or Network+.",
+      "guides": [
+        "professor-messer"
+      ],
+      "minTermsLeft": 1
     },
     {
       "id": "a-cpa-plan",
@@ -4918,6 +5067,53 @@
       "guides": [],
       "minTermsLeft": 3,
       "findOnCampus": "your school's catalog listing of minors and certificates, and your academic advisor"
+    },
+    {
+      "id": "a-bridge-courses",
+      "title": "Map the courses your path needs that your major doesn't include",
+      "category": "academics",
+      "competencies": {
+        "csd": 0.5,
+        "crit": 0.2
+      },
+      "baseWeight": 0.8,
+      "hours": 3,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "1F",
+        "ideal": [
+          "1S",
+          "2F"
+        ],
+        "latest": "3S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": null,
+      "resources": [
+        "bls-ooh",
+        "onet"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "This path usually expects some courses or training your major doesn't include; knowing which ones lets you fit them in before you graduate.",
+      "steps": [
+        "Read the \"How to Become One\" section for this career in the Occupational Outlook Handbook, and the requirements of two or three programs or job postings you'd apply to.",
+        "List the courses, certificates, or training they ask for.",
+        "Check the list against your degree audit to see which ones your major already covers.",
+        "Meet your advisor to fit the rest in as electives, a minor, or a certificate, and put them in your semester plan.",
+        "If some won't fit before graduation, look up post-baccalaureate or certificate programs that offer them."
+      ],
+      "doneWhen": "You have a semester-by-semester list of the extra courses, checked with an advisor.",
+      "guides": [],
+      "minTermsLeft": 2,
+      "findOnCampus": "your academic advisor and your school's degree audit",
+      "bridgeOnly": true
     },
     {
       "id": "a-eagleton",

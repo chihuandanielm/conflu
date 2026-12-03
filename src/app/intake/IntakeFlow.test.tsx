@@ -59,6 +59,18 @@ describe("IntakeFlow", () => {
     expect(heading()).toBe("What do you study?");
   });
 
+  it("lists every path by area behind See all, and finds one by search", async () => {
+    render(<IntakeFlow onBuild={() => {}} startAt="track" initialAnswers={nb} />);
+    expect(screen.queryByText("Health care")).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: /See all paths/ }));
+    expect(screen.getByText("Health care")).toBeInTheDocument();
+    expect(screen.getByText(/Any path works from any major/)).toBeInTheDocument();
+    fireEvent.change(screen.getByRole("searchbox", { name: "Search paths" }), { target: { value: "veterinary" } });
+    expect(screen.getAllByRole("radio").map((r) => r.textContent)).toEqual([expect.stringMatching(/Veterinary medicine/), expect.stringMatching(/Still exploring/)]);
+    fireEvent.click(screen.getByRole("radio", { name: /Veterinary medicine/ })); advance(); await act(async () => {});
+    expect(saved().trackId).toBe("veterinary-medicine");
+  });
+
   it("asks the time frame right after the goal; number keys still pick on one-question screens", async () => {
     render(<IntakeFlow onBuild={() => {}} startAt="track" initialAnswers={nb} />);
     fireEvent.click(screen.getByRole("radio", { name: /Software engineering/ })); advance(); await act(async () => {});
