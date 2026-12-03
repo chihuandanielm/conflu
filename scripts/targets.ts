@@ -10,6 +10,9 @@ const offered = new Map((JSON.parse(readFileSync(new URL("../data/majors.json", 
   .map((m) => [m.id, new Set(Object.keys(m.offeredAt ?? {}))]));
 
 export const TARGETS = { ownPerPath: 15, oppThreeCards: 0.9, genericOnlyMax: 0.1, howtoTwoCards: 0.95, eventsPerAreaSeason: 1 };
+// What the data holds now (data 2026.12.03-6, 1,002 resources, every new one checked by search). The test keeps the data
+// from falling below these; raise them toward TARGETS as real resources are found, never by padding.
+export const FLOORS = { ownPerPath: 12, oppThreeCards: 0.7, genericOnlyMax: 0.14, howtoTwoCards: 0.95, eventsPerAreaSeason: 1 };
 const OPP_LANES = new Set(["experience", "applications", "network", "credentials"]);
 const HOWTO_LANES = new Set(["foundation", "presence", "academics", "skills"]);
 const OPP_TYPES = new Set(["internship", "employer_program", "pipeline_program", "research_program", "competition", "event", "conference",
@@ -46,7 +49,8 @@ export function measure(data: Dataset) {
       // they mean the student has nothing specific to apply to.
       if (OPP_LANES.has(it.lane)) { opp++; steps++; if (cards.length >= 3) opp3++;
         if (cards.every((r) => !r.paths && r.majors.includes("all") && GENERIC_TYPES.has(r.type))) genericOnly++; }
-      if (HOWTO_LANES.has(it.lane)) { howto++; if (cards.length >= 2) howto2++; }
+      // A how-to step's drawer shows its cards and its guides together.
+      if (HOWTO_LANES.has(it.lane)) { howto++; if (new Set([...cards.map((r) => r.id), ...(goal.get(it.goalId.split("@")[0]!)?.guides ?? [])]).size >= 2) howto2++; }
     }
   }
 

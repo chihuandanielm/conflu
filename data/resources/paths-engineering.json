@@ -1,0 +1,1987 @@
+{
+  "_about": "Resources for the career paths in engineering, added in phase 5 (docs/EXPANSION_PLAN.md). Resources with `paths` show only to students on those paths.",
+  "resources": [
+    {
+      "id": "rutgers-asme-student-section",
+      "name": "Rutgers ASME Student Section",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "mechanical-design",
+        "aerospace-defense-engineering"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "aerospace-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers chapter of the American Society of Mechanical Engineers; runs talks, projects and ASME student activities for mechanical and aerospace majors.",
+      "url": "https://rutgers.campuslabs.com/engage/organization/asme",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Already checked in V2.json round 1 (SOE student-organizations page lists ASME with this campuslabs link). No change."
+      },
+      "tags": []
+    },
+    {
+      "id": "sme-student-membership",
+      "name": "SME (Society of Manufacturing Engineers) student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "mechanical-design"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "industrial-engineering",
+        "packaging-engineering",
+        "aerospace-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership ($20 a year) in the Society of Manufacturing Engineers: member event rates, periodicals, and student chapters (Rutgers SOE lists one).",
+      "url": "https://www.sme.org/sme-membership/sme-membership-levels/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "sme.org membership-levels page: student rate $20/year for students in manufacturing-related programs; smenet.org ($35) is the mining society, not this one."
+      },
+      "tags": []
+    },
+    {
+      "id": "solidworks-cswa-academic",
+      "name": "SOLIDWORKS CSWA (Academic) certification",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "mechanical-design"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "aerospace-engineering",
+        "packaging-engineering",
+        "biomedical-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Certified SOLIDWORKS Associate exam for students: one 3-hour sitting or two 90-minute parts, free when your school is a SOLIDWORKS Academic Certification Provider.",
+      "url": "https://www.solidworks.com/sw/education/cad-certification-student-program.htm",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "solidworks.com academic certification pages: proctored CSWA-Academic via certification-provider schools, free there; 3 hours or 2x90 min. 'Student Edition includes exam credits' not confirmed, removed."
+      },
+      "tags": []
+    },
+    {
+      "id": "iise-lean-six-sigma-green-belt",
+      "name": "IISE Lean Six Sigma Green Belt (online, on demand)",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "mechanical-design",
+        "medical-devices-biotech",
+        "packaging-cpg",
+        "chemical-process-engineering"
+      ],
+      "majors": [
+        "industrial-engineering",
+        "mechanical-engineering",
+        "chemical-engineering",
+        "packaging-engineering",
+        "biomedical-engineering",
+        "supply-chain"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Self-paced Lean Six Sigma Green Belt course from the industrial engineers' society (3.5 CEUs; listed at $1,615 for members, $1,900 for others); pass IISE's exam for the certificate.",
+      "url": "https://iise.org/trainingcenter/details.aspx?id=35987",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "IISE Training Center course page in results lists Member $1,615 / Non-member $1,900 (undated); IISE also offers student-member discounts on some on-demand courses via chapter leaders."
+      },
+      "tags": []
+    },
+    {
+      "id": "iise-student-membership",
+      "name": "IISE student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "mechanical-design"
+      ],
+      "majors": [
+        "industrial-engineering",
+        "mechanical-engineering",
+        "supply-chain"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership in the Institute of Industrial and Systems Engineers ($44 a year) with discounts on IISE training such as Lean and Six Sigma courses.",
+      "url": "https://www.iise.org/Details/?id=560",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "iise.org/Details/?id=560 (IISE Membership) lists Student Membership $44*; join page says dues subject to change. Price kept, from the official page."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-solar-car",
+      "name": "Rutgers Solar Car team",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "mechanical-design",
+        "electrical-hardware-semiconductors"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "electrical-computer-engineering",
+        "aerospace-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student team that designs and builds a solar-powered race car to compete in Formula Sun Grand Prix and the American Solar Challenge.",
+      "url": "https://www.rusolarcar.com/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Listed on the SOE student organizations page and MAE student-experience page (fetched 2026-12-03); SOE news covers its Formula Sun Grand Prix entry. 'Project studio' detail was not confirmed, so removed from summary."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-vexu-robotics",
+      "name": "Rutgers VEXU Robotics Team (SCAR)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "mechanical-design",
+        "electrical-hardware-semiconductors"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "electrical-computer-engineering",
+        "computer-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "IEEE-run robotics team that designs, builds and programs robots for VEX U tournaments; open to all majors, meets in the IEEE lab.",
+      "url": "https://ieee.rutgers.edu/node/4",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ieee.rutgers.edu/node/4 VEXU page (meets in IEEE lab, all majors); ECE/SOE news: SCAR 22nd at 2025 VEX U World Championship."
+      },
+      "tags": []
+    },
+    {
+      "id": "asme-student-design-competition",
+      "name": "ASME Student Design Competition",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "mechanical-design"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "aerospace-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "ASME's yearly undergraduate team design-and-build challenge with a new problem each year, run at ASME E-Fests; students must be ASME student members.",
+      "url": "https://efests.asme.org/competitions/student-design-competition-(sdc)",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "efests.asme.org SDC page and AY25-26 rules on resources.asme.org in results; AY26-27 rules not yet posted. Competition runs every year at E-Fests."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-bmes-chapter",
+      "name": "Rutgers Biomedical Engineering Society (RUBMES)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "medical-devices-biotech"
+      ],
+      "majors": [
+        "biomedical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers student chapter of the Biomedical Engineering Society for BME majors: industry and research events and peer networking.",
+      "url": "https://sites.rutgers.edu/bmes/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student-organizations page (fetched) lists Rutgers Biomedical Engineering Society (RUBMES) at sites.rutgers.edu/bmes/."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-e-nable",
+      "name": "Rutgers e-NABLE",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "medical-devices-biotech"
+      ],
+      "majors": [
+        "biomedical-engineering",
+        "mechanical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student chapter of the e-NABLE volunteer network that designs and 3D-prints assistive hands and devices.",
+      "url": "https://www.instagram.com/ruenable/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Instagram @ruenable, linked as RU ENABLE from the School of Engineering student organizations page (soe.rutgers.edu/student-organizations) and the BME Student Experience page."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student organizations page fetched 2026-12-03 lists RU ENABLE with this Instagram link; no club page on a Rutgers domain found, so the social link stays."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-packaging-club",
+      "name": "Rutgers Packaging Club",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "packaging-cpg"
+      ],
+      "majors": [
+        "packaging-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student club for packaging engineering majors at Rutgers.",
+      "url": "https://www.instagram.com/rupackengclub/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Instagram @rupackengclub, linked from the School of Engineering student organizations page (soe.rutgers.edu/student-organizations)."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student organizations page fetched 2026-12-03 lists Rutgers Packaging Club with this Instagram link; no getINVOLVED or department page for the club found."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ieee-student-branch",
+      "name": "Rutgers IEEE Student Branch",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "electrical-hardware-semiconductors"
+      ],
+      "majors": [
+        "electrical-computer-engineering",
+        "computer-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers branch of IEEE; runs an IEEE lab, project teams such as VEXU robotics, and events for ECE students.",
+      "url": "https://ieee.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE page lists ieee.rutgers.edu; site shows VEXU robotics meeting in the IEEE lab; ECE news on 2025 VEXU World Championship ranking."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-7x24-exchange",
+      "name": "7x24 Exchange Rutgers chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "electrical-hardware-semiconductors"
+      ],
+      "majors": [
+        "electrical-computer-engineering",
+        "mechanical-engineering",
+        "civil-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student chapter of 7x24 Exchange, the industry group for data center and critical facility infrastructure.",
+      "url": "https://www.instagram.com/7x24_rutgers/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Instagram @7x24_rutgers, linked from the School of Engineering student organizations page (soe.rutgers.edu/student-organizations)."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student organizations page fetched 2026-12-03 lists 7x24 Exchange (under competition teams) with this Instagram link. Added n-professional-society: it is a student chapter of an industry association and that is a pathGoal of electrical-hardware-semiconductors."
+      },
+      "tags": []
+    },
+    {
+      "id": "ieee-yp-pe-guide",
+      "name": "IEEE Young Professionals PE licensure guide",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "IEEE Young Professionals guide to the four steps toward a PE license (degree, FE exam, supervised experience, PE exam), with a downloadable PDF.",
+      "url": "https://yp.ieee.org/pe-certification",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "yp.ieee.org/pe-certification ('PE Certification: Your Guide to Licensure') in results, with a V2 PDF dated October 2025."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-asce-student-chapter",
+      "name": "Rutgers ASCE student chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "civil-infrastructure-engineering"
+      ],
+      "majors": [
+        "civil-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers chapter of the American Society of Civil Engineers; also listed as a competition team (ASCE design competitions).",
+      "url": "https://www.instagram.com/ascerutgers/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Instagram @ascerutgers, linked from the School of Engineering student organizations page (soe.rutgers.edu/student-organizations)."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student organizations page fetched 2026-12-03 lists ASCE as both a competition team and a professional-society chapter with this Instagram link; no Rutgers-domain club page found."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-arema-chapter",
+      "name": "Rutgers AREMA student chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "civil-infrastructure-engineering"
+      ],
+      "majors": [
+        "civil-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers student chapter of the American Railway Engineering and Maintenance-of-Way Association, for students interested in rail.",
+      "url": "https://www.linkedin.com/company/rutgers-arema/",
+      "applyUrl": null,
+      "contact": {
+        "how": "LinkedIn page Rutgers AREMA, linked from the School of Engineering student organizations page (soe.rutgers.edu/student-organizations)."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student organizations page fetched 2026-12-03 lists AREMA with this LinkedIn link; no Rutgers-domain club page found."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ewb",
+      "name": "Engineers Without Borders Rutgers",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "civil-infrastructure-engineering"
+      ],
+      "majors": [
+        "civil-engineering",
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "chemical-engineering",
+        "electrical-computer-engineering",
+        "industrial-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student chapter that designs and builds water and infrastructure projects with partner communities.",
+      "url": "https://ewb-rutgers.com/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student-organizations page (fetched) lists Engineers Without Borders at ewb-rutgers.com. Majors listed lacked civil engineering though the card's path is civil; fixed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-engineers-in-action",
+      "name": "Engineers in Action Rutgers (formerly Bridges to Prosperity)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "civil-infrastructure-engineering"
+      ],
+      "majors": [
+        "civil-engineering",
+        "mechanical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student chapter that designs footbridges for isolated communities and travels to build them.",
+      "url": "https://b2p.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student-organizations page (fetched) lists Engineers in Action, formerly B2P, at b2p.rutgers.edu. No change."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-chi-epsilon",
+      "name": "Chi Epsilon (Rutgers chapter)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "civil-infrastructure-engineering"
+      ],
+      "majors": [
+        "civil-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Civil engineering honor society chapter at Rutgers; membership by invitation based on grades.",
+      "url": "https://xe.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student-organizations page (fetched) lists Chi Epsilon at xe.rutgers.edu. Chi Epsilon national rule elects juniors and seniors in the top third, so years 3-4."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-aiche-chapter",
+      "name": "Rutgers AIChE student chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "chemical-process-engineering"
+      ],
+      "majors": [
+        "chemical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers chapter of the American Institute of Chemical Engineers for chemical and biochemical engineering students.",
+      "url": "https://www.instagram.com/rutgersaiche/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Instagram @rutgersaiche, linked from the School of Engineering student organizations page; the Chemical and Biochemical Engineering department (cbe.rutgers.edu) also lists the chapter and its advisor."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student organizations page fetched 2026-12-03 lists AIChE with this Instagram link; CBE department page (cbe.rutgers.edu/node/143, not a lasting URL) lists the chapter."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-chem-e-car-team",
+      "name": "Rutgers Chem-E-Car team",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "chemical-process-engineering"
+      ],
+      "majors": [
+        "chemical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers team that builds a small car powered and stopped by chemical reactions for the AIChE Chem-E-Car competition.",
+      "url": "https://www.instagram.com/ruchemecar/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Instagram @ruchemecar, linked from the School of Engineering student organizations page (soe.rutgers.edu/student-organizations)."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student organizations page fetched 2026-12-03 lists Chem-E-Car (competition teams) with this Instagram link; no Rutgers-domain team page found."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-omega-chi-epsilon",
+      "name": "Omega Chi Epsilon (Rutgers chapter)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "chemical-process-engineering"
+      ],
+      "majors": [
+        "chemical-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers Beta Sigma chapter of the chemical engineering honor society; juniors and seniors with strong grades are invited, and members run resume critiques and plant tours.",
+      "url": "https://oxe.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "https://oxe.rutgers.edu pages (mission, membership benefits) indexed over https; Rutgers catalog says ChemE juniors and seniors are eligible for election."
+      },
+      "tags": []
+    },
+    {
+      "id": "aiche-salary-survey",
+      "name": "AIChE salary survey",
+      "type": "guide",
+      "scope": "national",
+      "paths": [
+        "chemical-process-engineering"
+      ],
+      "majors": [
+        "chemical-engineering"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "AIChE's survey of chemical engineer pay (2025 median $160,000; starting pay up 6%); full breakdowns by industry, job and region are for AIChE members.",
+      "url": "https://www.aiche.org/salary-survey",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "aiche.org/salary-survey is the lasting page; the 2025 results article in June 2025 CEP is the latest edition (survey runs every two years)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-aiaa-student-branch",
+      "name": "Rutgers AIAA student branch",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "aerospace-defense-engineering"
+      ],
+      "majors": [
+        "aerospace-engineering",
+        "mechanical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers branch of the American Institute of Aeronautics and Astronautics; umbrella for the rocket, aircraft, autonomy and flight-training divisions.",
+      "url": "https://aiaa.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE and MAE pages (fetched 2026-12-03) list aiaa.rutgers.edu with RPL, RU Airborne, RU Autonomous and RU Flight Training Club as AIAA divisions."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-rocket-propulsion-lab",
+      "name": "Rutgers Rocket Propulsion Lab (AIAA)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "aerospace-defense-engineering",
+        "mechanical-design"
+      ],
+      "majors": [
+        "aerospace-engineering",
+        "mechanical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "AIAA division team that designs, builds and launches rockets and competes in international rocket engineering competitions.",
+      "url": "https://aiaa.rutgers.edu/RPL/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "aiaa.rutgers.edu/RPL and SOE news: competes at the Spaceport America Cup / IREC every year; 2025 second place in its category."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ru-airborne",
+      "name": "RU Airborne (AIAA division)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "aerospace-defense-engineering"
+      ],
+      "majors": [
+        "aerospace-engineering",
+        "mechanical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "AIAA division at Rutgers that designs and builds a remote-controlled aircraft for the AIAA Design/Build/Fly competition.",
+      "url": "https://aiaa.rutgers.edu/ruairborne.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "MAE page lists it (fetched); AIAA Rutgers timeline: RU Airborne at AIAA DBF April 2022 (29th of 97). No newer result found."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ru-autonomous",
+      "name": "RU Autonomous (AIAA division)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "aerospace-defense-engineering"
+      ],
+      "majors": [
+        "aerospace-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "AIAA division at Rutgers that builds autonomous drones for the Student Unmanned Aerial Systems (SUAS) competition.",
+      "url": "https://aiaa.rutgers.edu/ruautonomous.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "MAE page lists it (fetched); AIAA Rutgers timeline: SUAS June 2022 (25th of 71). No newer result found."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-star",
+      "name": "Space Technology Association of Rutgers (STAR)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "aerospace-defense-engineering"
+      ],
+      "majors": [
+        "aerospace-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student space group (a SEDS chapter) open to all majors, building a CubeSat satellite, weather balloon payloads and a ground station.",
+      "url": "https://star.soe.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "star.soe.rutgers.edu (linked from MAE page, fetched) describes a SEDS chapter with CubeSat (SPICEsat), weather balloon and ground station projects, all majors. SOE page lists it under competition teams with no link."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-flight-training-club",
+      "name": "RU Flight Training Club (AIAA division)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "aerospace-defense-engineering"
+      ],
+      "majors": [
+        "aerospace-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "AIAA division at Rutgers for students interested in learning to fly.",
+      "url": "https://aiaa.rutgers.edu/ruftc.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "MAE student-experience page (fetched 2026-12-03) lists RU Flight Training Club (AIAA division) with this link."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-cbe-coops-internships",
+      "name": "Rutgers Chemical and Biochemical Engineering co-ops and internships",
+      "type": "co_op",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "chemical-process-engineering"
+      ],
+      "majors": [
+        "chemical-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "CBE rules for credit: a 12-week full-time internship earns 3 credits and a six-month co-op 6; needs a 2.5 GPA, the undergraduate director's approval, a report and a supervisor evaluation.",
+      "url": "https://cbe.rutgers.edu/undergraduate-academics/co-ops-and-internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "cbe.rutgers.edu/undergraduate-academics/co-ops-and-internships in results (the student-experience URL did not appear): 14:155:495 internship 3 credits = 12 weeks full time, co-op 496/497 six months, 2.5 GPA, max 6 credits."
+      },
+      "tags": []
+    },
+    {
+      "id": "ispe-student-membership",
+      "name": "ISPE student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "chemical-process-engineering",
+        "medical-devices-biotech"
+      ],
+      "majors": [
+        "chemical-engineering",
+        "biomedical-engineering",
+        "mechanical-engineering",
+        "pharmacy",
+        "biotechnology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership (US$29 a year) in the International Society for Pharmaceutical Engineering: its magazine, student poster and hackathon events, and local chapters.",
+      "url": "https://ispe.org/membership/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ispe.org join page lists student membership at US$29/year; a 'free student membership application' page also exists, so a free route may be offered at times."
+      },
+      "tags": []
+    },
+    {
+      "id": "aiche-cheme-cube",
+      "name": "AIChE ChemE Cube competition",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "chemical-process-engineering"
+      ],
+      "majors": [
+        "chemical-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "Undergraduate teams design, build and run a chemical process inside a one-foot cube to a yearly problem statement; finals at the AIChE Annual Student Conference.",
+      "url": "https://rapid.aiche.org/education-workforce-development/cheme-cube-competition",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "rapid.aiche.org ChemE Cube page; 2026 problem statement released Feb 2026, finals Nov 8-9, 2026 at the AIChE Annual Student Conference (Minneapolis). 2027 statement expected around February 2027."
+      },
+      "tags": []
+    },
+    {
+      "id": "basf-early-career",
+      "name": "BASF early career programs (US)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "chemical-process-engineering"
+      ],
+      "majors": [
+        "chemical-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering",
+        "industrial-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "BASF's US student page for summer internships and development programs; HQ is in Florham Park, NJ, with 10-12 week chemical engineering intern roles (3.2 GPA in the 2026 posting).",
+      "url": "https://www.basf.com/us/en/careers/grow-at-basf/early-career",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "BASF US early career page; Summer 2026 PDP Chemical Engineering internship posting (Florham Park, 10-12 weeks, 3.2 minimum GPA) in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "dow-students",
+      "name": "Dow student internships and co-ops",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "chemical-process-engineering"
+      ],
+      "majors": [
+        "chemical-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Dow's student careers page for US internships and alternating-term co-ops in operations, process and R&D for engineering majors.",
+      "url": "https://corporate.dow.com/en-us/careers/students.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "corporate.dow.com students page and 2025-2026 US Operations Intern/Co-op postings (alternating term co-ops, chem/mech/civil/materials) in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "exxonmobil-internships",
+      "name": "ExxonMobil U.S. internships and co-ops",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "chemical-process-engineering"
+      ],
+      "majors": [
+        "chemical-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering",
+        "civil-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": "August to November",
+      "summary": "ExxonMobil engineering internships (about 3 months) and co-ops (4-5 months); most recruiting runs August to November.",
+      "url": "https://corporate.exxonmobil.com/careers/internship-opportunities",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ExxonMobil U.S. internship opportunities page: internships ~3 months, co-ops 4-5 months, most recruiting August-November; current campus postings on jobs.exxonmobil.com."
+      },
+      "tags": []
+    },
+    {
+      "id": "winlab-summer-internship",
+      "name": "WINLAB Summer Internship (Rutgers)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "electrical-hardware-semiconductors"
+      ],
+      "majors": [
+        "electrical-computer-engineering",
+        "computer-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "mid-April",
+      "summary": "Ten-week summer research internship in wireless networking at Rutgers WINLAB; some full-time interns get a stipend; projects shown at an August open house.",
+      "url": "https://winlab.rutgers.edu/prospective-students/summer-internship",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "WINLAB summer internship page: 2026 applications due April 12, May 26-Aug 6; modest stipend for some full-time interns; about 15-20 undergraduates a year. 2027 dates not posted yet."
+      },
+      "tags": []
+    },
+    {
+      "id": "ieee-pes-scholarship-plus",
+      "name": "IEEE PES Scholarship Plus",
+      "type": "scholarship",
+      "scope": "national",
+      "paths": [
+        "electrical-hardware-semiconductors"
+      ],
+      "majors": [
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "scholarship",
+      "season": "spring",
+      "typicalDeadline": "April 30",
+      "summary": "Renewable scholarship (up to $10,000 over three years) for US and Canadian undergraduates headed for power and energy engineering, with industry experience offered to recipients.",
+      "url": "https://ieee-pes.org/membership-chapters/pes-scholarship-plus-initiative/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ieee-pes.org Scholarship Plus pages: up to $10,000 per scholar ($3,000, $3,000, $4,000); 2026-27 cycle opened Jan 20 and closed April 30, 2026; US/Canadian citizens or US permanent residents."
+      },
+      "tags": []
+    },
+    {
+      "id": "nokia-us-early-careers",
+      "name": "Nokia and Bell Labs early careers (US)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "electrical-hardware-semiconductors"
+      ],
+      "majors": [
+        "electrical-computer-engineering",
+        "computer-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Nokia US student page: 10-week summer internships and 4-18 month co-ops, with Bell Labs research roles in Murray Hill, NJ.",
+      "url": "https://www.nokia.com/careers/our-locations/united-states/students-and-graduates/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Nokia US early careers page: 10-week summer internships, co-ops 4-18 months, apply 4-6 months ahead; Bell Labs Murray Hill co-op and intern postings in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "pseg-internships",
+      "name": "PSEG internships and co-ops",
+      "type": "employer_program",
+      "scope": "new_jersey",
+      "paths": [
+        "electrical-hardware-semiconductors",
+        "civil-infrastructure-engineering"
+      ],
+      "majors": [
+        "electrical-computer-engineering",
+        "civil-engineering",
+        "mechanical-engineering",
+        "industrial-engineering",
+        "chemical-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "spring",
+      "typicalDeadline": "January to May",
+      "summary": "NJ utility hiring paid summer technical interns and co-ops in electric transmission and distribution, nuclear, and asset management.",
+      "url": "https://jobs.pseg.com/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Summer 2026 PSEG technical intern postings (electric T&D, nuclear, asset management; 10-12 weeks paid) and Summer 2027 staff intern postings in results; jobs.pseg.com itself did not appear. Co-ops not confirmed."
+      },
+      "tags": []
+    },
+    {
+      "id": "analog-devices-internships",
+      "name": "Analog Devices internships and co-ops",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "electrical-hardware-semiconductors"
+      ],
+      "majors": [
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Paid 12-14 week internships and 6-12 month co-ops in analog and RF design, test, and embedded systems at a chip company.",
+      "url": "https://www.analog.com/en/careers/student-resources.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "analog.com student resources page: paid 12-14 week internships and 6-12 month co-ops; a Nov 2026 third-party guide says current open co-op/intern roles are mostly outside the US (not confirmed on ADI's site)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-hkn",
+      "name": "IEEE-Eta Kappa Nu, Rutgers Gamma Epsilon chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "electrical-hardware-semiconductors"
+      ],
+      "majors": [
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers Gamma Epsilon chapter of the ECE honor society; top-ranked ECE students are invited, and members run tutoring and academic support.",
+      "url": "https://hkn.ieee.org/hkn-chapters/all-chapters/gamma-epsilon-chapter",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "hkn.ieee.org Gamma Epsilon chapter page (Rutgers) in results; SOE page lists Eta Kappa Nu without a link. Membership by invitation."
+      },
+      "tags": []
+    },
+    {
+      "id": "ite-student-membership",
+      "name": "ITE student membership (Institute of Transportation Engineers)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "civil-infrastructure-engineering"
+      ],
+      "majors": [
+        "civil-engineering",
+        "urban-planning-design"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free ITE membership for full-time students: the traffic and transportation engineering society, with student chapters and district events.",
+      "url": "https://ite.org/membership/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ite.org/membership/students: membership free for full-time undergraduate and graduate students."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-cait",
+      "name": "Rutgers CAIT (Center for Advanced Infrastructure and Transportation)",
+      "type": "lab_or_center",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "civil-infrastructure-engineering"
+      ],
+      "majors": [
+        "civil-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "USDOT university transportation center at Rutgers with a pavement lab; hires undergraduates as hourly interns and research assistants (openings posted on the Rutgers job site).",
+      "url": "https://cait.rutgers.edu/about/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "CAIT about page (scout's search) plus a 2026 Rutgers posting 'Intern - Engineering CAIT' (temporary hourly, closed June 15, 2026). The '125 RAs a year across the consortium' figure is not repeated in the summary since it counts other schools."
+      },
+      "tags": []
+    },
+    {
+      "id": "panynj-summer-internships",
+      "name": "Port Authority of NY and NJ summer internships",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "civil-infrastructure-engineering"
+      ],
+      "majors": [
+        "civil-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering",
+        "urban-planning-design"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "applications open November-December",
+      "summary": "Paid 12-week summer internships in engineering, traffic, construction and project management at Port Authority airports, bridges and terminals.",
+      "url": "https://jobs.jobvite.com/panynj/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Port Authority Jobvite board has a '2027 Summer Internship Program' interest form: applications open Nov/Dec 2026, program starts late May/early June 2027, about 12 weeks; past engineering intern postings need engineering majors, some a driver's license."
+      },
+      "tags": []
+    },
+    {
+      "id": "njdot-summer-student-jobs",
+      "name": "NJDOT summer student employment",
+      "type": "job",
+      "scope": "new_jersey",
+      "paths": [
+        "civil-infrastructure-engineering"
+      ],
+      "majors": [
+        "civil-engineering"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "NJ Department of Transportation hires enrolled college students for hourly summer work; engineering postings have favored third-year civil engineering majors. No visa sponsorship.",
+      "url": "https://www.state.nj.us/transportation/about/employ/openings.shtm",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Summer 2026 NJDOT hourly college-student posting (Handshake) and 2024 civil engineering summer posting (civil majors, third-years preferred) in results. Job postings now live under nj.gov/transportation/careers/; the openings.shtm URL did not appear, so the lead may want to swap it once that page is confirmed. $22/hour figure was a different posting, removed."
+      },
+      "tags": []
+    },
+    {
+      "id": "nibib-debut-challenge",
+      "name": "NIH DEBUT Challenge (Design by Biomedical Undergraduate Teams)",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "medical-devices-biotech"
+      ],
+      "majors": [
+        "biomedical-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "spring",
+      "typicalDeadline": "early June",
+      "summary": "NIH prize for undergraduate teams of 3-8 that design a medical device or health technology; NIBIB prizes of $20,000, $15,000 and $10,000, awarded at the BMES meeting.",
+      "url": "https://www.nibib.nih.gov/programs/division-interdisciplinary-training-didt/debut",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "NIBIB DEBUT page and nih.gov 2026 challenge page: 2026 closed June 5, 2026, $170,000 total; award ceremony Oct 2026 at BMES. 2027 call not yet posted; runs yearly."
+      },
+      "tags": []
+    },
+    {
+      "id": "bd-early-talent",
+      "name": "BD early talent internships",
+      "type": "employer_program",
+      "scope": "new_jersey",
+      "paths": [
+        "medical-devices-biotech"
+      ],
+      "majors": [
+        "biomedical-engineering",
+        "mechanical-engineering",
+        "industrial-engineering",
+        "supply-chain",
+        "biological-sciences"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": null,
+      "summary": "Medical device maker based in Franklin Lakes, NJ: 10-12 week summer internships in quality engineering, supply chain and technology, leading to development programs.",
+      "url": "https://jobs.bd.com/early-talent",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "jobs.bd.com 2027 summer internships in Franklin Lakes: Quality Engineering Development Program (must have finished junior year, start June 7, 2027), Edge TDS (graduating Dec 2026-June 2027, 10 weeks), FLDP. So years 3-4."
+      },
+      "tags": []
+    },
+    {
+      "id": "njsgc-summer-internships",
+      "name": "NJ Space Grant Consortium undergraduate summer internships",
+      "type": "research_program",
+      "scope": "new_jersey",
+      "paths": [
+        "aerospace-defense-engineering"
+      ],
+      "majors": [
+        "aerospace-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "us-citizen"
+      ],
+      "interests": [],
+      "pay": "stipend",
+      "season": "spring",
+      "typicalDeadline": "early March",
+      "summary": "NASA-funded 10-week research internships at NJ universities paying $5,000 for US citizens at NJ four-year schools; ends with a student conference.",
+      "url": "https://njsgc.rutgers.edu/student-opportunities",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "njsgc.rutgers.edu: 2026 summer internships closed (deadline March 2, 2026); 10 weeks, $500/week ($5,000); four-year NJ schools, US citizens only. 2027 call not posted."
+      },
+      "tags": []
+    },
+    {
+      "id": "brooke-owens-fellowship",
+      "name": "Brooke Owens Fellowship",
+      "type": "fellowship",
+      "scope": "national",
+      "paths": [
+        "aerospace-defense-engineering"
+      ],
+      "majors": [
+        "aerospace-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "women",
+        "nonbinary"
+      ],
+      "interests": [],
+      "pay": null,
+      "season": "fall",
+      "typicalDeadline": "early October",
+      "summary": "Aerospace fellowship for undergraduate women and gender minorities after their first year: mentoring, a summer cohort, and help landing an aerospace internship.",
+      "url": "https://www.brookeowensfellowship.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "brookeowensfellowship.org/apply: Class of 2027 application closed (ran Sept 1-Oct 4, 2026); summer cohort, summit, internship support not guaranteed."
+      },
+      "tags": []
+    },
+    {
+      "id": "patti-grace-smith-fellowship",
+      "name": "Patti Grace Smith Fellowship",
+      "type": "fellowship",
+      "scope": "national",
+      "paths": [
+        "aerospace-defense-engineering"
+      ],
+      "majors": [
+        "aerospace-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "black"
+      ],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": "early October",
+      "summary": "Fellowship for Black undergraduates entering aerospace: paid summer internships with aerospace companies, mentoring and a leadership summit.",
+      "url": "https://www.pgsfellowship.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "pgsfellowship.org/apply: due Sunday October 4 (2026); paid summer internships with aerospace companies; bachelor's or associate's students."
+      },
+      "tags": []
+    }
+  ]
+}

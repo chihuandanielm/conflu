@@ -1,0 +1,1458 @@
+{
+  "_about": "Resources for the career paths in law, government, and public service, added in phase 5 (docs/EXPANSION_PLAN.md). Resources with `paths` show only to students on those paths.",
+  "resources": [
+    {
+      "id": "spaa-ba-internships",
+      "name": "SPAA Undergraduate Service-Learning Internship (Rutgers–Newark)",
+      "type": "internship",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "nonprofit-public-management",
+        "government-policy"
+      ],
+      "majors": [
+        "public-administration",
+        "public-policy",
+        "political-science"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "public-service",
+        "nonprofit"
+      ],
+      "pay": "credit",
+      "season": "year-round",
+      "typicalDeadline": "April 15 for summer",
+      "summary": "Credit-bearing 150-hour internship for SPAA public and nonprofit administration students at government and nonprofit sites in Newark.",
+      "url": "https://spaa.newark.rutgers.edu/internships",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SPAA internships page, BA service-learning guidelines (150 hours, term deadlines), 2024 syllabus for 40:834:430 (4 credits, 150 hours) and the current Newark catalog in results; course runs each term."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-bcwep",
+      "name": "Baccalaureate Child Welfare Education Program (BCWEP)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb",
+        "camden"
+      ],
+      "paths": [
+        "social-work-practice"
+      ],
+      "majors": [
+        "social-work"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "tuition",
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "NJ DCF traineeship for BASW seniors: covers a year of tuition and fees plus a stipend, with a child welfare practicum and a job commitment at DCF.",
+      "url": "https://stockton.edu/child-welfare-education-institute/bcwep/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Stockton BCWEP pages (application, FAQ) and the Rutgers SSW BCWEP brochure in results; electronic application with 2026-27 info sessions; Rutgers BASW questions go to undergradssw@ssw.rutgers.edu."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ssw-practicum",
+      "name": "Rutgers School of Social Work Office of Practicum Learning",
+      "type": "credit_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb",
+        "camden"
+      ],
+      "paths": [
+        "social-work-practice"
+      ],
+      "majors": [
+        "social-work"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Arranges the BASW practicum (field placement) with about 900 partner agencies; the newest BASW handbook covers the rules.",
+      "url": "https://socialwork.rutgers.edu/academics/field-education",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers SSW page 'Office of Practicum Learning' (field renamed practicum); BASW handbook 2025-2027 posted Dec 2025."
+      },
+      "tags": []
+    },
+    {
+      "id": "naswnj-annual-conference",
+      "name": "NASW-NJ Annual Conference and Student Summit",
+      "type": "conference",
+      "scope": "new_jersey",
+      "paths": [
+        "social-work-practice"
+      ],
+      "majors": [
+        "social-work",
+        "psychology",
+        "sociology",
+        "womens-gender-studies"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "early April",
+      "summary": "Statewide social work conference each spring in Atlantic City with a student summit; students pay a reduced registration fee (amount posted on the NASW-NJ page each year).",
+      "url": "https://naswnj.socialworkers.org/events/annual-conference",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "NASW-NJ annual conference page in results; 2026 ran April 26-28 at Hard Rock Atlantic City; student fee amount not shown in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "nabsw",
+      "name": "National Association of Black Social Workers (NABSW)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "social-work-practice"
+      ],
+      "majors": [
+        "social-work",
+        "psychology",
+        "sociology",
+        "womens-gender-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "black"
+      ],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Professional association for Black social workers with student chapters and a discounted student membership (dues vary by chapter); runs an annual national conference.",
+      "url": "https://nabsw.org/join-chapter",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "nabsw.org Join a Chapter page in results: student chapter dues vary by chapter; no mentoring program confirmed, so n-mentor dropped."
+      },
+      "tags": []
+    },
+    {
+      "id": "casa-nj",
+      "name": "CASA of New Jersey (Court Appointed Special Advocates)",
+      "type": "volunteer",
+      "scope": "new_jersey",
+      "paths": [
+        "social-work-practice",
+        "corrections-probation"
+      ],
+      "majors": [
+        "social-work",
+        "psychology",
+        "sociology",
+        "womens-gender-studies",
+        "criminal-justice"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "unpaid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Volunteers 21 and older are trained (about 30-40 hours) and sworn in to advocate in court for a child in foster care in their county.",
+      "url": "https://casaofnj.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "County CASA postings (Middlesex, Passaic/Union, Somerset/Hunterdon/Warren, South Central NJ) in results: age 21, background check, 36-40 hours training, about 15 hours a month. casaofnj.org itself not in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "caring-contact-crisis-line",
+      "name": "Caring Contact crisis line volunteer (formerly CONTACT We Care)",
+      "type": "volunteer",
+      "scope": "new_jersey",
+      "paths": [
+        "social-work-practice"
+      ],
+      "majors": [
+        "social-work",
+        "psychology",
+        "sociology",
+        "womens-gender-studies"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "unpaid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Westfield, NJ crisis and suicide-prevention line for volunteers 21 and older; training runs twice a year (weekly evenings plus a weekend) and a training fee applies.",
+      "url": "https://www.caringcontact.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Caring Contact listings (Idealist, Patch) in results: training twice a year, 9 weeks of evenings plus one weekend, minimum age 21, background check; a listing shows a training fee. Apply at caringcontact.org."
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-dcf-internship",
+      "name": "NJ Department of Children and Families Student Internship Program",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "social-work-practice",
+        "government-policy",
+        "nonprofit-public-management"
+      ],
+      "majors": [
+        "social-work",
+        "psychology",
+        "sociology",
+        "womens-gender-studies",
+        "public-policy",
+        "public-administration",
+        "political-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "unpaid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "State child welfare agency's internship program; send a resume and the inquiry form to the internship office to be matched to a DCF office.",
+      "url": "https://www.nj.gov/dcf/about/employment/internship",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "nj.gov/dcf internship page and student inquiry form in results: unpaid; students submit the form and email a resume to internship.inquiry@dcf.nj.gov."
+      },
+      "tags": []
+    },
+    {
+      "id": "cswe-annual-conference",
+      "name": "CSWE Annual Conference (formerly Annual Program Meeting)",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "social-work-practice"
+      ],
+      "majors": [
+        "social-work",
+        "psychology",
+        "sociology",
+        "womens-gender-studies"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "early September",
+      "summary": "National social work education conference each October; students register at reduced student rates with proof of enrollment in an accredited program.",
+      "url": "https://www.cswe.org/annual-conference",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "cswe.org annual conference and registration category pages in results (2026 Atlanta, Oct 22-25); 2027 student rates not posted, so the amount was removed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ssw-msw-apply",
+      "name": "Rutgers MSW programs (including advanced standing)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "all"
+      ],
+      "paths": [
+        "social-work-practice"
+      ],
+      "majors": [
+        "social-work",
+        "psychology",
+        "sociology",
+        "womens-gender-studies"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "tuition",
+      "season": "spring",
+      "typicalDeadline": "February 15 (priority)",
+      "summary": "Rutgers MSW application page; BASW graduates can apply for advanced standing, with a February 15 priority deadline.",
+      "url": "https://socialwork.rutgers.edu/admissions/msw/apply",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "socialwork.rutgers.edu MSW apply page in results: Feb 15 priority deadline for traditional, online and intensive weekend advanced standing programs (2027 cycle); later applications may be considered."
+      },
+      "tags": []
+    },
+    {
+      "id": "njnonprofits-job-listings",
+      "name": "NJ Center for Nonprofits job listings",
+      "type": "job_board",
+      "scope": "new_jersey",
+      "paths": [
+        "nonprofit-public-management"
+      ],
+      "majors": [
+        "public-administration",
+        "public-policy",
+        "social-work",
+        "political-science",
+        "leadership-management"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Job and internship board of New Jersey's statewide nonprofit association, where NJ nonprofits post openings.",
+      "url": "https://www.njnonprofits.org/joblistings",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "NJ Center for Nonprofits (Mercerville) job listings page referenced in results; Center's annual conference is sponsored by Rutgers SPAA."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-spaa-ba-internship",
+      "name": "Rutgers–Newark SPAA BA service-learning internship",
+      "type": "credit_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "nonprofit-public-management"
+      ],
+      "majors": [
+        "public-administration",
+        "public-policy",
+        "political-science"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": "Aug 15 / Dec 1 / Apr 15",
+      "summary": "For-credit internship with a seminar at Newark-area government and nonprofit offices; apply by Aug 15 (fall), Dec 1 (spring), or Apr 15 (summer).",
+      "url": "https://spaa.newark.rutgers.edu/ba",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "spaa.newark.rutgers.edu BA and internship contract guidelines in results: Aug 15 (fall), Dec 1 (spring), Apr 15 (summer). The online BA page lists different dates, so these apply to the in-person BA."
+      },
+      "tags": []
+    },
+    {
+      "id": "aspa-annual-conference",
+      "name": "ASPA Annual Conference (American Society for Public Administration)",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "nonprofit-public-management",
+        "government-policy"
+      ],
+      "majors": [
+        "public-administration",
+        "public-policy",
+        "social-work",
+        "political-science",
+        "leadership-management"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "early April",
+      "summary": "National public administration conference, April 9-13, 2027 in New Orleans; students present and attend at a reduced student registration fee.",
+      "url": "https://aspanet.secure-platform.com/a/page/Conference27",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ASPA Conference27 page in results: April 9-13, 2027, New Orleans; fee amounts not shown in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "public-allies",
+      "name": "Public Allies (paid AmeriCorps apprenticeships)",
+      "type": "service_program",
+      "scope": "national",
+      "paths": [
+        "nonprofit-public-management"
+      ],
+      "majors": [
+        "public-administration",
+        "public-policy",
+        "social-work",
+        "political-science",
+        "leadership-management"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Paid AmeriCorps apprenticeship placing young leaders at nonprofit host organizations, with leadership training; 288 slots nationwide.",
+      "url": "https://publicallies.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "publicallies.org and the $6.6M AmeriCorps grant release (288 paid apprenticeships) in results; 10-month program; sites set their own start dates. No NJ site confirmed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rupd-community-service-officer",
+      "name": "Rutgers University Police Community Service Officer (CSO) jobs",
+      "type": "job",
+      "scope": "rutgers",
+      "campuses": [
+        "all"
+      ],
+      "paths": [
+        "federal-law-enforcement",
+        "corrections-probation"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Paid campus job for full-time students (12+ credits): uniformed, unarmed patrol and event and building security for RUPD after a background check; Camden adds a 40-hour training course.",
+      "url": "https://success.rutgers.edu/resource/employment-opportunities-rutgers-police",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ipo.rutgers.edu CSO application pages for New Brunswick, Newark and Camden in results; openings post on the UHR site only when hiring. success.rutgers.edu URL not itself seen; ipo.rutgers.edu/publicsafety/rupd-cso-application-nb is an alternative."
+      },
+      "tags": []
+    },
+    {
+      "id": "asc-annual-meeting",
+      "name": "American Society of Criminology Annual Meeting",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "federal-law-enforcement",
+        "corrections-probation"
+      ],
+      "majors": [
+        "criminal-justice",
+        "political-science",
+        "sociology",
+        "psychology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "early October (pre-registration)",
+      "summary": "Largest criminology conference, each November; students register at student rates (2026: $115 members, $175 non-members) and can enter the student paper competition.",
+      "url": "https://asc41.org/events/asc-annual-meeting/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "asc41.org meeting page in results: 2026 meeting Nov 18-21, Chicago; a third-party listing puts 2027 at Nov 17-20, Dallas (not yet on ASC site)."
+      },
+      "tags": []
+    },
+    {
+      "id": "critical-language-scholarship",
+      "name": "Critical Language Scholarship (CLS)",
+      "type": "scholarship",
+      "scope": "national",
+      "paths": [
+        "federal-law-enforcement",
+        "corrections-probation",
+        "government-policy"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "us-citizen"
+      ],
+      "interests": [],
+      "pay": "scholarship",
+      "season": "fall",
+      "typicalDeadline": "mid-November",
+      "summary": "Fully funded U.S. State Department summer language institute abroad for U.S. citizen undergrads in languages such as Arabic, Chinese, Korean, Persian, and Russian.",
+      "url": "https://clscholarship.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Several university fellowship pages confirm the Summer 2027 deadline Nov 17, 2026 (8 pm ET) and clscholarship.org as the official site; U.S. citizens enrolled in U.S. degree programs."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-cj-job-postings",
+      "name": "Rutgers Criminal Justice program job and internship postings",
+      "type": "job_board",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "federal-law-enforcement",
+        "corrections-probation"
+      ],
+      "majors": [
+        "criminal-justice",
+        "sociology",
+        "psychology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The New Brunswick Criminal Justice program's list of current internships and jobs in policing, courts, corrections, and justice nonprofits.",
+      "url": "https://crimjust.rutgers.edu/careers-internships/job-postings",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "crimjust.rutgers.edu careers-internships job-postings and internship-postings pages in results (RUPD CSO, NJ courts, parole board, etc.); listings may be stale, so treat as a list to check."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-criminal-justice-organization",
+      "name": "Criminal Justice Organization (Rutgers–New Brunswick)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "federal-law-enforcement",
+        "corrections-probation"
+      ],
+      "majors": [
+        "criminal-justice",
+        "political-science",
+        "sociology",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Main student group for criminal justice majors and anyone interested in the field; hosts speakers and events.",
+      "url": "https://crimjust.rutgers.edu/academics/program-info/student-organizations/571-criminal-justice-organization",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "crimjust.rutgers.edu / nbcjm.rutgers.edu CJO page in results: main group for CJ majors, speakers, internship info, exam study groups. Officer list on the page is old (2019-20)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-criminal-justice-club",
+      "name": "Criminal Justice Club (Rutgers–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "federal-law-enforcement",
+        "corrections-probation"
+      ],
+      "majors": [
+        "criminal-justice",
+        "political-science",
+        "sociology",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark student club about criminal justice careers, open to all Newark students; join on RaiderLink.",
+      "url": "https://raiderlink.newark.rutgers.edu/CJC/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "raiderlink.newark.rutgers.edu/CJC in results: open to all Rutgers–Newark students, current president listed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-alpha-phi-sigma",
+      "name": "Alpha Phi Sigma criminal justice honor society (Rutgers–Newark)",
+      "type": "professional_org",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "federal-law-enforcement",
+        "corrections-probation"
+      ],
+      "majors": [
+        "criminal-justice"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers School of Criminal Justice chapter of the national criminal justice honor society, for students with qualifying grades; one-time national fee of $85 (2025 policy) plus any chapter dues.",
+      "url": "https://rscj.newark.rutgers.edu/undergraduate/alpha-phi-sigma/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "rscj.newark.rutgers.edu Alpha Phi Sigma page in results; Alpha Phi Sigma chapter policy (Dec 2025) sets an $85 one-time student fee."
+      },
+      "tags": []
+    },
+    {
+      "id": "secret-service-student-programs",
+      "name": "U.S. Secret Service student employment (internships and Student Volunteer Program)",
+      "type": "federal_program",
+      "scope": "national",
+      "paths": [
+        "federal-law-enforcement"
+      ],
+      "majors": [
+        "criminal-justice",
+        "political-science",
+        "sociology",
+        "psychology",
+        "information-technology",
+        "accounting"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "us-citizen"
+      ],
+      "interests": [],
+      "pay": "unpaid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Secret Service's unpaid Student Volunteer Program in field offices plus some paid summer internships, all posted on USAJOBS; a background check is required.",
+      "url": "https://secretservice.gov/careers/student-employment/opportunities",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "secretservice.gov student employment page and current USAJOBS postings in results (Student Volunteer, paid summer internship, student trainee)."
+      },
+      "tags": []
+    },
+    {
+      "id": "njrc-summer-internship",
+      "name": "New Jersey Reentry Corporation internships",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "corrections-probation",
+        "social-work-practice"
+      ],
+      "majors": [
+        "criminal-justice",
+        "psychology",
+        "sociology",
+        "social-work"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Paid summer and semester internships (including outreach roles) at the statewide nonprofit that serves people leaving jails, prisons, and treatment.",
+      "url": "https://njreentry.org/paid-summer-internship-program/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "njreentry.org Summer Internship Program page with application in results; Rowan 2026 provider form lists spring and summer 2026 slots. Pay not shown in results beyond the page URL ('paid summer internship program')."
+      },
+      "tags": []
+    },
+    {
+      "id": "aca-student-membership",
+      "name": "American Correctional Association student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "corrections-probation"
+      ],
+      "majors": [
+        "criminal-justice",
+        "psychology",
+        "sociology",
+        "social-work"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Corrections professional association; student membership ($10 a year) is for full-time students not working in corrections, and its conferences have student poster sessions and awards.",
+      "url": "https://www.aca.org/departments/membership",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "aca.org membership page in results: 1-year student membership $10. $99 is the 3-year regular or 1-year academic-professional rate, not the student rate."
+      },
+      "tags": []
+    },
+    {
+      "id": "njdoc-volunteer-services",
+      "name": "NJ Department of Corrections Office of Volunteer Services",
+      "type": "volunteer",
+      "scope": "new_jersey",
+      "paths": [
+        "corrections-probation"
+      ],
+      "majors": [
+        "criminal-justice",
+        "psychology",
+        "sociology",
+        "social-work"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "unpaid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How to volunteer inside New Jersey state prisons (education, mentoring, faith and reentry programs) after DOC screening and orientation.",
+      "url": "https://www.nj.gov/corrections/pages/OfficeVolunteerServices.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "nj.gov/corrections Office of Volunteer Services page, Form 450-I (rev. 2022) and 2022 volunteer handbook in results: screening, background check, orientation and training."
+      },
+      "tags": []
+    },
+    {
+      "id": "lsac-law-school-forums",
+      "name": "LSAC Law School Forums",
+      "type": "event",
+      "scope": "national",
+      "paths": [
+        "law-school"
+      ],
+      "majors": [
+        "political-science",
+        "criminal-justice",
+        "economics",
+        "communication",
+        "english",
+        "history",
+        "philosophy",
+        "public-policy"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "register a few days before each forum",
+      "summary": "Free LSAC recruiting fairs (in-person, including New York, and digital) where you meet admissions staff from many law schools and attend workshops.",
+      "url": "https://www.lsac.org/lawschoolforums",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "lsac.org 2026-2027 forums pages in results: New York in-person Oct 16-17, 2026; digital JD forums Oct 13, Nov 18, Feb 4, 2027; free with an LSAC account."
+      },
+      "tags": []
+    },
+    {
+      "id": "trials-program",
+      "name": "TRIALS (Harvard Law, NYU Law and Advantage Testing Foundation)",
+      "type": "pipeline_program",
+      "scope": "national",
+      "paths": [
+        "law-school"
+      ],
+      "majors": [
+        "political-science",
+        "criminal-justice",
+        "economics",
+        "communication",
+        "english",
+        "history",
+        "philosophy",
+        "public-policy"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [
+        "low-income",
+        "underrepresented"
+      ],
+      "interests": [],
+      "pay": "scholarship",
+      "season": "summer",
+      "typicalDeadline": "early January",
+      "summary": "Free five-week residential LSAT prep summer plus a year of application guidance and mentoring, for students of modest means underrepresented at top law schools.",
+      "url": "https://trials.atfoundation.org/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "trials.atfoundation.org program and apply pages: 2027 residency at NYU Law June 26-Aug 1; 2026 cycle ran Oct 15-Jan 2; no application fee."
+      },
+      "tags": []
+    },
+    {
+      "id": "cleo-pipeline-programs",
+      "name": "CLEO pre-law pipeline programs (Council on Legal Education Opportunity)",
+      "type": "pipeline_program",
+      "scope": "national",
+      "paths": [
+        "law-school"
+      ],
+      "majors": [
+        "political-science",
+        "criminal-justice",
+        "economics",
+        "communication",
+        "english",
+        "history",
+        "philosophy",
+        "public-policy"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "underrepresented"
+      ],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Nonprofit pre-law programs for underrepresented students: one-day Road to Law School seminars for first- and second-years ($20 fee) and a summer pre-law institute for graduating seniors.",
+      "url": "https://cleoinc.org/pipeline",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "cleoinc.org pipeline and RTLS pages in results: Road to Law School for freshmen and sophomores, $20 registration fee; PLSI for graduating seniors. n-mentor dropped: no mentoring program confirmed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-phi-alpha-delta",
+      "name": "Phi Alpha Delta Law Fraternity (Rutgers–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "law-school"
+      ],
+      "majors": [
+        "political-science",
+        "criminal-justice",
+        "economics",
+        "communication",
+        "english",
+        "history",
+        "philosophy",
+        "public-policy"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark chapter of the national pre-law fraternity (one-time $150 pre-law initiation fee), which runs LSAT prep, attorney panels, law school visits, and mock trial.",
+      "url": "https://raiderlink.newark.rutgers.edu/PAD/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "RaiderLink PAD page in scout results; pad.org store lists the pre-law initiation fee at $150 (covers membership through graduation). n-mentor dropped: no mentoring program confirmed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-cj-pre-law-society",
+      "name": "Pre-Law Society (Rutgers Criminal Justice program)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "law-school"
+      ],
+      "majors": [
+        "political-science",
+        "criminal-justice",
+        "economics",
+        "communication",
+        "english",
+        "history",
+        "philosophy",
+        "public-policy"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student group that introduces legal careers through trips, information seminars, and legal debates.",
+      "url": "https://nbcjm.rutgers.edu/academics/program-info/student-organizations/337-pre-law-society",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "nbcjm.rutgers.edu / crimjust.rutgers.edu Pre-Law Society page in results under the New Brunswick Program in Criminal Justice; nb campus confirmed. Current activity (officers, meetings) not shown."
+      },
+      "tags": []
+    },
+    {
+      "id": "ppia-junior-summer-institute",
+      "name": "PPIA Junior Summer Institute",
+      "type": "pipeline_program",
+      "scope": "national",
+      "paths": [
+        "government-policy"
+      ],
+      "majors": [
+        "political-science",
+        "economics",
+        "public-policy",
+        "public-health",
+        "criminal-justice",
+        "history",
+        "sociology",
+        "urban-planning-design"
+      ],
+      "years": [
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "scholarship",
+      "season": "fall",
+      "typicalDeadline": "early November",
+      "summary": "Fully funded six- to seven-week summer policy institute (Harvard, Princeton, or Michigan) between junior and senior year, for students preparing for public service grad school.",
+      "url": "https://www.ppiaprogram.org/JSI",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ppiaprogram.org Summer 2027 pages and university listings in results: deadline Nov 6, 2026; eligible students graduate Dec 2027 or May-Aug 2028, i.e. juniors applying. Scout's year 2 / 'rising juniors' was wrong; ap-early-programs dropped (needs years 1-2)."
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-governors-office-internship",
+      "name": "NJ Governor's Office internship program",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "government-policy"
+      ],
+      "majors": [
+        "political-science",
+        "economics",
+        "public-policy",
+        "public-health",
+        "criminal-justice",
+        "history",
+        "sociology",
+        "urban-planning-design"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": "fall: late August; summer: check page",
+      "summary": "Internships in the Office of the Governor in spring, summer, and fall; the state's intern page lists hourly pay ($21 for undergraduates). Apply with a cover letter, resume, and writing sample.",
+      "url": "https://www.nj.gov/governor/admin/internship.shtml",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "nj.gov/governor internship and contact/intern pages in results: resume, cover letter, writing sample; state page lists $21/hour for undergraduates; fall deadline Aug 21. Scout had pay unpaid."
+      },
+      "tags": []
+    },
+    {
+      "id": "ejb-jobs-board",
+      "name": "Bloustein School jobs and research assistant board",
+      "type": "job_board",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "government-policy",
+        "urban-planning"
+      ],
+      "majors": [
+        "public-policy",
+        "urban-planning-design",
+        "public-health",
+        "health-administration"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Bloustein's board of part-time research assistant jobs (Voorhees Transportation Center, Center for Survey Research), internships, and fellowships.",
+      "url": "https://ejbjobs.rutgers.edu",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ejbjobs.rutgers.edu in results with current research assistant listings (NJ Ballot Project, Voorhees Transportation Center); many older listings expired."
+      },
+      "tags": []
+    },
+    {
+      "id": "bloustein-public-service-association",
+      "name": "Bloustein Public Service Association (BPSA)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "government-policy",
+        "urban-planning"
+      ],
+      "majors": [
+        "political-science",
+        "economics",
+        "public-policy",
+        "public-health",
+        "criminal-justice",
+        "history",
+        "sociology",
+        "urban-planning-design"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Undergraduate group for public service careers with networking, professional development, and site trips; open to all New Brunswick undergraduates, but officers must be Bloustein majors.",
+      "url": "https://bloustein.rutgers.edu/students/organizations/bpsa/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "bloustein.rutgers.edu BPSA page and catalog in results: open to all NB undergrads; officers must be planning/public policy or public health majors."
+      },
+      "tags": []
+    },
+    {
+      "id": "dvrpc-internships",
+      "name": "DVRPC planning internships (Delaware Valley Regional Planning Commission)",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "urban-planning"
+      ],
+      "majors": [
+        "urban-planning-design",
+        "public-policy",
+        "environmental-studies",
+        "economics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Paid internships at the Philadelphia-area regional planning agency (covers South Jersey) in transportation, environmental, and engagement planning; applications accepted year-round.",
+      "url": "https://www.dvrpc.org/humanresources/internships/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "dvrpc.org internship listings (transportation, engagement, comprehensive, environmental, travel modeling) and 2026 summer interns news in results; DVRPC accepts intern applications on an ongoing basis at resumes@dvrpc.org."
+      },
+      "tags": []
+    }
+  ]
+}

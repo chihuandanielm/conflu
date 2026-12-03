@@ -1,0 +1,812 @@
+{
+  "_about": "Resources for the career paths in education, added in phase 5 (docs/EXPANSION_PLAN.md). Resources with `paths` show only to students on those paths.",
+  "resources": [
+    {
+      "id": "jumpstart-rutgers-camden",
+      "name": "Jumpstart at Rutgers–Camden",
+      "type": "service_program",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "education",
+        "service",
+        "literacy"
+      ],
+      "pay": "free",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "Trains Rutgers–Camden students to work with preschool children in low-income Camden neighborhoods on language and literacy skills.",
+      "url": "https://camden.rutgers.edu/dice/community-engagement/community-engagement/programs",
+      "applyUrl": null,
+      "contact": {
+        "email": "daysim@camden.rutgers.edu",
+        "phone": "856-225-6906"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched DICE Community Engagement Programs page (lists Jumpstart, contact Daysi Morales); CLC page says teams of 5-7 Rutgers students serve a downtown Camden preschool twice a week. No dated 2026-27 recruitment notice found."
+      },
+      "tags": []
+    },
+    {
+      "id": "njaea",
+      "name": "NJ Aspiring Educators Association (NJEA student membership)",
+      "type": "professional_org",
+      "scope": "new_jersey",
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "english",
+        "history",
+        "spanish",
+        "french",
+        "art",
+        "mathematics",
+        "special-education"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "NJEA's membership for NJ college students heading into teaching (formerly NJEA Preservice): campus chapters, newsletters, and an annual spring conference.",
+      "url": "https://www.njea.org/njaea/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "njea.org/njaea page in results: open to students at NJ colleges pursuing education; $32 dues refunded by NJEA's reimbursement program; annual conference."
+      },
+      "tags": []
+    },
+    {
+      "id": "breakthrough-teaching-fellowship",
+      "name": "Breakthrough Collaborative Summer Teaching Fellowship",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "mid-January (early deadline)",
+      "summary": "Paid nine-week summer fellowship (living stipend, amount varies by site) where undergraduates of any major teach middle schoolers from under-resourced schools, with coaching.",
+      "url": "https://breakthroughcollaborative.org/apply",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "breakthroughcollaborative.org Become a Fellow page in results: 2027 application opened Oct 8, 2026; early deadline Jan 14, 2027; regular Feb 25, 2027."
+      },
+      "tags": []
+    },
+    {
+      "id": "city-year",
+      "name": "City Year (AmeriCorps)",
+      "type": "service_program",
+      "scope": "national",
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "academic-year",
+      "typicalDeadline": "rolling; early fall deadlines",
+      "summary": "Paid AmeriCorps year as a tutor and mentor in a high-need school, with a biweekly stipend and a Segal Education Award at the end.",
+      "url": "https://www.cityyear.org/apply-now/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "cityyear.org apply and stipend pages in results: mid-year and 2027-28 full-year applications open; ages 18-25; Segal award after service."
+      },
+      "tags": []
+    },
+    {
+      "id": "hesaa-teacher-loan-redemption",
+      "name": "NJ Teacher Loan Redemption Program (HESAA)",
+      "type": "aid_program",
+      "scope": "new_jersey",
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "english",
+        "history",
+        "spanish",
+        "french",
+        "art",
+        "mathematics",
+        "special-education"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "grant",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Up to $20,000 of student loan relief for NJ teachers in a high-need subject at an eligible school, paid over up to four years of service.",
+      "url": "https://hesaa.org/Pages/NJTLRP.aspx",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "hesaa.org NJTLRP pages and Aug 2026 NJDOE broadcast in results: 25% of eligible loans per year up to $5,000, $20,000 over four years; 2026-27 high-need fields listed by HESAA."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-america-reads",
+      "name": "America Reads/America Counts (Rutgers–Newark)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Federal work-study job tutoring Newark children and adults in reading and math, run by the Office of University-Community Partnerships.",
+      "url": "https://oucp.newark.rutgers.edu/programs/america-reads-counts/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "OUCP program page: longest-running literacy initiative; needs Rutgers-Newark enrollment and federal work-study eligibility."
+      },
+      "tags": []
+    },
+    {
+      "id": "cec-student-membership",
+      "name": "Council for Exceptional Children (CEC) pre-service student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "special-education",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Special education professional society; pre-service student membership (about $40-135 a year) includes liability insurance and journals.",
+      "url": "https://exceptionalchildren.org/get-involved/individual-membership/student-membership",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "CEC student membership page with 2026 pre-service rates (Basic $40, Full $80, Premier $135)."
+      },
+      "tags": []
+    },
+    {
+      "id": "nctm-student-membership",
+      "name": "NCTM student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "mathematics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Math teachers' national council; student e-membership ($49) for full-time students includes free registration at NCTM regional conferences.",
+      "url": "https://nctm.org/Membership/Student-Membership",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "nctm.org student membership page in results: $49 e-membership, proof of full-time status, free regional conference registration."
+      },
+      "tags": []
+    },
+    {
+      "id": "njschooljobs",
+      "name": "NJ School Jobs",
+      "type": "job_board",
+      "scope": "new_jersey",
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "english",
+        "history",
+        "spanish",
+        "french",
+        "art",
+        "mathematics",
+        "special-education"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Job board where New Jersey public and private schools post teaching and substitute openings; Rutgers Alternate Route recommends it.",
+      "url": "https://www.njschooljobs.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "njschooljobs.com site and listings in results; recommended in a Rutgers NJ Alternate Route blog post."
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-doe-education-vacancies",
+      "name": "NJDOE: Education employment opportunities in New Jersey",
+      "type": "job_board",
+      "scope": "new_jersey",
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "english",
+        "history",
+        "spanish",
+        "french",
+        "art",
+        "mathematics",
+        "special-education"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "NJ Department of Education page pointing to where districts and the state post teaching vacancies.",
+      "url": "https://www.nj.gov/education/careers/leavacancies/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "nj.gov/education/careers/leavacancies page in results: lists open district positions by location."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-nj-alternate-route",
+      "name": "Rutgers NJ Alternate Route program",
+      "type": "program",
+      "scope": "new_jersey",
+      "paths": [
+        "k12-teaching"
+      ],
+      "majors": [
+        "english",
+        "history",
+        "spanish",
+        "french",
+        "art",
+        "mathematics",
+        "special-education"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers-run training (paid by the candidate; the 50-hour pre-service course is about $295) for new NJ teachers hired on a Certificate of Eligibility; its blog posts NJ teaching job roundups.",
+      "url": "https://njalternateroute.rutgers.edu",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "njalternateroute.rutgers.edu program, FAQ and course pages in results; pre-service course listed at $295, further coursework billed separately."
+      },
+      "tags": []
+    },
+    {
+      "id": "loc-junior-fellows",
+      "name": "Library of Congress Junior Fellows Summer Internship",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "libraries-archives-museums"
+      ],
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion",
+        "spanish",
+        "french"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "late fall to early January (USAJOBS window of about 4-5 weeks)",
+      "summary": "Paid 10-week summer internship at the Library of Congress working with its collections; posted on USAJOBS for a few weeks each fall.",
+      "url": "https://www.loc.gov/internships-and-fellowships/overview/junior-fellows-program/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "loc.gov Junior Fellows page in results: paid 10-week summer program; 2027 applications projected to open late October 2026 on USAJOBS; the 2026 cycle closed Jan 2, 2026."
+      },
+      "tags": []
+    },
+    {
+      "id": "ala-student-membership",
+      "name": "American Library Association student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "libraries-archives-museums"
+      ],
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion",
+        "spanish",
+        "french"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "National library association; student membership (about $40 a year, up to five years) gives student rates for ALA conferences and divisions.",
+      "url": "https://www.ala.org/membership/learn-about-membership-types",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ala.org membership FAQ in results: student rate $40 since Sept 1, 2024, up to five years; joint ALA/state-chapter student option."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-libraries-student-jobs",
+      "name": "Rutgers University Libraries student jobs",
+      "type": "job",
+      "scope": "rutgers",
+      "campuses": [
+        "all"
+      ],
+      "paths": [
+        "libraries-archives-museums"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The Libraries hire 500+ students a year in collection management, reference, digital archiving, and special projects; openings post on Rutgers' student job site.",
+      "url": "https://libraries.rutgers.edu/about-rutgers-university-libraries/employment",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers University Libraries 'Work With Us' page in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-public-history-certificate",
+      "name": "Rutgers Certificate in Public History",
+      "type": "certificate_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "libraries-archives-museums"
+      ],
+      "majors": [
+        "history",
+        "art-history",
+        "anthropology",
+        "english"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Five-course History department certificate in museums, archives, oral and digital history, ending in a for-credit public history internship.",
+      "url": "https://history.rutgers.edu/academics/public-history/certificate-in-public-history",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "history.rutgers.edu certificate page and Fall 2026 certificate course list in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-public-history-internship",
+      "name": "Rutgers Public History Internship (01:506:451)",
+      "type": "credit_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "libraries-archives-museums"
+      ],
+      "majors": [
+        "history",
+        "art-history",
+        "anthropology"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "3-credit internship at a museum, archive, or historic site, arranged with the Public History director; fall, spring, or summer.",
+      "url": "https://history.rutgers.edu/academics/public-history/public-history-internship",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "history.rutgers.edu internship page and course description in results: 3 credits, open to history majors, minors and certificate students; placements at NJ historic sites; terms listed as fall, spring and summer (one page says fall and spring)."
+      },
+      "tags": []
+    },
+    {
+      "id": "met-museum-internships",
+      "name": "The Met internships (Rubio Butterfield summer program and 12-month internships)",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "libraries-archives-museums"
+      ],
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion",
+        "spanish",
+        "french"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "mid-January",
+      "summary": "The Metropolitan Museum's 10-week summer internship for sophomores through seniors, plus year-long roles; virtual info sessions each December and January.",
+      "url": "https://www.metmuseum.org/opportunities/internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "metmuseum.org summer internship pages in results: 10-week Rubio Butterfield program for sophomores through seniors and grad students, start June 4, 2027 for quarter-system students. The summer 2027 deadline was not shown (a Jan 13, 2027 date is for a separate 12-month internship), so mid-January is an estimate."
+      },
+      "tags": []
+    },
+    {
+      "id": "njla-conference",
+      "name": "NJLA/NJASL Annual Conference",
+      "type": "conference",
+      "scope": "new_jersey",
+      "paths": [
+        "libraries-archives-museums"
+      ],
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion",
+        "spanish",
+        "french"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "mid-February",
+      "summary": "New Jersey's yearly library conference in Atlantic City (Feb 16-18, 2027), with a registration fee; Rutgers library school students and alumni attend and present posters.",
+      "url": "https://www.njla.org/conference",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "njla.org conference pages: 2027 conference Feb 16-18 at Hard Rock Atlantic City; Rutgers SC&I news on student attendance."
+      },
+      "tags": []
+    },
+    {
+      "id": "smithsonian-libraries-archives-internships",
+      "name": "Smithsonian Libraries and Archives internships",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "libraries-archives-museums"
+      ],
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion",
+        "spanish",
+        "french"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "applications usually open in early December",
+      "summary": "Internships in the Smithsonian's libraries and archives, applied for through the SOLAA portal; stipends depend on funding.",
+      "url": "https://library.si.edu/internships-and-fellowships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "library.si.edu internships page in results: SOLAA applications, summer projects, stipend on the professional-development track. The page last said most programs were on hold for 2024; 2027 status not confirmed, so recheck at merge."
+      },
+      "tags": []
+    },
+    {
+      "id": "smithsonian-nmah-internships",
+      "name": "National Museum of American History internships",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "libraries-archives-museums"
+      ],
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion",
+        "spanish",
+        "french"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "mid-February",
+      "summary": "Smithsonian history museum internships in collections, curation, and education; summer 2027 window opens by January 20 and closes February 14.",
+      "url": "https://americanhistory.si.edu/node/925",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "NMAH internship pages in results (americanhistory.si.edu/node/925 and internship-faqs): Summer 2027 opens by Jan 20, closes Feb 14, 2027. No friendlier path surfaced; keep node URL and recheck at merge."
+      },
+      "tags": []
+    }
+  ]
+}

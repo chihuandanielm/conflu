@@ -949,6 +949,379 @@
         "httpStatus": 200
       },
       "tags": []
+    },
+    {
+      "id": "rutgers-newark-raider-career-fair",
+      "name": "Raider Career and Internship Fair (Rutgers–Newark)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "job-search",
+        "internships"
+      ],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "mid-October (register on Handshake before the fair)",
+      "summary": "Rutgers–Newark's own career and internship fair at 42 Warren Street, where students meet employers hiring for jobs and internships.",
+      "url": "https://careers.newark.rutgers.edu/events/rutgers-newark-hosted/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Register through Rutgers–Newark Handshake."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careers.newark.rutgers.edu event pages: Fall 2026 Raider Career and Internship Fair Oct 14, 2026, 11-4, 42 Warren St; a Spring 2026 Raider fair (Feb 19, 2026) also ran, so it is held each semester."
+      },
+      "tags": []
+    },
+    {
+      "id": "rbs-newark-career-fair",
+      "name": "RBS-Wide Career Fair (Newark campus)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "information-systems",
+        "human-resource-management",
+        "leadership-management",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "job-search",
+        "internships",
+        "business"
+      ],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "early October",
+      "summary": "Rutgers Business School's fall career fair held at the Newark campus (Ruth Bader Ginsburg Hall), free for RBS students.",
+      "url": "https://www.business.rutgers.edu/events/rbs-wide-fall-2026-career-fair-newark-campus",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched the Fall 2026 Newark fair page (Oct 2, 2026, RBG Hall, free for RBS students). No lasting student-facing fair page exists (the general RBS Newark career management page is already card rbs-newark-career-management); RBS holds fairs each fall (Sept-early Oct) and spring (late Jan-mid Feb, spring 2025 was in New Brunswick). Expect this URL to need a yearly swap."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-on-campus-employment",
+      "name": "On-Campus Employment (Rutgers–Newark)",
+      "type": "job_board",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "part-time-jobs"
+      ],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How Rutgers–Newark students find part-time campus jobs, Federal Work-Study or not, in offices, libraries, and departments.",
+      "url": "https://myrun.newark.rutgers.edu/node/510",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers-Newark on-campus jobs are posted on Rutgers-Newark Handshake ('Rutgers University Newark - On Campus Employment' employer page; Career Resources and Exploration posting guide). The myrun node/510 URL did not reappear in my search; it is behind myRUN and may need NetID. Consider careers.newark.rutgers.edu/channels/jobs-and-internships as the URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-it-student-jobs",
+      "name": "Rutgers–Newark IT Student Employment",
+      "type": "job",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "tech",
+        "part-time-jobs"
+      ],
+      "pay": "paid",
+      "season": "spring",
+      "typicalDeadline": "spring (main hiring round)",
+      "summary": "Paid help-desk and tech support jobs with Rutgers–Newark IT; most hiring happens in the spring for the next year.",
+      "url": "https://mytech.newark.rutgers.edu/ITSCjobs",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "mytech.newark.rutgers.edu/ITSCjobs titled 'Student Employment at RU-N IT' in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-suri",
+      "name": "Summer Undergraduate Research Institute (SURI), Rutgers–Newark",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "neuroscience-behavior",
+        "physics",
+        "environmental-sciences",
+        "psychology",
+        "computer-science",
+        "mathematics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "science"
+      ],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "late January to late February",
+      "summary": "Paid six-week summer lab research with Rutgers–Newark faculty, open to students from any college, ending in a research presentation.",
+      "url": "https://gsn.newark.rutgers.edu/suri",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "gsn.newark.rutgers.edu/suri in results; past deadlines Jan 31 (2024, 2025), scout saw Feb 21 for 2026. Stipend amount not seen in my results, so removed from the summary per round-2 price rule; the scout reported $4,000 for 2026."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-pathway-to-scientists",
+      "name": "Pathway to Scientists (RP-RUN), Rutgers–Newark",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "neuroscience-behavior",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "science",
+        "medicine"
+      ],
+      "pay": "stipend",
+      "season": null,
+      "typicalDeadline": "November",
+      "summary": "SASN and New Jersey Medical School program that places Newark undergraduates in biomedical research labs for paid summer and fall terms, with a spring research symposium.",
+      "url": "https://i3d.rutgers.edu/programs/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": "Stipend and cohort dates vary; check the program page.",
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "i3d.rutgers.edu programs page and Rutgers Today: Research Pathway at Rutgers-Newark (RP-RUN) for SASN undergraduates; stipend; 2026 summer (Jun 1-Aug 31) and fall sessions; applications closed in November (132 applicants for 20 labs); Spring symposium May 5, 2026."
+      },
+      "tags": []
+    },
+    {
+      "id": "rbs-newark-student-organizations",
+      "name": "RBS–Newark student organizations",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "information-systems",
+        "human-resource-management",
+        "leadership-management",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "business",
+        "clubs"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "List of Rutgers Business School–Newark clubs, including APICS (supply chain), Marketing Management Society, NABA, and Undergraduate Women in Business.",
+      "url": "https://www.business.rutgers.edu/undergrad-newark/student-organizations",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched business.rutgers.edu/undergrad-newark/student-organizations 2026-12-03: lists Tau Sigma, APICS, Ascend, ALPFA, BASE, Delta Sigma Pi, Marketing and Management Society, NABA, Women in Business and more."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-swso",
+      "name": "Social Work Student Organization (Rutgers–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "social-work",
+        "psychology",
+        "sociology",
+        "womens-gender-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student group run by and for social work students at Rutgers–Newark; join through RaiderLink.",
+      "url": "https://raiderlink.newark.rutgers.edu/SWSO/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "raiderlink.newark.rutgers.edu/SWSO and its contact page (swsorun@gmail.com) in results; group is for social work students at Rutgers–Newark. Meeting schedule not shown."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-honors-neuroscience-research",
+      "name": "Honors Neuroscience Research for Rutgers–Newark Undergraduates",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "neuroscience-behavior",
+        "psychology",
+        "biological-sciences"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Research placement in Dr. Mark Gluck's lab at the Brain Health Institute for Newark students with three semesters left and a 3.5 GPA; email a resume to apply.",
+      "url": "https://brainhealth.rutgers.edu/honors-neuroscience-research-for-rutgers-newark-undergraduates/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email gluck@rutgers.edu with a resume and a short note on your career goals."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "brainhealth.rutgers.edu page in results: 3+ semesters left at Rutgers–Newark, 3.5 GPA, Honors College and Neuroscience & Behavior majors preferred; apply by emailing Dr. Gluck a resume and career-goals overview."
+      },
+      "tags": []
     }
   ]
 }

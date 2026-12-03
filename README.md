@@ -81,7 +81,7 @@ Saved state lives only in the browser: `cpm.intake.v1` (answers in progress), `c
 
 ## The data
 
-- **526 resources** (including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
+- **1,002 resources** (360 of them named for the career paths they serve, every one added in phase 5 checked by search; including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
 - **154 career goals** and **65 career paths** in 8 areas (including Packaging Engineering) that the engine turns into a semester-by-semester roadmap. Any major can pick any path: from outside a path's usual majors, the plan adds bridge steps.
 
 ## Why JSON files
@@ -99,25 +99,25 @@ The site is a static TypeScript app with no server, so the data ships as JSON ne
 data/
   campuses.json      the three Rutgers campuses and the intake value for each
   majors.json        74 majors with CIP codes (for joining to O*NET occupations); offeredAt lists the campuses and program pages
-  goals.json         111 milestones: competencies, weights, hours, time windows, prerequisites, linked resources, steps, done-when, guides
+  goals.json         154 milestones: competencies, weights, hours, time windows, prerequisites, linked resources, steps, done-when, guides
   tracks.json        65 career paths, each with an area: per-goal weight boosts, must-do gates, suppressed goals, timing overrides
   intake.json        intake questions and which goals each answer marks done
   vocab.json         allowed values for type, scope, status, years, pay, season, identity
   version.json       data version stamped into every plan
   resources/
     professional-presence.json                35  LinkedIn, GitHub, open source, portfolios, practice platforms
-    rutgers-new-brunswick.json                59  NB offices, programs, labs, centers, student media (plus a few open to all campuses)
-    rutgers-newark.json                       21  Newark career, research, honors, EOF, McNair, TRIO, writing, aid
-    rutgers-camden.json                       24  Camden career, research, honors, EOF, TRIO, Bridging the Gap, media
+    rutgers-new-brunswick.json                108  NB offices, programs, labs, centers, student media (plus a few open to all campuses)
+    rutgers-newark.json                       32  Newark career, research, honors, EOF, McNair, TRIO, writing, aid
+    rutgers-camden.json                       39  Camden career, research, honors, EOF, TRIO, Bridging the Gap, media
     new-jersey.json                           19  EOF, TAG, Garden State Guarantee, NJ employers
-    national-access.json                      47  identity, income, first-gen, disability, undocumented, transfer
+    national-access.json                      59  identity, income, first-gen, disability, undocumented, transfer
     national-fellowships-research-federal.json 28  Goldwater, Truman, REUs, NIH, Pathways, service corps
     majors-tech-engineering.json              20
     majors-health-life.json                   26
     majors-business.json                      21
     majors-social-communication.json          18
     national-gender.json                       8  women in medicine, law, cybersecurity, science, supply chain, federal law enforcement; men in nursing; LGBTQ+ in tech
-    guides.json                               34  how-to guides, tagged by year (MIT CAPD, LinkedIn Help, StudentAid.gov, AAMC, ETS, Purdue OWL, others)
+    guides.json                               69  how-to guides, tagged by year (MIT CAPD, LinkedIn Help, StudentAid.gov, AAMC, ETS, Purdue OWL, others)
     majors-packaging.json                      9  Rutgers packaging program, co-op, certificate; IoPP, PMMI, competitions
     skills-tools-basics.json                  12  free certs, FAFSA, O*NET, job boards
     careers-tech-engineering.json             16  AI, cloud, games, hardware, civil, chemical, aerospace
@@ -125,6 +125,16 @@ data/
     careers-science-business.json             29  clinical research, food, environment, agriculture, actuarial, banking, sales, sports
     careers-law-education.json                19  planning, nonprofits, corrections, teaching, libraries and museums
     careers-arts-media.json                   22  design, animation, film, performing arts, publishing, writing, translation, news
+    paths-tech-data.json                       48  phase 5: software, data, cyber, UX, AI, cloud, games (societies, certifications, simulations, clubs)
+    paths-engineering.json                     50  phase 5: Rutgers engineering chapters and teams, co-ops, employer programs
+    paths-science-environment.json             30  phase 5: food, agriculture, environment, pharma, clinical research
+    paths-health-care.json                     69  phase 5: medicine, nursing, pharmacy, PA, dentistry, vet, public health, mental health
+    paths-business-finance.json                63  phase 5: banking, accounting, consulting, marketing, HR, actuarial, sales, sports
+    paths-law-government.json                  35  phase 5: law school, government, federal law enforcement, social work, planning
+    paths-education.json                       20  phase 5: K-12 teaching, libraries, archives, museums
+    paths-arts-media.json                      34  phase 5: design, animation, film, performing arts, publishing, translation
+    events.json                                15  phase 5: conferences and competitions by area and semester
+    student-tools.json                         29  student tools
 src/types.ts         TypeScript resource types + a forStudent(resources, major, year) filter
 src/engine/          planning engine: types.ts, engine.ts (buildPlan), load.ts
 test/engine.test.ts  invariant tests
@@ -140,6 +150,7 @@ scripts/check-links.mjs     visits every url and records the result
 | Field | Meaning |
 |---|---|
 | `majors` | Major ids, or `["all"]` |
+| `paths` | Optional (engine 0.18.0): career path ids the resource is for. It then shows only to students on those paths, whatever their major, and ranks above a general card |
 | `years` | 1–4, `grad`, `alumni` |
 | `identity` | Who it is for (empty = everyone): race/ethnicity, women, LGBTQ+, first-gen, low-income, Pell, disability, veteran, international, undocumented, transfer, NJ resident, citizenship |
 | `interests` | Free tags (research, pre-health, cybersecurity…) |

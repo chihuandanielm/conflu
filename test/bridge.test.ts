@@ -58,7 +58,12 @@ test("an English major on the software path gets the bridge, says so, and sees C
   for (const g of ["s-python", "s-dsa", "e-personal-project"]) assert.ok(got.has(g), g);
   assert.ok(p.warnings.some((w) => NOTICE.test(w)), "the plan says it adds bridge steps");
   const py = p.terms.flatMap((t) => t.items).find((i) => i.goalId === "s-python")!;
-  assert.ok(py.resources.some((r) => r.id === "cs50"), "a resource for the path's usual majors crosses over");
+  // Engine 0.18.0: a resource named for the path ranks first (data 2026.12.03-6: the PCEP Python certification).
+  assert.ok(py.resources.some((r) => data.resources.find((x) => x.id === r.id)!.paths?.includes("software-engineering")), "a resource for the path shows");
+  // Crossover (0.17.0) still works when no path resource takes the place: CS50, tagged for CS majors, reaches the English major.
+  const noPaths: Dataset = { ...data, resources: data.resources.filter((r) => !r.paths) };
+  const py0 = buildPlan(input, noPaths).terms.flatMap((t) => t.items).find((i) => i.goalId === "s-python")!;
+  assert.ok(py0.resources.some((r) => r.id === "cs50"), "a resource for the path's usual majors crosses over");
   // A step that isn't the path's own keeps the student's major filter.
   const resume = p.terms.flatMap((t) => t.items).find((i) => i.goalId === "f-resume-v1");
   if (resume) for (const r of resume.resources) assert.ok(data.resources.find((x) => x.id === r.id)!.majors.some((m) => m === "all" || m === "english"), r.id);

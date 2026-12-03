@@ -1789,7 +1789,7 @@
         "how": "Use the contact or apply page on the home site."
       },
       "status": "ended",
-      "statusNote": "Ran its final cohort in summer 2026 after its funder (RWJF) ended support. Kept here so the site can suggest alternatives.",
+      "statusNote": "Ran its final cohort in summer 2026 after RWJF ended funding; there is no 2027 cohort (shpep.org and AAMC both say so). Kept so the site can suggest alternatives.",
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-03",
@@ -1833,6 +1833,476 @@
         "checkedOn": "2026-12-03",
         "httpStatus": null,
         "note": "Site refused the automated check (CERT_HAS_EXPIRED); open it by hand."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-red-bull-on-premise-sales",
+      "name": "Red Bull On-Premise Sales Job Simulation (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "marketing",
+        "sport-management",
+        "communication",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Red Bull simulation (about 1-2 hours) on selling to bars and venues, including account planning and handling customer objections.",
+      "url": "https://www.theforage.com/simulations/red-bull/on-premise-sales-waza",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage Red Bull On-Premise Sales page in results; tasks are CAGR for accounts and a marketing-tactics presentation."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-walmart-advanced-software-engineering",
+      "name": "Walmart USA Advanced Software Engineering (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "data-science",
+        "electrical-computer-engineering",
+        "information-systems",
+        "mathematics",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Walmart simulation (3-4 hours): implement a heap in Java, design a database and work on software design problems.",
+      "url": "https://www.theforage.com/simulations/walmart/software-engineering-fceb",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage Walmart USA Advanced Software Engineering page in results; 3-4 hours, first task a heap in Java."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-hpe-software-engineering",
+      "name": "Hewlett Packard Enterprise Software Engineering (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "data-science",
+        "electrical-computer-engineering",
+        "information-systems",
+        "mathematics",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced HPE simulation (about 4-6 hours): build a small REST web service in Java Spring Boot, with GET and POST endpoints and unit tests.",
+      "url": "https://www.theforage.com/simulations/hewlett-packard-enterprise/software-engineering-pcij",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage HPE Software Engineering page in results; task is a RESTful service in Java Spring Boot."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-lja-civil-engineering",
+      "name": "LJA Civil Engineering Job Simulation (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "civil-engineering",
+        "urban-planning-design",
+        "environmental-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced LJA simulation (2-3 hours): as a junior civil engineer on a land development team, work on a preliminary site design for water, sewer and storm systems.",
+      "url": "https://www.theforage.com/simulations/lja/civil-engineering-np8u",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage LJA Civil Engineering page in results; land development, Civil 3D utility layout, 2-3 hours."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-jnj-robotics-controls",
+      "name": "Johnson & Johnson Robotics and Controls (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "mechanical-engineering",
+        "electrical-computer-engineering",
+        "biomedical-engineering",
+        "aerospace-engineering",
+        "industrial-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Johnson & Johnson MedTech simulation (3-4 hours): diagnose delays and improve responsiveness and precision in a surgical robot arm's controls.",
+      "url": "https://www.theforage.com/simulations/johnson-and-johnson/robotics-controls-aozc",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage Johnson and Johnson Robotics and Controls page in results; tasks diagnose control code in a robotic surgical arm."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-pfizer-molecule-to-market",
+      "name": "Pfizer UK Molecule to Market (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "biotechnology",
+        "cell-biology-neuroscience",
+        "pharmacy",
+        "marketing",
+        "public-health"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Pfizer UK simulation (4-6 hours) on bringing a new medicine to market: development pathway, NHS reimbursement and health economics, and brand launch planning.",
+      "url": "https://www.theforage.com/simulations/pfizer-uk/molecule-market-prll",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage Pfizer UK Molecule to Market page in results; junior brand manager tasks, 4-5 hours self-paced."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-walmart-pharmacy-technician",
+      "name": "Walmart USA Pharmacy Technician (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "pharmacy",
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "nursing"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Walmart simulation (under an hour): act as a pharmacy technician in a busy store pharmacy, prioritizing tasks, working with the pharmacist and keeping patients safe.",
+      "url": "https://www.theforage.com/simulations/walmart/pharmacy-technician-hhpz",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage Walmart USA Pharmacy Technician page in results; prescription review and patient pickup tasks."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-bcg-social-impact",
+      "name": "BCG Social Impact (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "sociology",
+        "social-work",
+        "public-policy",
+        "political-science",
+        "anthropology",
+        "environmental-studies",
+        "womens-gender-studies",
+        "public-health",
+        "public-administration"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced BCG simulation (3-4 hours): use data to advise a global retailer on how to make its supplier base more diverse.",
+      "url": "https://www.theforage.com/simulations/bcg/social-impact-imzt",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage BCG Social Impact page in results, listed with the other current BCG simulations."
+      },
+      "tags": []
+    },
+    {
+      "id": "awm-mentor-network",
+      "name": "AWM Mentor Network (Association for Women in Mathematics)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "mathematics",
+        "statistics",
+        "data-science",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "women",
+        "nonbinary"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free matching with a mathematician mentor for study and career advice; open to women and gender non-conforming students, request a mentor online.",
+      "url": "https://awm-math.org/?p=243",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use 'Request a Mentor' on the AWM Mentor Network page."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "awm-math.org/?p=243 is the page titled 'Mentor Network' in results (the ?p= link is the indexed form; no prettier canonical URL surfaced). Request a Mentor link on the page; for girls, women and gender non-conforming individuals; contact awmmentor@gmail.com."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-bcg-climate-sustainability",
+      "name": "BCG Climate & Sustainability (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "plant-science",
+        "agriculture-food-systems",
+        "urban-planning-design",
+        "chemical-engineering",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced BCG simulation (3-4 hours): build a client's emissions baseline in Excel and plan how it reaches net zero.",
+      "url": "https://www.theforage.com/simulations/bcg/climate-sustainability-irs7",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage BCG Climate & Sustainability page in results; FastCars net-zero case, emissions baseline in Excel, 3-4 hours."
+      },
+      "tags": []
+    },
+    {
+      "id": "loc-by-the-people",
+      "name": "By the People transcription volunteering (Library of Congress)",
+      "type": "volunteer",
+      "scope": "national",
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion",
+        "womens-gender-studies",
+        "political-science",
+        "spanish",
+        "french",
+        "philosophy"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free online volunteering: transcribe and review handwritten letters, diaries and records from Library of Congress collections, on your own schedule.",
+      "url": "https://crowd.loc.gov/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Create a free account on crowd.loc.gov and pick a campaign."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "crowd.loc.gov and its About and Get Started pages in results: volunteers transcribe, review and tag digitized Library of Congress pages; no account needed to transcribe, registered users can review and tag; contact crowd@loc.gov."
+      },
+      "tags": []
+    },
+    {
+      "id": "zooniverse-volunteer",
+      "name": "Zooniverse people-powered research (volunteer)",
+      "type": "volunteer",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "physics",
+        "environmental-sciences",
+        "marine-sciences",
+        "animal-science",
+        "plant-science",
+        "genetics",
+        "environmental-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free online volunteering on real research projects (galaxies, wildlife cameras, museum specimens); registered users can print a certificate of hours.",
+      "url": "https://www.zooniverse.org/get-involved/volunteer",
+      "applyUrl": null,
+      "contact": {
+        "how": "Register on zooniverse.org and choose a project."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "zooniverse.org get-involved/volunteer page and Zooniverse FAQ/support in results: anyone can classify; logged-in users generate a volunteer certificate from More Stats for a chosen time period or project. Not a PVSA-certified organization."
       },
       "tags": []
     }

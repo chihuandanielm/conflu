@@ -2485,6 +2485,1863 @@
         "httpStatus": 200
       },
       "tags": []
+    },
+    {
+      "id": "smlr-hrm-internship-credit",
+      "name": "HRM Internship for credit (37:533:496)",
+      "type": "credit_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "human-resource-management"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "HRM majors can earn course credit for an approved HR internship after four core HRM courses with a 3.2 core GPA; openings go out on the HRM listserv and Handshake.",
+      "url": "https://smlr.rutgers.edu/academic-programs/undergraduate-programs/bachelors-degree-human-resource-management/internships-and",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SMLR HRM internships page and application form give the credit rules (declared major, 4+ core courses, 3.2 core GPA, preapproval)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-rcommunity-givepulse",
+      "name": "RCommunity (Rutgers on GivePulse)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "all"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "service",
+        "volunteering"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers volunteer site where nonprofits post opportunities across New Jersey; sign in with your NetID and keep a record of your service.",
+      "url": "https://rutgers.givepulse.com/group/927878-Rutgers-University",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Not re-searched (budget); scout fetched the Camden DICE RCommunity page describing the Rutgers GivePulse platform with NetID login. givepulse.com not reachable from here."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-iise-chapter",
+      "name": "Rutgers IISE student chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "industrial-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers chapter of the Institute of Industrial and Systems Engineers for industrial engineering students.",
+      "url": "https://iise.rutgers.edu/home",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student-organizations page fetched 2026-12-03 lists IISE with iise.rutgers.edu/home."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-mae-mentoring-program",
+      "name": "Rutgers MAE Alumni Mentoring Program",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "aerospace-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Pairs mechanical and aerospace engineering students one-on-one with department alumni for academic and career advice; sign up as a mentee on the page.",
+      "url": "https://mae.rutgers.edu/mentoring-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched mae.rutgers.edu/mentoring-program 2026-12-03: one-to-one alumni mentoring, handbook, mentor and mentee sign-up."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-pi-tau-sigma",
+      "name": "Pi Tau Sigma (Rutgers Tau Iota chapter)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mechanical-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Mechanical engineering honor society chapter at Rutgers; membership is by invitation based on grades.",
+      "url": "https://pitausigma.org/%CE%A0T%CE%A3%20CHAPTERS/Rutgers%20Tau%20Iota",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "MAE student-experience page (fetched 2026-12-03) links this pitausigma.org chapter page; SOE page lists the chapter as pts.rutgers.edu (not reachable here). Invitation-only honor society."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-soe-slade-scholars",
+      "name": "James J. Slade Scholars Program (Rutgers Engineering)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": "July 1",
+      "summary": "Selective research honors track for third-year engineers with a 3.2 GPA: six extra credits of research and a thesis with a faculty advisor, ending in the Slade Symposium.",
+      "url": "https://soe.rutgers.edu/research/student-research/james-j-slade-scholars-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched SOE Slade page 2026-12-03: third year, 3.2 GPA, six credits beyond graduation minimum, thesis, spring symposium, deadline July 1."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-soe-student-research",
+      "name": "Rutgers Engineering student research page",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "School of Engineering guide to undergraduate research: how to approach professors, the engineering lab list, Aresty, Slade and LSAMP.",
+      "url": "https://soe.rutgers.edu/research/student-research",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched soe.rutgers.edu/research/student-research 2026-12-03: Aresty, Slade, LSAMP, lab list, advice to contact professors."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-soe-cares",
+      "name": "CARES: Community Applied Research and Engineering Scholars",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Engineering teams solve a real problem for a nonprofit, school or town (50+ hours, three design reviews) and earn a digital micro-badge.",
+      "url": "https://soe.rutgers.edu/cares",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched soe.rutgers.edu/cares 2026-12-03 (round 1): 50+ hours, 10+ partner hours, three design reviews, micro-badge. No change."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-soe-professional-licensing",
+      "name": "Rutgers Engineering professional licensing (FE/EIT) page",
+      "type": "campus_office",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "civil-engineering",
+        "mechanical-engineering",
+        "electrical-computer-engineering",
+        "chemical-engineering",
+        "aerospace-engineering",
+        "biomedical-engineering",
+        "industrial-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "School of Engineering page on the PE license path; advises taking the FE exam in your last term before graduating.",
+      "url": "https://soe.rutgers.edu/student-experience/career-development/professional-licensing",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched 2026-12-03 (round 1): advises FE exam in last term; NJ offers it each semester. No change."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-tau-beta-pi",
+      "name": "Tau Beta Pi (Rutgers NJ Beta chapter)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers NJ Beta chapter of the engineering honor society; the top eighth of juniors and top fifth of seniors are invited, and members run tutoring and service events.",
+      "url": "https://tbp.rutgers.edu",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "tbp.rutgers.edu (NJ Beta welcome page) indexed and linked from the SOE page; a newer chapter site also exists at sites.rutgers.edu/tau-beta-pi/ (How to Join page) and may replace it. Eligibility per Tau Beta Pi national rule."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-swe",
+      "name": "Society of Women Engineers, Rutgers section",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers SWE section: SWELL mentoring for first- and second-years, corporate events, and the SHE-SWE-MEET career fair; open to all engineering students.",
+      "url": "https://swe.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "swe.rutgers.edu indexed over https; contact page lists FY27 section president, so current. SOE page lists it."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-she",
+      "name": "Society of Hispanic Engineers (Rutgers SHPE chapter)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers chapter for Hispanic and Latino engineering students: professional development, networking and SHPE events.",
+      "url": "https://sites.rutgers.edu/ru-she/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SOE student organizations page fetched 2026-12-03 lists Society of Hispanic Engineers (SHE) at sites.rutgers.edu/ru-she/; SOE news describes it as one of the most active NB student organizations (advisor of 38 years); CBE news shows members at the SHPE national convention."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-sase",
+      "name": "Society of Asian Scientists and Engineers, Rutgers chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers SASE chapter for Asian heritage scientists and engineers: professional development and networking.",
+      "url": "https://rusase.weebly.com/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Listed with this weebly link on the SOE student organizations page fetched 2026-12-03 (weebly serves https). Search found no other current Rutgers SASE page, so activity this year rests on the SOE listing only."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-theta-tau",
+      "name": "Theta Tau (Rutgers chapter)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Omicron Delta chapter of the coed professional engineering fraternity at Rutgers; recruits each semester, and new members pay dues (about $250, per the chapter site).",
+      "url": "https://thetatau.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "thetatau.rutgers.edu indexed over https with rush details and new-member dues (~$250, subject to change); national roster lists Omicron Delta at Rutgers as open."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-student-nurses-association",
+      "name": "Rutgers Student Nurses' Association (RSNA)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark",
+        "nb"
+      ],
+      "majors": [
+        "nursing"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers School of Nursing's chapter of NJ Nursing Students and NSNA; yearly NSNA and state dues apply; members attend the state convention and run for office.",
+      "url": "https://nursing.rutgers.edu/student-support/leadership-and-orgs/rsna/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers School of Nursing RSNA page showed in search; states it is the local chapter of NJ Nursing Students, Inc. and NSNA."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-psychology-research-labs",
+      "name": "Rutgers Psychology undergraduate research labs",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "psychology",
+        "neuroscience-behavior",
+        "cognitive-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Department list of labs that take undergraduate research assistants, including clinical labs; apply through each lab's page.",
+      "url": "https://psych.rutgers.edu/academics/undergraduate/undergraduate-research-labs",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "H1's URL (psych.rutgers.edu/academics/undergraduate/undergraduate-research-labs) shows in today's results with current lab listings (LifeSPAN, REHAB, Memory Optimization); U's /research-in-psychology URL did not appear. Use H1's URL; U's summary about 391/392 and 495/496 credit and pay 'credit' can be kept."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-learning-centers-tutor",
+      "name": "Rutgers Learning Centers peer tutor and learning assistant jobs",
+      "type": "job",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Paid New Brunswick jobs as peer tutors (A or B+ in the course), learning assistants, and writing assistants; LA applications open each semester for the next term.",
+      "url": "https://learningcenters.rutgers.edu/student-employment-training",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "learningcenters.rutgers.edu student employment and LA program pages: spring 2027 LA window ran Sept 24-Oct 5, 2026. The mid-April date the scout gave belongs to the Honors College tutoring program, not the Learning Centers."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-envsci-opportunities",
+      "name": "Rutgers Environmental Sciences internship and job listings",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Environmental Sciences department page of internship, job and research postings, plus how an internship can count toward the major's 3-credit experiential learning requirement.",
+      "url": "https://envsci.rutgers.edu/academics/envsci/opportunities.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "envsci.rutgers.edu opportunities page and previous-opportunities archive in results; the indexed copy showed 2023 deadlines, so it may not be updated often. Weak card; keep only if the lead finds recent postings."
+      },
+      "tags": []
+    },
+    {
+      "id": "seed2s",
+      "name": "SEED2S data science student success program",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "data-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "For New Brunswick data science majors, minors and Data 101 students: peer mentors, workshops, and SEED2S+X research internships with partners.",
+      "url": "https://seed2s.sas.rutgers.edu/seed2s-x",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Official SEED2S site (SAS) in results: eligibility, peer mentoring, SEED2S+X tracks including IFH population health research internships."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-student-alumni-career-connect",
+      "name": "Rutgers Student-Alumni Career Connect (Scarlet Career Mentoring Network)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "all"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers-wide database of alumni who agree to career chats; search by major, employer or industry and ask for an informational interview or mentoring.",
+      "url": "https://careerconnect.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up at careerconnect.rutgers.edu (Rutgers login or LinkedIn) and set up your profile."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careerconnect.rutgers.edu in results (PeopleGrove), plus careers.rutgers.edu/Mentoring, careers.newark.rutgers.edu and careercenter.camden.rutgers.edu pages: one-time mentoring talks and informational interviews with alumni on all three campuses."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-biology-honors",
+      "name": "Honors in Biology (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "biological-sciences"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Two-semester senior research thesis (119:408-409) with a faculty advisor, ending in a written thesis and oral defense; needs prior research, a 3.0 overall and 3.4 biology GPA; apply by the third Friday of the term.",
+      "url": "https://biology.rutgers.edu/academics/undergraduate/honors-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email advisor@biology.rutgers.edu or see Biological Sciences advising in the Nelson Building."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Division of Life Sciences honors program page and a 2026 Honors in Biology syllabus in results; written thesis plus oral defense before a faculty committee."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-life-sciences-research-options",
+      "name": "Research course options for Biological Sciences majors (Rutgers–New Brunswick)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "biological-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Division of Life Sciences page on earning credit in a faculty lab (Research in Biology needs a 2.8 GPA), Honors in Biology, and the life sciences internship course.",
+      "url": "https://biology.rutgers.edu/academics/undergraduate/research",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "biology.rutgers.edu research page in results, titled for Biological Sciences majors (119: courses); other life sciences majors have their own research courses, so majors narrowed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-english-honors",
+      "name": "English Honors Program (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "english"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": "spring",
+      "typicalDeadline": "early May",
+      "summary": "Senior honors thesis in literature or creative writing with a faculty advisor; apply in spring of junior year (the 2026-27 form was due May 8, 2026).",
+      "url": "https://english.rutgers.edu/academics/undergraduate-91/honors.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers English honors page and the department's honors application (deadline May 8, 2026 for 2026-27) in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-history-honors",
+      "name": "History Honors Program (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "history"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": "spring",
+      "typicalDeadline": "late March",
+      "summary": "Two-semester history thesis (506:495-496) with a faculty advisor for History majors and minors; apply by about March 31 of junior year (2026 deadline March 31).",
+      "url": "https://history.rutgers.edu/academics/undergraduate/honors-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers History honors program page and application (March 31, 2026 deadline for Fall 2026 start) in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-phi-alpha-theta",
+      "name": "Phi Alpha Theta history honor society (Rutgers–New Brunswick)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "history"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "History honor society chapter; join after 60 credits and four Rutgers history courses with a 3.1 history GPA (one-time national fee, $50 on the national site); members can run for officer roles.",
+      "url": "https://history.rutgers.edu/academics/undergraduate/phi-alpha-theta",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers History Phi Alpha Theta page in scout results; phialphatheta.org lists a one-time $50 initiation fee."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-polisci-honors",
+      "name": "Political Science Honors Thesis (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "political-science"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Senior thesis researched and defended with a New Brunswick political science faculty advisor and second reader; leads to departmental honors.",
+      "url": "https://polisci.rutgers.edu/academics/undergraduate/honors",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Dept honors page in results: thesis with an advisor, oral defense in spring of senior year before the advisor and a second reader; departmental honors and Paul Robeson Scholar designation; GPA thresholds on the page."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-sociology-honors",
+      "name": "Sociology Honors Program (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "sociology"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Two-semester independent research project and thesis presented to the department; needs 18 sociology credits with a 3.5 in them and a 3.0 overall.",
+      "url": "https://sociology.rutgers.edu/academics/undergraduate/honors/the-sociology-honors-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Dept page in results: 18 sociology credits with a 3.5 in them and 3.0 overall by end of junior year; seminar 920:497/498."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-sociology-research-opportunities",
+      "name": "Sociology research opportunities (Rutgers–New Brunswick)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "sociology",
+        "anthropology",
+        "criminal-justice",
+        "womens-gender-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Department page on getting into research: research-for-credit and independent study with faculty, Aresty funding, and who to contact.",
+      "url": "https://sociology.rutgers.edu/academics/undergraduate/research-opportunities",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Dept page in results: contact the undergraduate director or faculty; independent study needs a 3.0 sociology GPA; points to Aresty."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-economics-honors-research",
+      "name": "Economics Honors Research Program (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "economics"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": "summer",
+      "typicalDeadline": "August 1",
+      "summary": "Year-long research thesis with a tenure-track economics faculty advisor; needs a B+ in Econometrics, a 3.5 overall and 3.7 economics GPA; apply by August 1 before senior year.",
+      "url": "https://economics.rutgers.edu/academics/undergraduate/honors-research",
+      "applyUrl": null,
+      "contact": {
+        "how": "Send the application to honors@economics.rutgers.edu."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers Economics Honors Research Program page and application in results; materials due August 1 to honors@economics.rutgers.edu."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-math-student-groups",
+      "name": "Rutgers Math clubs and organizations (RUMA, Women in Mathematical Sciences)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mathematics",
+        "statistics",
+        "data-science",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Math department list of student groups: the Rutgers Undergraduate Math Association (RUMA), Women in Mathematical Sciences (the Rutgers AWM chapter) and the AMS graduate chapter.",
+      "url": "https://www.math.rutgers.edu/academics/undergraduate/additional-resources/student-groups-2",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Math dept student-groups page in results lists RUMA, Women in Mathematical Sciences (AWM chapter) and the AMS graduate chapter; an Actuarial Club was not confirmed on the page, so it is dropped from the summary."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-math-undergraduate-research",
+      "name": "Undergraduate research in mathematics (Rutgers–New Brunswick)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "mathematics",
+        "statistics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Math department guide to doing research with a professor during the year (with department approval) and to its summer REU.",
+      "url": "https://sites.math.rutgers.edu/undergrad/Major/research.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Math dept page in results: eight-week summer REU run jointly with DIMACS (apply through DIMACS); research with professors during the year with department approval."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-physics-undergraduate-research",
+      "name": "Undergraduate research in Physics and Astronomy (Rutgers–New Brunswick)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "physics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How physics majors join faculty research for credit (email upd@physics.rutgers.edu) and the invited two-semester honors research project for strong rising seniors.",
+      "url": "https://success.rutgers.edu/resource/undergraduate-research-physics-and-astrophysics",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email upd@physics.rutgers.edu."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Results confirm about 25 students a semester in research, a two-semester senior honors project by invitation, and upd@physics.rutgers.edu for research for credit. URL is a success.rutgers.edu resource page, not the department's own page; lead may prefer the physics.rutgers.edu page."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-chemistry-honors",
+      "name": "Chemistry Departmental Honors Program (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "chemistry",
+        "biochemistry"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Research-based thesis written and defended in senior year for high or highest honors in chemistry; apply at the end of junior year.",
+      "url": "https://rutchem.rutgers.edu/academics/undergraduate-program/honors",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Catalog in results: apply to the undergraduate vice chair by end of junior year; 3.4 major GPA; 01:160:497-498; thesis defense for High (>3.6) or Highest (>3.8) honors; Henry Rutgers Scholars Award."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-chemistry-research-projects",
+      "name": "Chemistry undergraduate research projects (Rutgers–New Brunswick)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "chemistry",
+        "biochemistry",
+        "molecular-biology-biochemistry"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Chemistry and Chemical Biology list of faculty research projects open to undergraduates, with how to join a lab for research credit.",
+      "url": "https://chem.rutgers.edu/academics/undergraduate-program/research/research-projects",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "chem.rutgers.edu research-projects page and the department's undergraduate research page in results: application form for undergraduate research signed by the research advisor, returned to the office for the special permission number. The project list itself was not readable in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ces-healthcare-life-sciences-community",
+      "name": "Healthcare and Life Sciences Career Community (Rutgers CES)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "biological-sciences",
+        "nursing",
+        "public-health",
+        "exercise-science",
+        "nutritional-sciences",
+        "psychology",
+        "chemistry",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "health-administration",
+        "pharmacy",
+        "biotechnology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Join in Handshake to get the career office's health and life sciences events: employer info sessions, nursing and pharma panels, and grad program open houses.",
+      "url": "https://careers.rutgers.edu/HLS",
+      "applyUrl": null,
+      "contact": {
+        "how": "In Rutgers Handshake, open Career Interests and pick this community."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careers.rutgers.edu/HLS page in results listing November 2026 employer sessions (HealthChannels, nursing virtual series, APHL webinar)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ces-arts-media-communications-community",
+      "name": "Arts, Media, and Communications Career Community (Rutgers CES)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "english",
+        "communication",
+        "journalism",
+        "art",
+        "art-history",
+        "graphic-design",
+        "music",
+        "dance",
+        "theater",
+        "filmmaking",
+        "french",
+        "spanish"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Join in Handshake to get arts and media employer events, such as internship info sessions from music, media and publishing companies.",
+      "url": "https://careers.rutgers.edu/AMC",
+      "applyUrl": null,
+      "contact": {
+        "how": "In Rutgers Handshake, open Career Interests and pick this community."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careers.rutgers.edu/AMC page in results listing November 2026 sessions (Universal Music Group internship info session, Townsquare Media, Verizon)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ces-education-law-government-community",
+      "name": "Education, Law, Government, and Social Impact Career Community (Rutgers CES)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "political-science",
+        "sociology",
+        "history",
+        "philosophy",
+        "social-work",
+        "criminal-justice",
+        "anthropology",
+        "womens-gender-studies",
+        "public-policy",
+        "special-education",
+        "religion",
+        "english",
+        "spanish"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Join in Handshake to get events for teaching, law, government and nonprofit careers, including sessions on federal hiring and employer info sessions.",
+      "url": "https://careers.rutgers.edu/ELGSI",
+      "applyUrl": null,
+      "contact": {
+        "how": "In Rutgers Handshake, open Career Interests and pick this community."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careers.rutgers.edu/ELGSI page in results, with its advisory board and a session on navigating federal hiring."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-anthropology-honors",
+      "name": "Anthropology Honors Program (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "anthropology"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Two-term honors thesis with a faculty honors advisor; needs a 3.0 overall and 3.4 in anthropology by mid-junior year, so start planning in junior fall.",
+      "url": "https://anthro.rutgers.edu/academics/undergraduate/honors",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "anthro.rutgers.edu honors page and dept honors form in results: 3.0 cumulative and 3.4 in anthropology by mid-junior year, apply to the Undergraduate Director; two terms (3 credits each) of thesis with an honors advisor, then an oral defense."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-anthropology-funding-internships",
+      "name": "Anthropology funding and internships, incl. Bigel Endowment (Rutgers–New Brunswick)",
+      "type": "grant",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "anthropology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "grant",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Department list of research money and internships, including Bigel Endowment awards for honors research, independent research and approved field schools.",
+      "url": "https://anthro.rutgers.edu/resources/funding-opportunities-and-internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Dept funding page and Fall 2025 Bigel announcement in results: Bigel funds independent or honors research and approved field schools, plus a once-a-semester $500 undergraduate conference travel award; no salaries or major equipment; late applications not considered."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-philosophy-honors",
+      "name": "Departmental Honors in Philosophy (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "philosophy"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Senior honors thesis (about 25 to 45 pages) written with a faculty advisor over two semesters; senior majors submit the Honors Thesis Proposal Form to the undergraduate program coordinator, who checks the criteria and sends the course registration form.",
+      "url": "https://www.philosophy.rutgers.edu/departmental-honors-in-philosophy",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email advising@philosophy.rutgers.edu."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "philosophy.rutgers.edu departmental honors page and proposal PDF in results: proposal open to senior majors, reviewed by the Undergraduate Program Coordinator, then registration form for the thesis course; 25-45 pages. Two-semester sequence 01:730:495/496 is from the catalog."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-philosophy-undergrad-resources",
+      "name": "Philosophy undergraduate resources: club, journal and honor society (Rutgers–New Brunswick)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "philosophy",
+        "cognitive-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Department page for undergraduates linking the Philosophy Club, the undergraduate journal Areté and the Phi Sigma Tau honor society chapter (3.5 overall and 3.7 in the major to join).",
+      "url": "https://philosophy.rutgers.edu/resources-for-undergrads",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "philosophy.rutgers.edu resources-for-undergrads and phi-sigma-tau pages in results: Phi Sigma Tau NJ Theta chapter (3.5 overall, 3.7 in the major, second year in the program); Areté undergraduate journal and a Philosophy Club page are listed in the undergraduate menu (club details not shown)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-sigma-delta-pi",
+      "name": "Sigma Delta Pi Spanish honor society, Alpha Beta chapter (Rutgers–New Brunswick)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "spanish"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "academic-year",
+      "typicalDeadline": "start of each fall and spring semester",
+      "summary": "Spanish honor society chapter in the Department of Spanish and Portuguese; apply at the start of fall or spring with 18 Spanish credits and a 3.4 Spanish GPA; a one-time initiation fee applies.",
+      "url": "https://span-port.rutgers.edu/honor-societies-spanish",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "span-port.rutgers.edu Sigma Delta Pi and application pages in results; fee amount not shown, so summary says a fee applies without a number."
+      },
+      "tags": []
+    },
+    {
+      "id": "sas-interdisciplinary-honors-thesis",
+      "name": "SAS Interdisciplinary Honors Thesis (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "religion",
+        "art-history",
+        "cognitive-science",
+        "womens-gender-studies",
+        "statistics",
+        "computer-science",
+        "cell-biology-neuroscience",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "physics",
+        "mathematics",
+        "psychology",
+        "sociology",
+        "history",
+        "philosophy",
+        "anthropology",
+        "economics",
+        "english",
+        "political-science",
+        "spanish",
+        "french"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": "spring",
+      "typicalDeadline": "early May",
+      "summary": "Two-term senior thesis (090:495-496, 4 credits each) for SAS students, especially in majors without their own honors program; 2026-27 proposals were due May 5.",
+      "url": "https://www.sasundergrad.rutgers.edu/majors-and-core-curriculum/additional-academic-programs/thesis-programs/iht",
+      "applyUrl": null,
+      "contact": {
+        "how": "Apply to SAS Honors Advising (848-932-7964)."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SAS Undergraduate Education IHT page in results with the 2026-27 schedule: proposals May 5, 2026, progress reports Dec 11, 2026, defense by April 2, 2027."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-winter-career-mega-fair",
+      "name": "Winter Career & Internship Mega Fair (Rutgers–New Brunswick)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "early February",
+      "summary": "Three-day career fair at Werblin Recreation Center (Busch), Feb 3-5, 2027, with each day themed by industry; open to students from all Rutgers campuses.",
+      "url": "https://careers.rutgers.edu/fair",
+      "applyUrl": null,
+      "contact": {
+        "how": "Register and see the employer list in Rutgers Handshake."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careers.rutgers.edu/fair in results: Feb 3-5, 2027, Werblin, day 3 technology, engineering, environment, food and agriculture. Scout's day split (days 2-3 engineering, medical, science) did not match."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ces-industry-connect",
+      "name": "Industry Connect Series (Rutgers CES)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Small networking events with employers from one industry, such as healthcare and life sciences, held by the career office right after its big fairs.",
+      "url": "https://careers.rutgers.edu/IndustryConnect",
+      "applyUrl": null,
+      "contact": {
+        "how": "RSVP for each event in Rutgers Handshake."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careers.rutgers.edu Industry Connect Series page in results; an earlier search showed a healthcare and life sciences Industry Connect right after a Mega Fair day."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ces-teas-community",
+      "name": "Technology, Engineering, and Applied Sciences Career Community (Rutgers CES)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "data-science",
+        "electrical-computer-engineering",
+        "mechanical-engineering",
+        "civil-engineering",
+        "chemical-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "physics",
+        "mathematics",
+        "statistics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Join in Handshake to get the career office's tech and engineering events, such as employer info sessions (3M) and advising for those fields.",
+      "url": "https://careers.rutgers.edu/TEAS",
+      "applyUrl": null,
+      "contact": {
+        "how": "In Rutgers Handshake, open Career Interests and pick this community."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careers.rutgers.edu/TEAS in results with community advisor, alumni mentors and Industry Connect events. n-career-fair-target dropped: the community is not a fair (the Mega Fair card covers that)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ces-food-ag-environment-community",
+      "name": "Food, Agriculture, Animals, and the Environment Career Community (Rutgers CES)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "animal-science",
+        "plant-science",
+        "agriculture-food-systems",
+        "food-science",
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "nutritional-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Join in Handshake to get the career office's events and employer sessions for food, farming, animal and environmental careers.",
+      "url": "https://careers.rutgers.edu/FAAE",
+      "applyUrl": null,
+      "contact": {
+        "how": "In Rutgers Handshake, open Career Interests and pick this community."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careers.rutgers.edu/FAAE career community page in results."
+      },
+      "tags": []
     }
   ]
 }

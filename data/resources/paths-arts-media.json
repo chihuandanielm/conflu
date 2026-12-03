@@ -1,0 +1,1356 @@
+{
+  "_about": "Resources for the career paths in arts, media, and writing, added in phase 5 (docs/EXPANSION_PLAN.md). Resources with `paths` show only to students on those paths.",
+  "resources": [
+    {
+      "id": "prssa-bateman-competition",
+      "name": "PRSSA Bateman Case Study Competition",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "pr-media"
+      ],
+      "majors": [
+        "communication",
+        "political-science",
+        "marketing",
+        "english",
+        "journalism"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "academic-year",
+      "typicalDeadline": "fall team registration through the PRSSA chapter",
+      "summary": "Student teams from PRSSA chapters research, run, and report on a real PR campaign for an assigned client; the 2027 client is Peacock.",
+      "url": "https://www.prsa.org/prsa/scholarships-awards/bateman-competition",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Official PRSA/PRSSA Bateman page in results names the 2027 competition client (Peacock); 2026 winners announced May 2026."
+      },
+      "tags": []
+    },
+    {
+      "id": "prssa-icon",
+      "name": "PRSSA ICON (national student conference)",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "pr-media"
+      ],
+      "majors": [
+        "communication",
+        "political-science",
+        "marketing",
+        "english",
+        "journalism"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "early-rate registration in late July",
+      "summary": "PRSSA's yearly national student conference, held with PRSA ICON (2027: Oct. 24-26, Chicago): sessions, agency tours, and networking; 2026 student rate was $400 to $500.",
+      "url": "https://prsa.org/prssa/events/prssa-icon-2026",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "No lasting PRSSA ICON page exists; PRSA uses a yearly URL (prssa-icon-2026). prsa.org/conferences lists ICON 2027 Oct. 24-26 in Chicago. Update the URL when the 2027 student page appears."
+      },
+      "tags": []
+    },
+    {
+      "id": "lagrant-foundation-scholarship",
+      "name": "The LAGRANT Foundation Scholarship",
+      "type": "scholarship",
+      "scope": "national",
+      "paths": [
+        "pr-media"
+      ],
+      "majors": [
+        "communication",
+        "political-science",
+        "marketing",
+        "english",
+        "journalism"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [
+        "underrepresented",
+        "us-citizen-or-pr"
+      ],
+      "interests": [],
+      "pay": "scholarship",
+      "season": "spring",
+      "typicalDeadline": "mid-February (bonus points by mid-January)",
+      "summary": "Scholarship for undergraduates in advertising, marketing, or PR from groups underrepresented in those fields; needs a minimum GPA, and winners join career development activities.",
+      "url": "https://lagrantfoundation.org/scholarship-application-process/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Aggregators (College Investor, Cal Poly Pomona, Scholarships.com) list the 2027 cycle: due Feb. 15, 2027, bonus points by Jan. 18. Amount ($2,000-$3,750) and GPA (3.0 vs 3.2) differ by source and the official page did not appear, so amount removed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-prssa",
+      "name": "Rutgers PRSSA (Todd Hunt Chapter) and Scarlet PR",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "pr-media"
+      ],
+      "majors": [
+        "communication",
+        "political-science",
+        "marketing",
+        "english",
+        "journalism"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers' PRSSA chapter at SC&I; members can work on Scarlet PR, its student-run firm with real clients, and run for officer roles.",
+      "url": "https://prssa.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Chapter's own site (prssa.rutgers.edu) and SC&I news stories in results describe meetings at SC&I and Scarlet PR."
+      },
+      "tags": []
+    },
+    {
+      "id": "iabc-student",
+      "name": "International Association of Business Communicators (IABC) student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "pr-media"
+      ],
+      "majors": [
+        "communication",
+        "political-science",
+        "marketing",
+        "english",
+        "journalism"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Professional body for corporate and internal communicators; a student membership fee applies and includes chapter events.",
+      "url": "https://www.iabc.com/membership/join",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "IABC Student Member level confirmed; the $40 rate appeared only on a dev mirror, not the official page, so amount removed."
+      },
+      "tags": []
+    },
+    {
+      "id": "prsa-jobcenter",
+      "name": "PRSA Jobcenter",
+      "type": "job_board",
+      "scope": "national",
+      "paths": [
+        "pr-media"
+      ],
+      "majors": [
+        "communication",
+        "political-science",
+        "marketing",
+        "english",
+        "journalism"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "PRSA's job board for PR and communications roles; PRSSA members also see member-only internship listings.",
+      "url": "https://www.prsa.org/prssa/internships-jobs/prsa-jobcenter",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "PRSSA's PRSA Jobcenter page: 1,000+ PR job listings with alerts via MyPRSA login; PRSSA Internship Center listings are member-only. Original URL prsa.org/career/find-a-job did not appear."
+      },
+      "tags": []
+    },
+    {
+      "id": "one-club-young-ones",
+      "name": "The One Club Young Ones Student Awards (incl. Young Ones TDC)",
+      "type": "competition",
+      "scope": "international",
+      "paths": [
+        "graphic-brand-design"
+      ],
+      "majors": [
+        "graphic-design",
+        "art",
+        "digital-studies",
+        "marketing"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "academic-year",
+      "typicalDeadline": "early deadline mid-December, final mid-March; 2027 competition launched September 2026",
+      "summary": "Yearly One Club student awards in design, advertising, and typography, judged by working creatives; entry fee about $65 per entry (2024), 10% off for One Club student members.",
+      "url": "https://oneclub.org/education/youngones/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Official One Club Young Ones page in results says the 2027 competition launches September 2026; TDC entry site directs students to Young Ones TDC."
+      },
+      "tags": []
+    },
+    {
+      "id": "dandad-new-blood",
+      "name": "D&AD New Blood Awards",
+      "type": "competition",
+      "scope": "international",
+      "paths": [
+        "graphic-brand-design"
+      ],
+      "majors": [
+        "graphic-design",
+        "art",
+        "digital-studies",
+        "marketing"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "academic-year",
+      "typicalDeadline": "spring (2027 briefs released late 2026)",
+      "summary": "Yearly briefs set by real brands for students and new creatives in design and advertising; entry is £15 per response (2026), or free by completing a short D&AD survey.",
+      "url": "https://www.dandad.org/newbloodawards",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "D&AD's own New Blood Awards page and 2026 brief documents (media.dandad.org) in results; 2026 winners announced, new briefs reported Nov 2026."
+      },
+      "tags": []
+    },
+    {
+      "id": "adplist",
+      "name": "ADPList (free 1:1 mentoring)",
+      "type": "program",
+      "scope": "international",
+      "paths": [
+        "graphic-brand-design",
+        "content-technical-writing",
+        "ux-design",
+        "software-engineering",
+        "data-analytics",
+        "ai-ml-engineering"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Platform for booking 30- to 60-minute video calls with vetted working designers and writers for advice and portfolio feedback; most sessions are free, some mentors charge.",
+      "url": "https://adplist.org/find-a-mentor",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "adplist.org find-a-mentor and explore pages in results: free for mentees, 40,000+ mentors, 30-60 minute 1:1 video sessions."
+      },
+      "tags": []
+    },
+    {
+      "id": "graphic-artists-guild-student",
+      "name": "Graphic Artists Guild student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "graphic-brand-design",
+        "animation-illustration"
+      ],
+      "majors": [
+        "graphic-design",
+        "art",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Guild for designers and illustrators; student members (12+ credits) pay yearly dues listed on the Guild's join page and get its Pricing & Ethical Guidelines handbook and webinars.",
+      "url": "https://graphicartistsguild.org/higher-education",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Guild higher-education and membership pages confirm the Student member level (12+ credits, good one year past graduation); the dues amount did not appear in search results."
+      },
+      "tags": []
+    },
+    {
+      "id": "segd-student",
+      "name": "SEGD (Society for Experiential Graphic Design) student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "graphic-brand-design"
+      ],
+      "majors": [
+        "graphic-design",
+        "art",
+        "digital-studies"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Society for wayfinding, exhibition, and environmental graphic designers; students pay dues or apply for a free membership donated by firm sponsors.",
+      "url": "https://segd.org/news/segd-membership-may-focusing-on-emerging-experience-professionals",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SEGD posts confirm paid student membership and sponsor-donated free student memberships via an application form. URL is a 'Membership May' news post; a lasting SEGD membership page would be better if one exists."
+      },
+      "tags": []
+    },
+    {
+      "id": "aiga-philadelphia-feedback",
+      "name": "AIGA Philadelphia FEEDBACK portfolio review",
+      "type": "event",
+      "scope": "national",
+      "paths": [
+        "graphic-brand-design"
+      ],
+      "majors": [
+        "graphic-design",
+        "art",
+        "digital-studies"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "tickets in early spring (event late April)",
+      "summary": "Yearly spring evening where students show portfolios to working designers from Philadelphia and South Jersey; recent early-bird tickets were $15.",
+      "url": "https://philadelphia.aiga.org/feedback-overview/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "AIGA Philadelphia Feedback 28 listing: Fri. April 24, 2026, $15 early-bird, $20 after April 10, three review sessions per student. Swapped the yearly event URL for the lasting feedback-overview page."
+      },
+      "tags": []
+    },
+    {
+      "id": "coroflot",
+      "name": "Coroflot design job board",
+      "type": "job_board",
+      "scope": "national",
+      "paths": [
+        "graphic-brand-design"
+      ],
+      "majors": [
+        "graphic-design",
+        "art",
+        "digital-studies"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Job board for design roles, including graphic, UI/UX, and product design jobs, freelance work, and internships, with search by level and specialty.",
+      "url": "https://www.coroflot.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Coroflot's own site in results; MIT career center lists it for design jobs and internships."
+      },
+      "tags": []
+    },
+    {
+      "id": "kcactf-region-2",
+      "name": "Kennedy Center American College Theater Festival, Region 2",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "theater",
+        "music",
+        "dance"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "register through your school's theater program in the fall",
+      "summary": "Yearly mid-Atlantic college theater festival (includes NJ): workshops, design and stage-management expos, playwriting, and national award nominations; students pay a festival registration fee.",
+      "url": "https://kcactf2.org/student-opportunities/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "kcactf2.org confirms Region 2 (DE, MD, NJ, NY, PA, OH, N. VA, DC, WV) and student registration fees for events; the per-student amount was not in search results (production fees $300-$400)."
+      },
+      "tags": []
+    },
+    {
+      "id": "shakespeare-nj-internships",
+      "name": "Shakespeare Theatre of New Jersey internships",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "theater",
+        "music",
+        "dance"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Professional theater in Madison, NJ, with season internships in stage management, production, administration, and education; $150 a week plus free housing for non-local interns.",
+      "url": "https://www.shakespearenj.org/internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "The theatre's own internships page (shakespearenj.org/internships and professional-training/internships) appeared in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "nafme-collegiate",
+      "name": "NAfME Collegiate (National Association for Music Education)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "music"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership in the national and New Jersey music education associations (about $35-$60 a year depending on state), with chapter leadership roles; runs July to June.",
+      "url": "https://nafme.org/membership/collegiate/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "NAfME's own Collegiate membership page: join online, membership July 1 to June 30, includes state association."
+      },
+      "tags": []
+    },
+    {
+      "id": "ndeo-student",
+      "name": "National Dance Education Organization (NDEO) student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "dance"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Dance education society; undergraduate membership is about $50 a year and gives the student rate, volunteer spots, and scholarships for its national conference.",
+      "url": "https://www.ndeo.org/Membership/Member-Types-Benefits-Dues-Rates/Student-Memberships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "NDEO's own student-membership and students pages in results: undergraduate $50, conference student rate and scholarships."
+      },
+      "tags": []
+    },
+    {
+      "id": "playbill-jobs",
+      "name": "Playbill job board",
+      "type": "job_board",
+      "scope": "national",
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "theater",
+        "music",
+        "dance"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Listings for theater auditions, internships, and production, design, and administrative jobs, with a jobs email on Tuesdays and Fridays.",
+      "url": "https://playbill.com/jobs",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Playbill's own jobs page and 2026-27 job postings (e.g., McCarter Theatre) in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-cabaret-theatre",
+      "name": "Cabaret Theatre (Rutgers student-run theater)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "theater",
+        "music",
+        "dance",
+        "english"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student-run, self-funded black box theater on Douglass campus, open to any Rutgers student as actor, director, writer, technician, or board member.",
+      "url": "https://cabarettheatre.squarespace.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Cabaret's own site and cabaretalumni.rutgers.edu in results; open to any Rutgers student, located on Douglass campus."
+      },
+      "tags": []
+    },
+    {
+      "id": "disney-college-program-performer",
+      "name": "Disney College Program character performer auditions",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "theater",
+        "music",
+        "dance"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "academic-year",
+      "typicalDeadline": "auditions in late winter (for fall) and in early fall (for spring)",
+      "summary": "Paid Disney College Program character performer roles; College Program applicants can attend in-person auditions held before each fall and spring term.",
+      "url": "https://support.disneyprograms.com/hc/en-us/articles/12210286432788-Character-Performer-Role-FAQ",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Disney posts a dated audition guide each term (Spring 2027 guide, Aug. 2026, lists October 2026 auditions); the Disney Programs Character Performer FAQ is the lasting page."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-translation-interpreting-certificate",
+      "name": "Rutgers Certificate in Spanish-English Translation and Interpreting",
+      "type": "certificate_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "translation-interpreting"
+      ],
+      "majors": [
+        "spanish"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "tuition",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Department of Spanish and Portuguese certificate: courses in specialized translation, community and court interpreting, plus a translation/interpreting internship.",
+      "url": "https://span-port.rutgers.edu/translation-and-interpreting/programs/certificate",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Department's own certificate page lists 01:940:475, 477, and 471 (internship); notes it does not certify you as a translator or interpreter."
+      },
+      "tags": []
+    },
+    {
+      "id": "ata-student",
+      "name": "American Translators Association (ATA)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "translation-interpreting"
+      ],
+      "majors": [
+        "spanish",
+        "french"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Main U.S. association for translators and interpreters; student membership is $149 for 1.5 years (up to 4 years), with student resources and a yearly fall conference.",
+      "url": "https://www.atanet.org/membership/member-categories/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ATA's own member-categories page and news on ATA67 (Oct. 28-31, 2026, San Francisco) in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "alta-emerging-translator-mentorship",
+      "name": "ALTA Emerging Translator Mentorship",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "translation-interpreting"
+      ],
+      "majors": [
+        "spanish",
+        "french",
+        "english"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "November 30 (applications open September 1)",
+      "summary": "Free one-year mentorship pairing an emerging literary translator with an experienced one on a project of their choice; applications run September to November.",
+      "url": "https://literarytranslators.org/applying",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ALTA's own pages: 2027 program applications opened fall 2026 (through Nov. 30), starts Feb. 2027, free to mentees."
+      },
+      "tags": []
+    },
+    {
+      "id": "alta-student",
+      "name": "American Literary Translators Association (ALTA) membership and conference",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "translation-interpreting",
+        "publishing-editing"
+      ],
+      "majors": [
+        "spanish",
+        "french",
+        "english"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": null,
+      "summary": "Society for literary translators; student membership is $30 a year and cuts conference fees by up to 30%. Its yearly conference is in the fall (ALTA50: Tucson, Nov. 2027).",
+      "url": "https://literarytranslators.org/about",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ALTA's own site (literarytranslators.org) in results: student tier, member conference discount, ALTA50 in Tucson Nov. 4-7, 2027."
+      },
+      "tags": []
+    },
+    {
+      "id": "imia-student",
+      "name": "International Medical Interpreters Association (IMIA) student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "translation-interpreting"
+      ],
+      "majors": [
+        "spanish",
+        "french",
+        "nursing",
+        "public-health"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "U.S. association of medical interpreters; student membership is $50 a year with proof of enrollment, for new members only.",
+      "url": "https://imiaweb.org/join/default.asp",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "IMIA's own join page lists STUDENT: 1 year - $50; proof of enrollment by email."
+      },
+      "tags": []
+    },
+    {
+      "id": "translators-without-borders",
+      "name": "Translators without Borders (CLEAR Global) volunteer community",
+      "type": "service_program",
+      "scope": "international",
+      "paths": [
+        "translation-interpreting"
+      ],
+      "majors": [
+        "spanish",
+        "french"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Volunteer translation for humanitarian groups, with intro courses on joining; CLEAR Global also draws paid freelance work from this community.",
+      "url": "https://translatorswithoutborders.org/join-the-twb-community/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "TWB and CLEAR Global's own pages: 100,000+ language volunteers; careers page says paid freelance work requires TWB community membership."
+      },
+      "tags": []
+    },
+    {
+      "id": "siggraph-student-volunteers",
+      "name": "SIGGRAPH Student Volunteer Program",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "animation-illustration"
+      ],
+      "majors": [
+        "art",
+        "graphic-design",
+        "filmmaking",
+        "digital-studies",
+        "computer-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "February (2026 applications closed Feb. 10)",
+      "summary": "Students 18+ work about 18-25 hours at SIGGRAPH, the main computer graphics and animation conference, for free full registration and industry contacts.",
+      "url": "https://s2026.siggraph.org/program/student-volunteers/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SIGGRAPH uses a yearly conference site (s2026.siggraph.org); no lasting SV page found and no 2027 call yet. Update the URL to s2027 when posted."
+      },
+      "tags": []
+    },
+    {
+      "id": "wia-mentorship",
+      "name": "Women in Animation (WIA) mentorship circles",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "animation-illustration"
+      ],
+      "majors": [
+        "art",
+        "graphic-design",
+        "filmmaking",
+        "digital-studies"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "academic-year",
+      "typicalDeadline": "spring and fall rounds (applications for fall opened late July in 2025)",
+      "summary": "Group mentoring circles with animation professionals; final-year students need a paid WIA Creator-level membership plus an added circle fee (amounts on WIA's site).",
+      "url": "https://womeninanimation.org/mentor-circles-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "WIA FAQ confirms an added Mentor Circles cost on top of Creator-level membership, final-year students only, spring and fall rounds. womeninanimation.org/mentor-circles-program is the program page; wearewia.org/become-a-mentee also appears."
+      },
+      "tags": []
+    },
+    {
+      "id": "rookie-awards",
+      "name": "The Rookie Awards",
+      "type": "competition",
+      "scope": "international",
+      "paths": [
+        "animation-illustration"
+      ],
+      "majors": [
+        "art",
+        "graphic-design",
+        "filmmaking",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "late June (entries open early April)",
+      "summary": "Yearly online awards for student work in 2D and 3D animation, VFX, games, and illustration; studios offer jobs and internships as prizes.",
+      "url": "https://help.therookies.co/rookie-awards/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rookies help center (help.therookies.co/rookie-awards/) is the lasting page; 2026 entries ran April 7 to June 22, 16th annual contest; 2027 dates not yet posted."
+      },
+      "tags": []
+    },
+    {
+      "id": "pixar-internships",
+      "name": "Pixar internships and Pixar Undergraduate Program (PUP)",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "animation-illustration",
+        "film-tv-production"
+      ],
+      "majors": [
+        "art",
+        "graphic-design",
+        "filmmaking",
+        "digital-studies",
+        "computer-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": "December to January (applications open in December)",
+      "summary": "Paid summer internships at Pixar in animation, story, editorial, art, and PR, plus PUP, a technical-director course for sophomores and juniors.",
+      "url": "https://pixar.com/internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Pixar's own internships page and Disney Careers postings for Summer 2026 interns (character animation, PR) in results."
+      },
+      "tags": []
+    },
+    {
+      "id": "harpercollins-internships",
+      "name": "HarperCollins summer internships",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "publishing-editing"
+      ],
+      "majors": [
+        "english",
+        "journalism",
+        "communication",
+        "spanish",
+        "french",
+        "history"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": "late September to early October",
+      "summary": "Paid 10-week summer internships in New York and Nashville in editorial, publicity, marketing, design, sales, and rights.",
+      "url": "https://careers-harpercollins.icims.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "HarperCollins iCIMS careers site has 2026 summer internship postings (NYC); the 2027 window ran Sept. 18 to Oct. 1, 2026 per a third-party guide. 'Up to two roles' rule not confirmed, removed."
+      },
+      "tags": []
+    },
+    {
+      "id": "awp-conference",
+      "name": "AWP Conference & Bookfair",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "publishing-editing"
+      ],
+      "majors": [
+        "english",
+        "journalism",
+        "communication",
+        "spanish",
+        "french",
+        "history"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "early-bird rate through mid-November",
+      "summary": "Yearly writers' conference with a large bookfair of literary presses and magazines; in-person student rate for March 2027 is $70 early, $85 regular.",
+      "url": "https://conference.awpwriter.org/reg_info.cfm",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "AWP's own #AWP27 registration page: student rate $70 early, $85 Nov. 20, 2026 to Mar. 16, 2027; conference March 17-20, 2027."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-business-technical-writing-minor",
+      "name": "Rutgers Business & Technical Writing minor and certificates",
+      "type": "certificate_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "content-technical-writing"
+      ],
+      "majors": [
+        "english",
+        "journalism",
+        "communication",
+        "digital-studies",
+        "philosophy",
+        "computer-science",
+        "biological-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "tuition",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "18-credit Writing Program minor open to SAS undergraduates, with a required writing internship course; leads to Professional or Technical Writing certificates.",
+      "url": "https://wp.rutgers.edu/academics/business-technical-writing-minor",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers Writing Program's own minor and certificates pages; catalog lists 18 credits and internship course 01:355:395-398."
+      },
+      "tags": []
+    },
+    {
+      "id": "acm-sigdoc",
+      "name": "ACM SIGDOC (Special Interest Group on Design of Communication)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "content-technical-writing"
+      ],
+      "majors": [
+        "english",
+        "journalism",
+        "communication",
+        "digital-studies",
+        "philosophy",
+        "computer-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Society for technical communication and UX writing; student membership is $25 without ACM membership and lowers fees for its yearly October conference.",
+      "url": "https://sigdoc.acm.org/join/types-of-membership",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SIGDOC's own join page ($25 for students) and 2026 conference page (St. Paul, MN, Oct. 23-24, 2026)."
+      },
+      "tags": []
+    }
+  ]
+}

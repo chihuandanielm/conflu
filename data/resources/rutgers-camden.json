@@ -992,6 +992,610 @@
         "httpStatus": 200
       },
       "tags": []
+    },
+    {
+      "id": "rutgers-camden-fall-career-fair",
+      "name": "Fall Career & Internship Fair (Rutgers–Camden)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "job-search",
+        "internships"
+      ],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "mid-October",
+      "summary": "Rutgers–Camden's fall fair in the Campus Center for all majors and years, with 60+ employers hiring for full-time jobs, internships and part-time work.",
+      "url": "https://camden.rutgers.edu/event/fall-career-internship-fair",
+      "applyUrl": null,
+      "contact": {
+        "email": "careercenter@camden.rutgers.edu",
+        "phone": "856-225-6046"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched camden.rutgers.edu event page 2026-12-03: Tue Oct 13, 2026, 12-3pm, Campus Center; all majors and years; 60+ employers; register on Handshake."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-spring-career-fair",
+      "name": "Spring Career & Internship Fair (Rutgers–Camden)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "job-search",
+        "internships"
+      ],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "late March or early April",
+      "summary": "Rutgers–Camden's spring fair in the Campus Center Multipurpose Room, with prep workshops beforehand from the Career Advancement Center.",
+      "url": "https://camden.rutgers.edu/event/spring-job-and-internship-fair",
+      "applyUrl": null,
+      "contact": {
+        "email": "careercenter@camden.rutgers.edu",
+        "phone": "856-225-6046"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched camden.rutgers.edu/event/spring-job-and-internship-fair 2026-12-03: the page now shows the April 1, 2025 fair (70+ employers, all majors and years); the scout's search showed Mar 24, 2026. Yearly event; URL may show a past date."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-campus-center-jobs",
+      "name": "Campus Center Student Employment (Rutgers–Camden)",
+      "type": "job",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "part-time-jobs"
+      ],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Paid Campus Center jobs as building manager, information specialist, or office assistant; full-time Rutgers–Camden students with a 2.5 GPA (work-study preferred, not required).",
+      "url": "https://camden.rutgers.edu/campus-center/student-employment",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "camden.rutgers.edu/campus-center/student-employment (403 to direct fetch) and housing.camden.rutgers.edu Campus Center Student Worker page: three roles, FWS preferred not required, full-time, 2.5 GPA."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-it-student-jobs",
+      "name": "RU–Camden IT Student Employment",
+      "type": "job",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "tech",
+        "part-time-jobs"
+      ],
+      "pay": "paid",
+      "season": "spring",
+      "typicalDeadline": "spring (help desk hiring)",
+      "summary": "Paid part-time consultant and help-desk jobs with Rutgers–Camden IT; most help-desk hiring is in the spring.",
+      "url": "https://it.rutgers.edu/camden/student-employment/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "it.rutgers.edu/camden/student-employment: part-time consultant, support and technical assistant roles; help desk hiring mostly in spring (another page says March and August)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-spark-curca",
+      "name": "SPARK! and CURCA research showcase (Rutgers–Camden)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "presenting"
+      ],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "late February (apply to present)",
+      "summary": "Rutgers–Camden's April campuswide showcase where undergraduates present research and creative work (CURCA) to faculty and peers.",
+      "url": "https://research.camden.rutgers.edu/?p=2615",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "research.camden.rutgers.edu/?p=2615 is titled 'Celebration of Undergraduate Research and Creative Activity (CURCA)' (Apr 16, 2026); no slug URL for it surfaced, so keep it. 2025 applications closed Feb 28. 2027 date not yet posted."
+      },
+      "tags": []
+    },
+    {
+      "id": "robeson-library-undergraduate-research-award",
+      "name": "Paul Robeson Library Undergraduate Research Award (Rutgers–Camden)",
+      "type": "competition",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "writing"
+      ],
+      "pay": "prize",
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "Library award for Rutgers–Camden undergraduate research projects (individual or team) that make strong use of library sources; prizes of $500 and $250, presented at SPARK! in April.",
+      "url": "https://www.libraries.rutgers.edu/camden/paul-robeson-library-undergraduate-research-award",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "libraries.rutgers.edu Camden award page (lasting page, replaces the 2026 SPARK event URL): any Camden undergraduate, individual or team, one $500 and two $250 awards; 2026 ceremony Apr 16; applications reopen in fall."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-biology-day",
+      "name": "Biology Day (Rutgers–Camden)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "biotechnology",
+        "neuroscience-behavior"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "biology"
+      ],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "mid-April (abstracts)",
+      "summary": "Biology department's spring day of undergraduate research posters and talks in the Camden Campus Center (early May); a fall session runs online.",
+      "url": "https://biology.camden.rutgers.edu/spring-bio-day/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "biology.camden.rutgers.edu spring bio day page and camden.rutgers.edu event: Biology Day May 5, 2026; spring in person, fall virtual."
+      },
+      "tags": []
+    },
+    {
+      "id": "rsbc-student-engagement",
+      "name": "Student organizations and honor societies (Rutgers School of Business–Camden)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "marketing",
+        "human-resource-management",
+        "leadership-management",
+        "business-analytics-it",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "business",
+        "clubs"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Camden business school's list of clubs (Finance, Marketing, Management, NABA, Women of Business), honor societies, case competitions, and tours.",
+      "url": "https://business.camden.rutgers.edu/seed/engagement/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched business.camden.rutgers.edu/seed/engagement 2026-12-03 (now titled 'SEED - Student Resources'): lists Management Association, Marketing Association, NABA, Rutgers Women of Business Alliance, Student Finance Association, honor societies, case competitions, corporate tours."
+      },
+      "tags": []
+    },
+    {
+      "id": "rsbc-peer-mentorship",
+      "name": "Peer Mentorship Program (Rutgers School of Business–Camden)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "marketing",
+        "human-resource-management",
+        "leadership-management",
+        "business-analytics-it",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "transfer"
+      ],
+      "interests": [
+        "mentoring"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Pairs new first-year and transfer business students with a trained student mentor who checks in twice a month; upperclassmen can apply to mentor.",
+      "url": "https://business.camden.rutgers.edu/seed/mentorship",
+      "applyUrl": "https://go.rutgers.edu/RSBCMentees",
+      "contact": {
+        "email": "ncox@camden.rutgers.edu",
+        "phone": "856-225-6228"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched business.camden.rutgers.edu/seed/mentorship 2026-12-03: mentees are first-year and transfer students new for Fall 2026 on; mentors sophomore+ with 2.7 GPA, two check-ins a month; rolling applications."
+      },
+      "tags": []
+    },
+    {
+      "id": "rsbc-ru-student-executive",
+      "name": "RU Student Executive (RUSE) Program (Rutgers–Camden)",
+      "type": "competition",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "entrepreneurship",
+        "business"
+      ],
+      "pay": "prize",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Nine-week Rutgers–Camden business seminar where teams write a business plan and pitch it for cash prizes; open to all Camden undergraduates and local high schoolers.",
+      "url": "https://business.camden.rutgers.edu/academics/programs-high-school-students/ru-student-executive-ruse-program",
+      "applyUrl": null,
+      "contact": {
+        "email": "schiro.withanachichi@rutgers.edu"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched: old URL 301-redirects to this page; open to all RU-Camden undergrads plus NJ/Philadelphia high school students; RUSE 2026 (ninth cohort) winners posted. It is an entrepreneurship pitch program, not consulting-specific, so paths dropped (majors all)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-civic-engagement-certificate",
+      "name": "Certificate in Civic Engagement and Social Change (Rutgers–Camden)",
+      "type": "certificate_program",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "service",
+        "community"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": "declare by first semester of junior year",
+      "summary": "Five-course certificate for any major with 100 hours of work at a Camden-area organization and a capstone on a local issue.",
+      "url": "https://camden.rutgers.edu/dice/community-engagement/certificate-civic-engagement",
+      "applyUrl": null,
+      "contact": {
+        "email": "simanti.lahiri@rutgers.edu"
+      },
+      "status": "active",
+      "statusNote": "Page shows no update date; confirm with the coordinator.",
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched camden.rutgers.edu certificate page 2026-12-03: any Camden undergraduate, declare by first semester junior year, five courses, capstone, 100 hours in Camden."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-scarlet-seal",
+      "name": "The Scarlet Seal (Rutgers–Camden student organization recognition)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "leadership",
+        "clubs"
+      ],
+      "pay": "free",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "Office of Student Involvement standard for well-run clubs: officers meet GPA, service, event, and planning goals and are honored at the Student Leader Awards.",
+      "url": "https://camden.rutgers.edu/office-student-involvement/leadership/scarlet-seal",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Fetched camden.rutgers.edu Scarlet Seal page 2026-12-03: exec board 3.0 GPA, 20 service hours each, events, elections, SWOT; awarded at Student Leader Awards."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-research-pathways",
+      "name": "Undergraduate Research Pathways by major (Rutgers–Camden)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "computer-science",
+        "digital-studies",
+        "economics",
+        "english",
+        "history",
+        "mathematics",
+        "philosophy",
+        "religion",
+        "physics",
+        "spanish",
+        "womens-gender-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Camden guides, one per major, naming faculty who take undergraduate researchers, their topics, and the research courses to take.",
+      "url": "https://research.camden.rutgers.edu/research-pathways/undergraduate-research-pathways/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "research.camden.rutgers.edu per-major Research Pathways PDFs (dated 2026/01: Psychology, History, Liberal Studies, Urban Studies, Comp Sci, Digital Studies) list faculty projects open to undergraduates and courses to take first. The index page URL itself did not surface in results; lead should confirm it resolves."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-psi-chi",
+      "name": "Psi Chi chapter (Rutgers–Camden)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "psychology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Camden chapter of the psychology honor society; join after 9 psychology credits at Camden with a 3.5 GPA in psychology and overall; one-time national fee (about $55) plus any chapter fee.",
+      "url": "https://psychology.camden.rutgers.edu/?p=111371",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers–Camden Psychology 'What is Psi Chi?' page in results with chapter eligibility (9 Camden psychology credits, 3.5 GPA)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-alpha-phi-sigma",
+      "name": "Alpha Phi Sigma criminal justice honor society (Rutgers–Camden)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "criminal-justice"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Camden chapter of the national criminal justice honor society, listed among the campus's department honor societies; one-time national fee ($85 under the 2025 policy).",
+      "url": "https://fas.camden.rutgers.edu/?p=80",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "fas.camden.rutgers.edu Alpha Phi Sigma page and Camden catalog in results; national chapter policy (Dec 2025) sets an $85 one-time student fee."
+      },
+      "tags": []
     }
   ]
 }
