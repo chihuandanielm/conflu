@@ -114,3 +114,15 @@ test("with news journalism its own path, PR and media is named for what it cover
   assert.equal(t.name, "Public relations and communications");
   assert.doesNotMatch(`${t.name} ${(t as unknown as { description: string }).description}`, /journalism|newsroom/i);
 });
+
+test("the four milestones the owner approved after phase 3 are steps on their paths (data 2026.12.03-4)", () => {
+  const boost = (t: string, g: string) => byId.get(t)!.boosts[g] ?? 0;
+  for (const g of ["c-it-fundamentals", "p-docs-sample", "c-osha-30"]) assert.ok(goals.has(g), g);
+  assert.ok(boost("it-infrastructure-cloud", "c-it-fundamentals") >= 0.7, "A+ or Network+ is the IT milestone");
+  assert.ok(boost("content-technical-writing", "p-docs-sample") >= 0.85, "a documentation sample is the writing portfolio piece");
+  const osha = boost("civil-infrastructure-engineering", "c-osha-30");
+  assert.ok(osha > 0 && osha <= 0.5, "OSHA 30 is a low-priority option for the construction route");
+  const citi = read("data/goals.json").goals.find((g: { id: string }) => g.id === "c-citi");
+  assert.match(`${citi.title} ${citi.steps.join(" ")}`, /Good Clinical Practice/, "CITI training covers GCP for clinical research");
+  assert.ok(boost("clinical-research", "c-citi") > 0);
+});

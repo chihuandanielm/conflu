@@ -1614,7 +1614,8 @@
         "c-google-cert": 0.6,
         "c-security-plus": 0.55,
         "s-git": 0.5,
-        "n-info-sessions": 0.5
+        "n-info-sessions": 0.5,
+        "c-it-fundamentals": 0.8
       },
       "gates": [
         "c-cloud"
@@ -1850,7 +1851,8 @@
         "e-coop": 0.6,
         "s-cad": 0.55,
         "e-government-internship": 0.5,
-        "s-professional-writing": 0.5
+        "s-professional-writing": 0.5,
+        "c-osha-30": 0.4
       },
       "gates": [
         "c-fe"
@@ -4476,7 +4478,8 @@
         "s-professional-writing": 0.6,
         "s-git": 0.5,
         "s-figma-ux": 0.45,
-        "n-info-interviews": 0.5
+        "n-info-interviews": 0.5,
+        "p-docs-sample": 0.9
       },
       "gates": [
         "p-writing-portfolio"

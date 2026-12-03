@@ -34,7 +34,7 @@ All files live in `data/`. `scripts/validate.mjs` enforces every cross-reference
 |---|---|---|
 | `campuses.json` | Rutgers campuses (New Brunswick, Newark, Camden) and the `PlanInput.school` value for each | 3 |
 | `majors.json` | Majors with CIP codes; `offeredAt` maps each campus that offers it to the school and program URL | 74 (Neuroscience and Behavior added in data 2026.12.02-1; 52 more, and Social Work at Newark, in data 2026.12.02-2; see docs/MAJORS_EXPANSION.md) |
-| `goals.json` | Milestones the engine schedules | 151 |
+| `goals.json` | Milestones the engine schedules | 154 |
 | `tracks.json` | Career targets ("end goals") that reweight goals: 64 paths plus "still exploring" | 65 |
 | `intake.json` | Intake questions and how each answer maps to goals | 44 experience, 18 skills, 15 credentials |
 | `resources/*.json` | Programs, orgs, tools, and offices attached to goals. Every `scope: "rutgers"` resource lists the `campuses` whose students can use it (`nb`, `newark`, `camden`, or `all`). `guides.json` holds 30 how-to guides | 526 |
