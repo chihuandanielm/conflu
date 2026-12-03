@@ -75,9 +75,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
+        "state": "link-checked",
         "checkedOn": "2026-12-03",
-        "note": "SOCRA's Candidate Eligibility page in search results: Category 1 needs two years full-time (or 3,500 part-time hours) of clinical research work in the last five years."
+        "httpStatus": 200
       },
       "tags": []
     },
