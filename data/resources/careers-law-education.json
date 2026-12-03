@@ -37,9 +37,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed learning.candid.org with the free self-paced 'Crafting compelling grant proposals' course (4–5 hours) and the Introduction to Proposal Writing class."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -72,9 +72,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the OSHE student page and a Sept 21, 2026 press release: 479 internships funded in summer 2026, students apply directly to employers."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -109,9 +109,9 @@
       "status": "active",
       "statusNote": "The 2026 exam windows have closed; check for 2027 dates.",
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed planning.org/certification titled 'One Path to AICP' and chapter pages on the 2026 exam windows, both now closed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -148,9 +148,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed planning.org/ep 'Students and New Planners' describing Young Planners Groups, scholarships, and competitions."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://planning.org/students/"
       },
       "tags": []
     },
@@ -187,9 +188,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the NJ Future 'Internship Program' page offering planning and public policy experience in New Jersey."
+        "state": "broken",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -227,9 +229,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the DCA Government Internship Program page and its description PDF (12 hours a week in person; preference for juniors, seniors, grad students)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -264,9 +266,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Judiciary recruitment flyer (window generally once a year, NeoGov, monitor njcourts.gov) and several 2025–26 probation officer postings with the 24-credit rule."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -301,9 +303,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search returned this nj.gov/parole PDF describing the internship program and available internships; contents not opened."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -338,9 +340,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the njpt.uscourts.gov 'Internship Program' page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -386,9 +388,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the GSE '5-Year and Post-Bacc Teacher Education Program' page: apply in spring of junior year after pre-admission coursework and field placements in sophomore and junior years."
+        "state": "broken",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": [],
       "campuses": [
@@ -425,9 +428,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the NJDOE 'Testing Requirements for Certification in New Jersey' page, in accordance with regulations as of January 2025."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -460,9 +463,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the ETS 'Overview of New Jersey Testing Requirements' page (subject assessments required for subject teaching fields; some fields exempt)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -496,9 +499,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the NJDOE 'Grade Point Average (GPA) and Praxis Flexibility' page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -530,8 +533,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
-        "checkedOn": null
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -564,9 +568,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed ALA's 'Searchable Database of ALA-Accredited Programs' page with state search and concentration areas."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -604,9 +608,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed SAA's 'Student Membership' page (open to individuals in degree-conferring programs) and its student chapter directory."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -642,8 +646,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
-        "checkedOn": null
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -679,8 +684,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
-        "checkedOn": null
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -716,8 +722,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
-        "checkedOn": null
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [

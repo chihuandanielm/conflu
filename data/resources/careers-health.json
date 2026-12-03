@@ -37,9 +37,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Liaison's CASPA help center page lists the 2026-27 cycle opening April 30, 2026; program pages (Stanford, USC) confirm."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -79,9 +79,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed NCCPA's become-certified page: eligibility requires graduating from an ARC-PA accredited program."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -121,9 +121,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the SHP PA pages: patient contact required, no set minimum of hours, holistic review."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -166,9 +166,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the HPO 3+3 page: patient contact required, no hours minimum, advising appointment advised before applying."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -210,9 +210,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the ADA DAT pages, including the DAT Guide, score information, and fee waiver page; the 200-600 scale since March 2025 was confirmed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ada.org/education/testing/exams/dental-admission-test-dat"
       },
       "tags": []
     },
@@ -250,9 +251,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed ADEA GoDental's Apply to ADEA AADSAS page; the cycle opened May 12, 2026 and closes Feb 5, 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -293,9 +294,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the VMCAS applicant quick start guide on Liaison's help center and school pages giving the Jan 21, 2026 opening and Sept 15 deadline."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -333,9 +334,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Animal Sciences pre-vet page and the 067E option checklist (revised 8/20/25)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://animalsciences.rutgers.edu/undergraduate/path-to-vet-school"
       },
       "tags": [],
       "campuses": [
@@ -376,9 +378,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed eatrightpro's ACEND application-process-for-students page and computer matching page; program pages list spring 2027 deadlines in early to mid January."
+        "state": "broken",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 404,
+        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -419,9 +423,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed CDR's graduate degree page and FAQs: graduate degree required from Jan 1, 2024; any field."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -459,9 +463,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Dietetics option and steps-to-RDN pages and the 2026 course list."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -497,9 +501,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Rutgers dietetic internship application process page listing a Jan 15, 2027 deadline and Mar 1, 2027 notification."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://nutrition.rutgers.edu/dietetic-internship/application-process"
       },
       "tags": [],
       "campuses": [
@@ -542,9 +547,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed NMS's GC admissions applicant overview, rankings, and results pages; program pages give a $100 registration fee and April 2027 rank-list and Match Day dates."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -577,9 +582,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Rutgers Genetics certificate page and Rutgers News: declared Genetics majors only, 3.2 minimum GPA, 3.4 preferred, interview."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -623,9 +628,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the GCMP FAQ: no GPA minimum, competitive applicants 3.2+."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -670,9 +675,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed UAB's prospective-students page describing an online shadowing experience of eight cases."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -715,8 +720,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed ASCP BOC's MLS credential page with route 1 requirements (bachelor's plus NAACLS-accredited program within 5 years; 16 hours biology and chemistry)."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -758,9 +764,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the SHP MLS page: deadline Feb 15, applications open Nov 1, about 50 admitted yearly, collaborating institutions get first consideration."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -805,8 +811,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed ACHE's student resources and application pages: Student Associate dues $75 a year, for undergraduate or graduate students in health administration or related fields."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200,
+        "finalUrl": "https://my.ache.org/login?ec=302&startURL=%2Fmembership"
       },
       "tags": []
     },
@@ -840,9 +848,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Bloustein undergraduate internships page and Rutgers catalog listing 775:499 (6 credits, majors only, 100 credits minimum)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [

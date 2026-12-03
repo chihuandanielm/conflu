@@ -36,8 +36,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed AIGA's join page and its student group guide ($50 a year for student members, member gallery, job listings); chapters list student portfolio reviews."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -70,8 +71,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed Penn's design portfolio guide PDF, which recommends including process work."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -111,8 +113,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed blender.org as the official site of the free, GPL-licensed 3D suite."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -149,9 +152,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed asifaeast.com membership pages and the festival's FilmFreeway rules with undergraduate and graduate student categories."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -189,8 +192,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Society's student call for entries; the 2026 round opened April 8, with instructors notifying the Society by May 1 and student items due May 8."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -223,8 +227,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the CG Channel article (Sept 2023) on animation demo reels."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -262,9 +267,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Commission's internship page and brochure describing the college internship for NJ residents."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -303,9 +308,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Commission's opportunities page (casting and production jobs, Production Services Directory) and past PA bootcamp announcements (2018–2022)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -342,9 +347,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed SETC's Summer Outdoor Theatre Auditions page (registration Nov 30, 2026 to Jan 15, 2027, $55) and its 2027 Professional Auditions page (March 4–6, 2027, Lexington, KY)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -383,9 +388,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed USITT's membership page (student membership for full-time students), student chapters, conference portfolio reviews, and the 2026 Stage Management Mentor Project."
+        "state": "broken",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -419,9 +425,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed Equity's Open Access page and press release making it permanent (2023); the EMC program is being phased out and is not listed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -453,9 +459,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed USITT's technical production portfolio suggestions PDF (2025)."
+        "state": "broken",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -494,9 +501,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed PRH's internships page and university postings of its program ($21/hour, 28 hours/week, remote; summer 2026 deadline Oct 6)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -534,9 +541,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed ACES's scholarships page (applications open in August, for juniors, seniors and grad students) and membership page (student $70/year)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -576,9 +583,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed developers.google.com/tech-writing (Technical Writing One and Two, free, self-paced material plus scheduled live sessions, no certificates)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -618,9 +625,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed writethedocs.org and its community updates (free Slack; the old job board was replaced by job posts in Slack in 2025)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -659,9 +666,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed CCHI's eligibility page (18+, diploma, 40 hours of training, language proficiency) and its rule since Jan 1, 2025 that CoreCHI lasts two years pending the performance exam."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -700,9 +707,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed NBCMI's CMI credential and prerequisites pages (written exam first, oral exam in six languages, ACTFL Advanced Mid accepted as a language prerequisite)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -739,9 +746,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed NJ Courts pages: the interpreter-test outcomes FAQ, written exam overview, and the oral exam application (89% fail; 70% written score required first)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -773,9 +780,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed CCHI's interpreter-training page and eligibility FAQ."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -811,9 +818,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the NJ Press Foundation internships page and its 2026 Summer Internship Application Form (placements at NJPA-member media companies)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -850,9 +857,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the consortium's internship page describing newsroom internships for students from its partner universities."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -884,9 +891,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Arizona journalism school's clip advice PDF, which says recruiters treat clips or an online portfolio as the most important part of an application."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     }
