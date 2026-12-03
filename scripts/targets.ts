@@ -1,8 +1,13 @@
 // Phase 5 resource targets (docs/EXPANSION_PLAN.md): what a student should see, measured over plans for every path's
-// usual majors at the three Rutgers campuses. `test/targets.test.ts` holds the data to them.
+// usual majors at each Rutgers campus that offers them. `test/targets.test.ts` holds the data to them.
 // Run: node --experimental-strip-types scripts/targets.ts
 import { buildPlan } from "../src/engine/engine.ts";
+import { readFileSync } from "node:fs";
 import type { Dataset, ResourceLite } from "../src/engine/types.ts";
+
+// Campuses that offer each major: a plan for a major a campus doesn't offer isn't a real student.
+const offered = new Map((JSON.parse(readFileSync(new URL("../data/majors.json", import.meta.url), "utf8")).majors as { id: string; offeredAt?: Record<string, unknown> }[])
+  .map((m) => [m.id, new Set(Object.keys(m.offeredAt ?? {}))]));
 
 export const TARGETS = { ownPerPath: 15, oppThreeCards: 0.9, genericOnlyMax: 0.1, howtoTwoCards: 0.95, eventsPerAreaSeason: 1 };
 const OPP_LANES = new Set(["experience", "applications", "network", "credentials"]);
@@ -18,7 +23,7 @@ export function measure(data: Dataset) {
   const paths = data.tracks.filter((t) => t.id !== "exploring");
   // A path's steps: its own (boosts, gates, bridge) plus every step its students' plans hold (joining a club, a conference).
   const planned: Record<string, Set<string>> = {};
-  const plans = (t: (typeof paths)[number]) => t.suggestedMajors.flatMap((majorId) => ["rutgers-nb", "rutgers-newark", "rutgers-camden"].flatMap((school) => [1, 3].map((year) =>
+  const plans = (t: (typeof paths)[number]) => t.suggestedMajors.flatMap((majorId) => ["nb", "newark", "camden"].filter((c) => offered.get(majorId)?.has(c)).map((c) => `rutgers-${c}`).flatMap((school) => [1, 3].map((year) =>
     buildPlan({ status: "college-student", majorId, year, semester: 1, trackId: t.id, school, horizon: "graduation", today: "2026-10-01", weeklyHours: 8, summer: "full", location: "nj" } as never, data))));
   const all = new Map(paths.map((t) => [t.id, plans(t)]));
   for (const t of paths) planned[t.id] = new Set(all.get(t.id)!.flatMap((p) => p.terms.flatMap((x) => x.items.map((i) => i.goalId.split("@")[0]!))));
