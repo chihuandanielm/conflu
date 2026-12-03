@@ -39,6 +39,7 @@ for (const file of readdirSync(resDir).filter((f) => f.endsWith(".json"))) {
     } else if (r.campuses) errors.push(`${at}: only Rutgers resources carry campuses`);
     if (r.applyUrl && !/^https:\/\//.test(r.applyUrl)) errors.push(`${at}: applyUrl must start with https://`);
     if (!vocab.verificationStates.includes(r.verification?.state)) errors.push(`${at}: unknown verification state "${r.verification?.state}"`);
+    if (r.paths !== undefined && (!Array.isArray(r.paths) || !r.paths.length || r.paths.some((p) => p === "exploring" || !tracks.some((t) => t.id === p)))) errors.push(`${at}: paths must be a non-empty list of path ids`);
     if (!Array.isArray(r.majors) || r.majors.length === 0) errors.push(`${at}: majors must be a non-empty array`);
     for (const m of r.majors || []) if (m !== "all" && !majorIds.has(m)) errors.push(`${at}: unknown major "${m}"`);
     for (const t of r.identity || []) if (!vocab.identity.includes(t)) errors.push(`${at}: unknown identity tag "${t}"`);

@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.17.0";
+export const ENGINE_VERSION = "0.18.0";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -760,13 +760,15 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
       .filter((r) => r.status !== "ended")
       // Engine 0.17.0: on the path's own steps, a resource for the path's usual majors counts too (CS50 for an English
       // major learning Python), ranked just below one for the student's own major.
-      .filter((r) => r.majors.includes("all") || r.majors.includes(input.majorId) || (pathGoal(g.id) && r.majors.some((m) => track.suggestedMajors.includes(m))))
+      // Engine 0.18.0: a resource for named paths shows only on them, to any major on them.
+      .filter((r) => (r.paths ? r.paths.includes(track.id)
+        : r.majors.includes("all") || r.majors.includes(input.majorId) || (pathGoal(g.id) && r.majors.some((m) => track.suggestedMajors.includes(m)))))
       .filter((r) => r.years.includes(year) || yearOfIdx(t) > 4)
       .filter((r) => availableAt(r, input))
       .filter((r) => eligibleFor(r, identity, input))
       .map((r) => ({ r, s: (r.scope === "rutgers" && (input.school ?? "rutgers-nb") === "rutgers-nb" ? 3 : 0) + (r.scope === "new_jersey" && input.location === "nj" ? 2 : 0)
         + (r.scope === "national" ? 1 : 0) + (r.status === "active" ? 1 : 0) + (VERIFIED.has(r.verification.state) ? 0.5 : 0)
-        + (r.identity.some((x) => identity.has(x)) ? 2 : 0) - (r.majors.includes("all") || r.majors.includes(input.majorId) ? 0 : 0.25) }))
+        + (r.identity.some((x) => identity.has(x)) ? 2 : 0) + (r.paths ? 2 : r.majors.includes("all") || r.majors.includes(input.majorId) ? 0 : -0.25) }))
       .sort((a, b) => b.s - a.s || a.r.id.localeCompare(b.r.id)).slice(0, 4)
       .map(({ r }) => ({ id: r.id, name: r.name, url: r.url, ...(r.status !== "active" ? { note: r.statusNote ?? r.status } : {}) }));
   }

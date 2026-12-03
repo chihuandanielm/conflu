@@ -100,6 +100,9 @@ export interface ResourceLite {
   identity: string[]; status: string; statusNote: string | null; url: string; summary: string;
   campuses?: string[];         // Rutgers resources only: campus ids ("nb", "newark", "camden") or ["all"]
   verification: { state: string };
+  /** Engine 0.18.0: the career paths (track ids) this resource is for. When set, it shows only to students on one of
+   * them, whatever their major, and ranks above a general card. */
+  paths?: string[];
 }
 
 export interface IntakeOption { id: string; label: string; completes: { goal: string; strength: number }[] }
