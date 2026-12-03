@@ -4920,6 +4920,53 @@
       "findOnCampus": "your school's catalog listing of minors and certificates, and your academic advisor"
     },
     {
+      "id": "a-bridge-courses",
+      "title": "Map the courses your path needs that your major doesn't include",
+      "category": "academics",
+      "competencies": {
+        "csd": 0.5,
+        "crit": 0.2
+      },
+      "baseWeight": 0.8,
+      "hours": 3,
+      "spanTerms": 1,
+      "window": {
+        "earliest": "1F",
+        "ideal": [
+          "1S",
+          "2F"
+        ],
+        "latest": "3S"
+      },
+      "prereqs": [],
+      "season": null,
+      "deadline": null,
+      "repeat": null,
+      "majors": null,
+      "resources": [
+        "bls-ooh",
+        "onet"
+      ],
+      "splittable": false,
+      "lateOk": true,
+      "integrated": false,
+      "satisfies": [],
+      "requires": [],
+      "why": "This path usually expects some courses or training your major doesn't include; knowing which ones lets you fit them in before you graduate.",
+      "steps": [
+        "Read the \"How to Become One\" section for this career in the Occupational Outlook Handbook, and the requirements of two or three programs or job postings you'd apply to.",
+        "List the courses, certificates, or training they ask for.",
+        "Check the list against your degree audit to see which ones your major already covers.",
+        "Meet your advisor to fit the rest in as electives, a minor, or a certificate, and put them in your semester plan.",
+        "If some won't fit before graduation, look up post-baccalaureate or certificate programs that offer them."
+      ],
+      "doneWhen": "You have a semester-by-semester list of the extra courses, checked with an advisor.",
+      "guides": [],
+      "minTermsLeft": 2,
+      "findOnCampus": "your academic advisor and your school's degree audit",
+      "bridgeOnly": true
+    },
+    {
       "id": "a-eagleton",
       "title": "Apply to the Eagleton Undergraduate Associates program",
       "category": "academics",

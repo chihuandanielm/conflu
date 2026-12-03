@@ -71,7 +71,7 @@ function check(input: PlanInput, p: Plan, label: string) {
   for (const t of p.terms) for (const it of t.items) {
     const g = goals.get(it.goalId.split("@")[0])!;
     const track = data.tracks.find((x) => x.id === input.trackId)!;
-    if (g.majors && !g.majors.includes(input.majorId) && !(g.id in track.boosts) && !track.gates.includes(g.id)) add("R7 goal for another major", `${it.goalId}`);
+    if (g.majors && !g.majors.includes(input.majorId) && !(g.id in track.boosts) && !track.gates.includes(g.id) && !it.bridge) add("R7 goal for another major", `${it.goalId}`);
   }
   // R8: discouraging or confusing wording anywhere the student reads.
   const text = [...p.warnings, ...p.terms.flatMap((t) => t.items.flatMap((i) => [i.title, ...i.why])), ...p.backlog.map((b) => `${b.title} ${b.reason}`)];
@@ -134,6 +134,9 @@ function check(input: PlanInput, p: Plan, label: string) {
   for (const t of p.terms) for (const it of t.items) if (it.why.some((w) => /Most students do this earlier/.test(w))) {
     for (const w of it.why) if (/\bearly\b(?!-career|-ID)|start before|before senior fall/i.test(w)) add("R23 late goal explained as early", `${it.goalId}: ${w}`);
   }
+  // R34 (engine 0.17.0): a student outside the path's usual majors, with a semester to spare, gets a bridge step.
+  if (track.bridge && !track.suggestedMajors.includes(input.majorId) && nowIdx <= T.indexOf("3S") && !p.terms.some((t) => t.items.some((i) => i.bridge)))
+    add("R34 off-major plan without a bridge step", input.trackId);
   // R12: Rutgers-only offices shown to a student at another school.
   if (!campus) for (const t of p.terms) for (const it of t.items) for (const r of it.resources) if (res.get(r.id)!.scope === "rutgers") add("R12 Rutgers office for another school", r.id);
 

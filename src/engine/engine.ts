@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.16.0";
+export const ENGINE_VERSION = "0.17.0";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -125,7 +125,22 @@ interface Node {
 export function buildPlan(input: PlanInput, data: Dataset): Plan {
   const T = data.terms, idx = (c: TermCode) => T.indexOf(c);
   const goals = byId(data.goals);
-  const track = data.tracks.find((t) => t.id === input.trackId) as Track;
+  const pathTrack = data.tracks.find((t) => t.id === input.trackId) as Track;
+  // Engine 0.17.0: any major can take any path. From a major outside the path's usual ones, the bridge raises the weight
+  // of the skills that major doesn't usually give (never lowers one), and they cross major restrictions like boosts.
+  const offPath = !!pathTrack.bridge && !pathTrack.suggestedMajors.includes(input.majorId);
+  const bridged = new Set<string>();
+  const track: Track = offPath ? (() => {
+    const boosts = { ...pathTrack.boosts };
+    const mine = pathTrack.bridge!.majors?.[input.majorId]?.goals ?? {};
+    for (const [gid, w] of [...Object.entries(pathTrack.bridge!.goals), ...Object.entries(mine)]) {
+      const was = boosts[gid] ?? data.goals.find((x) => x.id === gid)?.baseWeight ?? 0;
+      if (w > was) { boosts[gid] = w; if (!(gid in pathTrack.boosts) || w > pathTrack.boosts[gid]!) bridged.add(gid); }
+    }
+    // Mapping the courses the path needs is a must-do from another major: everything else on the path builds on it.
+    return { ...pathTrack, boosts, gates: [...pathTrack.gates, ...data.goals.filter((x) => x.bridgeOnly).map((x) => x.id)] };
+  })() : pathTrack;
+  const pathGoal = (gid: string) => gid in track.boosts || track.gates.includes(gid);
   if (!track) throw new Error(`Unknown track ${input.trackId}`);
   const resources = byId(data.resources);
   const warnings: string[] = [];
@@ -274,6 +289,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     const boosted = g.id in track.boosts;
     const weight = gates.has(g.id) ? Math.max(K.gateWeight, track.boosts[g.id] ?? g.baseWeight) : (track.boosts[g.id] ?? g.baseWeight);
     if (suppressed.has(g.id) || skippedIds.has(g.id) || g.onlyAsAlternative) continue;
+    if (g.bridgeOnly) { if (!offPath) continue; bridged.add(g.id); }
     // Engine 0.15.0: a specific program (a Rutgers certificate) is planned only for students who can enroll in it.
     if (g.needsProgram && !usable(g, resources, input).some((r) => r.status !== "ended" && (r.majors.includes("all") || r.majors.includes(input.majorId)))) continue;
     if (g.majors && !g.majors.includes(input.majorId)) {
@@ -644,6 +660,13 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   if (input.enrollment === "part-time") warnings.push("You're part-time, so this plan spaces goals at a full-time pace for your year. If you'll graduate later, plan by credits with an advisor, and check whether internships or scholarships you want require full-time enrollment.");
   // Engine 0.15.0: what changes for a student at another school, said once, up front.
   if (input.school === "other") warnings.push("Your school isn't Rutgers, so this plan links national programs and how-to guides instead of campus offices. Where a step needs your own school, it says what to look for there. For courses, the Courses tab explains how to read your degree audit.");
+  if (offPath) {
+    const mine = track.bridge!.majors?.[input.majorId];
+    const KEEP = /^(Python|Spanish-language|RN|DPD|GIS|SQL|PA|HAZWOPER|ML)\b/;
+    const lead = (x: string) => (KEEP.test(x) ? x : x[0]!.toLowerCase() + x.slice(1));
+    warnings.push([`${track.name} is open to any major, so this plan adds bridge steps for skills your major doesn't usually cover.`,
+      mine ? `A common way in from your major: ${lead(mine.note)}` : null, track.bridge!.note ?? null].filter(Boolean).join(" "));
+  }
   if (track.recruitingNote && (!track.recruitingNoteUntil || nowIdx <= idx(track.recruitingNoteUntil))) warnings.push(`Recruiting timeline: ${track.recruitingNote}`);
 
   // 9b. Phases (engine 0.12.0): a goal planned in more than one term says which part each term is, and which of its
@@ -704,6 +727,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
       ...(n.goal.findOnCampus && (input.school === "other" || !resources.length) ? { findOnCampus: n.goal.findOnCampus } : {}),
       ...(n.goal.cycle ? { cycle: roundStatus(n.goal, t) } : {}),
       ...(n.strength > 0 && n.strength < 1 ? { started: round(n.strength, 2) } : {}),
+      ...(bridged.has(n.baseId) ? { bridge: true as const } : {}),
       importance: n.gate ? "must" : n.weight >= K.importanceHigh ? "high" : n.weight >= K.importanceMedium ? "medium" : "low" };
   }
 
@@ -711,6 +735,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     const why: string[] = [];
     if (n.gate) why.push(`Must-do for ${track.name}.`);
     else if (n.weight >= 0.85) why.push(`High priority for ${track.name}.`);
+    if (bridged.has(n.baseId)) why.push(`Bridge step: ${track.name} expects this, and your major doesn't usually cover it.`);
     if (n.coverage >= 0.5) {
       const top = COMPS.filter((c) => (n.goal.competencies[c] ?? 0) > 0).sort((x, y) => gap[y]! * (n.goal.competencies[y] ?? 0) - gap[x]! * (n.goal.competencies[x] ?? 0))[0];
       if (top) why.push(`Builds ${COMP_NAMES[top]}, one of your biggest gaps right now.`);
@@ -733,13 +758,15 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     const year = Math.min(4, yearOfIdx(t));
     return g.resources.map((rid) => resources.get(rid)).filter((r): r is ResourceLite => !!r)
       .filter((r) => r.status !== "ended")
-      .filter((r) => r.majors.includes("all") || r.majors.includes(input.majorId))
+      // Engine 0.17.0: on the path's own steps, a resource for the path's usual majors counts too (CS50 for an English
+      // major learning Python), ranked just below one for the student's own major.
+      .filter((r) => r.majors.includes("all") || r.majors.includes(input.majorId) || (pathGoal(g.id) && r.majors.some((m) => track.suggestedMajors.includes(m))))
       .filter((r) => r.years.includes(year) || yearOfIdx(t) > 4)
       .filter((r) => availableAt(r, input))
       .filter((r) => eligibleFor(r, identity, input))
       .map((r) => ({ r, s: (r.scope === "rutgers" && (input.school ?? "rutgers-nb") === "rutgers-nb" ? 3 : 0) + (r.scope === "new_jersey" && input.location === "nj" ? 2 : 0)
         + (r.scope === "national" ? 1 : 0) + (r.status === "active" ? 1 : 0) + (VERIFIED.has(r.verification.state) ? 0.5 : 0)
-        + (r.identity.some((x) => identity.has(x)) ? 2 : 0) }))
+        + (r.identity.some((x) => identity.has(x)) ? 2 : 0) - (r.majors.includes("all") || r.majors.includes(input.majorId) ? 0 : 0.25) }))
       .sort((a, b) => b.s - a.s || a.r.id.localeCompare(b.r.id)).slice(0, 4)
       .map(({ r }) => ({ id: r.id, name: r.name, url: r.url, ...(r.status !== "active" ? { note: r.statusNote ?? r.status } : {}) }));
   }
