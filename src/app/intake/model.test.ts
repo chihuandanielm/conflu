@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { buildPlan } from "../../engine/engine.ts";
 import { dataset } from "../data/dataset.ts";
-import { emptyAnswers, firstIncomplete, isSummerBreak, questionSteps, experienceProfile, relevance, screenOf, screensFor, searchExperience, withFollowUps, stepsFor, toPlanInput, tracksForMajor, type Answers } from "./model.ts";
+import { emptyAnswers, firstIncomplete, isSummerBreak, questionSteps, experienceProfile, relevance, screenOf, screensFor, searchExperience, withFollowUps, stepsFor, toPlanInput, tracksForMajor, pathChoices, type Answers } from "./model.ts";
 import { reducer, type IntakeState } from "./IntakeFlow.tsx";
 import { answerText } from "./Review.tsx";
 import { SCREEN_COPY } from "./copy.ts";
@@ -174,5 +174,28 @@ describe("review text", () => {
     expect(answerText("enrollment", { ...cs, enrollment: "part-time" })).toBe("Part-time");
     expect(answerText("citizenship", cs)).toBe("Skipped");
     expect(answerText("experience", { ...cs, experience: [] })).toBe("None yet");
+  });
+});
+
+describe("path list (phase 4: grouped by area, with search)", () => {
+  const sections = (r: ReturnType<typeof pathChoices>) => [...new Set(r.choices.map((c) => c.section))];
+  it("shows the major's own paths first and the rest behind See all, grouped by area in a fixed order", () => {
+    const closed = pathChoices("nursing", "", false);
+    expect(sections(closed)).toEqual(["Common for your major", "Not sure yet"]);
+    expect(closed.hidden).toBeGreaterThan(40);
+    const open = pathChoices("nursing", "", true);
+    expect(sections(open)).toEqual(["Common for your major", "Technology and data", "Engineering", "Health care", "Science, food, and environment",
+      "Business and finance", "Law, government, and public service", "Education", "Arts, media, and writing", "Not sure yet"]);
+    expect(open.hidden).toBe(0);
+    const ids = open.choices.map((c) => c.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(ids.length).toBe(65);
+  });
+  it("search finds paths by name, description, or area, across every group, and keeps Still exploring", () => {
+    const r = pathChoices("computer-science", "dent", false);
+    expect(r.choices.map((c) => c.id)).toEqual(["dentistry", "exploring"]);
+    expect(r.hidden).toBe(0);
+    expect(pathChoices("english", "health care", false).choices.map((c) => c.id)).toContain("physician-assistant");
+    expect(pathChoices("english", "zzzz", false).choices.map((c) => c.id)).toEqual(["exploring"]);
   });
 });
