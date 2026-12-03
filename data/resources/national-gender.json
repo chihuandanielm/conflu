@@ -18,7 +18,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": [],
@@ -58,9 +58,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-02",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": [],
       "id": "aamn",
@@ -95,7 +96,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": [],
@@ -138,7 +139,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": [],
@@ -176,7 +177,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": [],
@@ -220,7 +221,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200
       },
       "tags": [],
@@ -255,7 +256,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -296,7 +297,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-03",
         "httpStatus": 200,
         "finalUrl": "https://lwtsquad.com/lwtsummit-2027/"
       },

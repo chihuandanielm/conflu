@@ -388,9 +388,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
+        "state": "link-checked",
         "checkedOn": "2026-12-03",
-        "note": "USITT's Become a Member page in search results: student membership for full-time students, $36 a year or $4 a month."
+        "httpStatus": 200
       },
       "tags": []
     },

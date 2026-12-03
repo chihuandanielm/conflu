@@ -38,9 +38,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the official developers.google.com course page and its prerequisites page: free, self-paced, Colab exercises, needs Python/NumPy/pandas."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -79,8 +79,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed huggingface.co/learn and the LLM Course pages: free, no ads, chapters of about 6-8 hours a week."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -118,9 +119,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed Cisco's NetAcad page: free self-paced courses at netacad.com (merged with Skills for All in 2024); Packet Tracer free for students."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -157,9 +158,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed professormesser.com free A+ (220-1201) and Network+ (N10-009) video courses, no registration to watch."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -198,8 +199,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
-        "checkedOn": null
+        "state": "blocked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -238,9 +241,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed itch.io/jams listing featured, upcoming and in-progress jams, with a jam calendar."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -279,9 +282,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed igda.org describing itself as the largest nonprofit membership organization for game creators, and IGDA-run jams on itch.io. Student pricing not seen."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -321,9 +324,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed docs.arduino.cc and its Getting Started with Arduino page and Built-in Examples."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -362,9 +365,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed kicad.org and its About page: open-source EDA suite, schematic capture and PCB layout, GPL v3, Windows/Linux/macOS."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -400,8 +403,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
-        "checkedOn": null
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://hdlbits.01xz.net/wiki/Main_Page"
       },
       "tags": []
     },
@@ -438,9 +443,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed asce.org/communities/student-members (free access to internships, scholarships, job boards, mentoring) and chapter pages saying national student membership is free and required for concrete canoe and steel bridge."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -477,9 +482,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed osha.gov/training/outreach and its construction and overview pages: 10- and 30-hour classes by authorized trainers, completion card."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -518,9 +523,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed njconsumeraffairs.gov/pels pages saying the board no longer requires registration or approval before the FE and PE; register with NCEES."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://dca.njoag.gov/pels/"
       },
       "tags": []
     },
@@ -555,8 +561,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed aiche.org student membership pages: undergraduate membership free thanks to sponsors; grad students $50 a year."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -591,8 +598,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed aiche.org Chem-E-Car pages and rules: 2026 finals at the Annual Student Conference, Minneapolis, Nov 6-9; stop within 3 meters to qualify."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -630,8 +638,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed aiaa.org DBF pages: 2027 proposals closed 31 Oct 2026, design reports 1-19 Feb 2027, fly-off 15-18 April 2027 in Tucson."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     }

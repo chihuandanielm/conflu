@@ -378,9 +378,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
+        "state": "link-checked",
         "checkedOn": "2026-12-03",
-        "note": "Liaison's DICAS Applicant Help Center in search results points applicants to dicas.cas.myliaison.com; the old ACEND page returned 404."
+        "httpStatus": 200,
+        "finalUrl": "https://dicas.cas.myliaison.com/applicant/"
       },
       "tags": []
     },

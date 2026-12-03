@@ -36,9 +36,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed ACRP's CCRC page: 3,000 hours of verifiable work experience to sit for the exam."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -75,9 +75,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed SOCRA's candidate eligibility page: two years full-time within five years, or 3,500 part-time hours."
+        "state": "broken",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -115,8 +116,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed NSF's FSPCA PCHF/PCQI training page with $999 regular pricing."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -153,9 +155,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed UNL's FSPCA Preventive Controls for Human Food online listing ($700 per person, manual bought separately)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -192,9 +194,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed IFT competition pages and 2026-2027 rules: preliminary applications close February 1, 2027; finals at IFT FIRST, July 11-14, 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/iftsa-mars-product-development-competition"
       },
       "tags": []
     },
@@ -231,9 +234,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed IFT's student chapters page; chapter officers must be IFT student members."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/advance-your-career/students/student-chapters"
       },
       "tags": []
     },
@@ -270,9 +274,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Food Science department's club page and a December 2025 Rutgers story on the alumni and student speed networking event."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -307,9 +311,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the official QGIS Training Manual on docs.qgis.org (3.44 edition, CC BY 4.0)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -350,9 +354,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Geography department's certificates page: open to all Rutgers students; courses 450:355, 450:356, 450:421."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -392,9 +396,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the DEENR environmental geomatics certificate page and the 2025-26 catalog listing (19 credits)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://deenr.rutgers.edu/undergraduate/ecology-evolution-natural-resources/certificate/environmental-geomatics"
       },
       "tags": [],
       "campuses": [
@@ -434,9 +439,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Rutgers SPH training schedule with a 40-Hour Health and Safety for Hazardous Waste Site Personnel session (December 2025, $850); 2026 dates not confirmed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -476,9 +481,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the board run by Texas A&M's Department of Rangeland, Wildlife and Fisheries Management, with seasonal technician postings."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -515,9 +520,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed TWS's certifications page, the AWB form (Mar 2025) and the 2026 certification manual."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -554,9 +559,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Rutgers Gardens internships page: paid summer internship May 18-August 28, 2026; 2027 application to be announced."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -595,9 +600,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed pacer.rutgers.edu and NJDEP's exam sign-up page: Rutgers administers all NJ pesticide exams; CORE class certificate required before the CORE exam."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -636,9 +641,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed SOA's 2026-27 Exam P registration forms ($275 Tier 1; January 2027 CBT deadline December 15, 2026) and the Global Access exam pricing page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -676,9 +681,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed SOA's ASA pathway changes page mapping LTAM/STAM to FAM plus ALTAM or ASTAM."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -715,9 +720,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed SOA's Rutgers-New Brunswick page listing approved VEE coursework."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -756,9 +761,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the club page in the Rutgers math department: exam prep, fall career fair, VEE requirements section."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -798,8 +803,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
-        "checkedOn": null
+        "state": "blocked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://www.gammaiotasigma.org/mission-and-values",
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -834,9 +842,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed Citizens' Commercial Banker Program page and a 2027 associate posting with a 3.2 minimum GPA."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -870,9 +878,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the 2027 Enterprise Credit Summer Analyst posting on Bank of America careers; a university board listed it closing September 30, 2026."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://careers.bankofamerica.com/en-us/errors/404"
       },
       "tags": []
     },
@@ -912,9 +921,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed XM Basecamp (basecamp.qualtrics.com), the Platform Essentials certification journey, and its $100 exam."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://learn.qualtrics.com/"
       },
       "tags": []
     },
@@ -954,9 +964,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Insights Association's students and job seekers page offering complimentary student membership."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200,
+        "finalUrl": "https://www.insightsassociation.org/About-Us/Joining-IA/Educators-Students-and-Job-Seekers"
       },
       "tags": []
     },
@@ -993,8 +1004,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
-        "checkedOn": null
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1031,9 +1043,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the RBS New Brunswick and Newark Professional Selling concentration pages (two required courses, transcript notation)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -1080,8 +1092,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed teamworkonline.com and its intern listings page, recommended by several university career centers."
+        "checkedOn": "2026-12-03",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1118,9 +1131,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-02",
-        "note": "Search showed the Scarlet Knights employment page (ticket operations game day staff) and Rutgers game-day marketing and production assistant postings."
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -1152,8 +1165,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
-        "checkedOn": null
+        "state": "link-checked",
+        "checkedOn": "2026-12-03",
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [

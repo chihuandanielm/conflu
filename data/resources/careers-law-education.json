@@ -188,9 +188,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
+        "state": "link-checked",
         "checkedOn": "2026-12-03",
-        "note": "New Jersey Future's Internships page in search results; it said no internships were open at that time."
+        "httpStatus": 200,
+        "finalUrl": "https://www.njfuture.org/get-involved/internships/"
       },
       "tags": []
     },
@@ -387,9 +388,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
+        "state": "link-checked",
         "checkedOn": "2026-12-03",
-        "note": "Rutgers GSE program information page in search results: the joint bachelor's, master's, and certification program, now called 4+1, formerly the 5-Year Program."
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
