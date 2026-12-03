@@ -67,7 +67,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Certification for working research staff; the usual route needs two years of full-time clinical research work (or 3,500 part-time hours) in the last five years. Plan for it after your first job.",
-      "url": "https://www.socra.org/certification/ccrp-certification-exam/candidate-eligibility",
+      "url": "https://socra.org/certification/ccrp-certification/candidate-eligibility/",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -75,10 +75,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-03",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "SOCRA's Candidate Eligibility page in search results: Category 1 needs two years full-time (or 3,500 part-time hours) of clinical research work in the last five years."
       },
       "tags": []
     },
