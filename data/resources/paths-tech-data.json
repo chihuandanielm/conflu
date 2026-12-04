@@ -36,9 +36,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "pythoninstitute.org PCEP page lists the single-shot voucher at USD 69 (exam + retake from $86). Corrects my round-1 $59."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -73,9 +73,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official grow.google Data Analytics Certificate page in results; the advanced certificate page names it as the prerequisite."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -110,9 +110,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official grow.google Advanced Data Analytics page in results: Python, Jupyter, Tableau, regression, ML; $49/month on Coursera."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -156,9 +156,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official Microsoft Learn certification and PL-300 exam pages in results, with free practice assessment and study guide."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/"
       },
       "tags": []
     },
@@ -205,8 +206,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "tableau.com student certification page in results: 20% student discount for verified Tableau for Students users. The $100/$80 figures come from an older page, so the amounts were removed."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -240,9 +242,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Deloitte Australia Data Analytics page in results: self-paced, 1-2 hours, Tableau dashboard and Excel tasks."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -276,9 +278,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage page theforage.com/simulations/tata/data-visualisation-p5xo in results plus many career-center listings. The scout's URL (data-analytics-t3zr) is a different Tata simulation."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -312,9 +314,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Quantium page and Forage blog in results: 3 tasks, 4-5 hours, labeled Advanced."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -356,9 +358,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "widsworldwide.org datathon page and 2026 winners post in results: 2026 opened on Kaggle Jan 28 and closed end of April; University Edition closed end of June; 2027 theme water. Scout's mid-September opening was wrong."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -400,9 +402,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ASA DataFest participants and hosting pages in results: 2026 hosts include Duke, Penn State, NC State, UGA; host window third weekend of March to first weekend of May. No Rutgers host found, so students attend another college's event."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -443,9 +445,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official DrivenData competitions page in results; 10-year impact report cites 125,000+ participants."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -487,9 +489,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "amstat.org Become a Member page and current membership application list student membership at $30 (STATtr@k still shows $25)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.amstat.org/membership/become-a-member"
       },
       "tags": []
     },
@@ -533,9 +536,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "statistics.rutgers.edu ASAC-RU page in results: student-led chapter with workshops, networking, speaker series; 2025-26 leadership listed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -578,9 +581,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "rutgersdss.carrd.co and RBS news article in results: RBS club founded 2020 with the BAIT program, workshops and alumni speaker series."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -620,8 +623,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "bls.gov OOH data scientists page in results: May 2025 median $120,230 (scout had the older May 2024 figure)."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -665,9 +669,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "census.gov Pathways internship page (revised May 27, 2026) in results: paid, 18+, 3.0 GPA throughout, postings on USAJOBS."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -712,8 +716,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nsa.gov/Careers/Student-Programs in results: paid 12-week summer internships, co-ops and scholarships; U.S. citizens only. A USAJobs 2027 listing shows summer program applications due in early fall."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -755,9 +760,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Club's own site rusec.github.io and the CS department student organizations page in results; meeting room and time differ between pages (CoRE vs. Hill 252), so summary leaves them out."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.rusec.club/about"
       },
       "tags": []
     },
@@ -800,9 +806,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers CS SPEC page in results lists RUAI with contact email, Instagram and this Campus Labs Engage link."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -846,9 +853,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ixda.org in results: membership is free, local groups in over 80 countries."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -883,9 +890,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "grow.google UX Design Certificate page and Coursera listing in results; Figma wireframes and prototypes, AI for UX content."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -928,9 +935,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "CHI 2027 site and its SRC page in results. No lasting series page surfaced (each year has its own chiYYYY.acm.org site), so keep the 2027 URL and update yearly."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -973,9 +980,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "uxpa.org mentorship page in results: spring 2026 cohort March-May, applications due Feb 15, 2026; applicants must confirm UXPA membership. 2027 cohort not yet posted."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1019,9 +1026,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "UXPA NJ Meetup and Rutgers MBS event pages in results (design slams, portfolio class); newest dated event found is 2023, so current activity should be rechecked at merge."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1055,9 +1062,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage simulation page in results describing the bp Digital Design & UX tasks."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1091,9 +1098,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage BCG simulation page and UF career hub listing in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1127,9 +1134,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Accenture Product Design simulation page in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1170,9 +1177,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.jpmorgan.com design-dev-summer page and 2026 postings in results: 10 weeks, NYC/Columbus/London, bachelor's in a design discipline, portfolio required. 2027 posting not yet seen."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/design-dev-summer"
       },
       "tags": []
     },
@@ -1213,9 +1221,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SC&I research group page in results; SC&I alumni feature on an undergraduate RA in the lab 2019-20."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1258,8 +1266,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "bls.gov OOH web developers and digital designers page in results: May 2025 median $104,000 for web and digital interface designers."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1301,9 +1310,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "aws.amazon.com Cloud Practitioner page and certification FAQ in results: exam fee 100 USD per attempt. Overlaps existing card aws-educate (also on c-cloud)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://docs.aws.amazon.com/aws-certification/latest/examguides/"
       },
       "tags": []
     },
@@ -1344,9 +1354,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official Microsoft Learn Azure Fundamentals and AZ-900 exam pages in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"
       },
       "tags": []
     },
@@ -1387,9 +1398,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "builder.aws.com Student Builder Groups pages in results: renamed from Cloud Clubs on April 30, 2026; members 18+; apply to start a campus group. Sources give different counts, so the number was dropped."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1425,9 +1436,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "grow.google IT Support certificate pages in results; aligned with CompTIA A+ objectives."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1466,9 +1477,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "comptia.org Network+ pages and CompTIA's own cost blog: retail voucher $369; students can verify through SheerID for a discount."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1507,9 +1518,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers OIT student consultant jobs page with a 2026 info sheet in results; Newark and Camden IT student employment pages also listed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1551,8 +1562,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "github.com/RUCOGS describes RUCOGS as a Rutgers-New Brunswick student organization for game development (website cogs.club); 32 repos incl. a teaching 2D platformer and its Discord bot. No getINVOLVED page seen; cogs.club may be a better URL if it loads."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1592,8 +1604,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "igdafoundation.org/questline/gdc in results: brings underrepresented game developers to GDC (eleven grantees in March 2026). The 2027 call and whether students qualify were not shown; recheck at merge."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1631,9 +1644,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "80.lv, Aftermath and Game Developer coverage in results: LD59 ran April 2026; six more events through the final scheduled one in October 2028. ldjam.com itself not in results, but the site is the event's own."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1673,9 +1686,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Digital Studies Center site and Rutgers-Camden news story on Well Played undergraduate research in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1714,9 +1727,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nationalcyberleague.org competition page and May 2026 newsletter: fall 2026 registration Aug 17-Oct 9 at $45 ($55 late); individual game Oct 23-25, team game Nov 6-8."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1751,9 +1764,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "grow.google Cybersecurity Certificate page and a Nov 2026 CompTIA post in results (Security+ prep and discount)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1793,9 +1806,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "isaca.org student hub in results: US$25 a year plus local chapter dues, first-time members only."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1836,9 +1849,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "outreachy.org in results: internships start May and December; May 2026 initial applications ran Feb 6-13, 2026; $7,000 stipend in the May 2026 call."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1878,9 +1891,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Linux Foundation blog (June 2026) and docs.linuxfoundation.org stipend pages confirm the program and country-based stipends. The 12-week full-time / 24-week part-time split is specific to the Linux Kernel Mentorship Program, so it was removed. The card URL (linuxfoundation.org/about/mentorship-programs/) did not appear; https://docs.linuxfoundation.org/lfx/mentorship is a fallback."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1919,9 +1932,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "aaai.org membership page in results: full-time student one-year rate $50 with proof of status."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1960,9 +1973,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "AAAI-27 Undergraduate Consortium call page in results; UC runs Feb 16-17, 2027 at AAAI-27. e-research-assistant dropped: the UC is for presenting a proposal, not for getting a research position. Year-specific page; update yearly."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2004,9 +2017,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Break Through Tech admissions and AI Program pages in results; 2026-27 deadline Feb 16, 2026; applications open early December yearly."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.breakthroughtech.org/programs/"
       },
       "tags": []
     }

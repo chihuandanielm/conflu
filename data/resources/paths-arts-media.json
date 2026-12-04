@@ -35,9 +35,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official PRSA/PRSSA Bateman page in results names the 2027 competition client (Peacock); 2026 winners announced May 2026."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.prsa.org/prssa/scholarships-awards/bateman-competition"
       },
       "tags": []
     },
@@ -75,9 +76,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "No lasting PRSSA ICON page exists; PRSA uses a yearly URL (prssa-icon-2026). prsa.org/conferences lists ICON 2027 Oct. 24-26 in Chicago. Update the URL when the 2027 student page appears."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.prsa.org/conferences-and-awards/past-icon-events/icon-2026/prssa-icon-for-students"
       },
       "tags": []
     },
@@ -118,9 +120,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Aggregators (College Investor, Cal Poly Pomona, Scholarships.com) list the 2027 cycle: due Feb. 15, 2027, bonus points by Jan. 18. Amount ($2,000-$3,750) and GPA (3.0 vs 3.2) differ by source and the official page did not appear, so amount removed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -162,9 +164,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Chapter's own site (prssa.rutgers.edu) and SC&I news stories in results describe meetings at SC&I and Scarlet PR."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -202,9 +204,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "IABC Student Member level confirmed; the $40 rate appeared only on a dev mirror, not the official page, so amount removed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -241,9 +243,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "PRSSA's PRSA Jobcenter page: 1,000+ PR job listings with alerts via MyPRSA login; PRSSA Internship Center listings are member-only. Original URL prsa.org/career/find-a-job did not appear."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -281,9 +283,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official One Club Young Ones page in results says the 2027 competition launches September 2026; TDC entry site directs students to Young Ones TDC."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -321,9 +323,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "D&AD's own New Blood Awards page and 2026 brief documents (media.dandad.org) in results; 2026 winners announced, new briefs reported Nov 2026."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.dandad.org/awards/new-blood-awards"
       },
       "tags": []
     },
@@ -363,9 +366,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "adplist.org find-a-mentor and explore pages in results: free for mentees, 40,000+ mentors, 30-60 minute 1:1 video sessions."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -403,9 +406,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Guild higher-education and membership pages confirm the Student member level (12+ credits, good one year past graduation); the dues amount did not appear in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -441,9 +444,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SEGD posts confirm paid student membership and sponsor-donated free student memberships via an application form. URL is a 'Membership May' news post; a lasting SEGD membership page would be better if one exists."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -479,9 +482,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "AIGA Philadelphia Feedback 28 listing: Fri. April 24, 2026, $15 early-bird, $20 after April 10, three review sessions per student. Swapped the yearly event URL for the lasting feedback-overview page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -518,8 +521,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Coroflot's own site in results; MIT career center lists it for design jobs and internships."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -556,9 +560,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "kcactf2.org confirms Region 2 (DE, MD, NJ, NY, PA, OH, N. VA, DC, WV) and student registration fees for events; the per-student amount was not in search results (production fees $300-$400)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://actf-2.org/student-opportunities/"
       },
       "tags": []
     },
@@ -594,9 +599,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "The theatre's own internships page (shakespearenj.org/internships and professional-training/internships) appeared in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -632,8 +637,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NAfME's own Collegiate membership page: join online, membership July 1 to June 30, includes state association."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -668,9 +674,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NDEO's own student-membership and students pages in results: undergraduate $50, conference student rate and scholarships."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -707,9 +713,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Playbill's own jobs page and 2026-27 job postings (e.g., McCarter Theatre) in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -750,9 +756,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Cabaret's own site and cabaretalumni.rutgers.edu in results; open to any Rutgers student, located on Douglass campus."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -790,8 +796,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Disney posts a dated audition guide each term (Spring 2027 guide, Aug. 2026, lists October 2026 auditions); the Disney Programs Character Performer FAQ is the lasting page."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -828,9 +835,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Department's own certificate page lists 01:940:475, 477, and 471 (internship); notes it does not certify you as a translator or interpreter."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -866,8 +873,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ATA's own member-categories page and news on ATA67 (Oct. 28-31, 2026, San Francisco) in results."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -902,9 +910,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ALTA's own pages: 2027 program applications opened fall 2026 (through Nov. 30), starts Feb. 2027, free to mentees."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -941,9 +950,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ALTA's own site (literarytranslators.org) in results: student tier, member conference discount, ALTA50 in Tucson Nov. 4-7, 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -981,8 +990,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "IMIA's own join page lists STUDENT: 1 year - $50; proof of enrollment by email."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (UNABLE_TO_VERIFY_LEAF_SIGNATURE).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -1018,9 +1028,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "TWB and CLEAR Global's own pages: 100,000+ language volunteers; careers page says paid freelance work requires TWB community membership."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1059,9 +1069,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SIGGRAPH uses a yearly conference site (s2026.siggraph.org); no lasting SV page found and no 2027 call yet. Update the URL to s2027 when posted."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1097,8 +1107,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "WIA FAQ confirms an added Mentor Circles cost on top of Creator-level membership, final-year students only, spring and fall rounds. womeninanimation.org/mentor-circles-program is the program page; wearewia.org/become-a-mentee also appears."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403,
+        "finalUrl": "https://wearewia.org/mentor-circles-program"
       },
       "tags": []
     },
@@ -1136,9 +1148,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rookies help center (help.therookies.co/rookie-awards/) is the lasting page; 2026 entries ran April 7 to June 22, 16th annual contest; 2027 dates not yet posted."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1178,8 +1190,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Pixar's own internships page and Disney Careers postings for Summer 2026 interns (character animation, PR) in results."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1218,9 +1231,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "HarperCollins iCIMS careers site has 2026 summer internship postings (NYC); the 2027 window ran Sept. 18 to Oct. 1, 2026 per a third-party guide. 'Up to two roles' rule not confirmed, removed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1259,9 +1272,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "AWP's own #AWP27 registration page: student rate $70 early, $85 Nov. 20, 2026 to Mar. 16, 2027; conference March 17-20, 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1305,9 +1318,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers Writing Program's own minor and certificates pages; catalog lists 18 credits and internship course 01:355:395-398."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1346,9 +1359,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SIGDOC's own join page ($25 for students) and 2026 conference page (St. Paul, MN, Oct. 23-24, 2026)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1383,9 +1396,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "aspenmusicfestival.com program pages in results: 2027 applications opened Sept. 15, 2026; fee $30 to Oct. 15, $60 to Dec. 15 (piano closes Dec. 15), late $110 to Jan. 5, 2027 for some programs; video auditions."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1422,9 +1435,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Paper Mill's own site: non-paying internships for college students and recent grads; May 2026 postings for Summer Conservatory music and stage management interns."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1462,9 +1475,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers Choirs site and current catalog list the Glee Club and Voorhees Choir; Rutgers news says the Glee Club is mostly non-music majors."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1504,9 +1517,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers Translation Studies Initiative's own minor and degrees-certificates pages; also lists Spanish and Korean T&I certificates."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1542,8 +1555,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nyctranslators.org join-us, member benefits and Mentorship Program pages in results; calendar-year membership. Student rate not shown on the official page in results (only a $40 figure on an undated third-party page), and NJ/CT coverage not confirmed, so both left out."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1578,9 +1592,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "DVTA's own membership page lists a student class; needs a letter from a program instructor at each renewal. Price shown ambiguously, so left out."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1616,9 +1630,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "UC Davis Health training page and 2026 flyer: once a year, five Fridays Sept. 11 to Oct. 9, 2026 on Zoom, $500; applicants 18+ with at least six months of paid or unpaid interpreting experience."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1656,9 +1670,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Foundation's own internships page and Summer 2027 release: open to undergrad and grad students, applications through Jan. 13, 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.televisionacademy.com/foundation/programs/internships"
       },
       "tags": []
     },
@@ -1694,8 +1709,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "oscars.org Gold Rising pages and June 2026 10th-year coverage in results: eight-week summer program for seniors and recent grads. The eight-month mentorship is confirmed only for 2024; the current Gold Rising page says it is now a year-round series and internships open in 2027; the portal mentions nomination."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1734,9 +1750,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NBCUniversal's own Summer 2027 internship article: deadline Dec. 4, 2026, sophomore or above (30 credits)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1775,9 +1791,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "HBG postings on its Jobvite site (Fall 2026 subrights and digital marketing, $17/hour) in results point to this careers page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1818,8 +1834,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Macmillan's own careers page and Tor FAQ in results: eligibility is high school graduate, 18+, U.S. work-eligible; 2026 postings list $17/hour."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1856,9 +1873,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "usitt.org Gateway page in results: 2027 cohort mentee applications July 1-Sept 30, 2026; USITT27 in Baltimore March 17-20, 2027; gateway@usitt.org. USITT paying conference costs was not confirmed, so it is left out."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1897,9 +1914,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "grammy.com Grammy U join page in results: $50 for four years from acceptance, ages 18-29, college enrollment no longer required, yearly 1-on-1 mentorship with Academy members."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     }

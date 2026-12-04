@@ -37,9 +37,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SPAA internships page, BA service-learning guidelines (150 hours, term deadlines), 2024 syllabus for 40:834:430 (4 credits, 150 hours) and the current Newark catalog in results; course runs each term."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -76,9 +76,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Stockton BCWEP pages (application, FAQ) and the Rutgers SSW BCWEP brochure in results; electronic application with 2026-27 info sessions; Rutgers BASW questions go to undergradssw@ssw.rutgers.edu."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -115,9 +115,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers SSW page 'Office of Practicum Learning' (field renamed practicum); BASW handbook 2025-2027 posted Dec 2025."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://socialwork.rutgers.edu/academics/office-practicum-learning"
       },
       "tags": []
     },
@@ -154,9 +155,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NASW-NJ annual conference page in results; 2026 ran April 26-28 at Hard Rock Atlantic City; student fee amount not shown in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -196,9 +197,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nabsw.org Join a Chapter page in results: student chapter dues vary by chapter; no mentoring program confirmed, so n-mentor dropped."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -236,9 +237,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "County CASA postings (Middlesex, Passaic/Union, Somerset/Hunterdon/Warren, South Central NJ) in results: age 21, background check, 36-40 hours training, about 15 hours a month. casaofnj.org itself not in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -274,9 +275,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Caring Contact listings (Idealist, Patch) in results: training twice a year, 9 weeks of evenings plus one weekend, minimum age 21, background check; a listing shows a training fee. Apply at caringcontact.org."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -318,9 +319,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nj.gov/dcf internship page and student inquiry form in results: unpaid; students submit the form and email a resume to internship.inquiry@dcf.nj.gov."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -356,9 +357,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "cswe.org annual conference and registration category pages in results (2026 Atlanta, Oct 22-25); 2027 student rates not posted, so the amount was removed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -396,9 +397,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "socialwork.rutgers.edu MSW apply page in results: Feb 15 priority deadline for traditional, online and intensive weekend advanced standing programs (2027 cycle); later applications may be considered."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://socialwork.rutgers.edu/admissions/master-social-work-msw-admissions/msw-application-process-deadlines"
       },
       "tags": []
     },
@@ -435,9 +437,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NJ Center for Nonprofits (Mercerville) job listings page referenced in results; Center's annual conference is sponsored by Rutgers SPAA."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -475,9 +477,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "spaa.newark.rutgers.edu BA and internship contract guidelines in results: Aug 15 (fall), Dec 1 (spring), Apr 15 (summer). The online BA page lists different dates, so these apply to the in-person BA."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -517,8 +519,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ASPA Conference27 page in results: April 9-13, 2027, New Orleans; fee amounts not shown in results."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -554,9 +557,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "publicallies.org and the $6.6M AmeriCorps grant release (288 paid apprenticeships) in results; 10-month program; sites set their own start dates. No NJ site confirmed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -595,9 +598,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ipo.rutgers.edu CSO application pages for New Brunswick, Newark and Camden in results; openings post on the UHR site only when hiring. success.rutgers.edu URL not itself seen; ipo.rutgers.edu/publicsafety/rupd-cso-application-nb is an alternative."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://success.rutgers.edu/resources"
       },
       "tags": []
     },
@@ -636,8 +640,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "asc41.org meeting page in results: 2026 meeting Nov 18-21, Chicago; a third-party listing puts 2027 at Nov 17-20, Dallas (not yet on ASC site)."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -676,9 +681,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Several university fellowship pages confirm the Summer 2027 deadline Nov 17, 2026 (8 pm ET) and clscholarship.org as the official site; U.S. citizens enrolled in U.S. degree programs."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -718,9 +723,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "crimjust.rutgers.edu careers-internships job-postings and internship-postings pages in results (RUPD CSO, NJ courts, parole board, etc.); listings may be stale, so treat as a list to check."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -762,9 +767,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "crimjust.rutgers.edu / nbcjm.rutgers.edu CJO page in results: main group for CJ majors, speakers, internship info, exam study groups. Officer list on the page is old (2019-20)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -806,9 +811,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "raiderlink.newark.rutgers.edu/CJC in results: open to all Rutgers–Newark students, current president listed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/cjc/home/"
       },
       "tags": []
     },
@@ -846,9 +852,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "rscj.newark.rutgers.edu Alpha Phi Sigma page in results; Alpha Phi Sigma chapter policy (Dec 2025) sets an $85 one-time student fee."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -889,9 +895,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "secretservice.gov student employment page and current USAJOBS postings in results (Student Volunteer, paid summer internship, student trainee)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -929,9 +935,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "njreentry.org Summer Internship Program page with application in results; Rowan 2026 provider form lists spring and summer 2026 slots. Pay not shown in results beyond the page URL ('paid summer internship program')."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -968,9 +974,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "aca.org membership page in results: 1-year student membership $10. $99 is the 3-year regular or 1-year academic-professional rate, not the student rate."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1006,9 +1012,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nj.gov/corrections Office of Volunteer Services page, Form 450-I (rev. 2022) and 2022 volunteer handbook in results: screening, background check, orientation and training."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1049,9 +1055,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "lsac.org 2026-2027 forums pages in results: New York in-person Oct 16-17, 2026; digital JD forums Oct 13, Nov 18, Feb 4, 2027; free with an LSAC account."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1094,9 +1100,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "trials.atfoundation.org program and apply pages: 2027 residency at NYU Law June 26-Aug 1; 2026 cycle ran Oct 15-Jan 2; no application fee."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1140,9 +1146,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "cleoinc.org pipeline and RTLS pages in results: Road to Law School for freshmen and sophomores, $20 registration fee; PLSI for graduating seniors. n-mentor dropped: no mentoring program confirmed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://cleoinc.org/cleo-pipeline-programs/"
       },
       "tags": []
     },
@@ -1187,9 +1194,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RaiderLink PAD page in scout results; pad.org store lists the pre-law initiation fee at $150 (covers membership through graduation). n-mentor dropped: no mentoring program confirmed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/pad/home/"
       },
       "tags": []
     },
@@ -1234,9 +1242,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nbcjm.rutgers.edu / crimjust.rutgers.edu Pre-Law Society page in results under the New Brunswick Program in Criminal Justice; nb campus confirmed. Current activity (officers, meetings) not shown."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1275,9 +1283,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ppiaprogram.org Summer 2027 pages and university listings in results: deadline Nov 6, 2026; eligible students graduate Dec 2027 or May-Aug 2028, i.e. juniors applying. Scout's year 2 / 'rising juniors' was wrong; ap-early-programs dropped (needs years 1-2)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1318,9 +1326,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nj.gov/governor internship and contact/intern pages in results: resume, cover letter, writing sample; state page lists $21/hour for undergraduates; fall deadline Aug 21. Scout had pay unpaid."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -1362,8 +1371,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ejbjobs.rutgers.edu in results with current research assistant listings (NJ Ballot Project, Voorhees Transportation Center); many older listings expired."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (UND_ERR_CONNECT_TIMEOUT).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -1410,8 +1420,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "bloustein.rutgers.edu BPSA page and catalog in results: open to all NB undergrads; officers must be planning/public policy or public health majors."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (UND_ERR_CONNECT_TIMEOUT).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -1448,9 +1459,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "dvrpc.org internship listings (transportation, engagement, comprehensive, environmental, travel modeling) and 2026 summer interns news in results; DVRPC accepts intern applications on an ongoing basis at resumes@dvrpc.org."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -1486,8 +1498,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.state.gov Diplomat in Residence NY Metro page in results naming the current DIR; past sessions open to students of all majors."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     }

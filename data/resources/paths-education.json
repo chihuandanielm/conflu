@@ -40,9 +40,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Fetched DICE Community Engagement Programs page (lists Jumpstart, contact Daysi Morales); CLC page says teams of 5-7 Rutgers students serve a downtown Camden preschool twice a week. No dated 2026-27 recruitment notice found."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -83,9 +83,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "njea.org/njaea page in results: open to students at NJ colleges pursuing education; $32 dues refunded by NJEA's reimbursement program; annual conference."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -120,9 +120,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "breakthroughcollaborative.org Become a Fellow page in results: 2027 application opened Oct 8, 2026; early deadline Jan 14, 2027; regular Feb 25, 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://breakthroughcollaborative.org/apply-fellow/"
       },
       "tags": []
     },
@@ -154,9 +155,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "cityyear.org apply and stipend pages in results: mid-year and 2027-28 full-year applications open; ages 18-25; Segal award after service."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -194,9 +195,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "hesaa.org NJTLRP pages and Aug 2026 NJDOE broadcast in results: 25% of eligible loans per year up to $5,000, $20,000 over four years; 2026-27 high-need fields listed by HESAA."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -234,9 +235,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "OUCP program page: longest-running literacy initiative; needs Rutgers-Newark enrollment and federal work-study eligibility."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://oucp.newark.rutgers.edu/partnerships/america-reads-counts/"
       },
       "tags": []
     },
@@ -272,9 +274,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "CEC student membership page with 2026 pre-service rates (Basic $40, Full $80, Premier $135)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://exceptionalchildren.org/membership/student-membership/pre-service-student-membership"
       },
       "tags": []
     },
@@ -310,8 +313,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nctm.org student membership page in results: $49 e-membership, proof of full-time status, free regional conference registration."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -349,9 +353,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "njschooljobs.com site and listings in results; recommended in a Rutgers NJ Alternate Route blog post."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -389,9 +393,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nj.gov/education/careers/leavacancies page in results: lists open district positions by location."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -429,9 +433,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "njalternateroute.rutgers.edu program, FAQ and course pages in results; pre-service course listed at $295, further coursework billed separately."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -472,8 +476,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "loc.gov Junior Fellows page in results: paid 10-week summer program; 2027 applications projected to open late October 2026 on USAJOBS; the 2026 cycle closed Jan 2, 2026."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -512,9 +517,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ala.org membership FAQ in results: student rate $40 since Sept 1, 2024, up to five years; joint ALA/state-chapter student option."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -552,9 +557,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers University Libraries 'Work With Us' page in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -594,9 +599,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "history.rutgers.edu certificate page and Fall 2026 certificate course list in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -634,9 +639,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "history.rutgers.edu internship page and course description in results: 3 credits, open to history majors, minors and certificate students; placements at NJ historic sites; terms listed as fall, spring and summer (one page says fall and spring)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -677,8 +682,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "metmuseum.org summer internship pages in results: 10-week Rubio Butterfield program for sophomores through seniors and grad students, start June 4, 2027 for quarter-system students. The summer 2027 deadline was not shown (a Jan 13, 2027 date is for a separate 12-month internship), so mid-January is an estimate."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 429).",
+        "httpStatus": 429
       },
       "tags": []
     },
@@ -718,9 +724,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "njla.org conference pages: 2027 conference Feb 16-18 at Hard Rock Atlantic City; Rutgers SC&I news on student attendance."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -760,9 +766,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "library.si.edu internships page in results: SOLAA applications, summer projects, stipend on the professional-development track. The page last said most programs were on hold for 2024; 2027 status not confirmed, so recheck at merge."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -803,8 +809,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NMAH internship pages in results (americanhistory.si.edu/node/925 and internship-faqs): Summer 2027 opens by Jan 20, closes Feb 14, 2027. No friendlier path surfaced; keep node URL and recheck at merge."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     }

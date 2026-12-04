@@ -40,9 +40,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "myRBS club page for LIBOR and RBS news on its annual Finance Summit with alumni appeared in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://myrbs.business.rutgers.edu/undergraduate-new-brunswick/libor"
       },
       "tags": []
     },
@@ -86,9 +87,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RaiderLink page and contact page for the Rutgers Finance Society appeared in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/rfs/home/"
       },
       "tags": []
     },
@@ -130,9 +132,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "business.rutgers.edu/road-to-success/wall-street: all current freshmen at Newark and New Brunswick may apply (RBS not required); about 70 selected; three mentors assigned early sophomore year. Nov. 2025 release gave a Dec. 1 deadline, so the application is in fall, not spring."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -169,9 +171,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official Goldman Sachs Americas Possibilities Series page in search results; listed for first-year undergraduates (renamed from Possibilities Summits)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -208,9 +210,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official Goldman Sachs Americas Emerging Leaders Series page in search results, described as for undergraduates in their second year."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -247,9 +249,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official JPMorganChase fellowship program page in search results; listings say open to all sophomores regardless of background."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -286,9 +289,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Goldman uses a cohort-year URL (2025-, 2027-summer-analyst-program under /americas/). Swapped to the students programs-and-internships index, which lasts across cycles; lead may keep the 2027 page if the index does not load."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -325,9 +328,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official JPMorganChase investment banking summer analyst program page in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -363,9 +366,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage simulation page for J.P. Morgan investment banking in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -403,9 +406,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "FMA student membership page and 2026 Finance Leaders Conference page in search results; next conference listed 4-5 March 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -445,9 +448,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "myRBS club page for the Rutgers Corporate Finance Society in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://myrbs.business.rutgers.edu/undergraduate-new-brunswick/rutgers-corporate-finance-society"
       },
       "tags": []
     },
@@ -485,8 +489,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official J&J FLDP page and Summer 2027 finance internship postings in search results (min 3.0 GPA, grads 2028-29)."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -522,9 +527,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage simulation page in search results; it replaces the earlier Goldman Sachs Excel Skills for Business simulation."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -560,9 +565,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage's Citi company page in search results lists the Finance simulation at 5-6 hours."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -597,9 +602,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage PwC US Audit simulation page in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -634,9 +639,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage EY Audit simulation page in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -671,9 +676,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage KPMG U.S. Career Catalyst Audit simulation page in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -712,9 +717,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "myRBS page for the Rutgers Business School Accounting Association in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -753,9 +758,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RaiderLink page and club signup page for the Rutgers Accounting Society in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/ras/home/"
       },
       "tags": []
     },
@@ -793,9 +799,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Fetched camden.rutgers.edu event page: Sep 23, 2026, 4-6pm; accounting majors of any year; GPA rules (none for first-years, 3.0 transfers, 3.25 others); resume must be approved; pre-event workshop required."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -830,9 +836,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NJCPA ASA page and May 2026 NJCPA article on the third annual event (60+ students) in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.njcpa.org/learn/explore/search/event-details"
       },
       "tags": []
     },
@@ -877,9 +884,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "University career-center listings (Duke, Yale, Tufts) describe BCG's Strategy Consulting simulation on Forage: 1-2 hours, luxury clothing client. The exact Forage URL (strategy-consulting-jk76) did not appear in results; link-check before merge."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -926,9 +933,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "myRBS Rutgers Consulting Group page in search results describing the Consulting Analyst Program."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -974,9 +981,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "myRBS Road to Consulting page in search results; RBS news story on a Road to Consulting senior's internships and job offer."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1023,9 +1030,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "180 Degrees Consulting branch page for Rutgers University in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1072,9 +1079,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RaiderLink page for the Rutgers-Newark Consulting Club in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/consultingclub/home/"
       },
       "tags": []
     },
@@ -1115,9 +1123,9 @@
       "status": "active",
       "statusNote": "Bain's page says 2026 applications are closed and 2027 details will be posted. Some recruiting sites report sophomore consulting programs canceled for the class of 2029; Bain's own page does not say so. Check the page before planning on it.",
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "bain.com Consulting Kickstart page in results (Dec 3, 2026): for second-year (sophomore) students at four-year U.S. and Canadian universities; 2026 applications closed, 'check back' for the 2027 program. No cancellation on Bain's own pages; cancellation reports come only from third-party trackers."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1161,9 +1169,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "myRBS page and RaiderLink page for the RU-N ASCM student chapter in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1200,9 +1208,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "business.rutgers.edu/road-to-success/supply-chain-leadership and RBS news (launched 2023, cohorts inducted yearly) describe it as for Supply Chain majors with sponsor mentorships. Entry year not stated; years [1,2] is unconfirmed (sister Road programs take freshman/sophomore applicants). Newark campus not confirmed either."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1242,9 +1250,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage GE Aerospace company page in search results listing a Supply Chain & Logistics simulation."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1284,9 +1292,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "A Forage listing titled 'Area Manager Walmart USA' appeared; task details and the URL slug were not shown in results. Link-check before merge."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1327,9 +1335,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "CSCMP student membership page in search results lists $40 annual dues for full-time students."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1371,9 +1379,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RBS-NB student involvement page lists RAMS (rams.newbrunswick@gmail.com, 'Rutgers' only marketing-focused club'). The myrbs node/826 URL describes RAMS as an MBA student initiative, so the lead should check that the card's URL is the undergraduate page; a separate Newark MBA RAMS exists."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://myrbs.business.rutgers.edu/mba/rutgers-association-marketing-strategy"
       },
       "tags": []
     },
@@ -1415,9 +1424,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "myRBS FORM page and RBS student involvement page in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1459,9 +1468,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RaiderLink MMS page and contact page in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/mms/home/"
       },
       "tags": []
     },
@@ -1499,9 +1509,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Omnichannel Marketing simulation page in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1539,9 +1549,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Red Bull Off-Premise Sales simulation page in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1582,9 +1592,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "smlr.rutgers.edu/node/5464 describes the undergraduate chapter (join by emailing undergrad.rutgers.shrm@gmail.com; getINVOLVED and Instagram @rushrm_ug). No 2025-26 undergraduate activity found in search; sites.rutgers.edu/ru-shrm/ is the graduate chapter's site. Lead may want a getINVOLVED check."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1621,9 +1631,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official Purdue page lists 2026 dates (competition Nov 12, conference Nov 13), a Sept 18 registration deadline, $125 team fee, and separate undergraduate and graduate divisions."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1660,9 +1670,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage simulation page for GE Aerospace Human Resources found in search; many university career sites list it as current."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1699,8 +1709,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official J&J careers page describes the HR leadership development programs and internship pipeline, open to undergrad and graduate students, applications August to March; 2027 postings are live."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1737,9 +1748,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Bank of America's lasting CPO program page (students/programs/chief-people-organization) replaces the 2027 job posting (job 14396, apply by Sept. 30, 2026; 10 weeks, Charlotte and New York)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1779,9 +1790,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SMLR job-listings page: Career Services curates open positions twice a week; dated listing PDFs through June 2026 on smlr.rutgers.edu; points to Handshake."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1818,9 +1829,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "annual.shrm.org/student and annual.shrm.org/rates appear in results; SHRM retired the Annual Conference name for HR-X Live! (June 27-30, 2027, Chicago). Student member flat rate $695 per SHRM rates page (layout ambiguous). Students must be SHRM student members."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1859,9 +1870,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "CAS For Students page and CAS Student Central 'About' page say no membership fee; benefits include free practice exams, webinars, networking events, internship and scholarship info; needs a university email."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1899,9 +1910,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage simulation page for AIG Actuarial Analyst found in search, listed as free; several university career sites list it."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1940,8 +1951,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "2024, 2025 and 2026 ASAP postings (2-day virtual, freshmen/sophomores, interview for next summer's AIP) and AIP postings (Newark, hybrid) confirm the programs run yearly. jobs.prudential.com/students is cited by a campus listing as Prudential's student portal but did not appear itself; link-check before merge. Some 2025 postings limited ASAP to students underrepresented in the field."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1979,8 +1991,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Travelers students-grads leadership development programs page lists the ALDP; ALDP Intern and Participant postings (July-Aug 2026) confirm the 2027 cycle. Replaced the single job posting with the lasting program page."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -2017,9 +2030,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage simulation page for Wells Fargo Commercial Banking found in search; participant reviews describe financial analysis and risk assessment tasks."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2056,9 +2069,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Standard Chartered early-careers page for the Virtual Credit Analyst Job Simulation found in search; free, open to anyone, about 3-4 hours."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2096,8 +2109,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RMA membership pages describe a complimentary student tier for business/finance students entering financial services, plus Credit Essentials and scholarships ($1,500-$5,000)."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200,
+        "finalUrl": "https://www.prosightfa.org/academic-resources/"
       },
       "tags": []
     },
@@ -2133,8 +2148,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Wells Fargo early-careers commercial banking page (lasting) lists the 2027 Commercial Banking Summer Internship (10 weeks, June-August 2027, grads Dec 2027-June 2028). Replaced the 2027 posting URL."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -2174,9 +2190,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "AAPOR For Students page: full-time students, $20 first year and $30 after; student conference award, Sudman paper competition ($750), and 2026 conference student programming."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2217,9 +2233,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage simulation page for HPE Presales found in search; Forage states its sims are free and self-paced."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2258,9 +2274,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "salesinstitute.wertheim.fsu.edu/events/other-sales-competitions appeared in round-1 search results as FSU Sales Institute's 'Other Sales Competitions' page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2303,9 +2319,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RBS student organization page for the Rutgers Sports Business Association found in search; current-semester activity not dated."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://myrbs.business.rutgers.edu/students/undergraduate/undergraduate-new-brunswick/student-organizations/rutgers-sports-business"
       },
       "tags": []
     },
@@ -2346,9 +2363,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Kinesiology and Health 'Sport Management Club' page found in search with networking, workshops, and speaker series."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2387,9 +2404,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "WISE join page found in search; an archived WISE membership page lists a student tier with eligibility audits and the programs it excludes."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.wiseworks.org/about/membership"
       },
       "tags": []
     },
@@ -2426,9 +2444,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official SEVT page: 2026 conference Nov 12-13 in Columbia, SC; full registration includes the career fair; student rate $150 early / $200 late. 2027 dates not posted yet."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2475,9 +2493,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RaiderLink NABA page with current officers and signup; RBS page notes scholarships and $35 national dues (national membership optional for the chapter)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/naba/naba-website/"
       },
       "tags": []
     },
@@ -2520,9 +2539,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RSBC SEED page (fetched) gives requirements: RSBC business major, 2.75 GPA, current or completed 300-level accounting or finance class; contacts Dr. Emel Kahya, Nathan Levinson. bap.org lists chapter #234 (scout)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2566,9 +2585,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "cure.camden.rutgers.edu (director Stephen Danley) and a 2026 Rutgers-Camden Research Pathways guide telling undergraduates to contact cure@camden.rutgers.edu about research opportunities. Paid Community First fellowships are for graduate students."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2611,9 +2630,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RBS-Newark club page and RaiderLink MMS page (with contact page) in results; the old WordPress URL did not appear, so replaced with the school's page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2653,9 +2672,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "FTI early-talent page and 2027 IMPACT postings in results: sophomores only (graduating Dec 2027-Aug 2028 for the 2026 cycle), 3.0 GPA, no sponsorship, two virtual days in spring 2027. First-years are not eligible."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.fticonsulting.com/careers/early-careers"
       },
       "tags": []
     }

@@ -37,9 +37,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Already checked in V2.json round 1 (SOE student-organizations page lists ASME with this campuslabs link). No change."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -77,9 +78,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "sme.org membership-levels page: student rate $20/year for students in manufacturing-related programs; smenet.org ($35) is the mining society, not this one."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -117,8 +118,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "solidworks.com academic certification pages: proctored CSWA-Academic via certification-provider schools, free there; 3 hours or 2x90 min. 'Student Edition includes exam credits' not confirmed, removed."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (timed out).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -159,9 +161,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "IISE Training Center course page in results lists Member $1,615 / Non-member $1,900 (undated); IISE also offers student-member discounts on some on-demand courses via chapter leaders."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://iise.org/TrainingCenter/CourseDetail/?EventCode=L61"
       },
       "tags": []
     },
@@ -198,9 +201,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "iise.org/Details/?id=560 (IISE Membership) lists Student Membership $44*; join page says dues subject to change. Price kept, from the official page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -241,9 +244,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Listed on the SOE student organizations page and MAE student-experience page (fetched 2026-12-03); SOE news covers its Formula Sun Grand Prix entry. 'Project studio' detail was not confirmed, so removed from summary."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.rusolarcar.org/"
       },
       "tags": []
     },
@@ -284,9 +288,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ieee.rutgers.edu/node/4 VEXU page (meets in IEEE lab, all majors); ECE/SOE news: SCAR 22nd at 2025 VEX U World Championship."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -322,9 +326,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "efests.asme.org SDC page and AY25-26 rules on resources.asme.org in results; AY26-27 rules not yet posted. Competition runs every year at E-Fests."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -362,9 +367,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student-organizations page (fetched) lists Rutgers Biomedical Engineering Society (RUBMES) at sites.rutgers.edu/bmes/."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -404,8 +409,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student organizations page fetched 2026-12-03 lists RU ENABLE with this Instagram link; no club page on a Rutgers domain found, so the social link stays."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 429).",
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
       },
       "tags": []
     },
@@ -444,8 +451,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student organizations page fetched 2026-12-03 lists Rutgers Packaging Club with this Instagram link; no getINVOLVED or department page for the club found."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 429).",
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
       },
       "tags": []
     },
@@ -484,9 +493,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE page lists ieee.rutgers.edu; site shows VEXU robotics meeting in the IEEE lab; ECE news on 2025 VEXU World Championship ranking."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -527,8 +536,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student organizations page fetched 2026-12-03 lists 7x24 Exchange (under competition teams) with this Instagram link. Added n-professional-society: it is a student chapter of an industry association and that is a pathGoal of electrical-hardware-semiconductors."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 429).",
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
       },
       "tags": []
     },
@@ -558,9 +569,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "yp.ieee.org/pe-certification ('PE Certification: Your Guide to Licensure') in results, with a V2 PDF dated October 2025."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -599,8 +610,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student organizations page fetched 2026-12-03 lists ASCE as both a competition team and a professional-society chapter with this Instagram link; no Rutgers-domain club page found."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 429).",
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
       },
       "tags": []
     },
@@ -639,8 +652,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student organizations page fetched 2026-12-03 lists AREMA with this LinkedIn link; no Rutgers-domain club page found."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -683,9 +697,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student-organizations page (fetched) lists Engineers Without Borders at ewb-rutgers.com. Majors listed lacked civil engineering though the card's path is civil; fixed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -725,8 +739,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student-organizations page (fetched) lists Engineers in Action, formerly B2P, at b2p.rutgers.edu. No change."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (ERR_TLS_CERT_ALTNAME_INVALID).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -763,8 +778,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student-organizations page (fetched) lists Chi Epsilon at xe.rutgers.edu. Chi Epsilon national rule elects juniors and seniors in the top third, so years 3-4."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (ERR_TLS_CERT_ALTNAME_INVALID).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -803,8 +819,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student organizations page fetched 2026-12-03 lists AIChE with this Instagram link; CBE department page (cbe.rutgers.edu/node/143, not a lasting URL) lists the chapter."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 429).",
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
       },
       "tags": []
     },
@@ -843,8 +861,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student organizations page fetched 2026-12-03 lists Chem-E-Car (competition teams) with this Instagram link; no Rutgers-domain team page found."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 429).",
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
       },
       "tags": []
     },
@@ -881,8 +901,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "https://oxe.rutgers.edu pages (mission, membership benefits) indexed over https; Rutgers catalog says ChemE juniors and seniors are eligible for election."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (ERR_TLS_CERT_ALTNAME_INVALID).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -915,8 +936,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "aiche.org/salary-survey is the lasting page; the 2025 results article in June 2025 CEP is the latest edition (survey runs every two years)."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -955,9 +977,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE and MAE pages (fetched 2026-12-03) list aiaa.rutgers.edu with RPL, RU Airborne, RU Autonomous and RU Flight Training Club as AIAA divisions."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -997,9 +1019,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "aiaa.rutgers.edu/RPL and SOE news: competes at the Spaceport America Cup / IREC every year; 2025 second place in its category."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1038,9 +1060,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "MAE page lists it (fetched); AIAA Rutgers timeline: RU Airborne at AIAA DBF April 2022 (29th of 97). No newer result found."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -1080,9 +1103,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "MAE page lists it (fetched); AIAA Rutgers timeline: SUAS June 2022 (25th of 71). No newer result found."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -1122,9 +1146,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "star.soe.rutgers.edu (linked from MAE page, fetched) describes a SEDS chapter with CubeSat (SPICEsat), weather balloon and ground station projects, all majors. SOE page lists it under competition teams with no link."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1162,9 +1186,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "MAE student-experience page (fetched 2026-12-03) lists RU Flight Training Club (AIAA division) with this link."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -1201,9 +1226,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "cbe.rutgers.edu/undergraduate-academics/co-ops-and-internships in results (the student-experience URL did not appear): 14:155:495 internship 3 credits = 12 weeks full time, co-op 496/497 six months, 2.5 GPA, max 6 credits."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://cbe.rutgers.edu/undergraduate-academics/internships-and-co-ops"
       },
       "tags": []
     },
@@ -1244,9 +1270,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ispe.org join page lists student membership at US$29/year; a 'free student membership application' page also exists, so a free route may be offered at times."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1280,9 +1306,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "rapid.aiche.org ChemE Cube page; 2026 problem statement released Feb 2026, finals Nov 8-9, 2026 at the AIChE Annual Student Conference (Minneapolis). 2027 statement expected around February 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1319,9 +1345,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "BASF US early career page; Summer 2026 PDP Chemical Engineering internship posting (Florham Park, 10-12 weeks, 3.2 minimum GPA) in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1358,8 +1384,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "corporate.dow.com students page and 2025-2026 US Operations Intern/Co-op postings (alternating term co-ops, chem/mech/civil/materials) in results."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1397,8 +1424,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ExxonMobil U.S. internship opportunities page: internships ~3 months, co-ops 4-5 months, most recruiting August-November; current campus postings on jobs.exxonmobil.com."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1437,9 +1465,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "WINLAB summer internship page: 2026 applications due April 12, May 26-Aug 6; modest stipend for some full-time interns; about 15-20 undergraduates a year. 2027 dates not posted yet."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1474,8 +1502,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ieee-pes.org Scholarship Plus pages: up to $10,000 per scholar ($3,000, $3,000, $4,000); 2026-27 cycle opened Jan 20 and closed April 30, 2026; US/Canadian citizens or US permanent residents."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200,
+        "finalUrl": "https://ieee-pes.org/membership-overview/pes-scholarship-plus-initiative/"
       },
       "tags": []
     },
@@ -1510,9 +1540,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Nokia US early careers page: 10-week summer internships, co-ops 4-18 months, apply 4-6 months ahead; Bell Labs Murray Hill co-op and intern postings in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1551,9 +1581,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Summer 2026 PSEG technical intern postings (electric T&D, nuclear, asset management; 10-12 weeks paid) and Summer 2027 staff intern postings in results; jobs.pseg.com itself did not appear. Co-ops not confirmed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1588,8 +1618,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "analog.com student resources page: paid 12-14 week internships and 6-12 month co-ops; a Nov 2026 third-party guide says current open co-op/intern roles are mostly outside the US (not confirmed on ADI's site)."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (timed out).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -1626,9 +1657,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "hkn.ieee.org Gamma Epsilon chapter page (Rutgers) in results; SOE page lists Eta Kappa Nu without a link. Membership by invitation."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1665,8 +1696,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ite.org/membership/students: membership free for full-time undergraduate and graduate students."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1704,8 +1736,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "CAIT about page (scout's search) plus a 2026 Rutgers posting 'Intern - Engineering CAIT' (temporary hourly, closed June 15, 2026). The '125 RAs a year across the consortium' figure is not repeated in the summary since it counts other schools."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1742,9 +1775,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Port Authority Jobvite board has a '2027 Summer Internship Program' interest form: applications open Nov/Dec 2026, program starts late May/early June 2027, about 12 weeks; past engineering intern postings need engineering majors, some a driver's license."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1777,9 +1810,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Summer 2026 NJDOT hourly college-student posting (Handshake) and 2024 civil engineering summer posting (civil majors, third-years preferred) in results. Job postings now live under nj.gov/transportation/careers/; the openings.shtm URL did not appear, so the lead may want to swap it once that page is confirmed. $22/hour figure was a different posting, removed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.nj.gov/transportation/about/employ/openings.shtm"
       },
       "tags": []
     },
@@ -1815,9 +1849,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NIBIB DEBUT page and nih.gov 2026 challenge page: 2026 closed June 5, 2026, $170,000 total; award ceremony Oct 2026 at BMES. 2027 call not yet posted; runs yearly."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1854,9 +1888,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "jobs.bd.com 2027 summer internships in Franklin Lakes: Quality Engineering Development Program (must have finished junior year, start June 7, 2027), Edge TDS (graduating Dec 2026-June 2027, 10 weeks), FLDP. So years 3-4."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://jobs.bd.com/en/early-talent"
       },
       "tags": []
     },
@@ -1896,9 +1931,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "njsgc.rutgers.edu: 2026 summer internships closed (deadline March 2, 2026); 10 weeks, $500/week ($5,000); four-year NJ schools, US citizens only. 2027 call not posted."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1937,9 +1972,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "brookeowensfellowship.org/apply: Class of 2027 application closed (ran Sept 1-Oct 4, 2026); summer cohort, summit, internship support not guaranteed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1978,9 +2013,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "pgsfellowship.org/apply: due Sunday October 4 (2026); paid summer internships with aerospace companies; bachelor's or associate's students."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     }
