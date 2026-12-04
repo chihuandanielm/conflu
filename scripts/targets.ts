@@ -10,9 +10,9 @@ const offered = new Map((JSON.parse(readFileSync(new URL("../data/majors.json", 
   .map((m) => [m.id, new Set(Object.keys(m.offeredAt ?? {}))]));
 
 export const TARGETS = { ownPerPath: 15, oppThreeCards: 0.9, genericOnlyMax: 0.1, howtoTwoCards: 0.95, eventsPerAreaSeason: 1 };
-// What the data holds now (data 2026.12.03-6, 1,002 resources, every new one checked by search). The test keeps the data
+// What the data holds now (data 2026.12.04-1, 1,108 resources, every new one checked by search). The test keeps the data
 // from falling below these; raise them toward TARGETS as real resources are found, never by padding.
-export const FLOORS = { ownPerPath: 12, oppThreeCards: 0.7, genericOnlyMax: 0.14, howtoTwoCards: 0.95, eventsPerAreaSeason: 1 };
+export const FLOORS = { ownPerPath: 15, oppThreeCards: 0.8, genericOnlyMax: 0.1, howtoTwoCards: 0.95, eventsPerAreaSeason: 1 };
 const OPP_LANES = new Set(["experience", "applications", "network", "credentials"]);
 const HOWTO_LANES = new Set(["foundation", "presence", "academics", "skills"]);
 const OPP_TYPES = new Set(["internship", "employer_program", "pipeline_program", "research_program", "competition", "event", "conference",

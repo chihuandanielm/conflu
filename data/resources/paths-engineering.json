@@ -1214,7 +1214,8 @@
       "scope": "national",
       "paths": [
         "chemical-process-engineering",
-        "medical-devices-biotech"
+        "medical-devices-biotech",
+        "pharma-industry"
       ],
       "majors": [
         "chemical-engineering",

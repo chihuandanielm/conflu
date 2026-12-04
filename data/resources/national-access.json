@@ -2309,6 +2309,578 @@
         "note": "zooniverse.org get-involved/volunteer page and Zooniverse FAQ/support in results: anyone can classify; logged-in users generate a volunteer certificate from More Stats for a chosen time period or project. Not a PVSA-certified organization."
       },
       "tags": []
+    },
+    {
+      "id": "cientifico-latino-gsmi",
+      "name": "Científico Latino Graduate School Mentorship Initiative (GSMI)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "biological-sciences",
+        "psychology",
+        "neuroscience-behavior",
+        "mathematics",
+        "chemistry",
+        "physics",
+        "statistics",
+        "data-science",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "biotechnology",
+        "environmental-sciences",
+        "marine-sciences",
+        "plant-science",
+        "animal-science",
+        "food-science",
+        "nutritional-sciences",
+        "cognitive-science",
+        "economics",
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "late May (May 31 in 2026)",
+      "summary": "Free one-on-one mentoring from a STEM grad student while you apply to master's or PhD programs (Sept-Dec), plus mock interviews and fee waivers.",
+      "url": "https://www.cientificolatino.com/gsmi",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up on the GSMI page in spring of the year you apply; questions to gsmi@cientificolatino.com."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Científico Latino GSMI pages (cienciapr.org postings pointing to cientificolatino.com/gsmi) in results: 2026 sign-up due May 31; mentors meet scholars 1-2 hours a week Sept 1-Dec 15 while they apply; mock interviews, sample CVs, fee waivers; gsmi@cientificolatino.com."
+      },
+      "tags": []
+    },
+    {
+      "id": "purdue-gradtrack",
+      "name": "Purdue Engineering GradTrack (grad school application mentoring)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "early May",
+      "summary": "Free online program for U.S. undergrads heading to engineering grad school: two Purdue grad-student mentors and fall sessions on applying.",
+      "url": "https://engineering.purdue.edu/Engr/Academics/Graduate/gradtrack",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Purdue GradTrack page and 2026 news in results: free, online, citizens or permanent residents, 2026 mentee deadline May 4."
+      },
+      "tags": []
+    },
+    {
+      "id": "idealist-grad-fairs",
+      "name": "Idealist Grad School Fairs (public service graduate programs)",
+      "type": "event",
+      "scope": "national",
+      "majors": [
+        "political-science",
+        "public-policy",
+        "public-administration",
+        "social-work",
+        "sociology",
+        "urban-planning-design",
+        "public-health",
+        "criminal-justice",
+        "womens-gender-studies",
+        "anthropology",
+        "history",
+        "economics",
+        "psychology",
+        "english",
+        "spanish",
+        "health-administration"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "NYC fair in late September (Sept 29 in 2026); free attendee registration on the Idealist page",
+      "summary": "Free in-person fair (New York City, late September) where graduate programs in public service, social work, policy, education and nonprofit work answer questions.",
+      "url": "https://www.idealist.org/grad-schools/attend",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "idealist.org attendee and help pages in results: 2026 NYC fair Sept 29, 5-8 pm, Metropolitan Pavilion, free to attend. The April 15 opening date was for exhibitor tables, not students; no school count confirmed."
+      },
+      "tags": []
+    },
+    {
+      "id": "ppia-virtual-grad-fair",
+      "name": "PPIA graduate school fairs and Future Leaders Expo",
+      "type": "event",
+      "scope": "national",
+      "majors": [
+        "political-science",
+        "public-policy",
+        "public-administration",
+        "social-work",
+        "sociology",
+        "urban-planning-design",
+        "public-health",
+        "criminal-justice",
+        "womens-gender-studies",
+        "anthropology",
+        "history",
+        "economics",
+        "psychology",
+        "english",
+        "spanish",
+        "health-administration",
+        "philosophy"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "virtual fair in October (Oct 22 in 2026); free student registration opens about a week before",
+      "summary": "Free virtual and in-person fairs where PPIA partner schools in public policy and international affairs, plus fellowship programs, meet students.",
+      "url": "https://www.ppiaprogram.org/virtualfair",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "ppiaprogram.org virtualfair and Future Leaders Expo pages in results: 2026 virtual fair Oct 22 with free student registration from Oct 14; in-person Expo was July 10, 2026 at GWU."
+      },
+      "tags": []
+    },
+    {
+      "id": "apsa-mentoring-program",
+      "name": "APSA Mentoring Program (American Political Science Association)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "political-science",
+        "public-policy"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": "short enrollment windows at the start of fall and spring semesters (Aug 1-15 in 2025)",
+      "summary": "Free match with an experienced political scientist for advice on grad school admissions, research and applied careers; open to undergraduates.",
+      "url": "https://apsanet.org/mentor",
+      "applyUrl": null,
+      "contact": {
+        "how": "Enroll during an open window on the APSA mentoring page; questions to mentoring@apsanet.org."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "apsanet.org/mentor in results: matches undergraduate and graduate students and junior faculty with volunteer mentors; enrollment twice a year; student membership encouraged, not required; mentoring@apsanet.org."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-summer-institute-diversity-philosophy",
+      "name": "Rutgers Summer Institute for Diversity in Philosophy",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "philosophy",
+        "cognitive-science",
+        "political-science",
+        "religion"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [
+        "underrepresented"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "summer",
+      "typicalDeadline": "early May (May 9 in 2026)",
+      "summary": "One-week July program in New Brunswick for undergraduates from underrepresented backgrounds who are weighing grad school in philosophy: talks, faculty and grad-program advice.",
+      "url": "https://www.philosophy.rutgers.edu/summer-institute",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "philosophy.rutgers.edu/summer-institute in results: 2026 institute July 5-11, deadline May 9, 2026; sophomores and juniors preferred. n-faculty-relationships dropped: a one-week national institute is not how a student builds ties with their own professors."
+      },
+      "tags": []
+    },
+    {
+      "id": "nextgen-psych-scholars",
+      "name": "Next-Gen Psych Scholars Program (University of Minnesota)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "psychology",
+        "neuroscience-behavior",
+        "cognitive-science",
+        "cell-biology-neuroscience"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [
+        "underrepresented"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "late May",
+      "summary": "Free virtual program run by psychology grad students that pairs underrepresented undergraduates with a mentor while they prepare grad school applications.",
+      "url": "https://icd.umn.edu/next-gen-psych-scholars",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "icd.umn.edu Next-Gen Psych Scholars page and UMN Psych Scoop (May 12, 2026) in results: recruitment open for 2026-27 mentees; virtual, grad-student-led, for underrepresented undergraduates and post-baccalaureates applying to psychology PhD programs."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-ge-aerospace-explore-engineering",
+      "name": "GE Aerospace Explore Engineering (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "mechanical-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering",
+        "industrial-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "biomedical-engineering",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced GE Aerospace simulation (3-4 hours): compare energy sources for a next-generation propulsion system and write a short recommendation memo.",
+      "url": "https://www.theforage.com/simulations/ge-aerospace/engineering-xadc",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage page in results: 3-4 hours, self-paced, propulsion design; task one compares energy sources and drafts a memo to the lead engineer. The summary now names the task instead of a general description."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-ge-aerospace-electrical-engineering",
+      "name": "GE Aerospace Explore Electrical Engineering (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "electrical-computer-engineering",
+        "physics",
+        "computer-science",
+        "mechanical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced GE Aerospace simulation (3-4 hours): work as an intern in its Edison engineering program on electrical engineering tasks.",
+      "url": "https://www.theforage.com/simulations/ge-aerospace/explore-electrical-engineering-ftgs",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage GE Aerospace Explore Electrical Engineering page in results; Edison Program intern role, 3-4 hours, self-paced."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-siemens-mobility-industrial-engineer",
+      "name": "Siemens Mobility Operations Industrial Engineer (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "industrial-engineering",
+        "mechanical-engineering",
+        "packaging-engineering",
+        "supply-chain",
+        "business-analytics-it"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Siemens Mobility simulation (2-3 hours, intermediate): use lean methods to improve a factory process.",
+      "url": "https://www.theforage.com/simulations/siemens-mobility/operations-industrial-engineering-xh22",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage Siemens Mobility Operations Industrial Engineer page in results; 2-3 hours, intermediate, lean and process optimization."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-lifearc-chemistry",
+      "name": "LifeArc Chemistry (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "chemistry",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "chemical-engineering",
+        "pharmacy"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced LifeArc simulation: design candidate PROTAC molecules against a cancer-related protein and interpret the validation data.",
+      "url": "https://www.theforage.com/simulations/life-arc/chemistry-w0ox",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage LifeArc Chemistry page in results (PROTAC design, click chemistry, validation data). The 5-6 hour length did not appear in results, so it was removed."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-lifearc-biology-research",
+      "name": "LifeArc Life Sciences: Biology Research (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "cell-biology-neuroscience",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "biochemistry",
+        "neuroscience-behavior",
+        "cognitive-science"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced LifeArc simulation (7-8 hours): optimise conditions for a lab experiment, analyse the data and present the results.",
+      "url": "https://www.theforage.com/simulations/life-arc/life-sciences-biology-research-5t8f",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage LifeArc Biology Research page in results: 7-8 hours, optimising experimental conditions, analysing data and synthesising results. The neuron-protocol detail did not appear in results, so it was generalised."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-lifearc-technology-transfer",
+      "name": "LifeArc Technology Transfer (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "biotechnology",
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "food-science",
+        "animal-science",
+        "plant-science"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced LifeArc simulation (2-3 hours): as a technology transfer associate, judge how a lab discovery could become a product, license or company.",
+      "url": "https://www.theforage.com/simulations/life-arc/technology-transfer-icij",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Forage LifeArc Technology Transfer page in results; 2-3 hours, evaluating commercial pathways for scientific innovations."
+      },
+      "tags": []
+    },
+    {
+      "id": "datakind-volunteer",
+      "name": "DataKind data science volunteering",
+      "type": "volunteer",
+      "scope": "national",
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "mathematics",
+        "information-technology"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Remote skilled volunteering on data projects for nonprofits (health, food security, benefits access); build a Rosterfy profile, then apply to open roles.",
+      "url": "https://www.datakind.org/join-us/volunteer/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Build a volunteer profile in DataKind's Rosterfy portal and apply to open project roles."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "DataKind 'Volunteer' page in results describing the Rosterfy sign-up and project roles; June 2025 post says volunteers remain central alongside new product work."
+      },
+      "tags": []
     }
   ]
 }

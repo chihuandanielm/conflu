@@ -1113,11 +1113,11 @@
         "how": "Use the contact or apply page on the home site."
       },
       "status": "active",
-      "statusNote": "Bain's pages differ on first-year or sophomore eligibility and on whether it is limited to Black, Hispanic/Latin American and Indigenous students; check the current page.",
+      "statusNote": "Bain's page says 2026 applications are closed and 2027 details will be posted. Some recruiting sites report sophomore consulting programs canceled for the class of 2029; Bain's own page does not say so. Check the page before planning on it.",
       "verification": {
         "state": "search-confirmed",
         "checkedOn": "2026-12-03",
-        "note": "Bain's official Consulting Kickstart page now says it welcomes second-year (sophomore) students; 2026 applications closed, 2027 program to be posted. First-year wording on third-party sites is outdated."
+        "note": "bain.com Consulting Kickstart page in results (Dec 3, 2026): for second-year (sophomore) students at four-year U.S. and Canadian universities; 2026 applications closed, 'check back' for the 2027 program. No cancellation on Bain's own pages; cancellation reports come only from third-party trackers."
       },
       "tags": []
     },
@@ -2614,6 +2614,48 @@
         "state": "search-confirmed",
         "checkedOn": "2026-12-03",
         "note": "RBS-Newark club page and RaiderLink MMS page (with contact page) in results; the old WordPress URL did not appear, so replaced with the school's page."
+      },
+      "tags": []
+    },
+    {
+      "id": "fti-consulting-impact",
+      "name": "FTI Consulting IMPACT Leadership Program",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "consulting"
+      ],
+      "majors": [
+        "economics",
+        "finance",
+        "accounting",
+        "business-analytics-it",
+        "leadership-management",
+        "information-systems",
+        "political-science",
+        "mathematics",
+        "statistics"
+      ],
+      "years": [
+        2
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "January to mid-February (Jan 12-Feb 11 in 2026)",
+      "summary": "Two-day virtual leadership program for sophomores (3.0 GPA, U.S. work authorization) with workshops and networking; attendees can be invited to interview for FTI internships.",
+      "url": "https://fticonsulting.com/careers/early-talent",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "FTI early-talent page and 2027 IMPACT postings in results: sophomores only (graduating Dec 2027-Aug 2028 for the 2026 cycle), 3.0 GPA, no sponsorship, two virtual days in spring 2027. First-years are not eligible."
       },
       "tags": []
     }

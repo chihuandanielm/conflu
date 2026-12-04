@@ -1596,6 +1596,140 @@
         "note": "fas.camden.rutgers.edu Alpha Phi Sigma page and Camden catalog in results; national chapter policy (Dec 2025) sets an $85 one-time student fee."
       },
       "tags": []
+    },
+    {
+      "id": "rsbc-honors-thesis",
+      "name": "Honors Thesis, Rutgers School of Business–Camden",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "marketing",
+        "human-resource-management",
+        "leadership-management",
+        "economics"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Six-credit, two-semester senior thesis with a School of Business–Camden research professor as advisor and a second faculty reader; needs 75 credits and a 3.3 GPA.",
+      "url": "https://business.camden.rutgers.edu/undergraduate/honors-thesis/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "business.camden.rutgers.edu Honors Thesis page in results: two senior semesters, 6 credits, 75 credits (30 at Rutgers), 3.3 GPA, RSBC research professor as advisor plus a reader, presentation to faculty and students. Contact details on the page look dated."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-honor-societies",
+      "name": "Rutgers–Camden honor societies (undergraduate catalog list)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "computer-science",
+        "english",
+        "history",
+        "mathematics",
+        "philosophy",
+        "physics",
+        "sociology",
+        "spanish",
+        "political-science",
+        "social-work",
+        "nursing",
+        "criminal-justice",
+        "psychology",
+        "economics",
+        "art",
+        "music",
+        "theater"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Current Camden catalog list of honor societies and their entry rules, such as Athenaeum (3.7 GPA for seniors), Phi Beta Kappa, Pi Gamma Mu (social sciences) and Pi Mu Epsilon (math).",
+      "url": "https://camden-undergrad-25-26.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/camden-college-of-arts-and-sciences/about/honors-and-awards/honor-societies",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "2025-26 Camden undergraduate catalog 'Honor Societies (CCAS-HA)' page in results: Athenaeum (seniors 60 credits and 3.7; juniors 75 credits and 3.9), Phi Beta Kappa, Pi Gamma Mu, Pi Mu Epsilon. The staged 2023-25 catalog had older cutoffs."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-theater-season",
+      "name": "Rutgers–Camden Theater & Filmmaking Program productions",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "majors": [
+        "theater",
+        "music",
+        "art",
+        "english",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The Camden theater program's yearly season of three mainstage plays plus student-directed work; students act, design, stage-manage and direct, and filmmaking students make films.",
+      "url": "https://vmpa.camden.rutgers.edu/?p=35",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email vmpa@camden.rutgers.edu."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "vmpa.camden.rutgers.edu Theater & Filmmaking Program page in results: full season each year, three mainstage productions plus student-directed and student-created work, Walter K. Gordon Theater and Black Box Studio."
+      },
+      "tags": []
     }
   ]
 }

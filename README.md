@@ -81,7 +81,7 @@ Saved state lives only in the browser: `cpm.intake.v1` (answers in progress), `c
 
 ## The data
 
-- **1,002 resources** (360 of them named for the career paths they serve, every one added in phase 5 checked by search; including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
+- **1,108 resources** (392 of them named for the career paths they serve, every one added in phase 5 checked by search; including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
 - **154 career goals** and **65 career paths** in 8 areas (including Packaging Engineering) that the engine turns into a semester-by-semester roadmap. Any major can pick any path: from outside a path's usual majors, the plan adds bridge steps.
 
 ## Why JSON files
@@ -106,11 +106,11 @@ data/
   version.json       data version stamped into every plan
   resources/
     professional-presence.json                35  LinkedIn, GitHub, open source, portfolios, practice platforms
-    rutgers-new-brunswick.json                108  NB offices, programs, labs, centers, student media (plus a few open to all campuses)
-    rutgers-newark.json                       32  Newark career, research, honors, EOF, McNair, TRIO, writing, aid
-    rutgers-camden.json                       39  Camden career, research, honors, EOF, TRIO, Bridging the Gap, media
+    rutgers-new-brunswick.json                134  NB offices, programs, labs, centers, student media (plus a few open to all campuses)
+    rutgers-newark.json                       63  Newark career, research, honors, clubs, EOF, McNair, TRIO, writing, aid
+    rutgers-camden.json                       42  Camden career, research, honors, EOF, TRIO, Bridging the Gap, media
     new-jersey.json                           19  EOF, TAG, Garden State Guarantee, NJ employers
-    national-access.json                      59  identity, income, first-gen, disability, undocumented, transfer
+    national-access.json                      73  identity, income, first-gen, disability, undocumented, transfer
     national-fellowships-research-federal.json 28  Goldwater, Truman, REUs, NIH, Pathways, service corps
     majors-tech-engineering.json              20
     majors-health-life.json                   26
@@ -127,12 +127,12 @@ data/
     careers-arts-media.json                   22  design, animation, film, performing arts, publishing, writing, translation, news
     paths-tech-data.json                       48  phase 5: software, data, cyber, UX, AI, cloud, games (societies, certifications, simulations, clubs)
     paths-engineering.json                     50  phase 5: Rutgers engineering chapters and teams, co-ops, employer programs
-    paths-science-environment.json             30  phase 5: food, agriculture, environment, pharma, clinical research
+    paths-science-environment.json             46  phase 5: food, agriculture, environment, pharma, clinical research
     paths-health-care.json                     69  phase 5: medicine, nursing, pharmacy, PA, dentistry, vet, public health, mental health
-    paths-business-finance.json                63  phase 5: banking, accounting, consulting, marketing, HR, actuarial, sales, sports
-    paths-law-government.json                  35  phase 5: law school, government, federal law enforcement, social work, planning
+    paths-business-finance.json                64  phase 5: banking, accounting, consulting, marketing, HR, actuarial, sales, sports
+    paths-law-government.json                  36  phase 5: law school, government, federal law enforcement, social work, planning
     paths-education.json                       20  phase 5: K-12 teaching, libraries, archives, museums
-    paths-arts-media.json                      34  phase 5: design, animation, film, performing arts, publishing, translation
+    paths-arts-media.json                      48  phase 5: design, animation, film, performing arts, publishing, translation
     events.json                                15  phase 5: conferences and competitions by area and semester
     student-tools.json                         29  student tools
 src/types.ts         TypeScript resource types + a forStudent(resources, major, year) filter

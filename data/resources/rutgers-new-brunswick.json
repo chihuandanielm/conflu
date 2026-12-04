@@ -4342,6 +4342,1068 @@
         "note": "careers.rutgers.edu/FAAE career community page in results."
       },
       "tags": []
+    },
+    {
+      "id": "rbs-teamup-mentoring",
+      "name": "TeamUP Undergraduate Mentoring Program (Rutgers Business School)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb",
+        "newark"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "leadership-management",
+        "information-systems"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "One-semester, one-on-one mentoring with a business professional; RBS sophomores to seniors with a 3.0 GPA (NB) or 2.85 (Newark) get an invitation the semester before.",
+      "url": "https://myrbs.business.rutgers.edu/node/916",
+      "applyUrl": null,
+      "contact": {
+        "how": "Watch for the invitation email; transfer students without a Rutgers GPA can email mentoring@business.rutgers.edu."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "RBS TeamUP for Undergraduates page and RBS mentoring pages in results: by invitation, offered every fall and spring, GPA floors 3.0 NB / 2.85 Newark."
+      },
+      "tags": []
+    },
+    {
+      "id": "rbs-ufirst-group-mentoring",
+      "name": "RBS mentoring programs for first-gen, first-year and women students (UFirst, GearUP, RBS GROWS)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb",
+        "newark"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "leadership-management",
+        "information-systems"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "first-generation",
+        "women"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "UFirst pairs first-gen RBS students with first-gen early-career professionals for a year; GearUP (first-years) and RBS GROWS (women) run group mentoring.",
+      "url": "https://www.business.rutgers.edu/mentorship",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "RBS mentorship page in results lists UFirst (Sept-May, about 10 hours, NB and Newark), GearUP for first-year students and RBS GROWS for women undergraduates."
+      },
+      "tags": []
+    },
+    {
+      "id": "smlr-mentorship-program",
+      "name": "SMLR Mentorship Program (School of Management and Labor Relations)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "human-resource-management",
+        "labor-employment-relations"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "Year-long match with an SMLR alum working in HR or labor relations, for HRM and LER majors and minors; apply, attend an orientation, then meet through the year.",
+      "url": "https://www.alumni.rutgers.edu/event/ongoing-volunteer-opportunities/rutgers-school-management-and-labor-relations-smlr-mentorship",
+      "applyUrl": null,
+      "contact": {
+        "how": "Apply through the SMLR Mentorship Program posting on Rutgers Handshake or ask smlrcareerservices@smlr.rutgers.edu."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers alumni listing for the SMLR Mentorship Program and SMLR pages in results: alumni mentors, mentee agreement form and required orientation; Handshake postings for mentee cycles. The alumni listing seen today ran Aug 2025-Aug 2026 (not 2028 as staged); SMLR Alumni Association page also mentions graduate-student mentoring, so confirm undergraduate eligibility each cycle."
+      },
+      "tags": []
+    },
+    {
+      "id": "sas-first-together-mentorship",
+      "name": "SAS First Together mentorship program (first-generation students)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "computer-science",
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "economics",
+        "political-science",
+        "criminal-justice",
+        "spanish",
+        "mathematics",
+        "sociology",
+        "environmental-studies",
+        "religion",
+        "chemistry",
+        "music",
+        "french",
+        "anthropology",
+        "molecular-biology-biochemistry",
+        "philosophy",
+        "art-history",
+        "womens-gender-studies",
+        "statistics",
+        "cognitive-science",
+        "english",
+        "history",
+        "physics",
+        "data-science",
+        "cell-biology-neuroscience",
+        "genetics",
+        "sport-management"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "first-generation"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "academic-year",
+      "typicalDeadline": "mid-September (Sept 18 in 2026)",
+      "summary": "Year-long circles of 2-3 first-gen SAS students and 1-2 first-gen SAS alumni mentors; sophomores and up apply, with an optional 1-credit course.",
+      "url": "https://sas.rutgers.edu/students/first-together-mentorship-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SAS First Together page and 2025-26 mentee guide in results: competitive application, sophomores and above, September-May, course 01:090:209."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-intern-for-a-day",
+      "name": "Intern for a Day (Rutgers Career Exploration and Success)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "A one-day or multi-day job-shadowing visit with an employer or alum during spring break or in May, to see the work up close; apply in the fall.",
+      "url": "https://careers.rutgers.edu/IFAD",
+      "applyUrl": null,
+      "contact": {
+        "how": "Apply on the IFAD page; questions to ces_intern_for_a_day@echo.rutgers.edu."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careers.rutgers.edu IFAD pages in results: shadowing during spring break and in May after finals, applications open in fall, info session Nov 5, 2026; contact ces_intern_for_a_day@echo.rutgers.edu."
+      },
+      "tags": []
+    },
+    {
+      "id": "hbanj-prelaw-mentorship",
+      "name": "HBA-NJ Undergraduate Pre-Law Mentorship Program (Hispanic Bar Association of New Jersey)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "political-science",
+        "criminal-justice",
+        "philosophy",
+        "history",
+        "english",
+        "economics",
+        "sociology",
+        "public-policy",
+        "public-administration",
+        "labor-employment-relations",
+        "womens-gender-studies",
+        "spanish",
+        "psychology",
+        "communication"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "October 1 (2026 window Aug 25-Oct 1)",
+      "summary": "Matches Rutgers undergraduates interested in law with attorneys from the Hispanic Bar Association of New Jersey; space is limited.",
+      "url": "https://douglass.rutgers.edu/event/hba-nj-pre-law-mentee-application",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Douglass Residential College page for the HBA-NJ Pre-Law Mentee Application in results; 2026 window Aug 25 to Oct 1."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-nursing-honors-program",
+      "name": "Rutgers School of Nursing Honors Program",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb",
+        "newark"
+      ],
+      "majors": [
+        "nursing"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "health"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Invitation-only honors track from sophomore spring: five honors seminars and a faculty-mentored senior project presented at the Senior Honors Research Symposium.",
+      "url": "https://nursing.rutgers.edu/students/honors/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "nursing.rutgers.edu/students/honors in results: selective, invitation-only, five semesters starting sophomore spring, 10.5 credits, B or better, faculty mentor, Senior Honors Research Symposium (held in Newark, April 2025)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-byrne-seminars",
+      "name": "Byrne Family First-Year Seminars",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "One-credit, 10-week seminars capped at 20 first-year students, each taught by a Rutgers professor on their own research; a simple way to get to know a faculty member.",
+      "url": "https://newbrunswick.rutgers.edu/byrne-seminars",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "newbrunswick.rutgers.edu Byrne seminars page and success.rutgers.edu resource in results; Spring 2027 seminars listed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-cs-independent-study",
+      "name": "Independent Study in Computer Science, 01:198:493/494 (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "computer-science",
+        "data-science"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Research-for-credit course: find a CS faculty sponsor (often after taking their class), agree on a project and a one-page outline; can count as an upper-level elective.",
+      "url": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-494-independent-study-in-computer-science",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers CS course page for 01:198:494 Independent Study in results: needs a faculty sponsor and one-page outline; 493 in fall, 494 in spring."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-spec-cs-job-board",
+      "name": "RU Comp Sci Job Board (SPEC, Rutgers Computer Science)",
+      "type": "job_board",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "computer-science",
+        "data-science",
+        "information-technology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student-run CS board (SPEC) listing internship, research and job openings, including CS tutoring jobs.",
+      "url": "https://spec.cs.rutgers.edu/job-boards/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "spec.cs.rutgers.edu/job-boards in results: 'RU Comp Sci Job Board' for internship, research or job opportunities; SPEC site also posts tutoring roles. The Instagram claim did not appear in results, so it was removed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ece-research-opportunities",
+      "name": "ECE student experience and undergraduate research (Rutgers–New Brunswick)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "electrical-computer-engineering",
+        "computer-science",
+        "physics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Electrical and Computer Engineering page on joining faculty labs (wireless, cloud, VR, signal processing, nanotech), co-authoring papers, ECE Research Day and the capstone.",
+      "url": "https://www.ece.rutgers.edu/student-experience",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers ECE 'student experience' page in results: faculty labs offer undergraduate research and undergrads can co-author papers; links to Undergraduate Research Opportunities and ECE Research Day."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-iti-council",
+      "name": "Information Technology and Informatics Council (ITIC)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "information-technology",
+        "computer-science",
+        "business-analytics-it",
+        "communication"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student group for the SC&I Information Technology and Informatics major, open to all majors; runs tech events and has officer roles.",
+      "url": "https://itic.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "itic.rutgers.edu home and About pages in results; ITI Showcase 'Student Associations' page lists ITIC and RU Women in ITI."
+      },
+      "tags": []
+    },
+    {
+      "id": "sci-student-organizations",
+      "name": "SC&I student organizations (Rutgers School of Communication and Information)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "communication",
+        "journalism",
+        "information-technology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "SC&I's list of student groups by major (communication, journalism and media studies, ITI), including the ITI Council and Rutgers Women in ITI.",
+      "url": "https://sci.rutgers.edu/student-services/student-life",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "sci.rutgers.edu 'Undergraduate Students' student-life page in results listing SC&I undergraduate organizations by program."
+      },
+      "tags": []
+    },
+    {
+      "id": "ruccs-undergraduate-program",
+      "name": "Cognitive Science undergraduate program and research (RuCCS)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "cognitive-science",
+        "psychology",
+        "philosophy",
+        "computer-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "RuCCS page for the cognitive science major and minor: research-for-credit courses (185:395/396) with Center faculty, senior honors theses and a spring research symposium.",
+      "url": "https://ruccs.rutgers.edu/academics/undergraduate/about-cognitive-science",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "RuCCS 'About Cognitive Science' page in results; course pages for 185:395/396 Research in Cognitive Science; RuCCS events list a Senior Honors Thesis Celebration (April 14, 2026) and an undergraduate research symposium (April 10, 2026)."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-rbs-nb-student-organizations",
+      "name": "RBS–New Brunswick undergraduate student organizations",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers Business School list of New Brunswick undergraduate clubs by field (supply chain, finance, consulting, women in business and more), each with its own page.",
+      "url": "https://myrbs.business.rutgers.edu/undergraduate-new-brunswick/student-organizations",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "myRBS 'student organizations' page for undergraduate New Brunswick in results listing clubs such as the Supply Chain Student Initiative and Rutgers Women in Business."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-supply-chain-association",
+      "name": "Rutgers University Supply Chain Association (RUSCA)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "supply-chain",
+        "business-analytics-it",
+        "industrial-engineering",
+        "packaging-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "RBS–New Brunswick supply chain club: interest meetings, employer info sessions, site visits, case competitions, externships, committee roles and alumni internship leads.",
+      "url": "https://myrbs.business.rutgers.edu/node/2161",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email rusca.rbs@gmail.com."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "myRBS RUSCA page in results: founded fall 2009, offers information sessions, site visits, case competitions, externships; contact rusca.rbs@gmail.com."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-society-of-physics-students",
+      "name": "Society of Physics Students, Rutgers chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "physics",
+        "mathematics",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–New Brunswick chapter of the Society of Physics Students, open to physics and astrophysics majors: social events, articles on courses, grad school and internships, officer roles.",
+      "url": "https://sps.physics.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "sps.physics.rutgers.edu and success.rutgers.edu page in results; national Outstanding Chapter award 2022-23. 'Talks and lab tours' did not appear in results, so the summary was changed."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-anthropology-club",
+      "name": "Rutgers Anthropology Club (RUAC) and Rutgers Archaeological Society",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "anthropology",
+        "art-history",
+        "history",
+        "sociology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Department-listed clubs open to any undergraduate: RUAC picks its activities and trips at meetings, and RUAS promotes archaeology on campus.",
+      "url": "https://anthro.rutgers.edu/resources/anthropology-club",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers Anthropology 'Rutgers Anthropology Club (RUAC)' page in results, open to majors, minors and interested undergraduates, with a blurb on the Rutgers Archaeological Society."
+      },
+      "tags": []
+    },
+    {
+      "id": "rad-collaboratory-surf",
+      "name": "RAD Collaboratory Summer Undergraduate Research Fellowship (AI and data science)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "computer-science",
+        "data-science",
+        "statistics",
+        "mathematics",
+        "electrical-computer-engineering",
+        "business-analytics-it",
+        "information-technology"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Ten-week paid summer fellowship ($6,000 stipend) for Rutgers–New Brunswick rising juniors and seniors: in-person AI or data science research with a faculty mentor; part of CSI SURF since 2026.",
+      "url": "https://radcollaboratory.rutgers.edu/student-success/rad-surf/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "RAD SURF page in results: rising juniors and seniors, $6,000 stipend, OVPR covers housing as needed, apply via the Aresty portal; for summer 2026 it became a track of the Chancellor Signature Initiatives SURF."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-nb-chancellor-surf",
+      "name": "Chancellor Signature Initiatives Summer Undergraduate Research Fellowship (Rutgers–New Brunswick)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Summer research fellowship pairing Rutgers–New Brunswick rising juniors and seniors with faculty mentors on projects across campus.",
+      "url": "https://newbrunswick.rutgers.edu/research/office/summer-undergraduate-research-fellowship",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "newbrunswick.rutgers.edu Office of Research 'Summer Undergraduate Research Fellowship' page in results: rising juniors and seniors, faculty-mentored research."
+      },
+      "tags": []
+    },
+    {
+      "id": "dls-surf",
+      "name": "Division of Life Sciences Summer Undergraduate Research Fellowship (DLS-SURF)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "cell-biology-neuroscience",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "biological-sciences",
+        "exercise-science"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "spring",
+      "typicalDeadline": "late April",
+      "summary": "Paid 10-week full-time summer research in your current faculty mentor's lab for students already working there; mentors from CBN, Genetics or MBB; spring deadline.",
+      "url": "https://biology.rutgers.edu/dls-student-resources/dls-surf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "DLS SURF page and 2026 application PDF in results: prior research in current mentor's lab, mentors from CBN/Genetics/MBB, 37.5 h/week for 10 weeks, 2026 deadline April 20; award amount differs across pages so left out."
+      },
+      "tags": []
+    },
+    {
+      "id": "design-for-america-rutgers",
+      "name": "Design for America, Rutgers Studio",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "graphic-design",
+        "art",
+        "cognitive-science",
+        "psychology",
+        "computer-science",
+        "biomedical-engineering",
+        "mechanical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–New Brunswick chapter of Design for America, launched in 2023 with the Rutgers IDEA program; students run human-centered design sprints on real community problems.",
+      "url": "https://newbrunswick.rutgers.edu/idea-dfa",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "newbrunswick.rutgers.edu 'Design for America, Rutgers Studio' page and its August 2023 launch announcement in results; a later leadership team planned a mental-health design sprint."
+      },
+      "tags": []
+    },
+    {
+      "id": "ejb-designs",
+      "name": "EJB | DESIGNS (Bloustein School student organization)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "urban-planning-design",
+        "public-policy",
+        "graphic-design"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Bloustein School student group for hand drawing and digital rendering in planning and design, with networking among students, faculty and professionals.",
+      "url": "https://policy.rutgers.edu/students/organizations/ejbdesigns/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Bloustein School 'Student Organization' page for EJB | DESIGNS in results: hand drawing to digital rendering, networking with professionals, faculty and students."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-psych-society-psi-chi",
+      "name": "Psychology Society and Psi Chi, New Brunswick chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "psychology",
+        "cognitive-science",
+        "neuroscience-behavior"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "The Psychology Society of Rutgers and the New Brunswick Psi Chi chapter; Psi Chi takes applications each semester from psychology majors and minors with 15 psych credits and a 3.2 GPA.",
+      "url": "https://psych.rutgers.edu/academics/undergraduate/undergraduate-main",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "psych.rutgers.edu undergraduate pages and Fall 2025/Spring 2025 Psi Chi application PDFs in results: 15 psych credits, 3.2 overall and psych GPA, applications each semester. Deadlines differ across pages (9/30, 10/10, late November), so the fixed deadline was removed; the form lists an $80 one-time fee ($55 national + $25 local)."
+      },
+      "tags": []
+    },
+    {
+      "id": "smlr-honors-program",
+      "name": "SMLR Honors Program (Rutgers School of Management and Labor Relations)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "human-resource-management",
+        "labor-employment-relations"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Original research thesis with an SMLR faculty mentor, presented at the April SMLR Honors Symposium; open to SMLR majors with junior standing, a 3.5 major GPA and a 3.0 overall GPA.",
+      "url": "https://smlr.rutgers.edu/academic-programs/undergraduate-programs/bachelors-labor-employment-relations/smlr-honors",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SMLR Honors Program page in results: declared SMLR major, junior standing, 3.5 major GPA, 3.0 overall, April symposium. The 3.2 GPA and August 1 proposal belong to the separate HRM Departmental Honors (37:533H) page, so they were taken out."
+      },
+      "tags": []
+    },
+    {
+      "id": "sebs-student-research",
+      "name": "SEBS undergraduate research (Rutgers School of Environmental and Biological Sciences)",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "majors": [
+        "animal-science",
+        "plant-science",
+        "agriculture-food-systems",
+        "food-science",
+        "marine-sciences",
+        "environmental-sciences",
+        "environmental-studies",
+        "biotechnology",
+        "biochemistry",
+        "nutritional-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "SEBS guide to research: volunteer or do independent study in faculty labs, the student farm, Ecopreserve or Haskin Shellfish Lab, plus research mixers each October and March.",
+      "url": "https://sebs.rutgers.edu/research/student",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "SEBS student research page in results: research via volunteering or independent study with department faculty, named sites (student farm, Ecopreserve, Haskins Shellfish Lab), Aresty and Cook Scholars."
+      },
+      "tags": []
     }
   ]
 }

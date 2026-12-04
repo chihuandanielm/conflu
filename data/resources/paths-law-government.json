@@ -1453,6 +1453,43 @@
         "note": "dvrpc.org internship listings (transportation, engagement, comprehensive, environmental, travel modeling) and 2026 summer interns news in results; DVRPC accepts intern applications on an ongoing basis at resumes@dvrpc.org."
       },
       "tags": []
+    },
+    {
+      "id": "state-dept-diplomat-in-residence-ny",
+      "name": "U.S. Department of State Diplomat in Residence (NY Metro region)",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "government-policy"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "A Foreign Service officer assigned to the region who runs info sessions on State Department internships and careers and answers students' questions.",
+      "url": "https://careers.state.gov/connect/dir/ny-metro/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Contact the Diplomat in Residence through the page or sign up for State Department career updates."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "careers.state.gov Diplomat in Residence NY Metro page in results naming the current DIR; past sessions open to students of all majors."
+      },
+      "tags": []
     }
   ]
 }

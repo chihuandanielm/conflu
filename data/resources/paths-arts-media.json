@@ -1351,6 +1351,557 @@
         "note": "SIGDOC's own join page ($25 for students) and 2026 conference page (St. Paul, MN, Oct. 23-24, 2026)."
       },
       "tags": []
+    },
+    {
+      "id": "aspen-music-festival-school",
+      "name": "Aspen Music Festival and School",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "music"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "summer",
+      "typicalDeadline": "mid-December (late applications with a higher fee into early January; varies by program)",
+      "summary": "Summer festival and school for pre-professional classical musicians of any age; admission by recorded audition, with some full fellowships.",
+      "url": "https://www.aspenmusicfestival.com/students-welcome/admissions/application-portal",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "aspenmusicfestival.com program pages in results: 2027 applications opened Sept. 15, 2026; fee $30 to Oct. 15, $60 to Dec. 15 (piano closes Dec. 15), late $110 to Jan. 5, 2027 for some programs; video auditions."
+      },
+      "tags": []
+    },
+    {
+      "id": "paper-mill-playhouse-internships",
+      "name": "Paper Mill Playhouse internships",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "theater",
+        "music",
+        "dance"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "unpaid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Theater in Millburn, NJ: unpaid internships in administration, casting, and production for college students, plus summer conservatory intern roles.",
+      "url": "https://papermill.org/about-us/employment-opportunities",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Paper Mill's own site: non-paying internships for college students and recent grads; May 2026 postings for Summer Conservatory music and stage management interns."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-choirs",
+      "name": "Rutgers choirs (Glee Club, Voorhees Choir, and others)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Mason Gross choral ensembles that take non-majors, including the Glee Club (tenor/bass) and Voorhees Choir (soprano/alto); most require an audition.",
+      "url": "https://sites.rutgers.edu/rutgers-choirs/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers Choirs site and current catalog list the Glee Club and Voorhees Choir; Rutgers news says the Glee Club is mostly non-music majors."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-translation-studies-minor",
+      "name": "Rutgers Minor in Translation Studies",
+      "type": "certificate_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "translation-interpreting"
+      ],
+      "majors": [
+        "spanish",
+        "french",
+        "english"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "tuition",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Minor open to undergraduates in every Rutgers school that trains students in translation and interpreting across humanities, social science, and STEM fields.",
+      "url": "https://translation.rutgers.edu/academics/minor-in-translation-studies",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Rutgers Translation Studies Initiative's own minor and degrees-certificates pages; also lists Spanish and Korean T&I certificates."
+      },
+      "tags": []
+    },
+    {
+      "id": "nyc-translators-circle",
+      "name": "New York Circle of Translators (ATA chapter)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "translation-interpreting"
+      ],
+      "majors": [
+        "spanish",
+        "french"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "ATA chapter for translators and interpreters in the New York area, with yearly membership, local events and a mentorship program; separate from ATA dues.",
+      "url": "https://nyctranslators.org/join-us",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "nyctranslators.org join-us, member benefits and Mentorship Program pages in results; calendar-year membership. Student rate not shown on the official page in results (only a $40 figure on an undated third-party page), and NJ/CT coverage not confirmed, so both left out."
+      },
+      "tags": []
+    },
+    {
+      "id": "dvta-student",
+      "name": "Delaware Valley Translators Association (ATA chapter)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "translation-interpreting"
+      ],
+      "majors": [
+        "spanish",
+        "french"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "ATA chapter for the Philadelphia area and South Jersey; student membership for anyone in a translation, interpreting, or language program, with an instructor's letter.",
+      "url": "https://dvta.org/membership/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "DVTA's own membership page lists a student class; needs a letter from a program instructor at each renewal. Price shown ambiguously, so left out."
+      },
+      "tags": []
+    },
+    {
+      "id": "uc-davis-connecting-worlds",
+      "name": "UC Davis Connecting Worlds medical interpreter training",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "translation-interpreting"
+      ],
+      "majors": [
+        "spanish",
+        "french",
+        "nursing",
+        "public-health"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "summer (register by email; course runs in fall)",
+      "summary": "40-hour Zoom healthcare interpreter course from UC Davis Health ($500 in 2026) that meets the CCHI and CMI training prerequisite; needs 18+ and 6 months of interpreting.",
+      "url": "https://health.ucdavis.edu/interpreting-services/training",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "UC Davis Health training page and 2026 flyer: once a year, five Fridays Sept. 11 to Oct. 9, 2026 on Zoom, $500; applicants 18+ with at least six months of paid or unpaid interpreting experience."
+      },
+      "tags": []
+    },
+    {
+      "id": "television-academy-foundation-internships",
+      "name": "Television Academy Foundation internships",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "film-tv-production"
+      ],
+      "majors": [
+        "filmmaking",
+        "journalism",
+        "communication",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": "mid-January (2027: Jan. 13)",
+      "summary": "40+ paid eight-week summer internships in TV production, development, casting and more for college students; interns get a year of student membership.",
+      "url": "https://televisionacademy.com/Internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Foundation's own internships page and Summer 2027 release: open to undergrad and grad students, applications through Jan. 13, 2027."
+      },
+      "tags": []
+    },
+    {
+      "id": "academy-gold-rising",
+      "name": "Academy Gold Rising",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "film-tv-production"
+      ],
+      "majors": [
+        "filmmaking",
+        "journalism",
+        "communication",
+        "digital-studies"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "Academy of Motion Picture Arts and Sciences program placing college seniors and recent grads in eight-week summer internships at the Academy and partner companies, with workshops.",
+      "url": "https://www.oscars.org/gold-rising/how-apply",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "oscars.org Gold Rising pages and June 2026 10th-year coverage in results: eight-week summer program for seniors and recent grads. The eight-month mentorship is confirmed only for 2024; the current Gold Rising page says it is now a year-round series and internships open in 2027; the portal mentions nomination."
+      },
+      "tags": []
+    },
+    {
+      "id": "nbcuniversal-internships",
+      "name": "NBCUniversal internship program",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "film-tv-production",
+        "pr-media"
+      ],
+      "majors": [
+        "filmmaking",
+        "journalism",
+        "communication",
+        "digital-studies",
+        "marketing"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": "early December (2027 summer: Dec. 4, 2026)",
+      "summary": "Paid 10-week summer and academic-year internships across NBCU TV, film, news, and communications; sophomores with 30 credits can apply.",
+      "url": "https://www.nbcuniversal.com/article/nbcuniversal-summer-2027-internship-program-application-process-timeline-and-tips-candidates",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "NBCUniversal's own Summer 2027 internship article: deadline Dec. 4, 2026, sophomore or above (30 credits)."
+      },
+      "tags": []
+    },
+    {
+      "id": "hachette-book-group-internships",
+      "name": "Hachette Book Group internships",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "publishing-editing"
+      ],
+      "majors": [
+        "english",
+        "journalism",
+        "communication",
+        "spanish",
+        "french",
+        "history"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Paid internships each fall, spring, and summer at Hachette imprints in editorial, publicity, marketing, and subsidiary rights; needs a resume and cover letter.",
+      "url": "https://www.hachettebookgroup.com/about/careers/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "HBG postings on its Jobvite site (Fall 2026 subrights and digital marketing, $17/hour) in results point to this careers page."
+      },
+      "tags": []
+    },
+    {
+      "id": "macmillan-internships",
+      "name": "Macmillan Publishers internships",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "publishing-editing"
+      ],
+      "majors": [
+        "english",
+        "journalism",
+        "communication",
+        "spanish",
+        "french",
+        "history"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Paid internships at Macmillan's trade imprints (including FSG and Tor) in editorial, publicity, and more; open to anyone 18+ who finished high school.",
+      "url": "https://us.macmillan.com/careers/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "Macmillan's own careers page and Tor FAQ in results: eligibility is high school graduate, 18+, U.S. work-eligible; 2026 postings list $17/hour."
+      },
+      "tags": []
+    },
+    {
+      "id": "usitt-gateway-program",
+      "name": "USITT Gateway Program (conference mentorship)",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "theater",
+        "dance",
+        "music"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "September 30 (mentee applications July 1-Sept 30)",
+      "summary": "Pairs students and early-career people who have had less access to the field with an industry mentor at the USITT conference, plus career development sessions.",
+      "url": "https://www.usitt.org/conference-and-events/gateway",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "usitt.org Gateway page in results: 2027 cohort mentee applications July 1-Sept 30, 2026; USITT27 in Baltimore March 17-20, 2027; gateway@usitt.org. USITT paying conference costs was not confirmed, so it is left out."
+      },
+      "tags": []
+    },
+    {
+      "id": "grammy-u",
+      "name": "GRAMMY U (Recording Academy student membership and mentorship)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "performing-arts"
+      ],
+      "majors": [
+        "music",
+        "theater",
+        "filmmaking",
+        "communication",
+        "marketing"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Recording Academy membership for people 18 to 29 working toward music careers, $50 for four years; members can apply to a yearly one-on-one mentorship with music professionals.",
+      "url": "https://www.grammy.com/membership/grammy-u/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-03",
+        "note": "grammy.com Grammy U join page in results: $50 for four years from acceptance, ages 18-29, college enrollment no longer required, yearly 1-on-1 mentorship with Academy members."
+      },
+      "tags": []
     }
   ]
 }
