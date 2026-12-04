@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.18.0";
+export const ENGINE_VERSION = "0.18.1";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -141,6 +141,11 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     return { ...pathTrack, boosts, gates: [...pathTrack.gates, ...data.goals.filter((x) => x.bridgeOnly).map((x) => x.id)] };
   })() : pathTrack;
   const pathGoal = (gid: string) => gid in track.boosts || track.gates.includes(gid);
+  // Engine 0.17.0: on the path's own steps, a resource for the path's usual majors counts too (CS50 for an English
+  // major learning Python), ranked just below one for the student's own major.
+  // Engine 0.18.0: a resource for named paths shows only on them, to any major on them.
+  const forStudent = (r: ResourceLite, g: Goal) => (r.paths ? r.paths.includes(track.id)
+    : r.majors.includes("all") || r.majors.includes(input.majorId) || (pathGoal(g.id) && r.majors.some((m) => track.suggestedMajors.includes(m))));
   if (!track) throw new Error(`Unknown track ${input.trackId}`);
   const resources = byId(data.resources);
   const warnings: string[] = [];
@@ -386,7 +391,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     const comp = n.goal.competencies;
     const mass = sum(COMPS.map((c) => comp[c] ?? 0));
     n.coverage = mass ? sum(COMPS.map((c) => (comp[c] ?? 0) * gap[c]!)) / (mass * maxGap) : 0;
-    n.eligibility = identityMatch(n.goal, resources, identity, input) ? 1 + K.eligibilityBoost : 1;
+    n.eligibility = identityMatch(n.goal, resources, identity, input, forStudent) ? 1 + K.eligibilityBoost : 1;
     const focus = runway <= K.focusRunway && (n.goal.category === "applications" || n.goal.category === "network") ? K.focusBoost : 1;
     // Early-college goals long past their ideal window are catch-ups: still worth doing, but not ahead of the student's
     // own year (a senior's job search beats "meet an advisor"), unless they're required or needed for something selected.
@@ -758,11 +763,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     const year = Math.min(4, yearOfIdx(t));
     return g.resources.map((rid) => resources.get(rid)).filter((r): r is ResourceLite => !!r)
       .filter((r) => r.status !== "ended")
-      // Engine 0.17.0: on the path's own steps, a resource for the path's usual majors counts too (CS50 for an English
-      // major learning Python), ranked just below one for the student's own major.
-      // Engine 0.18.0: a resource for named paths shows only on them, to any major on them.
-      .filter((r) => (r.paths ? r.paths.includes(track.id)
-        : r.majors.includes("all") || r.majors.includes(input.majorId) || (pathGoal(g.id) && r.majors.some((m) => track.suggestedMajors.includes(m)))))
+      .filter((r) => forStudent(r, g))
       .filter((r) => r.years.includes(year) || yearOfIdx(t) > 4)
       .filter((r) => availableAt(r, input))
       .filter((r) => eligibleFor(r, identity, input))
@@ -813,9 +814,12 @@ export function availableAt(r: Pick<ResourceLite, "scope" | "campuses">, input: 
 }
 const usable = (g: Goal, res: Map<string, ResourceLite>, input: PlanInput) =>
   g.resources.map((rid) => res.get(rid)).filter((r): r is ResourceLite => !!r && availableAt(r, input));
-/** Identity boost: only resources the student can actually use count. */
-function identityMatch(g: Goal, res: Map<string, ResourceLite>, identity: Set<string>, input: PlanInput): boolean {
-  return usable(g, res, input).some((r) => r.identity.some((x) => !LEGAL.has(x) && identity.has(x)));
+/** Identity boost: only resources the student would see on the step count: not ended, at their campus, for their major
+ *  or path (the same rules as the step's cards, engine 0.18.1), and legally open to them. */
+function identityMatch(g: Goal, res: Map<string, ResourceLite>, identity: Set<string>, input: PlanInput,
+  forStudent: (r: ResourceLite, g: Goal) => boolean): boolean {
+  return usable(g, res, input).some((r) => r.status !== "ended" && forStudent(r, g) && eligibleFor(r, identity, input)
+    && r.identity.some((x) => !LEGAL.has(x) && identity.has(x)));
 }
 /** Goal-level legal requirements. Unknown citizenship never hides anything. */
 function meetsRequirements(g: Goal, input: PlanInput): boolean {

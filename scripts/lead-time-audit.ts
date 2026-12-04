@@ -113,7 +113,11 @@ function check(p: Plan, input: PlanInput, student: string) {
     if (NEEDS_RETURN.has(id) && Math.max(...terms) === GRAD) add("L8 leaves no semester to come back to", id, start, T.filter((_, i) => terms.includes(i)).join("+"));
     // L5: a goal split across terms whose last part lands after graduation when it needs enrollment is L3; here: any
     // pre-graduation goal (window latest <= 4S) that still has work after graduation.
-    if (ix(g.window.latest) <= GRAD && terms.some((t) => t > GRAD) && !STUDENT_ONLY.has(id)) add("L5 runs past graduation", id, terms.find((t) => t > GRAD)!, T.filter((_, i) => terms.includes(i)).join("+"));
+    // Intended (docs/ALGORITHM.md Step 4): a step a post-graduation goal needs (a resume for the job search, letters for
+    // applications after a gap year) may go after graduation when that goal is planned with or after it, or queued.
+    const feeds = data.goals.some((d) => (d.prereqs ?? []).includes(id) && ((placed.get(d.id) ?? []).some((t) => t >= Math.max(...terms))
+      || p.backlog.some((b) => b.goalId.split("@")[0] === d.id && (b.kind === "next" || b.kind === "continues"))));
+    if (ix(g.window.latest) <= GRAD && terms.some((t) => t > GRAD) && !STUDENT_ONLY.has(id) && !feeds) add("L5 runs past graduation", id, terms.find((t) => t > GRAD)!, T.filter((_, i) => terms.includes(i)).join("+"));
   }
   // L6: "Up next" promises a goal that can't start in time any more. "Next in line" means it can join the plan as the
   // student finishes goals, this term or later, so it must still be startable now.

@@ -38,7 +38,7 @@ const all = hits();
 const show = (xs: Hit[]) => [...new Map(xs.map((h) => [`${h.goal} · ${h.field} · "${h.phrase}" in ${h.term}`, h])).entries()]
   .slice(0, 12).map(([k, h]) => `${k}\n    ${h.text}\n    e.g. ${h.student}`).join("\n");
 
-for (const rule of ["T1", "T2", "T4", "T6"]) {
+for (const rule of ["T1", "T2", "T3", "T4", "T5", "T6"]) {
   test(`${rule}: no text that points at the wrong time for the term it's shown in`, () => {
     const bad = all.filter((h) => h.rule.startsWith(rule));
     assert.equal(bad.length, 0, `${bad.length} lines:\n${show(bad)}`);
