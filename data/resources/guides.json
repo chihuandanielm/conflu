@@ -28,7 +28,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -64,7 +64,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -100,7 +100,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -136,7 +136,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -172,7 +172,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -206,7 +206,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -242,7 +242,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -278,7 +278,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -314,7 +314,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -350,7 +350,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -386,7 +386,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -420,7 +420,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -456,7 +456,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -492,7 +492,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -528,7 +528,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -564,7 +564,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -600,7 +600,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -636,7 +636,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -672,7 +672,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -708,7 +708,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -744,7 +744,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -781,7 +781,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -817,7 +817,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -853,7 +853,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -889,7 +889,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -925,7 +925,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": null,
         "note": "Site refused the automated check (UND_ERR_HEADERS_OVERFLOW); open it by hand."
       },
@@ -962,7 +962,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -998,7 +998,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1034,7 +1034,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1070,7 +1070,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -1094,7 +1094,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1128,7 +1128,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "finalUrl": "https://oneill.indiana.edu/"
       },
@@ -1163,7 +1163,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1196,7 +1196,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1244,7 +1244,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1280,7 +1280,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "note": "Confirmed by search; automated check was refused (bot wall)."
       },
@@ -1316,7 +1316,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -1353,7 +1353,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1389,7 +1389,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1425,7 +1425,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Confirmed by search; automated check was refused (HTTP 403)."
       },
@@ -1461,9 +1461,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Duke Career Center LinkedIn Guide page on careerhub.students.duke.edu appeared in search results for student LinkedIn profile guidance."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1497,9 +1497,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "LMU career center LinkedIn Profile Checklist page listed photo, headline, summary, experience, education, volunteer work, skills, honors, courses, recommendations."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1533,9 +1533,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "University of Michigan LSA Opportunity Hub LinkedIn career resource page appeared in search results for student LinkedIn profile help."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1569,9 +1569,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Tufts Career Center 'Using LinkedIn' resource page covering finding and connecting with alumni."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1605,9 +1605,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Northwestern Career Advancement page 'LinkedIn: Job Searching and Networking' describes filtering alumni by location, industry, and major."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1641,9 +1641,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Furman University career services LinkedIn Networking Guide PDF with sample connection note naming a shared school."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1676,9 +1676,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ASU career services blog (Feb 2024) advises posting recent projects and describing what you learned."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1711,9 +1711,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "cms.sc.edu PDF dated Feb. 2026 is linked from the Career Center's career-guides page. The file name carries the date (feb-26); an undated copy (career-center-linkedin-literacy.pdf) also exists on a mirror host, so the URL may change when the guide is updated."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1746,9 +1746,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "dcs.wisc.edu blog post (2023) by a Continuing Studies educational counselor, written for returning adult students; still online."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1782,9 +1782,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Penn State College of Engineering career page '30-Second Introduction' advises verifiable details and asking for next steps."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1818,9 +1818,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Tufts Career Center blog post with elevator pitch examples appeared in search results."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": [
         "guide"
@@ -1854,9 +1855,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "UMass Amherst Career Development resource page 'Elevator Pitch' with sample scripts and templates."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1894,9 +1895,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "git-scm.com hosts the full Pro Git book (Chacon and Straub) free online under CC BY-NC-SA."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -1934,9 +1935,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "missing.csail.mit.edu/2026/version-control/ is the current (2026) edition of the lecture; the course publishes each edition under a year path and has no yearless lecture URL. Keep; refresh when a newer edition appears."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "course"
@@ -1980,9 +1981,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Tufts Career Center resource 'Online Portfolios: Who, What, How & Why' covering content types, platforms, and getting feedback."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -2027,8 +2028,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "WPI Career Development Center channel 'Building an Online Portfolio' lists platforms, GitHub, and a downloadable resume."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (UND_ERR_CONNECT_TIMEOUT).",
+        "httpStatus": null
       },
       "tags": [
         "guide"
@@ -2072,9 +2074,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careertools.binghamton.edu has two versions: online-portfolio-resource (Digital Portfolio Guide) and online-portfolio-resource-updated-summer-2025 (newer). Kept the newer one; no yearless page for it."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://careertools.binghamton.edu/resources/online-portfolio-resource/"
       },
       "tags": [
         "guide"
@@ -2108,9 +2111,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Harvard Mignone Center's undergraduate 'Resumes & Cover Letters' guide exists as dated PDFs (2022, 08/23) on cdn-careerservices.fas.harvard.edu. The card's /resources/harvard-college-guide-to-resumes-cover-letters/ page did not appear in results; link-check, and fall back to https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/ if it fails."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -2144,9 +2147,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "UCLA Career Center 'Cover Letter Template' resource, a letter with annotations and tips."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -2180,9 +2183,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Harvard FAS Mignone Center 'Harvard College Guide to Creating a Strong Resume' resource page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -2216,9 +2219,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Harvard FAS career services 'Bullet Point Resume Template' resource page in search results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -2266,8 +2269,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Secondary sources (Kaggle write-ups, Towards Data Science) cite Alexis Cook's Titanic Tutorial at kaggle.com/alexisbcook/titanic-tutorial as the step-by-step first-submission notebook; official page itself did not appear."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -2315,8 +2319,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "kaggle.com/learn/intro-to-machine-learning: free, about 3 hours, seven lessons ending with machine learning competitions."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": [
         "course"
@@ -2363,9 +2368,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
-        "checkedOn": null,
-        "note": "kaggle.com/docs/notebooks did not appear in results (only third-party tutorials describing the same steps). Kaggle docs are long-standing; link-check before merge."
+        "state": "blocked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": [
         "guide"
@@ -2405,9 +2411,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Figma Help Center course overview for 'Figma Design for beginners', launched April 2025 to replace the older beginners course."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://help.figma.com/hc/en-us/articles/30848209492887-Course-overview-Figma-Design-for-beginners-2025"
       },
       "tags": [
         "course"
@@ -2447,9 +2454,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NN/G article 'User Journeys vs. User Flows' on nngroup.com."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -2490,8 +2497,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "online.umich.edu course page and Coursera listing (first course of the UX Research and Design specialization). A free audit option was not confirmed for this course, so 'free-to-audit' was removed."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": [
         "course"
@@ -2527,9 +2535,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Onshape education student resources and Learning Center blog: CAD Basics pathway, four free self-paced courses, certificate of completion."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": [
         "course"
@@ -2566,8 +2574,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOLIDWORKS blog ('MySolidWorks training resources are now free') and the R2026x FD03 portfolio update confirm all lessons and learning paths free from July 2026; needs a 3DEXPERIENCE ID."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": [
         "course"

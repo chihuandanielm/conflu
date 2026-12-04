@@ -36,9 +36,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Fetched nursing.camden.rutgers.edu/get-involved (monthly meetings, health screenings). Camden catalog says membership is through NJNS/NSNA with a small yearly fee; exact 2026-27 NSNA plus NJ dues not found (NSNA state dues plan 2026/2027 on nsna.org), so no dollar figure given."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -89,9 +89,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "HPO site navigation lists the HPO/RWJ VIP Program under Clinical Programs next to the alumni shadowing program; my search did not show the VIP page text itself, the scout's did. Details (50 hours, one semester) rest on the scout's result."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -141,9 +141,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "HPO page showed in search, labeled requirements updated Spring 2026; rotations each fall, spring, summer; FAQ says 3.0 overall and science GPA."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -199,9 +199,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers Health page and 2026 Rutgers news feature showed in search; active-member applications each year, internships open in spring, reserves via rhsc@rbhs.rutgers.edu."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -250,9 +250,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ODASIS BCP page shows in today's results (six-week summer program since 1978); it points to a separate RWJMS BCP site. No 2026 or 2027 dates or deadline found, so whether it runs in 2027 is not confirmed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -299,9 +299,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "AAMC Fee Assistance Program pages showed in search; benefits are not retroactive, so apply before registering for the MCAT."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://students-residents.aamc.org/fee-assistance-program/fee-assistance-program"
       },
       "tags": []
     },
@@ -344,9 +345,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "AAMC AMCAS page showed in search; 2027 cycle open, AAMC slides list May 5 open and May 28 submission start."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://students-residents.aamc.org/applying-medical-school-amcas/apply-medical-school-amcas-program"
       },
       "tags": []
     },
@@ -389,9 +391,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "AACOM applying page showed in search with 2026-27 dates (opened May 4, 2026; last submission April 30, 2027) and fees."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.aacom.org/become-a-doctor/apply-to-medical-school"
       },
       "tags": []
     },
@@ -439,9 +442,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NJ Department of Health nurse aide certification pages (apply, renew) showed in search; training through county vocational schools or community colleges."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -488,9 +491,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NHA certification page showed in search; eligibility via training program or work experience; renew every two years."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)"
       },
       "tags": []
     },
@@ -536,9 +540,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NJ DOH OEMS education page and 2025-26 guidance documents showed in search."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -570,9 +574,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Atlantic Health externship page and 2026 postings showed in search; applications open early November on the careers site, interviews over winter break."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -606,8 +610,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Cooper extern and graduate nurse programs page and its pre-licensure opportunities page showed in search."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -644,9 +649,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Chapter site showed in search, listing Rutgers School of Nursing Newark-New Brunswick as home; Rutgers catalog says founded 1968."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://alphatau.sigmanursing.org/home"
       },
       "tags": []
     },
@@ -682,9 +688,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Eta Mu chapter site showed in search; Rutgers Camden pages say it is affiliated with the School of Nursing-Camden, chartered 1984."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://etamu.sigmanursing.org/home"
       },
       "tags": []
     },
@@ -726,9 +733,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NJ DOH NJMRC page and njmrc.nj.gov portal showed in search; registration page says students select the profession they are pursuing; counties may require IS-100 and IS-700."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -762,8 +769,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ASHP student membership benefits page showed in search; lists residency preparation, guided mentorship, ASHP Connect; site says P1 students join free."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -801,9 +809,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers PGC organizations page showed in search listing SNPhA, Phi Lambda Sigma (advisor Mary Bridgeman), Lambda Kappa Sigma and others."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -836,9 +844,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "CVS Health student pharmacist opportunities page showed in search; says intern application timeframe is open all year."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -871,9 +879,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Walgreens students careers page showed in search; a May 2026 University of Wyoming article describes the corporate summer internship; PEAP page on jobs.walgreens.com."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -907,9 +915,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NHA ExCPT certification page showed in search; eligibility via training program or 1 year/1,200 hours of supervised work."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.nhanow.com/certification/nha-certifications/certified-pharmacy-technician-(cpht)"
       },
       "tags": []
     },
@@ -947,9 +956,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOPHE student membership page and 2026 brochure showed in search; student dues not shown in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.sophe.org/membership/join-sophe/student-membership-health-education/"
       },
       "tags": []
     },
@@ -992,8 +1002,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Bloustein student organizations page for the chapter showed in search (contact njpha.rsc@gmail.com); NJPHA student assembly ran a careers webinar series listed by Rutgers SPH."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (UND_ERR_CONNECT_TIMEOUT).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -1031,9 +1042,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NJ DOH HR internships page showed in search; describes internship programs for students from a wide range of schools. Pay not stated."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1073,9 +1084,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NJ DOH PHEL student outreach page and 2025 intern poster showed in search; about 200 applications for 20 spots over three semesters. Pay not stated."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1121,8 +1132,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "IFH 2026 program page showed in search: June 1 to Aug 7, applications through April 6, stipend; open to public health, social science, social work and related majors."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1161,9 +1173,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Penn LDI SUMR page showed in search with a 2027 scholar application listed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://ldi.upenn.edu/education/penn-ldi-training-programs/sumr/"
       },
       "tags": []
     },
@@ -1199,9 +1212,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "MSK QSURE page showed in search: 2027 applications open October 26 and close January 18."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1238,8 +1251,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ABCT student membership page showed in search: $84 per membership year (Nov 1 to Oct 31); 2026 convention registration page live."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1276,8 +1290,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ABAI student membership and fees pages showed in search; 2027 membership form posted; 2026 convention form lists a student rate."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1315,9 +1330,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NAMI on Campus pages showed in search, with guidance to start or join a club and connect with the local affiliate (namioncampus@nami.org)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.nami.org/kids-teens-and-young-adults/youth-and-young-adult-resources/nami-on-campus/"
       },
       "tags": []
     },
@@ -1353,9 +1369,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NAMI Mercer intern page showed in search listing helpline, support-group and presentation duties; current openings not confirmed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1392,9 +1408,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "APF course page showed in search at $0, described as RBT Training 2.0 for the 2026 eligibility requirement; must be finished in 5 to 180 days."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://courses.autismpartnershipfoundation.org/offers/it285gs6/checkout"
       },
       "tags": []
     },
@@ -1432,9 +1449,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NIH OBSSR course page showed in search with an NIH news item on the updated version."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://obssr.od.nih.gov/training/download-good-clinical-practice-social-and-behavioral-research-elearning-course"
       },
       "tags": []
     },
@@ -1468,9 +1486,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "APA PSYCAS student page showed in search; renamed PsychologyCAS from the 2025-26 cycle, run by Liaison."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1510,9 +1528,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ASDA predental member benefits page and join page (2026 dues $71) in today's results; open to any undergraduate pursuing dentistry."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1551,9 +1569,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RSDM Gateway page in results; RSDM pages disagree on length (five days vs two weeks) and the latest deadline seen is from the 2025 cycle, so confirm the current cycle and fee on the page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://sdm.rutgers.edu/admissions/pathway-programs/college-gateway-dentistry"
       },
       "tags": []
     },
@@ -1592,9 +1611,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Penn Dental program page and 2026 application PDF in today's results: week-long, 25 spots, $350 fee, open to all undergraduates in good standing."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1633,9 +1652,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ADEA GoDental events page and 2025 and 2026 GoDental Virtual Fair listings (May 20, 2026, 60+ dental schools) in today's results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1673,9 +1692,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "UMN School of Dentistry MnCORE page in today's results: 2026 run May 30-Aug 8, applications due Feb 14, 2026; NIH grant funded through Nov 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1715,8 +1734,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NYU Dentistry REOHS page in today's results: 9 weeks, current undergraduates eligible, stipend up to $5,000; no 2027 dates posted yet."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 405).",
+        "httpStatus": 405
       },
       "tags": []
     },
@@ -1755,9 +1775,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ADEA Official Guide page in today's results: 2025-26 digital edition, $35 with one-year Dental School Explorer subscription."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.adea.org/home/publications/Books-and-Guides/officialguide"
       },
       "tags": []
     },
@@ -1796,9 +1817,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ADEA GoDental page 'How to Approach a Dentist for a Shadowing Request' in today's results."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -1836,9 +1858,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "HPO 'Rutgers HPO Pre-Health Student Organizations' 2026-27 PDF in today's results, listing Rutgers University Pre-Dental Society (RUPDS) and others."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1877,9 +1899,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "St. Hubert's volunteer page in today's results: apply online, volunteer office at volunteers@sthuberts.org; roles include dog walking, store and events."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1917,9 +1939,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Turtle Back Zoo Pre-Veterinary Student Program page in results; latest posted deadline March 30, 2025, decisions April 30. A 2026 or 2027 cycle was not seen; recheck before spring."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -1957,9 +1980,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "MSU CVM ESP page in today's results: three-week program for undergraduates, 2026 run June 1-19."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1997,9 +2020,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "MD Anderson DISCOVER page in today's results: 2026 applications closed, check back in October for 2027; pre-vet undergraduates eligible, limited spots."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2038,9 +2061,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Purdue Veterinary Scholars program summary and undergraduate application PDF in today's results: 2026, $4,500, citizens or PRs."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2077,9 +2100,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Oregon State SURP page in today's results: open to all undergraduates including non-OSU, $2,000 stipend plus $1,000 supplies."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2118,9 +2141,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "AAVMC 'Careers in the Veterinary Profession' pre-vet page and PreVet FAQs PDF in today's results; FAQ points to the admission requirements guide."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2157,9 +2180,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Penn and Rutgers GCMP summer internship pages and Penn 2026 flyer in today's results: six weeks, $17/hour, deadline Feb 5, 2026."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2198,8 +2221,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Johns Hopkins Genetic Counseling Internship page in today's results: virtual, about 10 positions, one Friday a week, no stipend."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -2237,9 +2261,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "University of Iowa internship page in today's results: 2026 applications Feb 9-Mar 16, program June 1-July 24."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://humangenetics.medicine.uiowa.edu/"
       },
       "tags": []
     },
@@ -2276,9 +2301,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "USC School of Medicine summer internship page in today's results: six weeks, awards made by March 1."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2316,9 +2341,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Penn Prospective Student Events page in today's results: several virtual events June-November and the Prospective GC Student Fair."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2357,9 +2382,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NSGC Find a Genetic Counselor page in today's results: 3,300+ counselors, in-person and telehealth search."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://findageneticcounselor.nsgc.org/"
       },
       "tags": []
     },
@@ -2395,9 +2421,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers Genetics course description for 01:447:488 in today's results: one-semester placement shadowing a genetic counselor."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -2437,8 +2464,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ASCP Student Memberships page in today's results: free for laboratory and medical students for the duration of school."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -2477,8 +2505,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ASCP Laboratory Student Scholarship page in today's results: open to ASCP laboratory science student members, up to $1,000."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -2516,9 +2545,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ASCLS benefits page and membership application in today's results: Developing Professional category, $35, for students in clinical lab programs."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2557,9 +2586,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ADLM Trainee member page in today's results: 2026 dues $45, full-time undergraduates eligible, free SYCL membership with mentoring."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2597,9 +2626,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Quest careers internships category and Summer Lab Internship postings in today's results; one 2026 posting paid $19.50/hour, June-August."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2638,9 +2667,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NAACLS Program Search page in today's results listing MLS and other accredited programs."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://naacls.org/NAACLS-program-search/"
       },
       "tags": []
     },
@@ -2678,8 +2708,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ASCP news pages on the 2023 Wage Survey report and the 2025 survey launch in today's results."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -2715,9 +2746,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Academy Student Member Center and member types pages in today's results: student dues $58/year, for students in ACEND programs; includes state affiliate."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -2753,9 +2786,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "FNCE 'FNCE for Students', Student Hosts and financial support pages in today's results: $50 Student Host rate, $170 Foundation stipends for FNCE 2026."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -2791,9 +2826,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Academy Student Member Center scholarships page in today's results: single application, most require Academy membership."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -2833,9 +2870,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers Student Success resource page for the Healthy Dining Team in today's results: student ambassadors with IFNH and dining."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://success.rutgers.edu/resources?keys=Healthy%20Dining%20Team"
       },
       "tags": []
     }

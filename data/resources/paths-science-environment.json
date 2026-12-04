@@ -37,9 +37,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ift.org student membership page: $50/year plus section dues where applicable; automatic IFTSA membership; Member Connect. Global student pricing ($25) for eligible countries since Jan 2026."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/ift-membership/membership-types/student"
       },
       "tags": []
     },
@@ -78,9 +79,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "IFT competition page and SSFK 2026-2027 rules (revised Sept 2026): preliminary deadline Feb 1, 2027; finalists notified Mar 2; finals at IFT FIRST July 11-14, 2027; IFT student membership required."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/smart-snacks-for-kids-product-development-competition"
       },
       "tags": []
     },
@@ -119,9 +121,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "IFT competition page (Cargill-sponsored): preliminary applications close Feb 1, 2027; finalists get up to $1,800 travel to IFT FIRST."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/developing-solutions-for-developing-countries-product-development-competition"
       },
       "tags": []
     },
@@ -159,9 +162,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "URC 2026-2027 rules (revised Sept 2026): applications due April 15, 2027; finalists notified May 15; IFT FIRST July 11-14, 2027; must be an undergraduate IFT student member by April 1. The $600 travel stipend was not confirmed in my results, so removed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/undergraduate-research-competition"
       },
       "tags": []
     },
@@ -200,9 +204,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ift.org IFT FIRST pages: July 11-14, 2027, Chicago; registration page lists IFT Student Member $135 (student membership required); 2027 registration not open yet."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -239,9 +243,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ift.org job postings page and careers.ift.org listings in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/advance-your-career/find-a-job"
       },
       "tags": []
     },
@@ -282,9 +287,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "IAFP 2024 tier-pricing release: student rate is half of regular ($40 for high-income countries like the U.S.); an older student page shows $27.50. Student PDG page current."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -321,9 +326,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RCA membership FAQ (culinology.memberclicks.net) lists Student $35; student membership required for RCA student scholarships. My search did not surface the student Culinology competition details; the scout saw them on the RCA student page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -363,9 +368,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Mondelez US Early Careers FAQ: summer internship applications open early September, interviews rolling through February, most corporate internships in East Hanover, NJ; R&D intern postings describe 12 weeks."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -404,9 +410,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.thecampbellscompany.com Summer 2027 Supply Chain internship and Summer 2026 postings in results. Claims about nutrition roles and 'over half accept full-time jobs' were not found, so removed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -445,9 +451,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "pepsicojobs.com internship programs page (R&D, supply chain, sales, agriculture); 2027 Summer Intern R&D postings on job boards; earlier R&D postings ask for BS/MS/PhD in food science, biochemistry, chemistry or materials science."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.pepsicojobs.com/students"
       },
       "tags": []
     },
@@ -486,9 +493,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "agcareers.com internship and career-guide pages (2026/2027 career guide). Free employer internship posting is a promotion of unknown length, so removed from summary."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -526,9 +533,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "attra.ncat.org/internship-list (ATTRA Internship Hub): map and search, new postings every weekday morning; internships and 6-12 month apprenticeships."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ncat.org/sustainable-agriculture/attra/"
       },
       "tags": []
     },
@@ -566,9 +574,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "sciencesocieties.org/undergrads in results; latest fee sheet (2023) lists $30 undergraduate single-society membership; SASES club affiliation is free."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -604,9 +612,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "GCSAA membership classifications list student membership free, sponsored by John Deere (sponsorship renewed 2021); full-time turfgrass students."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -642,9 +650,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "asas.org student resources and undergraduate recognition pages in results. Current undergraduate price not shown (older ASAS forms list it as no charge; a current page says it can be bought online), so pay left blank."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -681,8 +689,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ashs.org Student Membership Benefits page: undergraduate membership free for entire undergraduate career and free Annual Conference registration; 2026 conference Aug 3-7, Dallas. 'Collegiate branches' not confirmed, so removed."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -721,8 +730,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Bayer US internship experience page; Crop Science intern postings (row crop production, regulatory science, sales; 12 weeks, May-Aug 2027) on AgCareers."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -760,9 +770,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.corteva.com postings (R&D, regulatory, field science, 2027 engineering intern): most require two years of college completed before the internship."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -802,9 +812,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "njagsociety.org volunteer calendar page: gleaning volunteers now register through POINT and follow Farmers Against Hunger; program since 1996, 200+ farms; NJ Gleaning Week in late September."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -848,8 +858,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "USDA-hosted NRCS Pathways fact sheet, NRCS state pages (FL, TX, VT) and current USAJOBS student trainee postings in results; no single national NRCS Pathways page surfaced, so the fact sheet stays. Interns need 640 hours plus degree to convert."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -892,9 +903,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "epa.gov/careers/internships and the students page (updated June 1, 2026): paid Pathways via USAJOBS, unpaid volunteer internships, externally funded (HACU, ORISE). A third-party guide counts only 3 EPA student postings in 2026 vs 124 in 2024."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.epa.gov/careers/students"
       },
       "tags": []
     },
@@ -932,9 +944,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "2026-27 NJDEP recruitment (27th year, 23 members): apply by July 10 via AmeriCorps, start September, 1,700 hours, stipend up to $25,000 and education award up to $7,395; bachelor's degree required; offers contingent on federal funding."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -975,9 +987,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "awma.org/students: 500+ student members in about 50 chapters, full-time students eligible. The join page shows tiered student dues ($10 in lower brackets) and the US amount was unclear, so $35 removed per the round-2 price rule."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1018,9 +1030,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "WEF academic memberships page lists student annual dues US$22; local Member Association dues are added separately."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.wef.org/community/student-membership/"
       },
       "tags": []
     },
@@ -1059,9 +1072,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.langan.com and Greenhouse postings: Summer 2026 Environmental Intern/Co-op (Parsippany), Natural Resources intern (2025), Summer 2027 geotechnical postings; preference to juniors, seniors and MS students; no housing or relocation help."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1103,9 +1116,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "conservationjobboard.com temporary/seasonal job category pages with field technician listings ($17-23/hour) in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1145,9 +1158,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NJDEP applytojob board with Spark postings, Fall 2026 Spark listing (deadline July 22, 2026; roles end Dec 2026 or Apr 2027), pay on a sliding scale ~$18-23/hr. No dedicated dep.nj.gov Spark page surfaced."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1186,9 +1199,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "aecom.com Americas early careers page: hiring year round, many roles open in the fall; 2026 Science Intern postings (FL environmental planning, MD remediation; two years of study done)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://aecom.com/careers/graduates-and-early-careers/americas/"
       },
       "tags": []
     },
@@ -1228,8 +1242,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "wsp.com/en-us internship page: about 12-week summer program, year-round options, US undergrad and grad students, mentor for each intern; postings list $19.13-$30/hour, no housing."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1272,9 +1287,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "surf.rutgers.edu overview and application pages in results: 10-week full-time summer program, undergraduates enrolled at a U.S. school for fall 2027, no prior research needed, areas include pharmacology, toxicology, pharmaceutics; 2027 deadline Feb 1, 2027; info session Jan 7, 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1327,9 +1342,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "abrcms.org pages in results: 2026 conference Nov 18-21 Seattle, abstract and student travel award deadline Sept 11, 2026."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1364,8 +1379,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NCUR 2027 portal pages in results; abstracts opened Sept 9, 2026, deadline Dec 4, 2026; conference April 12-14, 2027, Grand Rapids."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1419,9 +1435,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SAS Office of Undergraduate Education student awards page in results: $1,000, department nominations, April 15, 2026 deadline; 2026 recipients announced."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1475,9 +1491,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Douglass WiSE and SUPER pages in results: ISR course each spring is required; $3,000 stipend; first-years, sophomores and juniors encouraged; ISR application window Sept. 14 to Oct. 16, 2026."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1531,9 +1547,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "btaa.org SROP campus profiles page in results with 2027 table (Rutgers dates TBD); grad.rutgers.edu confirms Rutgers takes part; Illinois and Penn State list a Feb. 10 deadline."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://btaa.org/resources-for/students/srop/campus-profiles"
       },
       "tags": []
     },
@@ -1584,9 +1601,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "DIA students and membership FAQ pages in results: student rate (pages show $50 and $55), mentorship, case competition, CV review."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1630,9 +1647,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RAPS student and recent graduate membership page and student resources page in results: $50/yr for full-time students."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1679,8 +1696,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "pfizer.com Pfizer Futures page in results: full-time students, 18+, no visa sponsorship, 10-12 weeks, applications open fall 2026 with rolling review. A Harvard listing gives an Oct. 5 to Nov. 8, 2026 window; 'rolling to February' not confirmed."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1724,9 +1742,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Sanofi USA early careers page and Morristown 2027 co-op/internship postings in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1771,9 +1789,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Novartis early careers students page in results with East Hanover 10-week programs, U.S. students only."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1817,8 +1835,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.regeneron.com/entry-careers in results: interns must be enrolled in an associate, bachelor's, master's or PhD program; 40 hours/week in summer; 30-week co-ops. 2027 summer intern postings (Tarrytown, Rensselaer) in results."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1858,9 +1877,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOCRA apply-for-new-membership page in results lists $75 USD/year; annual conference pages current for 2026."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -1904,9 +1924,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "jobs.iqvia.com internships page and IQVIA's 2026 internship guide in results: students who finished at least one semester or graduated within a year; summer May to August plus spring/fall roles."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1945,9 +1965,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "wildlife.org travel grants page and 2026 grant document in results: up to $500 and complimentary registration for TWS members who are first authors of an accepted abstract; 2026 round closed July 6."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1987,9 +2007,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "conbio.org individual membership page in results defines student members and student ICCB awards; dues income-based."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     }

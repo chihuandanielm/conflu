@@ -32,9 +32,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "NSNA site lists the 75th Annual Convention for March 31 to April 3, 2027, at Disney's Coronado Springs Resort."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -68,8 +69,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ashp.org/midyear shows the 2026 Midyear in Orlando, Florida, in December; school news pages describe the Residency Showcase."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -103,9 +105,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "APhA events calendar lists APhA 2027 for March 19-22, 2027, in Charlotte, NC."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -139,9 +141,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "MRM site lists Regions 1-4 in Louisville, KY, November 6-8, 2026; member rate $150."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -178,9 +180,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Academy pages show FNCE 2026 held October 24-27 in San Antonio, a student page, and $170 Foundation stipends for student members."
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -216,8 +220,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "congress.ache.org is the official site; listings give March 2027 in Nashville, with registration opening November 19, 2026."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -262,9 +267,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Repost of NCEMSF's own announcement gives the 34th conference as February 19-21, 2027, in Philadelphia and points to ncemsf.org/conference; the 33rd ran in February 2026 near DC. Official page not in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ncemsf.org/conference/conference"
       },
       "tags": []
     },
@@ -308,9 +314,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "amsa.org lists the 76th Annual Convention, #FP4Change2026, December 10-12, 2026, in Bethesda, MD."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -355,8 +361,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Third-party calendars and a Case Western events page list AMEC 2027 in Las Vegas, March 23-28, 2027; SNMA's conference site (s2.goeshow.com/snma) shows the 2026 Premedical Recruitment Fair. Fee not found."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -391,9 +398,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Emory Global Health Institute page; the 2026 cycle ran March 18-27, 2026, with applications in the fall."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://sph.emory.edu/departments/global-health/impact-lab"
       },
       "tags": []
     },
@@ -430,9 +438,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Utah and UCSF genetic counseling event pages list the 2026 fair on September 24, 2026, 11 AM to 3 PM CT, with registration at studentfair.nsgc.org."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -475,9 +483,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ADEA page for the GoDental Recruitment Event; ADEA lists the 2027 Annual Session as March 13-16, 2027, in Chicago."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -515,8 +523,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "EPA document library has the 2026 undergraduate poster call (deadline December 1, 2025) and the 2026 program."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (UND_ERR_CONNECT_TIMEOUT).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -553,9 +562,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Chapter homepage lists the 2026 meeting November 13-14 in Harrisburg, PA, with College Bowl and Graduate Fair."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -590,9 +599,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "UK page and news say the February 13, 2027 event is designed for college-aged students; attendees arrange their own travel."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     }

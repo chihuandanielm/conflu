@@ -41,7 +41,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -79,7 +79,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -115,7 +115,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -151,7 +151,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -187,7 +187,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -223,7 +223,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -261,7 +261,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -297,7 +297,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -345,7 +345,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -385,10 +385,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 200,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -428,7 +427,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -470,7 +469,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -518,7 +517,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -569,7 +568,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -605,7 +604,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -639,7 +638,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -682,7 +681,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -720,7 +719,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -755,10 +754,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -793,7 +791,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -829,10 +827,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -865,7 +862,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -904,7 +901,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -939,7 +936,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -979,7 +976,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -1017,7 +1014,7 @@
       "statusNote": "The 2026 cycle was postponed pending State Department updates.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1054,7 +1051,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1095,7 +1092,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1134,7 +1131,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1174,7 +1171,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1213,10 +1210,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1251,7 +1247,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1287,7 +1283,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1324,7 +1320,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1365,7 +1361,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1406,7 +1402,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1443,7 +1439,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1480,7 +1476,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1518,7 +1514,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1556,7 +1552,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1594,7 +1590,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1632,7 +1628,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1670,7 +1666,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1711,7 +1707,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1752,7 +1748,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1796,7 +1792,7 @@
       "statusNote": "Ran its final cohort in summer 2026 after RWJF ended funding; there is no 2027 cohort (shpep.org and AAMC both say so). Kept so the site can suggest alternatives.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1834,7 +1830,7 @@
       "statusNote": "Funded for FY2026 after a proposed elimination, but some campus grants were cut and race-based criteria were removed.",
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": null,
         "note": "Site refused the automated check (CERT_HAS_EXPIRED); open it by hand."
       },
@@ -1870,9 +1866,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Red Bull On-Premise Sales page in results; tasks are CAGR for accounts and a marketing-tactics presentation."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1909,9 +1905,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Walmart USA Advanced Software Engineering page in results; 3-4 hours, first task a heap in Java."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1948,9 +1944,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage HPE Software Engineering page in results; task is a RESTful service in Java Spring Boot."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1983,9 +1979,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage LJA Civil Engineering page in results; land development, Civil 3D utility layout, 2-3 hours."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2020,9 +2016,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Johnson and Johnson Robotics and Controls page in results; tasks diagnose control code in a robotic surgical arm."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2062,9 +2058,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Pfizer UK Molecule to Market page in results; junior brand manager tasks, 4-5 hours self-paced."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2099,9 +2095,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Walmart USA Pharmacy Technician page in results; prescription review and patient pickup tasks."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2140,9 +2136,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage BCG Social Impact page in results, listed with the other current BCG simulations."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2180,9 +2176,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "awm-math.org/?p=243 is the page titled 'Mentor Network' in results (the ?p= link is the indexed form; no prettier canonical URL surfaced). Request a Mentor link on the page; for girls, women and gender non-conforming individuals; contact awmmentor@gmail.com."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://awm-math.org/programs/mentor-network/"
       },
       "tags": []
     },
@@ -2220,9 +2217,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage BCG Climate & Sustainability page in results; FastCars net-zero case, emissions baseline in Excel, 3-4 hours."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2264,8 +2261,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "crowd.loc.gov and its About and Get Started pages in results: volunteers transcribe, review and tag digitized Library of Congress pages; no account needed to transcribe, registered users can review and tag; contact crowd@loc.gov."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -2304,9 +2302,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "zooniverse.org get-involved/volunteer page and Zooniverse FAQ/support in results: anyone can classify; logged-in users generate a volunteer certificate from More Stats for a chosen time period or project. Not a PVSA-certified organization."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2366,8 +2364,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Científico Latino GSMI pages (cienciapr.org postings pointing to cientificolatino.com/gsmi) in results: 2026 sign-up due May 31; mentors meet scholars 1-2 hours a week Sept 1-Dec 15 while they apply; mock interviews, sample CVs, fee waivers; gsmi@cientificolatino.com."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2406,9 +2405,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Purdue GradTrack page and 2026 news in results: free, online, citizens or permanent residents, 2026 mentee deadline May 4."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2453,9 +2452,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "idealist.org attendee and help pages in results: 2026 NYC fair Sept 29, 5-8 pm, Metropolitan Pavilion, free to attend. The April 15 opening date was for exhibitor tables, not students; no school count confirmed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2502,9 +2501,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "ppiaprogram.org virtualfair and Future Leaders Expo pages in results: 2026 virtual fair Oct 22 with free student registration from Oct 14; in-person Expo was July 10, 2026 at GWU."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ppiaprogram.org/pathways"
       },
       "tags": []
     },
@@ -2536,9 +2536,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "apsanet.org/mentor in results: matches undergraduate and graduate students and junior faculty with volunteer mentors; enrollment twice a year; student membership encouraged, not required; mentoring@apsanet.org."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://apsanet.org/diversity/apsa-mentoring-program/"
       },
       "tags": []
     },
@@ -2573,9 +2574,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "philosophy.rutgers.edu/summer-institute in results: 2026 institute July 5-11, deadline May 9, 2026; sophomores and juniors preferred. n-faculty-relationships dropped: a one-week national institute is not how a student builds ties with their own professors."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2610,9 +2611,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "icd.umn.edu Next-Gen Psych Scholars page and UMN Psych Scoop (May 12, 2026) in results: recruitment open for 2026-27 mentees; virtual, grad-student-led, for underrepresented undergraduates and post-baccalaureates applying to psychology PhD programs."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2650,9 +2651,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage page in results: 3-4 hours, self-paced, propulsion design; task one compares energy sources and drafts a memo to the lead engineer. The summary now names the task instead of a general description."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2686,9 +2687,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage GE Aerospace Explore Electrical Engineering page in results; Edison Program intern role, 3-4 hours, self-paced."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2723,9 +2724,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage Siemens Mobility Operations Industrial Engineer page in results; 2-3 hours, intermediate, lean and process optimization."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2760,9 +2761,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage LifeArc Chemistry page in results (PROTAC design, click chemistry, validation data). The 5-6 hour length did not appear in results, so it was removed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2800,9 +2801,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage LifeArc Biology Research page in results: 7-8 hours, optimising experimental conditions, analysing data and synthesising results. The neuron-protocol detail did not appear in results, so it was generalised."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2839,9 +2840,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Forage LifeArc Technology Transfer page in results; 2-3 hours, evaluating commercial pathways for scientific innovations."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2876,9 +2877,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "DataKind 'Volunteer' page in results describing the Rosterfy sign-up and project roles; June 2025 post says volunteers remain central alongside new product work."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     }

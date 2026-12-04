@@ -36,7 +36,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -73,7 +73,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -112,7 +112,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -148,7 +148,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -182,7 +182,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -221,7 +221,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -266,7 +266,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -305,7 +305,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -343,7 +343,7 @@
       "statusNote": "Aresty's separate summer program list page was removed in 2026; its programs and funding page lists current options.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -395,7 +395,7 @@
       "statusNote": "lsamp-nb.rutgers.edu now redirects to Rutgers' general research resources page; the program's current status is unclear.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -442,7 +442,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -483,7 +483,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -528,7 +528,7 @@
       "statusNote": "TRIO funding survived the FY2026 budget, but the Education Department cut some McNair grants nationally and removed race-based criteria. Confirm the Rutgers program is enrolling.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -569,7 +569,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -609,7 +609,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -649,7 +649,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -690,7 +690,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -730,7 +730,7 @@
       "statusNote": "Eligibility changed for students entering after Spring 2026; earlier entrants may qualify for exceptions.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -772,7 +772,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -811,7 +811,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -851,7 +851,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -888,7 +888,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -925,7 +925,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -964,7 +964,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1004,7 +1004,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1054,7 +1054,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1100,7 +1100,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1142,7 +1142,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1179,7 +1179,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1218,7 +1218,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1257,7 +1257,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1294,7 +1294,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1333,7 +1333,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1372,7 +1372,7 @@
       "statusNote": "getINVOLVED.rutgers.edu now redirects to The Arc, Rutgers' involvement platform in the Suitable app. Sign in with your NetID.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1414,7 +1414,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "finalUrl": "https://success.rutgers.edu/resources?keys=Cultural%20Centers"
       },
@@ -1452,7 +1452,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1491,7 +1491,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1532,7 +1532,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1571,7 +1571,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1609,7 +1609,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -1650,7 +1650,7 @@
       "statusNote": "The Rutgers Energy Institute became part of the Rutgers Climate and Energy Institute in 2023. Check RCEI for current student positions.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1691,7 +1691,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1732,7 +1732,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -1774,7 +1774,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1818,7 +1818,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1861,7 +1861,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1903,7 +1903,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1946,7 +1946,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1987,9 +1987,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": null,
+        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
       },
       "tags": []
     },
@@ -2030,7 +2031,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -2073,7 +2074,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -2117,7 +2118,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -2159,7 +2160,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -2200,9 +2201,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 405,
+        "note": "Site refused the automated check (HTTP 405); open it by hand."
       },
       "tags": []
     },
@@ -2242,7 +2244,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -2283,7 +2285,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -2324,7 +2326,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -2360,7 +2362,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -2402,7 +2404,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -2441,7 +2443,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -2480,7 +2482,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -2515,9 +2517,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SMLR HRM internships page and application form give the credit rules (declared major, 4+ core courses, 3.2 core GPA, preapproval)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2554,8 +2556,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Not re-searched (budget); scout fetched the Camden DICE RCommunity page describing the Rutgers GivePulse platform with NetID login. givepulse.com not reachable from here."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 405).",
+        "httpStatus": 405
       },
       "tags": []
     },
@@ -2591,8 +2594,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student-organizations page fetched 2026-12-03 lists IISE with iise.rutgers.edu/home."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (ERR_TLS_CERT_ALTNAME_INVALID).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -2628,9 +2632,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Fetched mae.rutgers.edu/mentoring-program 2026-12-03: one-to-one alumni mentoring, handbook, mentor and mentee sign-up."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2665,8 +2669,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "MAE student-experience page (fetched 2026-12-03) links this pitausigma.org chapter page; SOE page lists the chapter as pts.rutgers.edu (not reachable here). Invitation-only honor society."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -2706,9 +2711,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Fetched SOE Slade page 2026-12-03: third year, 3.2 GPA, six credits beyond graduation minimum, thesis, spring symposium, deadline July 1."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://soe.rutgers.edu/student-experience/student-research/james-j-slade-scholars-program"
       },
       "tags": []
     },
@@ -2750,9 +2756,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Fetched soe.rutgers.edu/research/student-research 2026-12-03: Aresty, Slade, LSAMP, lab list, advice to contact professors."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2794,9 +2800,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Fetched soe.rutgers.edu/cares 2026-12-03 (round 1): 50+ hours, 10+ partner hours, three design reviews, micro-badge. No change."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2835,9 +2841,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Fetched 2026-12-03 (round 1): advises FE exam in last term; NJ offers it each semester. No change."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2878,8 +2884,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "tbp.rutgers.edu (NJ Beta welcome page) indexed and linked from the SOE page; a newer chapter site also exists at sites.rutgers.edu/tau-beta-pi/ (How to Join page) and may replace it. Eligibility per Tau Beta Pi national rule."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (ERR_TLS_CERT_ALTNAME_INVALID).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -2921,9 +2928,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "swe.rutgers.edu indexed over https; contact page lists FY27 section president, so current. SOE page lists it."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2965,9 +2972,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SOE student organizations page fetched 2026-12-03 lists Society of Hispanic Engineers (SHE) at sites.rutgers.edu/ru-she/; SOE news describes it as one of the most active NB student organizations (advisor of 38 years); CBE news shows members at the SHPE national convention."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3010,8 +3017,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Listed with this weebly link on the SOE student organizations page fetched 2026-12-03 (weebly serves https). Search found no other current Rutgers SASE page, so activity this year rests on the SOE listing only."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3053,9 +3061,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "thetatau.rutgers.edu indexed over https with rush details and new-member dues (~$250, subject to change); national roster lists Omicron Delta at Rutgers as open."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3091,9 +3099,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers School of Nursing RSNA page showed in search; states it is the local chapter of NJ Nursing Students, Inc. and NSNA."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3130,9 +3138,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "H1's URL (psych.rutgers.edu/academics/undergraduate/undergraduate-research-labs) shows in today's results with current lab listings (LifeSPAN, REHAB, Memory Optimization); U's /research-in-psychology URL did not appear. Use H1's URL; U's summary about 391/392 and 495/496 credit and pay 'credit' can be kept."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3166,9 +3174,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "learningcenters.rutgers.edu student employment and LA program pages: spring 2027 LA window ran Sept 24-Oct 5, 2026. The mid-April date the scout gave belongs to the Honors College tutoring program, not the Learning Centers."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3204,9 +3212,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "envsci.rutgers.edu opportunities page and previous-opportunities archive in results; the indexed copy showed 2023 deadlines, so it may not be updated often. Weak card; keep only if the lead finds recent postings."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3241,9 +3249,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Official SEED2S site (SAS) in results: eligibility, peer mentoring, SEED2S+X tracks including IFH population health research internships."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3278,9 +3286,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careerconnect.rutgers.edu in results (PeopleGrove), plus careers.rutgers.edu/Mentoring, careers.newark.rutgers.edu and careercenter.camden.rutgers.edu pages: one-time mentoring talks and informational interviews with alumni on all three campuses."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3313,9 +3321,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Division of Life Sciences honors program page and a 2026 Honors in Biology syllabus in results; written thesis plus oral defense before a faculty committee."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3350,9 +3358,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "biology.rutgers.edu research page in results, titled for Biological Sciences majors (119: courses); other life sciences majors have their own research courses, so majors narrowed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3385,9 +3393,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers English honors page and the department's honors application (deadline May 8, 2026 for 2026-27) in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3420,9 +3428,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers History honors program page and application (March 31, 2026 deadline for Fall 2026 start) in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3456,9 +3464,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers History Phi Alpha Theta page in scout results; phialphatheta.org lists a one-time $50 initiation fee."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3491,9 +3499,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Dept honors page in results: thesis with an advisor, oral defense in spring of senior year before the advisor and a second reader; departmental honors and Paul Robeson Scholar designation; GPA thresholds on the page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3526,9 +3534,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Dept page in results: 18 sociology credits with a 3.5 in them and 3.0 overall by end of junior year; seminar 920:497/498."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3566,9 +3574,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Dept page in results: contact the undergraduate director or faculty; independent study needs a 3.0 sociology GPA; points to Aresty."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3601,9 +3609,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers Economics Honors Research Program page and application in results; materials due August 1 to honors@economics.rutgers.edu."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3641,9 +3649,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Math dept student-groups page in results lists RUMA, Women in Mathematical Sciences (AWM chapter) and the AMS graduate chapter; an Actuarial Club was not confirmed on the page, so it is dropped from the summary."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3678,9 +3686,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Math dept page in results: eight-week summer REU run jointly with DIMACS (apply through DIMACS); research with professors during the year with department approval."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3714,9 +3722,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Results confirm about 25 students a semester in research, a two-semester senior honors project by invitation, and upd@physics.rutgers.edu for research for credit. URL is a success.rutgers.edu resource page, not the department's own page; lead may prefer the physics.rutgers.edu page."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://success.rutgers.edu/resources"
       },
       "tags": []
     },
@@ -3751,8 +3760,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Catalog in results: apply to the undergraduate vice chair by end of junior year; 3.4 major GPA; 01:160:497-498; thesis defense for High (>3.6) or Highest (>3.8) honors; Henry Rutgers Scholars Award."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (ERR_TLS_CERT_ALTNAME_INVALID).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -3789,9 +3799,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "chem.rutgers.edu research-projects page and the department's undergraduate research page in results: application form for undergraduate research signed by the research advisor, returned to the office for the special permission number. The project list itself was not readable in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3839,9 +3849,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.rutgers.edu/HLS page in results listing November 2026 employer sessions (HealthChannels, nursing virtual series, APHL webinar)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3887,9 +3897,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.rutgers.edu/AMC page in results listing November 2026 sessions (Universal Music Group internship info session, Townsquare Media, Verizon)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3936,9 +3946,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.rutgers.edu/ELGSI page in results, with its advisory board and a session on navigating federal hiring."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -3971,9 +3981,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "anthro.rutgers.edu honors page and dept honors form in results: 3.0 cumulative and 3.4 in anthropology by mid-junior year, apply to the Undergraduate Director; two terms (3 credits each) of thesis with an honors advisor, then an oral defense."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4007,9 +4017,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Dept funding page and Fall 2025 Bigel announcement in results: Bigel funds independent or honors research and approved field schools, plus a once-a-semester $500 undergraduate conference travel award; no salaries or major equipment; late applications not considered."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4041,9 +4051,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "philosophy.rutgers.edu departmental honors page and proposal PDF in results: proposal open to senior majors, reviewed by the Undergraduate Program Coordinator, then registration form for the thesis course; 25-45 pages. Two-semester sequence 01:730:495/496 is from the catalog."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4079,9 +4089,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "philosophy.rutgers.edu resources-for-undergrads and phi-sigma-tau pages in results: Phi Sigma Tau NJ Theta chapter (3.5 overall, 3.7 in the major, second year in the program); Areté undergraduate journal and a Philosophy Club page are listed in the undergraduate menu (club details not shown)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4115,9 +4125,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "span-port.rutgers.edu Sigma Delta Pi and application pages in results; fee amount not shown, so summary says a fee applies without a number."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4170,9 +4180,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SAS Undergraduate Education IHT page in results with the 2026-27 schedule: proposals May 5, 2026, progress reports Dec 11, 2026, defense by April 2, 2027."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4207,9 +4217,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.rutgers.edu/fair in results: Feb 3-5, 2027, Werblin, day 3 technology, engineering, environment, food and agriculture. Scout's day split (days 2-3 engineering, medical, science) did not match."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://careers.rutgers.edu/node/812722"
       },
       "tags": []
     },
@@ -4243,9 +4254,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.rutgers.edu Industry Connect Series page in results; an earlier search showed a healthcare and life sciences Industry Connect right after a Mega Fair day."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4293,9 +4304,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.rutgers.edu/TEAS in results with community advisor, alumni mentors and Industry Connect events. n-career-fair-target dropped: the community is not a fair (the Mega Fair card covers that)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4337,9 +4348,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.rutgers.edu/FAAE career community page in results."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4380,9 +4391,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RBS TeamUP for Undergraduates page and RBS mentoring pages in results: by invitation, offered every fall and spring, GPA floors 3.0 NB / 2.85 Newark."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://myrbs.business.rutgers.edu/mentoring/teamup-students"
       },
       "tags": []
     },
@@ -4427,9 +4439,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RBS mentorship page in results lists UFirst (Sept-May, about 10 hours, NB and Newark), GearUP for first-year students and RBS GROWS for women undergraduates."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.business.rutgers.edu/student-support-engagement-leadership/programs"
       },
       "tags": []
     },
@@ -4464,9 +4477,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers alumni listing for the SMLR Mentorship Program and SMLR pages in results: alumni mentors, mentee agreement form and required orientation; Handshake postings for mentee cycles. The alumni listing seen today ran Aug 2025-Aug 2026 (not 2028 as staged); SMLR Alumni Association page also mentions graduate-student mentoring, so confirm undergraduate eligibility each cycle."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4530,9 +4543,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SAS First Together page and 2025-26 mentee guide in results: competitive application, sophomores and above, September-May, course 01:090:209."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4567,9 +4580,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "careers.rutgers.edu IFAD pages in results: shadowing during spring break and in May after finals, applications open in fall, info session Nov 5, 2026; contact ces_intern_for_a_day@echo.rutgers.edu."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://careers.rutgers.edu/students-alumni/courses-signature-programs/intern-day-ifad"
       },
       "tags": []
     },
@@ -4617,9 +4631,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Douglass Residential College page for the HBA-NJ Pre-Law Mentee Application in results; 2026 window Aug 25 to Oct 1."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4655,9 +4669,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "nursing.rutgers.edu/students/honors in results: selective, invitation-only, five semesters starting sophomore spring, 10.5 credits, B or better, faculty mentor, Senior Honors Research Symposium (held in Newark, April 2025)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4690,8 +4704,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "newbrunswick.rutgers.edu Byrne seminars page and success.rutgers.edu resource in results; Spring 2027 seminars listed."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -4725,9 +4740,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers CS course page for 01:198:494 Independent Study in results: needs a faculty sponsor and one-page outline; 493 in fall, 494 in spring."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4764,9 +4779,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "spec.cs.rutgers.edu/job-boards in results: 'RU Comp Sci Job Board' for internship, research or job opportunities; SPEC site also posts tutoring roles. The Instagram claim did not appear in results, so it was removed."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4802,9 +4817,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers ECE 'student experience' page in results: faculty labs offer undergraduate research and undergrads can co-author papers; links to Undergraduate Research Opportunities and ECE Research Day."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4842,9 +4857,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "itic.rutgers.edu home and About pages in results; ITI Showcase 'Student Associations' page lists ITIC and RU Women in ITI."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4881,9 +4896,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "sci.rutgers.edu 'Undergraduate Students' student-life page in results listing SC&I undergraduate organizations by program."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4921,9 +4936,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RuCCS 'About Cognitive Science' page in results; course pages for 185:395/396 Research in Cognitive Science; RuCCS events list a Senior Honors Thesis Celebration (April 14, 2026) and an undergraduate research symposium (April 10, 2026)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -4963,9 +4978,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "myRBS 'student organizations' page for undergraduate New Brunswick in results listing clubs such as the Supply Chain Student Initiative and Rutgers Women in Business."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -5003,9 +5018,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "myRBS RUSCA page in results: founded fall 2009, offers information sessions, site visits, case competitions, externships; contact rusca.rbs@gmail.com."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://myrbs.business.rutgers.edu/undergraduate-new-brunswick/supply-chain-association"
       },
       "tags": []
     },
@@ -5043,8 +5059,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "sps.physics.rutgers.edu and success.rutgers.edu page in results; national Outstanding Chapter award 2022-23. 'Talks and lab tours' did not appear in results, so the summary was changed."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -5082,9 +5099,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Rutgers Anthropology 'Rutgers Anthropology Club (RUAC)' page in results, open to majors, minors and interested undergraduates, with a blurb on the Rutgers Archaeological Society."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -5124,8 +5141,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "RAD SURF page in results: rising juniors and seniors, $6,000 stipend, OVPR covers housing as needed, apply via the Aresty portal; for summer 2026 it became a track of the Chancellor Signature Initiatives SURF."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -5159,8 +5177,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "newbrunswick.rutgers.edu Office of Research 'Summer Undergraduate Research Fellowship' page in results: rising juniors and seniors, faculty-mentored research."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -5197,9 +5216,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "DLS SURF page and 2026 application PDF in results: prior research in current mentor's lab, mentors from CBN/Genetics/MBB, 37.5 h/week for 10 weeks, 2026 deadline April 20; award amount differs across pages so left out."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -5241,8 +5260,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "newbrunswick.rutgers.edu 'Design for America, Rutgers Studio' page and its August 2023 launch announcement in results; a later leadership team planned a mental-health design sprint."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -5280,8 +5300,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "Bloustein School 'Student Organization' page for EJB | DESIGNS in results: hand drawing to digital rendering, networking with professionals, faculty and students."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (UND_ERR_CONNECT_TIMEOUT).",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -5317,9 +5338,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "psych.rutgers.edu undergraduate pages and Fall 2025/Spring 2025 Psi Chi application PDFs in results: 15 psych credits, 3.2 overall and psych GPA, applications each semester. Deadlines differ across pages (9/30, 10/10, late November), so the fixed deadline was removed; the form lists an $80 one-time fee ($55 national + $25 local)."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -5353,9 +5374,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SMLR Honors Program page in results: declared SMLR major, junior standing, 3.5 major GPA, 3.0 overall, April symposium. The 3.2 GPA and August 1 proposal belong to the separate HRM Departmental Honors (37:533H) page, so they were taken out."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://smlr.rutgers.edu/smlr-honors-program"
       },
       "tags": []
     },
@@ -5400,8 +5422,9 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
-        "note": "SEBS student research page in results: research via volunteering or independent study with department faculty, named sites (student farm, Ecopreserve, Haskins Shellfish Lab), Aresty and Cook Scholars."
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     }
