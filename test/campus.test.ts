@@ -45,8 +45,10 @@ test("New Brunswick plans match the stored baseline (re-record with scripts/nb-b
   const { engineVersion, plans } = JSON.parse(readFileSync(join(here, "fixtures/nb-plans-baseline.json"), "utf8")) as
     { engineVersion: string; plans: { input: PlanInput; terms: { code: string; items: string[] }[]; backlog: string[] }[] };
   assert.equal(engineVersion, ENGINE_VERSION, "the baseline was recorded with an older engine: re-run scripts/nb-baseline.ts and explain the change");
+  // Link states change with each nightly link check; the baseline pins them all to checked (see scripts/nb-baseline.ts).
+  const pinned = { ...data, resources: data.resources.map((r) => ({ ...r, verification: { ...r.verification, state: "link-checked" } })) };
   for (const b of plans) {
-    const p = buildPlan(b.input, data);
+    const p = buildPlan(b.input, pinned);
     const label = `${b.input.trackId} y${b.input.year} ${b.input.citizenship ?? ""} ${(b.input.identity ?? []).join("+")}`;
     // Resource order on a card depends on live link checks (verified links rank higher), so compare which resources
     // a card shows, not their order; placements and hours must match exactly.

@@ -9,7 +9,10 @@ import { loadDataset } from "../src/engine/load.ts";
 import type { PlanInput } from "../src/engine/types.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const data = loadDataset(join(root, "data"));
+// Link states change with every nightly link check and only nudge card order, so the baseline treats every link as
+// checked: it records planning, not the latest link check. test/campus.test.ts pins them the same way.
+const live = loadDataset(join(root, "data"));
+const data = { ...live, resources: live.resources.map((r) => ({ ...r, verification: { ...r.verification, state: "link-checked" } })) };
 export function nbCases(tracks: { id: string; suggestedMajors: string[] }[]): PlanInput[] {
   const cases: PlanInput[] = [];
   for (const t of tracks) for (const year of [1, 2, 3, 4] as const) {
