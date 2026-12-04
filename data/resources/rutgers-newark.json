@@ -38,7 +38,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -78,7 +78,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -117,7 +117,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -156,7 +156,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -198,7 +198,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -241,7 +241,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -284,7 +284,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -327,7 +327,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -369,7 +369,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -408,7 +408,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -450,7 +450,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "finalUrl": "https://raiderlink.newark.rutgers.edu/home_login"
       },
@@ -494,7 +494,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -535,7 +535,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -575,7 +575,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -616,7 +616,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -659,7 +659,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -699,7 +699,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -742,7 +742,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -787,7 +787,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -828,7 +828,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -867,7 +867,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -906,7 +906,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -945,7 +945,1599 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-raider-career-fair",
+      "name": "Raider Career and Internship Fair (Rutgers–Newark)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "job-search",
+        "internships"
+      ],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "mid-October (register on Handshake before the fair)",
+      "summary": "Rutgers–Newark's own career and internship fair at 42 Warren Street, where students meet employers hiring for jobs and internships.",
+      "url": "https://careers.newark.rutgers.edu/events/rutgers-newark-hosted/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Register through Rutgers–Newark Handshake."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rbs-newark-career-fair",
+      "name": "RBS-Wide Career Fair (Newark campus)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "information-systems",
+        "human-resource-management",
+        "leadership-management",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "job-search",
+        "internships",
+        "business"
+      ],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "early October",
+      "summary": "Rutgers Business School's fall career fair held at the Newark campus (Ruth Bader Ginsburg Hall), free for RBS students.",
+      "url": "https://www.business.rutgers.edu/events/rbs-wide-fall-2026-career-fair-newark-campus",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-on-campus-employment",
+      "name": "On-Campus Employment (Rutgers–Newark)",
+      "type": "job_board",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "part-time-jobs"
+      ],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How Rutgers–Newark students find part-time campus jobs, Federal Work-Study or not, in offices, libraries, and departments.",
+      "url": "https://myrun.newark.rutgers.edu/node/510",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-it-student-jobs",
+      "name": "Rutgers–Newark IT Student Employment",
+      "type": "job",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "tech",
+        "part-time-jobs"
+      ],
+      "pay": "paid",
+      "season": "spring",
+      "typicalDeadline": "spring (main hiring round)",
+      "summary": "Paid help-desk and tech support jobs with Rutgers–Newark IT; most hiring happens in the spring for the next year.",
+      "url": "https://mytech.newark.rutgers.edu/ITSCjobs",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-suri",
+      "name": "Summer Undergraduate Research Institute (SURI), Rutgers–Newark",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "neuroscience-behavior",
+        "physics",
+        "environmental-sciences",
+        "psychology",
+        "computer-science",
+        "mathematics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "science"
+      ],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "late January to late February",
+      "summary": "Paid six-week summer lab research with Rutgers–Newark faculty, open to students from any college, ending in a research presentation.",
+      "url": "https://gsn.newark.rutgers.edu/suri",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-pathway-to-scientists",
+      "name": "Pathway to Scientists (RP-RUN), Rutgers–Newark",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "neuroscience-behavior",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "science",
+        "medicine"
+      ],
+      "pay": "stipend",
+      "season": null,
+      "typicalDeadline": "November",
+      "summary": "SASN and New Jersey Medical School program that places Newark undergraduates in biomedical research labs for paid summer and fall terms, with a spring research symposium.",
+      "url": "https://i3d.rutgers.edu/programs/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": "Stipend and cohort dates vary; check the program page.",
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rbs-newark-student-organizations",
+      "name": "RBS–Newark student organizations",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "information-systems",
+        "human-resource-management",
+        "leadership-management",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "business",
+        "clubs"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "List of Rutgers Business School–Newark clubs, including APICS (supply chain), Marketing Management Society, NABA, and Undergraduate Women in Business.",
+      "url": "https://www.business.rutgers.edu/undergrad-newark/student-organizations",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.business.rutgers.edu/undergraduate-newark/student-involvement"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-swso",
+      "name": "Social Work Student Organization (Rutgers–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "social-work",
+        "psychology",
+        "sociology",
+        "womens-gender-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student group run by and for social work students at Rutgers–Newark; join through RaiderLink.",
+      "url": "https://raiderlink.newark.rutgers.edu/SWSO/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/swso/home/"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-honors-neuroscience-research",
+      "name": "Honors Neuroscience Research for Rutgers–Newark Undergraduates",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "neuroscience-behavior",
+        "psychology",
+        "biological-sciences"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Research placement in Dr. Mark Gluck's lab at the Brain Health Institute for Newark students with three semesters left and a 3.5 GPA; email a resume to apply.",
+      "url": "https://brainhealth.rutgers.edu/honors-neuroscience-research-for-rutgers-newark-undergraduates/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email gluck@rutgers.edu with a resume and a short note on your career goals."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-beckman-scholars",
+      "name": "Beckman Scholars Program (Rutgers–Newark)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "environmental-sciences",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "science"
+      ],
+      "pay": "scholarship",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Two summers and a school year of funded lab research with a Beckman faculty mentor; two RU-N students a year who plan on a PhD or MD; citizenship or residency rules apply.",
+      "url": "https://www.newark.rutgers.edu/Beckman-Scholars-Program",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "sasn-physics-undergraduate-research",
+      "name": "Undergraduate Research in Physics (Rutgers–Newark)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "physics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "science"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The SASN physics department lets majors earn credit doing research with faculty in atomic and molecular, condensed matter, or physics education research.",
+      "url": "https://sasn.rutgers.edu/physics-undergraduate-research-opportunities",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-phi-alpha-theta",
+      "name": "Phi Alpha Theta, Iota-Kappa Chapter (Rutgers–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "history"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "history"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "History honor society chapter at Rutgers–Newark; needs a 3.1 GPA in 12+ history credits and 3.0 overall, with a one-time $50 lifetime membership fee.",
+      "url": "https://sasn.rutgers.edu/history-phi-alpha-theta",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "wrnu-rutgers-newark-radio",
+      "name": "WRNU Radio (Rutgers–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "media",
+        "music"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark's student-run campus radio station; students can host shows, report, and run production. Email the station to join.",
+      "url": "https://raiderlink.newark.rutgers.edu/WRNU/",
+      "applyUrl": null,
+      "contact": {
+        "email": "wrnurutgersradio@gmail.com"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/wrnu/home/"
+      },
+      "tags": []
+    },
+    {
+      "id": "express-newark-design-consortium",
+      "name": "Design Consortium at Express Newark",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "graphic-design",
+        "art"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "design"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Graphic design class and studio at Express Newark where students work with faculty on real identity and design projects for Newark nonprofits.",
+      "url": "https://expressnewark.org/studio/design-consortium/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "sasn-chemical-research-course",
+      "name": "Chemical Research for Majors (Rutgers–Newark)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "chemistry"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "science"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Chemistry majors join a faculty lab for credit (Chemical Research 160:451,452) after arranging a spot with a professor, and write a report each semester.",
+      "url": "https://sasn.rutgers.edu/chemistry-undergraduate",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-debate-team",
+      "name": "Rutgers University–Newark Debate Team",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "public-speaking",
+        "law",
+        "policy"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Competitive debate team sponsored by SPAA, open to all RU-N students; meets Wednesdays during the 2:30–4pm free period and travels to national tournaments.",
+      "url": "https://spaa.newark.rutgers.edu/debate",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "spaa-pi-alpha-alpha",
+      "name": "Pi Alpha Alpha Honor Society (Rutgers SPAA)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "public-administration",
+        "public-policy"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "policy"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Public affairs honor society; SPAA invites undergraduates with a 3.5 cumulative GPA in the semester before graduation and inducts them at its awards ceremony.",
+      "url": "https://spaa.newark.rutgers.edu/paa",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "sasn-environmental-science-undergraduate-research",
+      "name": "Undergraduate Research in Earth & Environmental Sciences (Rutgers–Newark)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "environmental-sciences"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "environment"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "EES majors can count up to 6 elective credits of faculty-led research; 3 credits means 9–12 hours a week and a poster at RU Research Day.",
+      "url": "https://sasn.rutgers.edu/environmental-science-bs",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-psychology-honors",
+      "name": "Psychology with Honors (Rutgers–Newark)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "psychology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "psychology"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Honors track with a year-long senior thesis under a faculty supervisor; apply after 3 semesters with 12 psych credits, a 3.5 psych GPA and 3.0 overall.",
+      "url": "https://sasn.rutgers.edu/node/243",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-psychology-research-assistant",
+      "name": "Becoming a Research Assistant in Psychology (Rutgers–Newark)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "psychology",
+        "neuroscience-behavior"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "psychology"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How Newark psychology students join a faculty lab as a research assistant, usually about 10 hours a week for 3 credits; start asking before the semester begins.",
+      "url": "https://sasn.rutgers.edu/psychology-becoming-research-assistant",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-psi-chi",
+      "name": "Psi Chi, Rutgers–Newark Chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "psychology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "psychology"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Psychology honor society chapter at Rutgers–Newark for sophomores through seniors in the top 35% of their class with at least a 3.0 GPA; see the page for the psychology GPA needed.",
+      "url": "https://sasn.rutgers.edu/psi-chi-rutgers-newark",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "sasn-undergraduate-summer-research-fellowship",
+      "name": "SASN Undergraduate Summer Research Fellowship (Rutgers–Newark)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "anthropology",
+        "art",
+        "art-history",
+        "biological-sciences",
+        "chemistry",
+        "computer-science",
+        "economics",
+        "english",
+        "environmental-sciences",
+        "graphic-design",
+        "history",
+        "journalism",
+        "mathematics",
+        "music",
+        "neuroscience-behavior",
+        "philosophy",
+        "physics",
+        "political-science",
+        "psychology",
+        "sociology",
+        "spanish",
+        "womens-gender-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [
+        "research"
+      ],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "early May",
+      "summary": "Competitive $3,200 stipend for a summer research or creative project with a full-time SASN faculty member; apply with a proposal, transcript and advisor letter.",
+      "url": "https://sasn.rutgers.edu/sasn-scholarships",
+      "applyUrl": null,
+      "contact": {
+        "email": "schlshp@newark.rutgers.edu"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-pi-sigma-alpha",
+      "name": "Pi Sigma Alpha (Rutgers–Newark Political Science)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "political-science"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "policy",
+        "law"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Political science honor society; the chair invites students each spring who have 21 poli sci credits (12 at RU-N), a 3.2 overall GPA and a 3.5 in political science.",
+      "url": "https://sasn.rutgers.edu/pi-sigma-alpha",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-sigma-delta-pi",
+      "name": "Sigma Delta Pi (Rutgers–Newark Spanish & Portuguese Studies)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "spanish"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "languages"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "National Hispanic honor society; the Newark Spanish & Portuguese Studies department invites eligible Spanish majors and minors to join.",
+      "url": "https://sasn.rutgers.edu/spanish-portuguese-studies/ba-spanish",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-wgs-internship-research",
+      "name": "Women's and Gender Studies Internship and Research Courses (Rutgers–Newark)",
+      "type": "credit_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "womens-gender-studies"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "gender"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "WGS students can earn credit for an internship with a campus group or outside agency, or for an individual research project with a faculty member.",
+      "url": "https://sasn.rutgers.edu/womens-and-gender-studies-undergraduate-programs",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-archaeological-field-school-italy",
+      "name": "Archaeological Field School in Italy (Rutgers–Newark)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "anthropology",
+        "history",
+        "art-history"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "history"
+      ],
+      "pay": "fee",
+      "season": "summer",
+      "typicalDeadline": "early March",
+      "summary": "Summer excavation in central Italy for the Ager Curensis Project, run by SASN since 2012; no experience or Italian needed. Program fee covers tuition and lodging, not airfare.",
+      "url": "https://sasn.rutgers.edu/field-school",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "colorstack-rutgers-newark",
+      "name": "ColorStack Developers Club (Rutgers–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "technology"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark chapter of ColorStack, an all-major club that supports Black and Latinx students in computing through programs and peer community.",
+      "url": "https://raiderlink.newark.rutgers.edu/CSDC/",
+      "applyUrl": null,
+      "contact": {
+        "email": "csdevelopers.run@gmail.com"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/csdc/home/"
+      },
+      "tags": []
+    },
+    {
+      "id": "girls-who-code-rutgers-newark",
+      "name": "Girls Who Code, Rutgers University–Newark Chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "computer-science",
+        "information-systems",
+        "mathematics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "technology"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark student chapter of Girls Who Code, a coding club for women and nonbinary students; find meetings and events on RaiderLink.",
+      "url": "https://raiderlink.newark.rutgers.edu/GWC/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/gwc/home/"
+      },
+      "tags": []
+    },
+    {
+      "id": "maps-rutgers-newark",
+      "name": "Minority Association of Pre-Health Students (Rutgers–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "neuroscience-behavior",
+        "psychology",
+        "nursing"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "health"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark MAPS chapter for students heading to medicine, dentistry, pharmacy, veterinary and other health careers; includes community service.",
+      "url": "https://raiderlink.newark.rutgers.edu/MAPS/",
+      "applyUrl": null,
+      "contact": {
+        "email": "getonthemaps@gmail.com"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/maps/home/"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-pre-med-society",
+      "name": "Pre-Medical Society (Rutgers–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "neuroscience-behavior",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "health"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark student group for pre-med students, with academic, community service and social events.",
+      "url": "https://raiderlink.newark.rutgers.edu/PREMED/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/premed/home/"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-history-club",
+      "name": "RU-N History Club",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "history",
+        "art-history",
+        "anthropology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "history"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark student club for anyone interested in history; join through its RaiderLink page for meetings and events.",
+      "url": "https://raiderlink.newark.rutgers.edu/hist/home",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-creative-writing-club",
+      "name": "Creative Writing Club (Rutgers–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "english",
+        "journalism"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "writing"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark student club for writers of fiction, poetry and other forms; members share work and meet visiting writers.",
+      "url": "https://raiderlink.newark.rutgers.edu/cwc/home/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-writing-internship",
+      "name": "Writing Internship 21:355:440 (Rutgers–Newark Writing Program)",
+      "type": "credit_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "english",
+        "journalism"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "writing"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Three-credit internship at a newspaper, magazine, publisher, literary journal, nonprofit or business, linking writing coursework to real work.",
+      "url": "https://sasn.rutgers.edu/writing-program",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-journalism-internship",
+      "name": "Journalism Internship and Newsroom Workshop (Rutgers–Newark ACM)",
+      "type": "credit_program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "journalism"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "media",
+        "writing"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Journalism majors intern 120 hours a semester at a news organization they secure (21:086:459/460) or take the Newsroom Workshop (21:086:493).",
+      "url": "https://sasn.rutgers.edu/acm-journalism",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": "The Rutgers–Newark journalism program page says it is not open to new student enrollment; the internship is for current majors.",
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "run-careers-arts-media-entertainment",
+      "name": "Arts, Media & Entertainment Career Community (Rutgers–Newark)",
+      "type": "campus_office",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "music",
+        "art",
+        "graphic-design",
+        "journalism",
+        "art-history",
+        "english"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "arts",
+        "media"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark career office page for arts and media: sample roles, events, jobs, alumni and employer connections, and free Forage job simulations.",
+      "url": "https://careers.newark.rutgers.edu/channels/arts-media-entertainment/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "run-careers-nonprofit-social-justice-education",
+      "name": "Nonprofit, Social Justice & Education Career Community (Rutgers–Newark)",
+      "type": "campus_office",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "sociology",
+        "social-work",
+        "womens-gender-studies",
+        "anthropology",
+        "english",
+        "history",
+        "philosophy",
+        "spanish"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "nonprofit",
+        "education"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark career office page for nonprofit, social justice and education careers, with sample roles, related events and job postings.",
+      "url": "https://careers.newark.rutgers.edu/channels/nonprofit-social-justice-education/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "run-careers-government-law-public-policy",
+      "name": "Government, Law & Public Policy Career Community (Rutgers–Newark)",
+      "type": "campus_office",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "public-administration",
+        "political-science",
+        "criminal-justice",
+        "history",
+        "philosophy",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "policy",
+        "law"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark career office page for government, law and policy careers, with sample roles such as city manager and policy analyst, events and jobs.",
+      "url": "https://careers.newark.rutgers.edu/channels/government-law-public-policy/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "run-careers-data-technology",
+      "name": "Data & Technology Career Community (Rutgers–Newark)",
+      "type": "campus_office",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "computer-science",
+        "information-systems",
+        "mathematics",
+        "physics",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "technology",
+        "data"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark career office page for data and tech careers, with sample roles such as data analyst and software developer, events and jobs.",
+      "url": "https://careers.newark.rutgers.edu/channels/data-technology/",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-chorus",
+      "name": "Rutgers University Chorus, Newark Campus",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "music"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Campus chorus open to all of Rutgers–Newark, taken for credit or as an activity; counts toward the music major's applied music requirement. Contact the director to join.",
+      "url": "https://acm.newark.rutgers.edu/music/",
+      "applyUrl": null,
+      "contact": {
+        "email": "brian.harlow@rutgers.edu"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "braven-rutgers-newark",
+      "name": "Braven Leadership and Career Accelerator (Rutgers–Newark)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [
+        "career-planning"
+      ],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Three-credit Braven career course; RU-N pre-enrolls second-year students (and new transfer students in their first semester) to build job-search skills and professional networks.",
+      "url": "https://path2success.newark.rutgers.edu/more/braven",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []

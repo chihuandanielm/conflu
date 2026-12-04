@@ -1,0 +1,2881 @@
+{
+  "_about": "Resources for the career paths in health care, added in phase 5 (docs/EXPANSION_PLAN.md). Resources with `paths` show only to students on those paths.",
+  "resources": [
+    {
+      "id": "rutgers-camden-student-nurses-association",
+      "name": "Student Nurses' Association (School of Nursing–Camden)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "paths": [
+        "nursing-clinical"
+      ],
+      "majors": [
+        "nursing"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "nursing",
+        "service"
+      ],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Camden nursing students' chapter of NSNA through NJ Nursing Students: monthly meetings, health fairs and volunteering in Camden, and leadership roles; yearly NSNA and state dues apply.",
+      "url": "https://nursing.camden.rutgers.edu/get-involved",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-hpo-rwj-volunteer-intensive",
+      "name": "Rutgers HPO/RWJ Volunteer Intensive Program (VIP)",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "medicine",
+        "physician-assistant",
+        "allied-health"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "biomedical-engineering",
+        "public-health",
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "nutritional-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "unpaid",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "One-semester, 50-hour volunteer placement at Robert Wood Johnson University Hospital for New Brunswick pre-health students, run with the Health Professions Office.",
+      "url": "https://hpo.rutgers.edu/special-programs/clinical-programs/hpo-rwj-vip-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-hpo-alumni-shadowing",
+      "name": "Rutgers HPO Alumni Shadowing/Mentoring Program",
+      "type": "program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "medicine",
+        "physician-assistant",
+        "allied-health"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "biomedical-engineering",
+        "public-health",
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "nutritional-sciences"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Rutgers alumni doctors and other clinicians offer in-person or virtual shadowing and one-on-one mentoring to New Brunswick pre-health students; needs a 3.0 GPA.",
+      "url": "https://hpo.rutgers.edu/special-programs/clinical-programs/alumni-shadowing-mentoring-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-health-service-corps",
+      "name": "Rutgers Health Service Corps",
+      "type": "service_program",
+      "scope": "rutgers",
+      "campuses": [
+        "all"
+      ],
+      "paths": [
+        "medicine",
+        "public-health-practice",
+        "nursing-clinical",
+        "physician-assistant"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "biomedical-engineering",
+        "public-health",
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "nutritional-sciences",
+        "nursing",
+        "social-work",
+        "health-administration",
+        "pharmacy"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "unpaid",
+      "season": "academic-year",
+      "typicalDeadline": null,
+      "summary": "Students from any Rutgers school are trained and placed on community health service projects; a reserves list lets you sign up for single volunteer shifts.",
+      "url": "https://rutgershealth.org/community-engagement/health-service-corps",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rwjms-biomedical-careers-program",
+      "name": "Biomedical Careers Program (BCP), Rutgers RWJMS",
+      "type": "pipeline_program",
+      "scope": "new_jersey",
+      "paths": [
+        "medicine"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "biomedical-engineering",
+        "public-health",
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "nutritional-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [
+        "low-income",
+        "first-generation",
+        "nj-resident"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Six-week summer program at Robert Wood Johnson Medical School with science courses, lab work, clinical exposure and MCAT prep for disadvantaged NJ undergraduates.",
+      "url": "https://odasis.rutgers.edu/academics/undergraduate/summer-programs/bcp",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "aamc-fee-assistance-program",
+      "name": "AAMC Fee Assistance Program",
+      "type": "aid_program",
+      "scope": "national",
+      "paths": [
+        "medicine"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "biomedical-engineering",
+        "public-health",
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "nutritional-sciences"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "low-income"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Cuts the MCAT fee, covers one AMCAS application with up to 20 schools, and gives free MCAT Official Prep and MSAR access to students with financial need.",
+      "url": "https://students-residents.aamc.org/fee-assistance-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://students-residents.aamc.org/fee-assistance-program/fee-assistance-program"
+      },
+      "tags": []
+    },
+    {
+      "id": "amcas",
+      "name": "AMCAS (American Medical College Application Service)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "medicine"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "biomedical-engineering",
+        "public-health",
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "nutritional-sciences"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "summer",
+      "typicalDeadline": "opens early May; submit from late May",
+      "summary": "The AAMC's single application to most U.S. MD programs; $180 including one school, $48 per added school; opens early May, submissions start late May.",
+      "url": "https://students-residents.aamc.org/applying-medical-school-amcas/applying-medical-school-amcas-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://students-residents.aamc.org/applying-medical-school-amcas/apply-medical-school-amcas-program"
+      },
+      "tags": []
+    },
+    {
+      "id": "aacomas",
+      "name": "AACOMAS (osteopathic medical school application)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "medicine"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "biomedical-engineering",
+        "public-health",
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "nutritional-sciences"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "summer",
+      "typicalDeadline": "opens early May",
+      "summary": "Single application to U.S. DO (osteopathic) medical schools; opens in early May, costs $198 for one school plus $60 for each added school.",
+      "url": "https://www.aacom.org/become-a-doctor/applying",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.aacom.org/become-a-doctor/apply-to-medical-school"
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-cna-certification",
+      "name": "New Jersey Certified Nurse Aide (CNA) certification",
+      "type": "certification",
+      "scope": "new_jersey",
+      "paths": [
+        "medicine",
+        "physician-assistant",
+        "allied-health"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "biomedical-engineering",
+        "public-health",
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "nutritional-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "State certificate after a 90-hour approved course, skills test, exam and background check; course fees vary by school; a common way to get paid patient care in NJ.",
+      "url": "https://www.nj.gov/health/healthfacilities/certification-licensing/nurse-aide-pc-assistant/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nha-phlebotomy-cpt",
+      "name": "NHA Certified Phlebotomy Technician (CPT)",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "medicine",
+        "physician-assistant"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "biomedical-engineering",
+        "public-health",
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "nutritional-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "National phlebotomy credential taken after a training program (a fee applies); lets you work drawing blood, which counts as hands-on patient care.",
+      "url": "https://www.nhanow.com/certifications/phlebotomy-technician",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)"
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-oems-emt-education",
+      "name": "NJ Office of Emergency Medical Services: EMT education and certification",
+      "type": "certification",
+      "scope": "new_jersey",
+      "paths": [
+        "medicine",
+        "physician-assistant"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "exercise-science",
+        "biomedical-engineering",
+        "public-health",
+        "neuroscience-behavior",
+        "biochemistry",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "nutritional-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "State office that approves NJ EMT courses (tuition varies; some courses waive it for members of eligible volunteer squads) and runs the system where you certify.",
+      "url": "https://www.nj.gov/health/ems/education",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "atlantic-health-nursing-externship",
+      "name": "Atlantic Health Summer Nursing Externship",
+      "type": "employer_program",
+      "scope": "new_jersey",
+      "paths": [
+        "nursing-clinical"
+      ],
+      "majors": [
+        "nursing"
+      ],
+      "years": [
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "opens early November",
+      "summary": "Eight-week paid summer externship on one unit at Morristown, Overlook, Chilton, Newton or Hackettstown for BSN students after junior year; 3.0 GPA, two faculty letters.",
+      "url": "https://www.atlantichealth.org/professionals/nursing-programs/nursing-externship-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "cooper-nursing-extern-graduate-programs",
+      "name": "Cooper University Health Care Extern and Graduate Nurse Programs",
+      "type": "employer_program",
+      "scope": "new_jersey",
+      "paths": [
+        "nursing-clinical"
+      ],
+      "majors": [
+        "nursing"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "January (applications open in winter)",
+      "summary": "Cooper in Camden runs a paid six-week, full-time summer extern program for nursing students entering senior year (3.0 GPA, BLS) and a graduate nurse program for new RNs.",
+      "url": "https://www.cooperhealth.org/nursing-cooper/transitioning-practice/extern-and-graduate-nurse-programs",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "sigma-alpha-tau-chapter",
+      "name": "Sigma Theta Tau, Alpha Tau Chapter (Rutgers School of Nursing)",
+      "type": "professional_org",
+      "scope": "rutgers",
+      "campuses": [
+        "newark",
+        "nb"
+      ],
+      "paths": [
+        "nursing-clinical"
+      ],
+      "majors": [
+        "nursing"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers School of Nursing's chapter of Sigma, the nursing honor society; top BSN students are invited to join, and an induction fee with first-year dues applies.",
+      "url": "https://alphatau.sigmanursing.org/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://alphatau.sigmanursing.org/home"
+      },
+      "tags": []
+    },
+    {
+      "id": "sigma-eta-mu-chapter",
+      "name": "Sigma Theta Tau, Eta Mu Chapter (Rutgers School of Nursing-Camden)",
+      "type": "professional_org",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "paths": [
+        "nursing-clinical"
+      ],
+      "majors": [
+        "nursing"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers School of Nursing-Camden's chapter of Sigma, the nursing honor society; invited students pay an induction fee with first-year dues.",
+      "url": "https://etamu.sigmanursing.org/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://etamu.sigmanursing.org/home"
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-medical-reserve-corps",
+      "name": "New Jersey Medical Reserve Corps (NJMRC)",
+      "type": "service_program",
+      "scope": "new_jersey",
+      "paths": [
+        "nursing-clinical",
+        "public-health-practice",
+        "pharmacist"
+      ],
+      "majors": [
+        "nursing",
+        "public-health",
+        "biological-sciences",
+        "pharmacy",
+        "health-administration",
+        "social-work"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "unpaid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "County volunteer units that help at vaccine clinics and health emergencies; students 18+ register under the profession they are studying.",
+      "url": "https://www.nj.gov/health/lh/njmrc",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "ashp-student-membership",
+      "name": "ASHP student membership (Pharmacy Student Forum)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "pharmacist"
+      ],
+      "majors": [
+        "pharmacy"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Health-system pharmacy society; student members join the Pharmacy Student Forum for residency prep and mentorship. P1 students join free, others pay $60 a year.",
+      "url": "https://www.ashp.org/pharmacy-student/membership-benefits/student-membership-benefits",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-pharmacy-student-organizations",
+      "name": "Rutgers Pharmacy Governing Council student organizations",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "pharmacist"
+      ],
+      "majors": [
+        "pharmacy"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "List of Ernest Mario School of Pharmacy student groups with advisors, including SNPhA, Phi Lambda Sigma, Lambda Kappa Sigma and the Pediatric Pharmacy Association.",
+      "url": "https://sites.rutgers.edu/pgc/organizations/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "cvs-pharmacy-intern",
+      "name": "CVS Health pharmacy intern program",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "pharmacist"
+      ],
+      "majors": [
+        "pharmacy"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Paid pharmacy intern jobs in CVS stores for students enrolled in an accredited pharmacy school, with tracks for P1 to P3; applications are open all year.",
+      "url": "https://jobs.cvshealth.com/us/en/students---pharmacy-opportunities",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "walgreens-pharmacy-intern",
+      "name": "Walgreens pharmacy intern program",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "pharmacist"
+      ],
+      "majors": [
+        "pharmacy"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Paid store pharmacy intern roles, a corporate summer internship for students entering their last two professional years, and yearly tuition awards for Walgreens interns.",
+      "url": "https://jobs.walgreens.com/en/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nha-excpt",
+      "name": "NHA ExCPT pharmacy technician certification",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "pharmacist"
+      ],
+      "majors": [
+        "pharmacy"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "National pharmacy technician exam from NHA, an alternative to PTCB; a fee applies; you qualify through a training program or 1,200 hours of supervised pharmacy work.",
+      "url": "https://www.nhanow.com/certifications/pharmacy-technician",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.nhanow.com/certification/nha-certifications/certified-pharmacy-technician-(cpht)"
+      },
+      "tags": []
+    },
+    {
+      "id": "sophe-student-membership",
+      "name": "SOPHE student membership (Society for Public Health Education)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "public-health-practice"
+      ],
+      "majors": [
+        "public-health",
+        "social-work",
+        "nursing",
+        "biological-sciences",
+        "health-administration"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Health education society; student members (a yearly fee applies) get CHES exam prep resources, conference rates, scholarships, and the Collegiate Champions leadership track.",
+      "url": "https://www.sophe.org/membership/student-members",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.sophe.org/membership/join-sophe/student-membership-health-education/"
+      },
+      "tags": []
+    },
+    {
+      "id": "njpha-rutgers-student-chapter",
+      "name": "New Jersey Public Health Association, Rutgers Student Chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "public-health-practice"
+      ],
+      "majors": [
+        "public-health",
+        "social-work",
+        "nursing",
+        "biological-sciences",
+        "health-administration"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers student chapter of the state public health association, housed at the Bloustein School; links members to NJPHA events and its student assembly.",
+      "url": "https://bloustein.rutgers.edu/students/organizations/njpha-rutgers/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (UND_ERR_CONNECT_TIMEOUT).",
+        "httpStatus": null
+      },
+      "tags": []
+    },
+    {
+      "id": "njdoh-internships",
+      "name": "New Jersey Department of Health internships",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "public-health-practice"
+      ],
+      "majors": [
+        "public-health",
+        "social-work",
+        "nursing",
+        "biological-sciences",
+        "health-administration"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The state health department takes students from many schools as interns across its divisions while they are still in school.",
+      "url": "https://nj.gov/health/hr/internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "njdoh-phel-internship",
+      "name": "NJ Public Health and Environmental Laboratories (PHEL) internship",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "public-health-practice"
+      ],
+      "majors": [
+        "public-health",
+        "social-work",
+        "nursing",
+        "biological-sciences",
+        "health-administration",
+        "chemistry",
+        "computer-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Hands-on internships at the state public health lab in public health science and computing, at least 225 hours over 10 weeks; cohorts start about January 15, June 1 and September 1.",
+      "url": "https://nj.gov/health/phel/student-outreach/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ifh-summer-research-internship",
+      "name": "Rutgers Institute for Health (IFH) Summer Research Internship",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "public-health-practice",
+        "clinical-mental-health"
+      ],
+      "majors": [
+        "public-health",
+        "social-work",
+        "nursing",
+        "biological-sciences",
+        "health-administration",
+        "psychology",
+        "economics",
+        "public-policy"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "early April",
+      "summary": "Paid summer research with a mentor at Rutgers' Institute for Health, Health Care Policy and Aging Research, 20+ hours a week from June to August.",
+      "url": "https://ifh.rutgers.edu/2026-summer-research-internship-program/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "penn-ldi-sumr",
+      "name": "Penn LDI Summer Undergraduate Minority Research (SUMR) Program",
+      "type": "research_program",
+      "scope": "national",
+      "paths": [
+        "public-health-practice"
+      ],
+      "majors": [
+        "public-health",
+        "social-work",
+        "nursing",
+        "biological-sciences",
+        "health-administration",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "February 1",
+      "summary": "Paid 12-week summer health services research at Penn (2027: June 1 to Aug. 20) for rising sophomores to seniors, with a group trip to a research conference.",
+      "url": "https://ldi.upenn.edu/sumr",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://ldi.upenn.edu/education/penn-ldi-training-programs/sumr/"
+      },
+      "tags": []
+    },
+    {
+      "id": "msk-qsure",
+      "name": "MSK Quantitative Sciences Undergraduate Research Experience (QSURE)",
+      "type": "research_program",
+      "scope": "national",
+      "paths": [
+        "public-health-practice"
+      ],
+      "majors": [
+        "public-health",
+        "statistics",
+        "mathematics",
+        "biological-sciences"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "mid-January",
+      "summary": "Ten-week paid summer research ($6,375 stipend, housing available) at Memorial Sloan Kettering in biostatistics and epidemiology using real cancer data.",
+      "url": "https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/quantitative-sciences-summer-undergraduate-research-experience-qsure",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "abct-student-membership",
+      "name": "ABCT student membership (Association for Behavioral and Cognitive Therapies)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "clinical-mental-health"
+      ],
+      "majors": [
+        "psychology",
+        "social-work",
+        "neuroscience-behavior"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "CBT research and practice society; $84 student dues, cheaper convention entry, student poster sessions and a getting-into-clinical-grad-school panel.",
+      "url": "https://www.abct.org/membership/student-membership/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "abai-student-membership",
+      "name": "ABAI student membership (Association for Behavior Analysis International)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "clinical-mental-health"
+      ],
+      "majors": [
+        "psychology",
+        "social-work",
+        "neuroscience-behavior"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Behavior analysis society; full-time undergraduates pay a reduced student rate (about $75 to $95 a year, by region) and get the student rate at the annual convention.",
+      "url": "https://abainternational.org/membership/studenttransitional-student-members.aspx",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nami-on-campus",
+      "name": "NAMI on Campus clubs",
+      "type": "club",
+      "scope": "national",
+      "paths": [
+        "clinical-mental-health"
+      ],
+      "majors": [
+        "psychology",
+        "social-work",
+        "neuroscience-behavior",
+        "public-health"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student-run mental health clubs backed by NAMI; clubs run awareness events and work with local NAMI affiliates on programs and volunteering.",
+      "url": "https://www.nami.org/NAMI-on-Campus",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.nami.org/kids-teens-and-young-adults/youth-and-young-adult-resources/nami-on-campus/"
+      },
+      "tags": []
+    },
+    {
+      "id": "nami-mercer-internship",
+      "name": "NAMI Mercer internships",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "clinical-mental-health"
+      ],
+      "majors": [
+        "psychology",
+        "social-work",
+        "neuroscience-behavior"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Mercer County NAMI affiliate takes interns who answer helpline inquiries, help run support groups and give presentations.",
+      "url": "https://namimercer.org/get-involved/intern/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "apf-free-rbt-training",
+      "name": "Autism Partnership Foundation free 40-hour RBT training",
+      "type": "course",
+      "scope": "national",
+      "paths": [
+        "clinical-mental-health"
+      ],
+      "majors": [
+        "psychology",
+        "social-work",
+        "neuroscience-behavior"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced online course that covers the 40-hour training part of RBT certification; you still need a competency assessment and BACB application.",
+      "url": "https://courses.autismpartnershipfoundation.org/offers/it285gs6",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://courses.autismpartnershipfoundation.org/offers/it285gs6/checkout"
+      },
+      "tags": []
+    },
+    {
+      "id": "nih-obssr-gcp-social-behavioral",
+      "name": "NIH Good Clinical Practice for Social and Behavioral Research (eLearning)",
+      "type": "course",
+      "scope": "national",
+      "paths": [
+        "clinical-mental-health"
+      ],
+      "majors": [
+        "psychology",
+        "social-work",
+        "neuroscience-behavior",
+        "public-health"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free NIH online course on good clinical practice for behavioral and social science trials; a common add-on to CITI for clinical research assistants.",
+      "url": "https://obssr.od.nih.gov/training/web-based-learning/good-clinical-practice-for-social-and-behavioral-research-elearning-course",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://obssr.od.nih.gov/training/download-good-clinical-practice-social-and-behavioral-research-elearning-course"
+      },
+      "tags": []
+    },
+    {
+      "id": "psychologycas",
+      "name": "PsychologyCAS (formerly PSYCAS)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "clinical-mental-health"
+      ],
+      "majors": [
+        "psychology",
+        "social-work",
+        "neuroscience-behavior"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Liaison's single application used by many psychology master's and doctoral programs; $82 for the first program and $62 for each added one.",
+      "url": "https://www.apa.org/education-career/grad/psycas/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "asda-predental-membership",
+      "name": "American Student Dental Association (ASDA) predental membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "dentistry"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Predental membership in the national dental student association: newsletters and guides on getting into dental school; dues were $71 for 2026 (asdanet.org/join).",
+      "url": "https://asdanet.org/predental-member-benefits",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rsdm-gateway-to-dentistry",
+      "name": "Gateway to Dentistry (Rutgers School of Dental Medicine)",
+      "type": "pipeline_program",
+      "scope": "new_jersey",
+      "paths": [
+        "dentistry"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "late January",
+      "summary": "Short program at Rutgers School of Dental Medicine in Newark where college students attend lectures, work in the lab and shadow; an application fee applies.",
+      "url": "https://sdm.rutgers.edu/pipeline/gateway/gateway.htm",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://sdm.rutgers.edu/admissions/pathway-programs/college-gateway-dentistry"
+      },
+      "tags": []
+    },
+    {
+      "id": "penn-dental-intro-to-dentistry",
+      "name": "Penn Dental Medicine Introduction to Dentistry Summer Program",
+      "type": "pipeline_program",
+      "scope": "national",
+      "paths": [
+        "dentistry"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "One-week commuter program in Philadelphia with preclinical lab work and lectures for undergraduates; 25 spots, $350 fee if accepted (2026 application).",
+      "url": "https://www.dental.upenn.edu/admissions-academics/dmd-program/prospective-student-learning-opportunities/introduction-to-dentistry-summer-program/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "adea-godental-virtual-fair",
+      "name": "ADEA GoDental Virtual Fair",
+      "type": "event",
+      "scope": "national",
+      "paths": [
+        "dentistry"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "May (register ahead)",
+      "summary": "Free online fair each May where predental students talk with admissions staff and students from 60+ dental schools.",
+      "url": "https://www.adea.org/godental/events/upcoming-events",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "umn-mncore",
+      "name": "Minnesota Craniofacial and Oral Health Research Experience (MnCORE)",
+      "type": "research_program",
+      "scope": "national",
+      "paths": [
+        "dentistry"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "mid-February",
+      "summary": "Ten-week paid summer research in dental and craniofacial labs at the University of Minnesota, with stipend, housing and travel; runs with LSSURP.",
+      "url": "https://dentistry.umn.edu/research/student-research-and-training-opportunities/minnesota-craniofacial-oral-health-research-experience",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nyu-dentistry-reohs",
+      "name": "NYU Dentistry Research Education in Oral Health Sciences (REOHS)",
+      "type": "research_program",
+      "scope": "national",
+      "paths": [
+        "dentistry"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Nine-week summer program in NYU Dentistry research labs for undergraduates, with mentoring and a stipend of up to $5,000.",
+      "url": "https://dental.nyu.edu/nyudental/en/research/reohs.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 405).",
+        "httpStatus": 405
+      },
+      "tags": []
+    },
+    {
+      "id": "adea-official-guide-dental-schools",
+      "name": "ADEA Official Guide to Dental Schools and Dental School Explorer",
+      "type": "directory",
+      "scope": "national",
+      "paths": [
+        "dentistry"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Searchable profiles of U.S. and Canadian dental schools with requirements, class profiles and costs; $35 for a one-year subscription.",
+      "url": "https://www.adea.org/officialguide",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.adea.org/home/publications/Books-and-Guides/officialguide"
+      },
+      "tags": []
+    },
+    {
+      "id": "adea-godental-shadowing-request",
+      "name": "ADEA GoDental: how to ask a dentist to shadow",
+      "type": "guide",
+      "scope": "national",
+      "paths": [
+        "dentistry"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "ADEA advice on asking a dentist to let you shadow, by email, phone or in person, and how to follow up.",
+      "url": "https://adea.org/godental/shadowing-request",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-hpo-prehealth-orgs",
+      "name": "Rutgers HPO pre-health student organizations directory",
+      "type": "directory",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "dentistry"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The Health Professions Office's 2026-27 list of pre-health student groups at Rutgers, including the Rutgers University Pre-Dental Society.",
+      "url": "https://hpo.rutgers.edu/images/documents/Scarlet_Knights_Directory_for_Website_2026-27.pdf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "st-huberts-volunteer",
+      "name": "St. Hubert's Animal Welfare Center volunteering",
+      "type": "volunteer",
+      "scope": "new_jersey",
+      "paths": [
+        "veterinary-medicine"
+      ],
+      "majors": [
+        "animal-science",
+        "biological-sciences",
+        "biochemistry",
+        "genetics",
+        "biotechnology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Adult volunteer roles at a New Jersey animal shelter with campuses in Madison, North Branch and Mt. Olive, including dog walking and shelter support.",
+      "url": "https://www.sthuberts.org/volunteer",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "turtle-back-zoo-prevet",
+      "name": "Turtle Back Zoo Pre-Veterinary Student Program",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "veterinary-medicine"
+      ],
+      "majors": [
+        "animal-science",
+        "biological-sciences",
+        "biochemistry",
+        "genetics",
+        "biotechnology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "summer",
+      "typicalDeadline": "late March",
+      "summary": "Pre-vet student placement at the Essex County zoo's veterinary hospital in West Orange, which has a treatment area, surgery suite and lab.",
+      "url": "https://turtlebackzoo.com/category/internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "msu-cvm-enrichment-summer-program",
+      "name": "Michigan State Veterinary Medicine Enrichment Summer Program (ESP)",
+      "type": "pipeline_program",
+      "scope": "national",
+      "paths": [
+        "veterinary-medicine"
+      ],
+      "majors": [
+        "animal-science",
+        "biological-sciences",
+        "biochemistry",
+        "genetics",
+        "biotechnology"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Three-week June program at Michigan State's vet college for undergraduates who have chosen veterinary medicine.",
+      "url": "https://cvm.msu.edu/about/diversity/enrichment-summer-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "md-anderson-discover-vet",
+      "name": "MD Anderson DISCOVER Program (veterinary medicine)",
+      "type": "research_program",
+      "scope": "national",
+      "paths": [
+        "veterinary-medicine"
+      ],
+      "majors": [
+        "animal-science",
+        "biological-sciences",
+        "biochemistry",
+        "genetics",
+        "biotechnology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "early in the year (details posted in October)",
+      "summary": "Ten-week summer research and clinical shadowing fellowship in MD Anderson's veterinary department; pre-vet undergraduates may apply, vet students get priority.",
+      "url": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/discover-program.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "purdue-veterinary-scholars-undergrad",
+      "name": "Purdue Veterinary Scholars Summer Research (undergraduate)",
+      "type": "research_program",
+      "scope": "national",
+      "paths": [
+        "veterinary-medicine"
+      ],
+      "majors": [
+        "animal-science",
+        "biological-sciences",
+        "biochemistry",
+        "genetics",
+        "biotechnology"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "early spring",
+      "summary": "Eleven-week summer research project at Purdue's vet college for up to six undergraduates, paying $4,500; U.S. citizens or permanent residents.",
+      "url": "https://vet.purdue.edu/veterinary-scholars/program-summary.php",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "oregon-state-vetmed-surp",
+      "name": "Oregon State Carlson College of Veterinary Medicine Summer Undergraduate Research Program",
+      "type": "research_program",
+      "scope": "national",
+      "paths": [
+        "veterinary-medicine"
+      ],
+      "majors": [
+        "animal-science",
+        "biological-sciences",
+        "biochemistry",
+        "genetics",
+        "biotechnology"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "early March",
+      "summary": "Summer research at Oregon State's vet college open to any undergraduate, with a $2,000 stipend; no travel or housing support.",
+      "url": "https://vetmed.oregonstate.edu/research/summer-undergraduate-research-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "aavmc-pre-vet-students",
+      "name": "AAVMC resources for pre-vet students",
+      "type": "directory",
+      "scope": "national",
+      "paths": [
+        "veterinary-medicine"
+      ],
+      "majors": [
+        "animal-science",
+        "biological-sciences",
+        "biochemistry",
+        "genetics",
+        "biotechnology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The vet college association's pre-vet pages, including the school-by-school admission requirements guide and pre-vet FAQs.",
+      "url": "https://www.aavmc.org/pre-vet-students/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "alliance-gc-summer-internship",
+      "name": "Alliance for Genetic Counseling summer internship (Penn, Sarah Lawrence, Rutgers, Maryland)",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "genetic-counseling"
+      ],
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "psychology"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "early February",
+      "summary": "Six-week paid summer internship for rising juniors and seniors at a genetic counseling program; 2026 paid $17/hour for 40 hours a week.",
+      "url": "https://www.med.upenn.edu/geneticcounseling/summer-internships-for-undergraduate-students/",
+      "applyUrl": "https://gcmp.rutgers.edu/admissions/summer-internship",
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "jhu-gc-undergrad-internship",
+      "name": "Johns Hopkins genetic counseling undergraduate internship",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "genetic-counseling"
+      ],
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "psychology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "unpaid",
+      "season": "summer",
+      "typicalDeadline": "applications open in January",
+      "summary": "Virtual unpaid summer internship with Johns Hopkins genetic counselors, about eight weeks, one to two days a week (Fridays required); about 10 spots.",
+      "url": "https://www.hopkinsmedicine.org/genetic-medicine/education-training/genetic-counseling-internship",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "uiowa-gc-summer-internship",
+      "name": "University of Iowa summer internship in genetic counseling",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "genetic-counseling"
+      ],
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "psychology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "summer",
+      "typicalDeadline": "mid-March",
+      "summary": "Eight-week summer internship with Iowa's genetic counseling program for undergraduates and recent graduates.",
+      "url": "https://medicine.uiowa.edu/humangenetics/education/undergraduate-education/internship-genetic-counseling",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://humangenetics.medicine.uiowa.edu/"
+      },
+      "tags": []
+    },
+    {
+      "id": "usc-sc-gc-summer-internship",
+      "name": "University of South Carolina genetic counseling summer internship",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "genetic-counseling"
+      ],
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "psychology"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "February",
+      "summary": "Six-week paid summer internship with the University of South Carolina genetic counseling program: case preparation, observing counseling sessions and program projects.",
+      "url": "https://sc.edu/study/colleges_schools/medicine/education/genetic_counseling/preparing_for_graduate_school/summer_internship/index.php",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "penn-gc-prospective-student-events",
+      "name": "Penn genetic counseling prospective student events",
+      "type": "event",
+      "scope": "national",
+      "paths": [
+        "genetic-counseling"
+      ],
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "psychology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": null,
+      "summary": "Free virtual admissions sessions from Penn's genetic counseling program, June to November, plus a listing for the NSGC-sponsored Prospective GC Student Fair.",
+      "url": "https://www.med.upenn.edu/geneticcounseling/prospective-student-events.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nsgc-find-a-genetic-counselor",
+      "name": "NSGC Find a Genetic Counselor directory",
+      "type": "directory",
+      "scope": "national",
+      "paths": [
+        "genetic-counseling"
+      ],
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free search of 3,300+ genetic counselors in the U.S. and Canada by location and specialty, useful for finding people to ask for an informational interview.",
+      "url": "https://www.nsgc.org/findageneticcounselor",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://findageneticcounselor.nsgc.org/"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-gc-rotation-course",
+      "name": "Rutgers Genetic Counseling Rotation (01:447:488)",
+      "type": "credit_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "genetic-counseling"
+      ],
+      "majors": [
+        "genetics"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "credit",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "3-credit Genetics course (special permission, part of the Genetic Counseling Certificate) that places you at a local clinic for a semester, at least 8 hours a week, shadowing a genetic counselor.",
+      "url": "https://genetics.rutgers.edu/academics/undergraduate/course-descriptions/174-genetic-counseling-rotation-01-447-488",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "ascp-student-membership",
+      "name": "ASCP free laboratory student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "clinical-lab-science"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free ASCP membership for lab science students while in school, with lab journals and eligibility for ASCP student scholarships.",
+      "url": "https://ascp.org/membership/becomeanascpmember/student",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "ascp-lab-student-scholarship",
+      "name": "ASCP Laboratory Student Scholarship",
+      "type": "scholarship",
+      "scope": "national",
+      "paths": [
+        "clinical-lab-science"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "scholarship",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Scholarships of up to $1,000 for ASCP student members enrolled in a laboratory science program.",
+      "url": "https://ascp.org/membership-resources/scholarships-grants/laboratory-student-scholarship",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "ascls-developing-professional",
+      "name": "ASCLS Developing Professional (student) membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "clinical-lab-science"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership in the clinical lab science society for students in a lab program: scholarships, travel grants, mentoring and conference discounts; $35 national dues plus state dues.",
+      "url": "https://ascls.org/benefits/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "adlm-trainee-membership",
+      "name": "ADLM trainee membership (includes SYCL)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "clinical-lab-science"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Membership in the Association for Diagnostics & Laboratory Medicine for full-time students, $45 in 2026, with free entry to its young laboratorians society.",
+      "url": "https://myadlm.org/Community/join-and-renew/types-of-membership/Trainee-member",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "quest-summer-lab-internship",
+      "name": "Quest Diagnostics summer lab internships",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "clinical-lab-science"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "winter to early spring",
+      "summary": "Paid summer internships in Quest clinical labs (microbiology, chemistry, hematology) for students after sophomore or junior year; posted on Quest's careers site.",
+      "url": "https://careers.questdiagnostics.com/category/internships-jobs/38852/8554000/1",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "naacls-program-search",
+      "name": "NAACLS accredited program search",
+      "type": "directory",
+      "scope": "national",
+      "paths": [
+        "clinical-lab-science"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Search every NAACLS-accredited medical laboratory science program by credential and state.",
+      "url": "https://naacls.org/Find-a-Program.aspx",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://naacls.org/NAACLS-program-search/"
+      },
+      "tags": []
+    },
+    {
+      "id": "ascp-wage-survey",
+      "name": "ASCP Wage Survey of Medical Laboratories",
+      "type": "guide",
+      "scope": "national",
+      "paths": [
+        "clinical-lab-science"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "genetics",
+        "chemistry"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "ASCP's survey of lab professional pay by job and region; the latest published report (2023 data) drew 9,600+ responses, and 2025 survey results are still to come.",
+      "url": "https://ascp.org/news/news-details/2024/11/27/ascp-2023-wage-survey-report-will-help-bolster-workforce-recruitment-and-retention",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "and-student-membership",
+      "name": "Academy of Nutrition and Dietetics student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "registered-dietitian"
+      ],
+      "majors": [
+        "nutritional-sciences",
+        "exercise-science",
+        "public-health"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership for those in an ACEND-accredited program: job and volunteer listings, events and Foundation scholarships; dues are $58 a year.",
+      "url": "https://www.eatrightpro.org/membership/student-member-center",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "fnce-for-students",
+      "name": "Food & Nutrition Conference & Expo (FNCE) for students",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "registered-dietitian"
+      ],
+      "majors": [
+        "nutritional-sciences",
+        "exercise-science",
+        "public-health"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "early September (stipends)",
+      "summary": "The Academy's yearly conference each fall; student members can work as Student Hosts for a $50 full registration, and Foundation stipends help with costs.",
+      "url": "https://www.eatrightpro.org/events/fnce/attendee-info/fnce-for-students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "and-foundation-scholarships",
+      "name": "Academy of Nutrition and Dietetics Foundation scholarships",
+      "type": "scholarship",
+      "scope": "national",
+      "paths": [
+        "registered-dietitian"
+      ],
+      "majors": [
+        "nutritional-sciences",
+        "exercise-science",
+        "public-health"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "scholarship",
+      "season": "spring",
+      "typicalDeadline": "opens in February",
+      "summary": "One application covers all Academy Foundation scholarships for dietetics students and interns; many favor Academy members, and some are open to nonmembers.",
+      "url": "https://www.eatrightpro.org/membership/student-member-center/scholarships-and-%EF%AC%81nancial-aid",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-healthy-dining-team",
+      "name": "Rutgers Healthy Dining Team",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "registered-dietitian"
+      ],
+      "majors": [
+        "nutritional-sciences",
+        "exercise-science",
+        "public-health"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student nutrition ambassadors run by Rutgers Dining with the Institute for Food, Nutrition and Health; they run dining-hall nutrition booths, write newsletters and help with research.",
+      "url": "https://success.rutgers.edu/resource/healthy-dining-team",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://success.rutgers.edu/resources?keys=Healthy%20Dining%20Team"
+      },
+      "tags": []
+    }
+  ]
+}

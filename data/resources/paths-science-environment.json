@@ -1,0 +1,2018 @@
+{
+  "_about": "Resources for the career paths in science, food, and environment, added in phase 5 (docs/EXPANSION_PLAN.md). Resources with `paths` show only to students on those paths.",
+  "resources": [
+    {
+      "id": "ift-student-membership",
+      "name": "IFT student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "biochemistry",
+        "chemistry",
+        "agriculture-food-systems",
+        "biotechnology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership in the Institute of Food Technologists ($50 a year, plus any section dues) with automatic IFTSA membership, the IFT Member Connect directory, and discounted IFT FIRST passes.",
+      "url": "https://www.ift.org/membership/membership-types/student",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/ift-membership/membership-types/student"
+      },
+      "tags": []
+    },
+    {
+      "id": "iftsa-smart-snacks-for-kids",
+      "name": "IFTSA Smart Snacks for Kids Product Development Competition",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "biochemistry",
+        "chemistry",
+        "agriculture-food-systems",
+        "biotechnology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "spring",
+      "typicalDeadline": "February 1 (preliminary)",
+      "summary": "Student teams develop a snack for kids or teens that meets USDA Smart Snacks rules; finalists present at IFT FIRST in July.",
+      "url": "https://www.ift.org/community/students/competitions-and-awards/smart-snacks-for-kids",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/smart-snacks-for-kids-product-development-competition"
+      },
+      "tags": []
+    },
+    {
+      "id": "iftsa-developing-solutions",
+      "name": "IFTSA Developing Solutions for Developing Countries Competition",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "biochemistry",
+        "chemistry",
+        "agriculture-food-systems",
+        "biotechnology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "spring",
+      "typicalDeadline": "February 1 (preliminary)",
+      "summary": "Student teams design a nutritious, affordable food product for a developing region; 2026-27 theme is indigenous, locally sourced foods.",
+      "url": "https://www.ift.org/community/students/competitions-and-awards/developing-solutions-developing-countries",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/developing-solutions-for-developing-countries-product-development-competition"
+      },
+      "tags": []
+    },
+    {
+      "id": "iftsa-undergraduate-research-competition",
+      "name": "IFTSA Undergraduate Research Competition",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "biochemistry",
+        "chemistry",
+        "agriculture-food-systems",
+        "biotechnology"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "spring",
+      "typicalDeadline": "April 15",
+      "summary": "Undergraduate IFT student members submit their food science research; finalists present at IFT FIRST in July.",
+      "url": "https://www.ift.org/community/students/competitions-and-awards/undergraduate-research-competitions",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/undergraduate-research-competition"
+      },
+      "tags": []
+    },
+    {
+      "id": "ift-first",
+      "name": "IFT FIRST Annual Event and Expo",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "biochemistry",
+        "chemistry",
+        "agriculture-food-systems",
+        "biotechnology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "The yearly food science meeting and expo in Chicago (July 11-14, 2027); IFT student members register at a student rate ($135 in recent years) and IFTSA competition finals run there.",
+      "url": "https://www.ift.org/ift-first-event/attend/for-students/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "ift-career-center",
+      "name": "IFT Career Center",
+      "type": "job_board",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "biochemistry",
+        "chemistry",
+        "agriculture-food-systems",
+        "biotechnology"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Institute of Food Technologists job board with food science openings from entry level up: product development, quality, sensory, technical sales.",
+      "url": "https://www.ift.org/career-development/job-postings",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ift.org/advance-your-career/find-a-job"
+      },
+      "tags": []
+    },
+    {
+      "id": "iafp-student-membership",
+      "name": "IAFP student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "biochemistry",
+        "chemistry",
+        "agriculture-food-systems",
+        "biotechnology",
+        "public-health"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership in the International Association for Food Protection (about $40 a year in the U.S.), with a Student Professional Development Group.",
+      "url": "https://www.foodprotection.org/get-involved/students/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rca-student-membership",
+      "name": "Research Chefs Association student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "agriculture-food-systems"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership ($35 a year) for food science and culinary students; members can join the annual student Culinology competition and apply for conference stipends.",
+      "url": "https://culinology.memberclicks.net/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "mondelez-taste-the-future",
+      "name": "Mondelez Taste The Future early careers program (R&D internships)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "biochemistry",
+        "chemistry",
+        "agriculture-food-systems",
+        "biotechnology",
+        "chemical-engineering"
+      ],
+      "years": [
+        3
+      ],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "early fall (rolling through February)",
+      "summary": "Paid 12-week summer internships, including R&D in food science and chemical engineering, mostly at the East Hanover, NJ office; applications open in September.",
+      "url": "https://www.mondelezinternational.com/United-States/Early-Careers/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "campbells-internships",
+      "name": "Campbell's Company internships",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "biochemistry",
+        "chemistry",
+        "agriculture-food-systems",
+        "biotechnology",
+        "supply-chain"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall",
+      "summary": "Paid summer internships (many 12 weeks) at the Camden, NJ headquarters and US plants, in areas like supply chain, finance, brand management and communications.",
+      "url": "https://careers.thecampbellscompany.com/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "pepsico-students",
+      "name": "PepsiCo internships and programs for students",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "food-science-industry"
+      ],
+      "majors": [
+        "food-science",
+        "nutritional-sciences",
+        "biochemistry",
+        "chemistry",
+        "agriculture-food-systems",
+        "biotechnology",
+        "chemical-engineering",
+        "packaging-engineering"
+      ],
+      "years": [
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall",
+      "summary": "PepsiCo's student page for paid summer internships, including R&D in food science, packaging, product development, quality and sensory.",
+      "url": "https://apply.pepsicojobs.com/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.pepsicojobs.com/students"
+      },
+      "tags": []
+    },
+    {
+      "id": "agcareers",
+      "name": "AgCareers.com",
+      "type": "job_board",
+      "scope": "national",
+      "paths": [
+        "agriculture-agribusiness",
+        "food-science-industry"
+      ],
+      "majors": [
+        "agriculture-food-systems",
+        "plant-science",
+        "animal-science",
+        "environmental-sciences",
+        "food-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Job board for agriculture, food and natural resources jobs, with an internship search tool and career guides.",
+      "url": "https://www.agcareers.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "attra-farm-internships",
+      "name": "ATTRA sustainable farming internships and apprenticeships",
+      "type": "directory",
+      "scope": "national",
+      "paths": [
+        "agriculture-agribusiness"
+      ],
+      "majors": [
+        "agriculture-food-systems",
+        "plant-science",
+        "animal-science",
+        "environmental-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Free searchable list of farm internships and apprenticeships run by NCAT; new postings go up on weekday mornings, from summer stints to season-long jobs.",
+      "url": "https://attra.ncat.org/internship-list",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ncat.org/sustainable-agriculture/attra/"
+      },
+      "tags": []
+    },
+    {
+      "id": "sases-student-membership",
+      "name": "Students of Agronomy, Soils, and Environmental Sciences (SASES)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "agriculture-agribusiness",
+        "environmental-consulting"
+      ],
+      "majors": [
+        "plant-science",
+        "agriculture-food-systems",
+        "environmental-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Undergraduate program of the agronomy, crop and soil science societies: student membership (about $30 a year for one society), scholarships, and a student meeting at the annual conference.",
+      "url": "https://www.sciencesocieties.org/undergrads",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "gcsaa-student-membership",
+      "name": "GCSAA student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "agriculture-agribusiness"
+      ],
+      "majors": [
+        "plant-science",
+        "agriculture-food-systems"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free student membership (sponsored by John Deere) in the Golf Course Superintendents Association for turfgrass students, with its member network and scholarships.",
+      "url": "https://www.gcsaa.org/career/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "asas-student-membership",
+      "name": "American Society of Animal Science student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "agriculture-agribusiness"
+      ],
+      "majors": [
+        "animal-science",
+        "agriculture-food-systems"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": null,
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Undergraduate membership in the animal science society, with Journal of Animal Science access and the undergraduate scholar recognition program.",
+      "url": "https://www.asas.org/services/student-resources",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "ashs-student-membership",
+      "name": "American Society for Horticultural Science student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "agriculture-agribusiness"
+      ],
+      "majors": [
+        "plant-science",
+        "agriculture-food-systems"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Horticulture society membership, free for your whole undergraduate career, with free registration for its annual conference (student poster sessions and contests).",
+      "url": "https://ashs.org/page/ASHSStudents",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "bayer-internships",
+      "name": "Bayer internships (Crop Science)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "agriculture-agribusiness"
+      ],
+      "majors": [
+        "agriculture-food-systems",
+        "plant-science",
+        "animal-science",
+        "environmental-sciences",
+        "biological-sciences"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall to early spring",
+      "summary": "Paid 12-week summer internships, including crop science roles in seed production, field research, regulatory science and sales.",
+      "url": "https://www.bayer.com/en/us/bayer-internship-experience",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "corteva-internships",
+      "name": "Corteva Agriscience internships",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "agriculture-agribusiness"
+      ],
+      "majors": [
+        "agriculture-food-systems",
+        "plant-science",
+        "animal-science",
+        "environmental-sciences",
+        "biological-sciences",
+        "chemistry"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "November to February",
+      "summary": "Paid summer internships up to three months in R&D, field research and production agronomy, for students with at least two years of college done.",
+      "url": "https://careers.corteva.com/other-opportunities/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "njas-farmers-against-hunger",
+      "name": "Farmers Against Hunger gleaning volunteers (NJ Agricultural Society)",
+      "type": "volunteer",
+      "scope": "new_jersey",
+      "paths": [
+        "agriculture-agribusiness"
+      ],
+      "majors": [
+        "agriculture-food-systems",
+        "plant-science",
+        "animal-science",
+        "environmental-sciences",
+        "nutritional-sciences",
+        "food-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Volunteer to pick surplus crops on New Jersey farms for food banks; sign up through the POINT app to get notices, busiest in summer and NJ Gleaning Week in late September.",
+      "url": "https://www.njagsociety.org/volunteer-calendar.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nrcs-pathways",
+      "name": "USDA NRCS Pathways internships",
+      "type": "federal_program",
+      "scope": "national",
+      "paths": [
+        "agriculture-agribusiness",
+        "environmental-consulting",
+        "conservation-natural-resources"
+      ],
+      "majors": [
+        "agriculture-food-systems",
+        "plant-science",
+        "animal-science",
+        "environmental-sciences",
+        "environmental-studies",
+        "biological-sciences"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "us-citizen"
+      ],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Paid federal student-trainee jobs in soil, water and plant conservation with USDA's Natural Resources Conservation Service, posted on USAJOBS.",
+      "url": "https://www.usda.gov/sites/default/files/guidance-documents/NRCS.Pathways-Program-Fact-Sheet.pdf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "epa-internships",
+      "name": "EPA student internships",
+      "type": "federal_program",
+      "scope": "national",
+      "paths": [
+        "environmental-consulting",
+        "conservation-natural-resources"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "plant-science",
+        "biological-sciences",
+        "public-health"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Paid EPA Pathways internships posted on USAJOBS, plus unpaid volunteer internships that EPA offices post; few paid student postings appeared in 2026.",
+      "url": "https://www.epa.gov/careers/internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.epa.gov/careers/students"
+      },
+      "tags": []
+    },
+    {
+      "id": "nj-watershed-ambassadors",
+      "name": "AmeriCorps New Jersey Watershed Ambassadors Program",
+      "type": "service_program",
+      "scope": "new_jersey",
+      "paths": [
+        "environmental-consulting",
+        "conservation-natural-resources"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "plant-science",
+        "biological-sciences"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "early July (service starts in September)",
+      "summary": "10-month AmeriCorps term with NJDEP doing stream monitoring and watershed education; stipend up to $25,000 plus an education award. Needs a bachelor's degree, so fits graduating seniors.",
+      "url": "https://www.nj.gov/dep/wms/bears/americorps.htm",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "awma-student-membership",
+      "name": "Air & Waste Management Association student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "environmental-consulting"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "plant-science",
+        "biological-sciences",
+        "chemical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Discounted student membership in the air quality and waste management society (a fee applies): about 50 student chapters, a job bank, scholarships and conference discounts.",
+      "url": "https://www.awma.org/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "wef-student-membership",
+      "name": "Water Environment Federation student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "environmental-consulting"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "plant-science",
+        "biological-sciences",
+        "civil-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership in the water quality society ($22 a year, plus any local association dues), with its Students and Young Professionals community, career center and conference discounts.",
+      "url": "https://www.wef.org/membership--community/membership-center/academic-memberships/student-membership/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.wef.org/community/student-membership/"
+      },
+      "tags": []
+    },
+    {
+      "id": "langan-internships",
+      "name": "Langan internships and co-ops",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "environmental-consulting"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "plant-science",
+        "biological-sciences",
+        "civil-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall to winter",
+      "summary": "Paid summer internships and co-ops at an engineering and environmental firm based in Parsippany, NJ, including environmental site assessment, natural resources and GIS roles.",
+      "url": "https://careers.langan.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "conservation-job-board",
+      "name": "Conservation Job Board",
+      "type": "job_board",
+      "scope": "national",
+      "paths": [
+        "environmental-consulting",
+        "conservation-natural-resources"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "plant-science",
+        "biological-sciences",
+        "animal-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Job board for conservation work, including many paid seasonal field technician jobs in wildlife, botany, fisheries and ecology.",
+      "url": "https://www.conservationjobboard.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "njdep-spark-internships",
+      "name": "NJDEP Spark internships",
+      "type": "internship",
+      "scope": "new_jersey",
+      "paths": [
+        "environmental-consulting",
+        "conservation-natural-resources"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "plant-science",
+        "biological-sciences"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "academic-year",
+      "typicalDeadline": "July for the fall cycle (July 22 in 2026); other terms vary",
+      "summary": "Paid NJ Department of Environmental Protection internships (about $18-23 an hour) in areas like wetlands fieldwork, water regulation and GIS; apply to each posting.",
+      "url": "https://njdepartmentofenvironmentalprotection.applytojob.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "aecom-early-careers",
+      "name": "AECOM graduate and early careers (Americas)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "environmental-consulting"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "plant-science",
+        "biological-sciences",
+        "civil-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall",
+      "summary": "AECOM's internships and graduate jobs in the Americas, including environmental science interns; many roles open in the fall.",
+      "url": "https://aecom.com/careers/graduate-and-early-careers/americas",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://aecom.com/careers/graduates-and-early-careers/americas/"
+      },
+      "tags": []
+    },
+    {
+      "id": "wsp-internships",
+      "name": "WSP internship and early career program",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "environmental-consulting"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "chemistry",
+        "plant-science",
+        "biological-sciences",
+        "civil-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall",
+      "summary": "12-week summer internships for U.S. undergraduates and grad students at an engineering and environmental consulting firm; apply early, roles fill fast.",
+      "url": "https://www.wsp.com/en-us/careers/internship-and-early-career",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-surf-summer-research",
+      "name": "SURF summer research fellowship (Rutgers pharmacy and environmental health sciences)",
+      "type": "research_program",
+      "scope": "national",
+      "paths": [
+        "pharma-industry"
+      ],
+      "majors": [
+        "pharmacy",
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "biomedical-engineering",
+        "chemical-engineering",
+        "public-health",
+        "environmental-sciences",
+        "biotechnology"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "February 1",
+      "summary": "Ten-week paid summer lab program at Rutgers in pharmacology, toxicology, pharmaceutics and related areas; no prior research needed, with career workshops and a pharma site visit.",
+      "url": "https://surf.rutgers.edu/overview/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "abrcms",
+      "name": "ABRCMS (Annual Biomedical Research Conference for Minoritized Scientists)",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "research-phd"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biomedical-engineering",
+        "computer-science",
+        "neuroscience-behavior",
+        "biochemistry",
+        "chemistry",
+        "physics",
+        "mathematics",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "cell-biology-neuroscience",
+        "environmental-sciences",
+        "marine-sciences",
+        "statistics",
+        "chemical-engineering",
+        "mechanical-engineering",
+        "civil-engineering",
+        "electrical-computer-engineering",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "mid-September (abstracts and travel awards)",
+      "summary": "Large yearly biomedical research conference where undergraduates present posters; first-time student presenters can apply for a travel award.",
+      "url": "https://abrcms.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "ncur",
+      "name": "National Conference on Undergraduate Research (NCUR)",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "research-phd"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "early December (abstracts)",
+      "summary": "Council on Undergraduate Research's yearly conference where undergraduates in any field present research or creative work; 2027 is April 12-14 in Grand Rapids, MI.",
+      "url": "https://ncur.secure-platform.com/2027/page/abstract-guidelines",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "henry-rutgers-scholar-award",
+      "name": "Henry Rutgers Scholar Award",
+      "type": "scholarship",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "research-phd"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "biomedical-engineering",
+        "computer-science",
+        "economics",
+        "neuroscience-behavior",
+        "biochemistry",
+        "chemistry",
+        "physics",
+        "mathematics",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "cell-biology-neuroscience",
+        "environmental-sciences",
+        "marine-sciences",
+        "statistics",
+        "sociology",
+        "anthropology",
+        "history",
+        "philosophy"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "spring",
+      "typicalDeadline": "mid-April (department nominations)",
+      "summary": "SAS award of $1,000 for top senior honors theses; departments nominate thesis students who presented their research at Aresty, a department event, or a conference.",
+      "url": "https://sasoue.rutgers.edu/resources/student-awards",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "douglass-super",
+      "name": "Douglass Project SUPER (Introduction to Scientific Research and summer research)",
+      "type": "research_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "research-phd"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biomedical-engineering",
+        "computer-science",
+        "neuroscience-behavior",
+        "biochemistry",
+        "chemistry",
+        "physics",
+        "mathematics",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "cell-biology-neuroscience",
+        "environmental-sciences",
+        "marine-sciences",
+        "statistics",
+        "chemical-engineering",
+        "mechanical-engineering",
+        "civil-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "fall",
+      "typicalDeadline": "mid-October (Introduction to Scientific Research course application)",
+      "summary": "For Douglass STEM students: a spring Introduction to Scientific Research course, then a 10-week summer project with a faculty mentor, a $3,000 stipend and a symposium.",
+      "url": "https://www.douglass.rutgers.edu/wise",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "btaa-srop",
+      "name": "Big Ten Academic Alliance Summer Research Opportunities Program (SROP)",
+      "type": "research_program",
+      "scope": "national",
+      "paths": [
+        "research-phd"
+      ],
+      "majors": [
+        "biological-sciences",
+        "psychology",
+        "biomedical-engineering",
+        "computer-science",
+        "economics",
+        "neuroscience-behavior",
+        "biochemistry",
+        "chemistry",
+        "physics",
+        "mathematics",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "cell-biology-neuroscience",
+        "environmental-sciences",
+        "marine-sciences",
+        "statistics",
+        "sociology",
+        "anthropology",
+        "history",
+        "philosophy"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
+      "interests": [],
+      "pay": "stipend",
+      "season": "summer",
+      "typicalDeadline": "early February (BTAA common application; Feb. 10 at several campuses)",
+      "summary": "Eight-to-ten-week paid summer research at Big Ten universities (including Rutgers) for students considering a PhD; most campuses ask for a 3.0 GPA.",
+      "url": "https://www.btaa.org/students/srop/campus-profiles",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://btaa.org/resources-for/students/srop/campus-profiles"
+      },
+      "tags": []
+    },
+    {
+      "id": "dia-student-membership",
+      "name": "DIA (Drug Information Association) student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "pharma-industry",
+        "clinical-research"
+      ],
+      "majors": [
+        "pharmacy",
+        "biological-sciences",
+        "biomedical-engineering",
+        "biochemistry",
+        "biotechnology",
+        "chemical-engineering",
+        "chemistry",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "supply-chain",
+        "public-health",
+        "psychology",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "nutritional-sciences",
+        "exercise-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Reduced-rate student membership in the drug development society, with mentoring, a student case competition, CV review and webinars.",
+      "url": "https://diaglobal.org/en/get-involved/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "raps-student-membership",
+      "name": "RAPS student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "pharma-industry"
+      ],
+      "majors": [
+        "pharmacy",
+        "biological-sciences",
+        "biomedical-engineering",
+        "biochemistry",
+        "biotechnology",
+        "chemical-engineering",
+        "chemistry",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "supply-chain"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership ($50 a year) in the Regulatory Affairs Professionals Society for full-time students, with its journal and forum of regulatory professionals.",
+      "url": "https://www.raps.org/connect-engage/membership/student-recent-graduate-membership.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "pfizer-futures",
+      "name": "Pfizer Futures summer internship",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "pharma-industry"
+      ],
+      "majors": [
+        "pharmacy",
+        "biological-sciences",
+        "biomedical-engineering",
+        "biochemistry",
+        "biotechnology",
+        "chemical-engineering",
+        "chemistry",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "supply-chain",
+        "finance",
+        "marketing"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall (applications open in fall; reviewed on a rolling basis)",
+      "summary": "Paid 10-12 week summer internship for full-time undergraduates 18+ with U.S. work authorization; no industry experience needed. Applications open each fall.",
+      "url": "https://www.pfizer.com/en/about/careers/pfizer-futures",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "sanofi-us-early-careers",
+      "name": "Sanofi US internships and co-ops",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "pharma-industry",
+        "clinical-research"
+      ],
+      "majors": [
+        "pharmacy",
+        "biological-sciences",
+        "biomedical-engineering",
+        "biochemistry",
+        "biotechnology",
+        "chemical-engineering",
+        "chemistry",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "supply-chain"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall",
+      "summary": "Summer internships and six-month co-ops, many at the Morristown, NJ site, in research, clinical operations, biostatistics, manufacturing and commercial roles.",
+      "url": "https://jobs.sanofi.com/en/usa-early-careers",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "novartis-student-internships",
+      "name": "Novartis US student internships",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "pharma-industry"
+      ],
+      "majors": [
+        "pharmacy",
+        "biological-sciences",
+        "biomedical-engineering",
+        "biochemistry",
+        "biotechnology",
+        "chemical-engineering",
+        "chemistry",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "supply-chain",
+        "finance",
+        "marketing",
+        "statistics"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall to February",
+      "summary": "10-week summer internships for U.S. university students, mostly in East Hanover, NJ, across R&D, data science, finance and sales; many close in January or February.",
+      "url": "https://www.novartis.com/careers/early-careers/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "regeneron-internships",
+      "name": "Regeneron summer internships",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "pharma-industry"
+      ],
+      "majors": [
+        "pharmacy",
+        "biological-sciences",
+        "biomedical-engineering",
+        "biochemistry",
+        "biotechnology",
+        "chemical-engineering",
+        "chemistry",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "supply-chain"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall (2027 roles posted from October)",
+      "summary": "Paid full-time (40 hours a week) summer internships at Regeneron's New York sites, including Tarrytown and Rensselaer, for undergraduate and graduate students; co-ops too.",
+      "url": "https://careers.regeneron.com/entry-careers",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "socra-membership",
+      "name": "SOCRA membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "clinical-research"
+      ],
+      "majors": [
+        "biological-sciences",
+        "public-health",
+        "psychology",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "nutritional-sciences",
+        "genetics",
+        "exercise-science"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Membership ($75 a year) in the Society of Clinical Research Associates, which runs the CCRP exam and a yearly clinical research conference.",
+      "url": "https://www.socra.org/membership/applications-and-renewals/apply-for-new-membership/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "iqvia-internships",
+      "name": "IQVIA internship program",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "clinical-research",
+        "pharma-industry"
+      ],
+      "majors": [
+        "biological-sciences",
+        "public-health",
+        "psychology",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "nutritional-sciences",
+        "genetics",
+        "exercise-science",
+        "statistics",
+        "computer-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Internships at a large clinical research organization, mostly May to August with some spring and fall roles, in clinical operations, analytics and more.",
+      "url": "https://jobs.iqvia.com/en/internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "tws-student-travel-grants",
+      "name": "The Wildlife Society student travel grants",
+      "type": "grant",
+      "scope": "national",
+      "paths": [
+        "conservation-natural-resources"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "marine-sciences",
+        "biological-sciences",
+        "animal-science",
+        "environmental-studies",
+        "plant-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "grant",
+      "season": "summer",
+      "typicalDeadline": "early July",
+      "summary": "Travel grants (up to $500 plus free registration) for student and recent-graduate TWS members presenting at the TWS Annual Conference; working groups offer more.",
+      "url": "https://wildlife.org/travel-grants/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "scb-student-membership",
+      "name": "Society for Conservation Biology student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "conservation-natural-resources"
+      ],
+      "majors": [
+        "environmental-sciences",
+        "marine-sciences",
+        "biological-sciences",
+        "animal-science",
+        "environmental-studies",
+        "plant-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership (dues set by income) in the conservation biology society, with local chapters and student awards and events at its ICCB congress.",
+      "url": "https://conbio.org/membership/about-scb-membership/individual-membership",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    }
+  ]
+}

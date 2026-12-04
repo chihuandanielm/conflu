@@ -8,6 +8,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const vocab = JSON.parse(readFileSync(join(root, "data/vocab.json"), "utf8"));
 const majors = JSON.parse(readFileSync(join(root, "data/majors.json"), "utf8")).majors;
 const majorIds = new Set(majors.map((m) => m.id));
+const pathIds = new Set(JSON.parse(readFileSync(join(root, "data/tracks.json"), "utf8")).tracks.map((t) => t.id).filter((id) => id !== "exploring"));
 const campusIds = JSON.parse(readFileSync(join(root, "data/campuses.json"), "utf8")).campuses.map((c) => c.id);
 const errors = [];
 const seen = new Map();
@@ -39,6 +40,7 @@ for (const file of readdirSync(resDir).filter((f) => f.endsWith(".json"))) {
     } else if (r.campuses) errors.push(`${at}: only Rutgers resources carry campuses`);
     if (r.applyUrl && !/^https:\/\//.test(r.applyUrl)) errors.push(`${at}: applyUrl must start with https://`);
     if (!vocab.verificationStates.includes(r.verification?.state)) errors.push(`${at}: unknown verification state "${r.verification?.state}"`);
+    if (r.paths !== undefined && (!Array.isArray(r.paths) || !r.paths.length || r.paths.some((p) => !pathIds.has(p)))) errors.push(`${at}: paths must be a non-empty list of path ids`);
     if (!Array.isArray(r.majors) || r.majors.length === 0) errors.push(`${at}: majors must be a non-empty array`);
     for (const m of r.majors || []) if (m !== "all" && !majorIds.has(m)) errors.push(`${at}: unknown major "${m}"`);
     for (const t of r.identity || []) if (!vocab.identity.includes(t)) errors.push(`${at}: unknown identity tag "${t}"`);

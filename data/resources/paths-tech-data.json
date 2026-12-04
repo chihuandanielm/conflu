@@ -1,0 +1,2028 @@
+{
+  "_about": "Resources for the career paths in technology and data, added in phase 5 (docs/EXPANSION_PLAN.md). Resources with `paths` show only to students on those paths.",
+  "resources": [
+    {
+      "id": "pcep-python-cert",
+      "name": "Python Institute PCEP (Certified Entry-Level Python Programmer)",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "ai-ml-engineering",
+        "cybersecurity",
+        "data-analytics",
+        "it-infrastructure-cloud",
+        "software-engineering"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Entry-level Python exam (data types, loops, functions, collections) with no prerequisites and a credential that does not expire; the exam voucher costs $69.",
+      "url": "https://pythoninstitute.org/pcep",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "google-data-analytics-cert",
+      "name": "Google Data Analytics Certificate",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "data-analytics"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Google's entry data analytics certificate on Coursera, self-paced; about $49 a month after a 7-day trial, with financial aid available through Coursera.",
+      "url": "https://grow.google/certificates/data-analytics/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "google-advanced-data-analytics-cert",
+      "name": "Google Advanced Data Analytics Certificate",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "data-analytics",
+        "ai-ml-engineering"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Follow-on Google certificate in Python, Jupyter, statistics, regression and machine learning basics; US$49 a month on Coursera after a 7-day free trial.",
+      "url": "https://grow.google/certificates/advanced-data-analytics/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "microsoft-pl300-power-bi",
+      "name": "Microsoft Certified: Power BI Data Analyst Associate (PL-300)",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "data-analytics"
+      ],
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "economics",
+        "mathematics",
+        "information-technology",
+        "finance",
+        "supply-chain",
+        "marketing",
+        "information-systems"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Microsoft's Power BI certification: prepare, model and visualize data and build reports. Free practice assessment on Microsoft Learn; a fee applies for the exam.",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/"
+      },
+      "tags": []
+    },
+    {
+      "id": "tableau-student-certification",
+      "name": "Tableau certification for students (Desktop Specialist discount)",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "data-analytics"
+      ],
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "economics",
+        "mathematics",
+        "information-technology",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "information-systems",
+        "public-health"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Students in the free Tableau for Students program get 20% off the Tableau Desktop Specialist exam fee.",
+      "url": "https://www.tableau.com/academic/student-certification",
+      "applyUrl": null,
+      "contact": {
+        "how": "Verify through Tableau for Students first, then email tft@tableau.com for the discount."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-deloitte-data-analytics",
+      "name": "Deloitte Data Analytics Job Simulation (Forage)",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "data-analytics"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Deloitte simulation (1-2 hours): build a Tableau dashboard from a client's data and do an Excel analysis.",
+      "url": "https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-tata-data-visualisation",
+      "name": "Tata Data Visualisation: Empowering Business with Effective Insights (Forage)",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "data-analytics"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Tata simulation: as a data intern, turn raw business data into charts and a short story for executives.",
+      "url": "https://www.theforage.com/simulations/tata/data-visualisation-p5xo",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-quantium-data-analytics",
+      "name": "Quantium Data Analytics Job Simulation (Forage)",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "data-analytics"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Quantium simulation, 3 tasks over about 4-5 hours, analyzing retail transaction and customer data; one of the harder Forage sims.",
+      "url": "https://www.theforage.com/simulations/quantium/data-analytics-rqkb",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "wids-datathon",
+      "name": "WiDS Worldwide Datathon",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "data-analytics",
+        "ai-ml-engineering"
+      ],
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "economics",
+        "mathematics",
+        "information-technology",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "Women in Data Science's yearly datathon on Kaggle; teams must be at least half women. It usually runs late January to late April, with a University Edition through June. 2027 topic: water.",
+      "url": "https://www.widsworldwide.org/learn/datathon/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "asa-datafest",
+      "name": "ASA DataFest",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "data-analytics",
+        "ai-ml-engineering"
+      ],
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "economics",
+        "mathematics",
+        "information-technology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "register with a host college in early spring; events run late March to early May",
+      "summary": "Weekend data analysis competition in spring at participating colleges: teams get one large real dataset and present findings to judges.",
+      "url": "https://ww2.amstat.org/education/datafest/participants.cfm",
+      "applyUrl": null,
+      "contact": {
+        "how": "Find a host near you on the participants page (Penn State, Duke and others hosted in 2026) and register through that host."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "drivendata-competitions",
+      "name": "DrivenData competitions",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "data-analytics",
+        "ai-ml-engineering"
+      ],
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "economics",
+        "mathematics",
+        "information-technology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "prize",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Online machine learning competitions on social-impact problems (health, conservation, disaster response); winning code is shared openly.",
+      "url": "https://www.drivendata.org/competitions/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "asa-student-membership",
+      "name": "American Statistical Association (ASA) student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "data-analytics"
+      ],
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "economics",
+        "mathematics",
+        "information-technology",
+        "psychology",
+        "public-health"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The national statistics society; student membership is $30 a year, and student chapter presidents get it free.",
+      "url": "https://www.amstat.org/ASA/Membership/Become-a-Member.aspx",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.amstat.org/membership/become-a-member"
+      },
+      "tags": []
+    },
+    {
+      "id": "asac-ru",
+      "name": "American Statistical Association Chapter at Rutgers (ASAC-RU)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "data-analytics"
+      ],
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "economics",
+        "mathematics",
+        "information-technology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student statistics and data science club; runs resume and LinkedIn workshops, a graduate research panel and socials.",
+      "url": "https://stat.rutgers.edu/resources/student-clubs/student-clubs/855-asac-ru",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-data-science-society",
+      "name": "Data Science Society at Rutgers (RBS)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "data-analytics"
+      ],
+      "majors": [
+        "business-analytics-it",
+        "data-science",
+        "computer-science",
+        "economics",
+        "finance",
+        "statistics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers Business School student club for data science careers, open to all majors; runs workshops and an alumni speaker series.",
+      "url": "https://rutgersdss.carrd.co/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the sign-up form on the club's page."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "bls-ooh-data-scientists",
+      "name": "BLS Occupational Outlook: Data Scientists",
+      "type": "guide",
+      "scope": "national",
+      "paths": [
+        "data-analytics",
+        "ai-ml-engineering"
+      ],
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "economics",
+        "mathematics",
+        "information-technology"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Federal pay and job outlook for data scientists: median pay was $120,230 in May 2025; use it as a floor when weighing offers.",
+      "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "census-pathways-internship",
+      "name": "U.S. Census Bureau Pathways Internship Program",
+      "type": "federal_program",
+      "scope": "national",
+      "paths": [
+        "data-analytics"
+      ],
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "economics",
+        "mathematics",
+        "information-technology",
+        "sociology",
+        "public-health"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "us-citizen"
+      ],
+      "interests": [],
+      "pay": "paid",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Paid federal internships at the Census Bureau, including statistics and data work; U.S. citizens 18+ enrolled at least half time with a 3.0 GPA. Openings post on USAJOBS.",
+      "url": "https://www.census.gov/about/census-careers/jobs/internships-fellowships/pathways-internship.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nsa-student-programs",
+      "name": "NSA student programs and internships",
+      "type": "federal_program",
+      "scope": "national",
+      "paths": [
+        "cybersecurity",
+        "data-analytics"
+      ],
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "electrical-computer-engineering",
+        "information-systems",
+        "business-analytics-it",
+        "mathematics",
+        "data-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "us-citizen"
+      ],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Paid NSA internships, co-ops and scholarships for students in computer science, cybersecurity, math and data science; U.S. citizens only, with a security clearance.",
+      "url": "https://www.nsa.gov/Careers/Student-Programs",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-security-club",
+      "name": "Rutgers Security Club (RUSEC)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "cybersecurity"
+      ],
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "electrical-computer-engineering",
+        "information-systems",
+        "business-analytics-it"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student cybersecurity club in New Brunswick that meets weekly, gives talks, and fields teams in cyber defense competitions such as MACCDC.",
+      "url": "https://rusec.github.io/about",
+      "applyUrl": null,
+      "contact": {
+        "how": "See the CS department's student organizations page for the club's mailing list and meeting time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.rusec.club/about"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-ai-club",
+      "name": "Rutgers Artificial Intelligence Club (RUAI)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "ai-ml-engineering"
+      ],
+      "majors": [
+        "computer-science",
+        "data-science",
+        "mathematics",
+        "statistics",
+        "electrical-computer-engineering",
+        "cognitive-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student-led club on recent advances in AI, listed by the Rutgers CS department.",
+      "url": "https://rutgers.campuslabs.com/engage/organization/ruai",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "ixda",
+      "name": "Interaction Design Association (IxDA)",
+      "type": "professional_org",
+      "scope": "international",
+      "paths": [
+        "ux-design"
+      ],
+      "majors": [
+        "information-technology",
+        "psychology",
+        "communication",
+        "marketing",
+        "computer-science",
+        "cognitive-science",
+        "graphic-design",
+        "digital-studies",
+        "anthropology",
+        "sociology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Global interaction design community with free membership; join a local group, the online community, or its yearly Interaction conference.",
+      "url": "https://ixda.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "google-ux-design-cert",
+      "name": "Google UX Design Certificate",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "ux-design"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Google's self-paced UX certificate on Coursera: research, wireframes, and prototypes in Figma, ending in portfolio projects. About $49 a month after a 7-day trial; financial aid available.",
+      "url": "https://grow.google/certificates/ux-design/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "acm-chi-conference",
+      "name": "ACM CHI Conference on Human Factors in Computing Systems",
+      "type": "conference",
+      "scope": "international",
+      "paths": [
+        "ux-design"
+      ],
+      "majors": [
+        "information-technology",
+        "psychology",
+        "communication",
+        "marketing",
+        "computer-science",
+        "cognitive-science",
+        "graphic-design",
+        "digital-studies",
+        "anthropology",
+        "sociology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "late January (Student Research Competition)",
+      "summary": "The main research conference for human-computer interaction (registration fee, with student rates); students can enter its Student Research Competition (CHI 2027 deadline Jan. 21, 2027).",
+      "url": "https://chi2027.acm.org/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "uxpa-mentorship",
+      "name": "UXPA International Mentorship Program",
+      "type": "program",
+      "scope": "international",
+      "paths": [
+        "ux-design"
+      ],
+      "majors": [
+        "information-technology",
+        "psychology",
+        "communication",
+        "marketing",
+        "computer-science",
+        "cognitive-science",
+        "graphic-design",
+        "digital-studies",
+        "anthropology",
+        "sociology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "UXPA pairs mentees with working UX professionals for a set cohort (spring 2026 ran March to May); you must be a UXPA member, which has a fee.",
+      "url": "https://uxpa.org/mentorship",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "uxpa-nj-chapter",
+      "name": "UXPA New Jersey chapter events",
+      "type": "event",
+      "scope": "new_jersey",
+      "paths": [
+        "ux-design"
+      ],
+      "majors": [
+        "information-technology",
+        "psychology",
+        "communication",
+        "marketing",
+        "computer-science",
+        "cognitive-science",
+        "graphic-design",
+        "digital-studies",
+        "anthropology",
+        "sociology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "NJ chapter of the UX Professionals Association; runs design slams, portfolio classes and networking nights, several co-hosted with Rutgers MBS.",
+      "url": "https://www.meetup.com/user-experience-professionals-association-uxpa-nj-chapter/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Join the Meetup group to get event notices."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-bp-digital-design-ux",
+      "name": "bp Digital Design & UX Job Simulation (Forage)",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "ux-design"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced bp simulation of its Digital Design & UX team's work, including designing an app for electric vehicle drivers.",
+      "url": "https://www.theforage.com/simulations/bp/digital-design-ux-busf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-bcg-experience-design",
+      "name": "BCG Strategic & Experience Design Job Simulation (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "ux-design"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced BCG X simulation (about 5-6 hours) on human-centered design: research and design a new product for a banking client.",
+      "url": "https://www.theforage.com/simulations/bcg/strategic-experience-design-pgmq",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-accenture-product-design",
+      "name": "Accenture Product Design Job Simulation (Forage)",
+      "type": "program",
+      "scope": "national",
+      "paths": [
+        "ux-design"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Accenture simulation applying UI/UX design thinking to a client project.",
+      "url": "https://www.theforage.com/simulations/accenture-nam/product-design-uf2m",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "jpmc-design-dev-summer",
+      "name": "JPMorganChase Design & Development Summer program",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "ux-design"
+      ],
+      "majors": [
+        "information-technology",
+        "psychology",
+        "communication",
+        "marketing",
+        "computer-science",
+        "cognitive-science",
+        "graphic-design",
+        "digital-studies",
+        "anthropology",
+        "sociology"
+      ],
+      "years": [
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Paid 10-week summer internship with JPMorganChase's Experience Design teams (UX/UI, research, service design) for design students; a portfolio is required.",
+      "url": "https://careers.jpmorgan.com/us/en/students/programs/design-dev-summer",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/design-dev-summer"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-sci-hci-lab",
+      "name": "HCI Lab for Health and Sustainability (Rutgers SC&I)",
+      "type": "lab_or_center",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "ux-design"
+      ],
+      "majors": [
+        "information-technology",
+        "computer-science",
+        "communication",
+        "psychology",
+        "cognitive-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "SC&I lab studying technology for health, wellbeing, and sustainability; undergraduates join by emailing the director with a CV and interests, and have sketched and prototyped apps there.",
+      "url": "https://sci.rutgers.edu/research/research-groups/hci-lab-health-and-sustainability",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email the lab lead (listed on the page) with your interests and a design sample."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "bls-ooh-web-digital-designers",
+      "name": "BLS Occupational Outlook: Web Developers and Digital Designers",
+      "type": "guide",
+      "scope": "national",
+      "paths": [
+        "ux-design",
+        "software-engineering"
+      ],
+      "majors": [
+        "information-technology",
+        "psychology",
+        "communication",
+        "marketing",
+        "computer-science",
+        "cognitive-science",
+        "graphic-design",
+        "digital-studies",
+        "anthropology",
+        "sociology"
+      ],
+      "years": [
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Federal pay and outlook data; May 2025 median pay was $104,000 for web and digital interface designers. Use it as a check on offers.",
+      "url": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "aws-cloud-practitioner",
+      "name": "AWS Certified Cloud Practitioner (CLF-C02)",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "it-infrastructure-cloud",
+        "software-engineering",
+        "cybersecurity",
+        "ai-ml-engineering"
+      ],
+      "majors": [
+        "information-technology",
+        "business-analytics-it",
+        "information-systems",
+        "computer-science",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Entry AWS exam on cloud concepts, security, core services and billing; AWS offers a free exam guide, practice questions and Skill Builder prep. The exam costs $100.",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/examguides/cloud-practitioner-02.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://docs.aws.amazon.com/aws-certification/latest/examguides/"
+      },
+      "tags": []
+    },
+    {
+      "id": "microsoft-az900",
+      "name": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "it-infrastructure-cloud",
+        "software-engineering",
+        "cybersecurity"
+      ],
+      "majors": [
+        "information-technology",
+        "business-analytics-it",
+        "information-systems",
+        "computer-science",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Single-exam Microsoft certification on cloud concepts, core Azure services, and management and governance; no prerequisites. A fee applies for the exam (varies by country).",
+      "url": "https://learn.microsoft.com/credentials/certifications/azure-fundamentals/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"
+      },
+      "tags": []
+    },
+    {
+      "id": "aws-student-builder-groups",
+      "name": "AWS Student Builder Groups (formerly AWS Cloud Clubs)",
+      "type": "club",
+      "scope": "national",
+      "paths": [
+        "it-infrastructure-cloud",
+        "software-engineering"
+      ],
+      "majors": [
+        "information-technology",
+        "business-analytics-it",
+        "information-systems",
+        "computer-science",
+        "electrical-computer-engineering",
+        "data-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student-led cloud clubs backed by AWS at colleges worldwide; join one, or apply to start a group on your campus if there isn't one.",
+      "url": "https://builder.aws.com/community/student-builder-groups",
+      "applyUrl": null,
+      "contact": {
+        "how": "Search AWS Builder Center for a group near you and use its Join link."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "google-it-support-cert",
+      "name": "Google IT Support Certificate",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "it-infrastructure-cloud",
+        "cybersecurity"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Google's self-paced IT support certificate on Coursera (networking, operating systems, troubleshooting) that prepares you for CompTIA A+; about $49 a month after a 7-day trial.",
+      "url": "https://grow.google/certificates/it-support/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "comptia-network-plus",
+      "name": "CompTIA Network+ (N10-009)",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "it-infrastructure-cloud",
+        "cybersecurity"
+      ],
+      "majors": [
+        "information-technology",
+        "business-analytics-it",
+        "information-systems",
+        "computer-science",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Vendor-neutral networking certification, good for three years and DoD 8140 approved; CompTIA suggests A+ or hands-on experience first. Retail exam voucher: $369.",
+      "url": "https://www.comptia.org/en-us/certifications/network/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-oit-student-consultant",
+      "name": "Rutgers OIT student consultant jobs (Help Desk and computer labs)",
+      "type": "job",
+      "scope": "rutgers",
+      "campuses": [
+        "all"
+      ],
+      "paths": [
+        "it-infrastructure-cloud",
+        "cybersecurity"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "Paid campus IT jobs at the OIT Help Desk and computer labs; no tech major needed. New Brunswick and Camden hire mainly in spring, Newark on a rolling basis.",
+      "url": "https://it.rutgers.edu/student-consultant-jobs/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Apply through consultantjobs.rutgers.edu."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rucogs",
+      "name": "RUCOGS (Rutgers game development club)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "game-interactive-media"
+      ],
+      "majors": [
+        "digital-studies",
+        "computer-science",
+        "graphic-design",
+        "art"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "New Brunswick student organization for making games together; members build shared game projects in public GitHub repositories.",
+      "url": "https://github.com/RUCOGS",
+      "applyUrl": null,
+      "contact": {
+        "how": "See cogs.club (linked from the GitHub page) for meetings."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "igda-foundation-questline-gdc",
+      "name": "IGDA Foundation Questline: GDC",
+      "type": "scholarship",
+      "scope": "national",
+      "paths": [
+        "game-interactive-media"
+      ],
+      "majors": [
+        "digital-studies",
+        "computer-science",
+        "graphic-design",
+        "art"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "underrepresented"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "late fall (past cycles closed in early December)",
+      "summary": "IGDA Foundation program that brings underrepresented game developers, including students in its cohorts, to the Game Developers Conference each March.",
+      "url": "https://www.igdafoundation.org/questline/gdc",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "ludum-dare",
+      "name": "Ludum Dare game jam",
+      "type": "event",
+      "scope": "international",
+      "paths": [
+        "game-interactive-media"
+      ],
+      "majors": [
+        "digital-studies",
+        "computer-science",
+        "graphic-design",
+        "art"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "mid-April and October (weekend events)",
+      "summary": "Long-running online game jam held each April and October: make a game alone in 48 hours or with a team in 72. Scheduled events end in October 2028.",
+      "url": "https://ldjam.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-disc",
+      "name": "Digital Studies Center (Rutgers-Camden)",
+      "type": "lab_or_center",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "paths": [
+        "game-interactive-media"
+      ],
+      "majors": [
+        "digital-studies",
+        "english",
+        "computer-science",
+        "art"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers-Camden center for digital media and games; its Well Played group pays undergraduates (5-10 hours a week) to research video games, and it hosts open game-play discussion events each semester.",
+      "url": "https://digitalstudies.camden.rutgers.edu/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Contact the center's director through the site about joining Well Played or a project."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "national-cyber-league",
+      "name": "National Cyber League (NCL)",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "cybersecurity"
+      ],
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "electrical-computer-engineering",
+        "information-systems",
+        "business-analytics-it"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "early October (fall); late winter (spring)",
+      "summary": "Online cybersecurity CTF league each fall and spring: practice game, individual game, then team game, with a skills report. Student fee about $45.",
+      "url": "https://nationalcyberleague.org/competition",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "google-cybersecurity-cert",
+      "name": "Google Cybersecurity Certificate",
+      "type": "certification",
+      "scope": "national",
+      "paths": [
+        "cybersecurity"
+      ],
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Google's self-paced security certificate on Coursera (Linux, SQL, Python, Wireshark, NIST frameworks), about $49 a month; graduates get a discount on the CompTIA Security+ exam.",
+      "url": "https://grow.google/certificates/cybersecurity/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "isaca-student-membership",
+      "name": "ISACA student membership",
+      "type": "professional_org",
+      "scope": "international",
+      "paths": [
+        "cybersecurity",
+        "it-infrastructure-cloud"
+      ],
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "electrical-computer-engineering",
+        "information-systems",
+        "business-analytics-it",
+        "accounting"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Professional body for IT audit, risk and security governance; student membership is about $25 a year plus local chapter dues, for first-time members.",
+      "url": "https://www.isaca.org/membership/student-hub",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "outreachy",
+      "name": "Outreachy internships",
+      "type": "internship",
+      "scope": "international",
+      "paths": [
+        "software-engineering"
+      ],
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "electrical-computer-engineering",
+        "data-science",
+        "mathematics",
+        "digital-studies"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "underrepresented"
+      ],
+      "interests": [],
+      "pay": "stipend",
+      "season": "spring",
+      "typicalDeadline": "early February (initial application, May cohort)",
+      "summary": "Paid, remote three-month internships in open-source projects (30 hours a week) for people underrepresented in tech; May-August and December-March cohorts.",
+      "url": "https://www.outreachy.org/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "lfx-mentorship",
+      "name": "LFX Mentorship (Linux Foundation)",
+      "type": "program",
+      "scope": "international",
+      "paths": [
+        "software-engineering",
+        "it-infrastructure-cloud"
+      ],
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "electrical-computer-engineering",
+        "data-science",
+        "mathematics",
+        "digital-studies"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "stipend",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Linux Foundation mentorships on open-source projects, posted on the LFX platform, with stipends set by the mentee's country (new model from July 2026).",
+      "url": "https://www.linuxfoundation.org/about/mentorship-programs/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "aaai-student-membership",
+      "name": "AAAI student membership",
+      "type": "professional_org",
+      "scope": "international",
+      "paths": [
+        "ai-ml-engineering"
+      ],
+      "majors": [
+        "computer-science",
+        "data-science",
+        "electrical-computer-engineering",
+        "mathematics",
+        "statistics",
+        "cognitive-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Association for the Advancement of Artificial Intelligence; full-time students join for $50 a year, which is required for its conference student volunteer program.",
+      "url": "https://aaai.org/membership/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "aaai-27-undergraduate-consortium",
+      "name": "AAAI-27 Undergraduate Consortium and student volunteer program",
+      "type": "conference",
+      "scope": "international",
+      "paths": [
+        "ai-ml-engineering"
+      ],
+      "majors": [
+        "computer-science",
+        "data-science",
+        "electrical-computer-engineering",
+        "mathematics",
+        "statistics",
+        "cognitive-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": null,
+      "summary": "Undergraduates can present an AI research proposal at AAAI's two-day Undergraduate Consortium, or volunteer at the conference for free registration.",
+      "url": "https://aaai.org/conference/aaai/aaai-27/undergraduate-consortium-call-for-participation/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "break-through-tech-ai",
+      "name": "Break Through Tech AI Program",
+      "type": "pipeline_program",
+      "scope": "national",
+      "paths": [
+        "ai-ml-engineering",
+        "data-analytics"
+      ],
+      "majors": [
+        "computer-science",
+        "data-science",
+        "electrical-computer-engineering",
+        "mathematics",
+        "statistics",
+        "cognitive-science",
+        "information-technology",
+        "business-analytics-it"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "mid-February (applications open in December)",
+      "summary": "Free year-long AI/ML program (May to April) for 1st-3rd year undergraduates: summer course, then a real industry project; NYC, Boston, LA or virtual.",
+      "url": "https://www.breakthroughtech.org/programs/the-ai-program",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.breakthroughtech.org/programs/"
+      },
+      "tags": []
+    }
+  ]
+}

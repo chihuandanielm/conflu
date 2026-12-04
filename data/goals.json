@@ -254,7 +254,10 @@
       "doneWhen": "Your resume is current, one page, tailored to your next applications, and reviewed this year.",
       "guides": [
         "mit-sample-resumes",
-        "mit-resume-toolkit"
+        "mit-resume-toolkit",
+        "harvard-college-resume-cover-letter-guide",
+        "harvard-strong-resume",
+        "harvard-bullet-point-template"
       ]
     },
     {
@@ -459,7 +462,10 @@
       ],
       "doneWhen": "You can introduce yourself naturally in about 30 seconds and have used it with someone new.",
       "guides": [
-        "mit-elevator-pitch"
+        "mit-elevator-pitch",
+        "psu-30-second-intro",
+        "tufts-elevator-pitch",
+        "umass-elevator-pitch"
       ]
     },
     {
@@ -510,7 +516,9 @@
       "doneWhen": "You have a reviewed, one-page cover letter template with clear spots to tailor for each job.",
       "guides": [
         "mit-cover-letter",
-        "mit-sample-resumes"
+        "mit-sample-resumes",
+        "harvard-college-resume-cover-letter-guide",
+        "ucla-cover-letter-template"
       ]
     },
     {
@@ -652,7 +660,11 @@
       "guides": [
         "uw-linkedin-checklist",
         "mit-linkedin",
-        "linkedin-job-alerts"
+        "linkedin-job-alerts",
+        "duke-linkedin-guide",
+        "lmu-linkedin-checklist",
+        "umich-lsa-linkedin",
+        "asu-linkedin-tips"
       ]
     },
     {
@@ -700,7 +712,10 @@
       "doneWhen": "You have 50+ connections relevant to your field, including alumni and people you've met at events.",
       "guides": [
         "mit-how-to-network",
-        "tufts-info-interview"
+        "tufts-info-interview",
+        "tufts-using-linkedin",
+        "northwestern-linkedin-networking",
+        "furman-linkedin-networking-guide"
       ]
     },
     {
@@ -744,7 +759,10 @@
       ],
       "doneWhen": "You've posted or shared something meaningful at least once a month for a semester.",
       "guides": [
-        "mit-linkedin"
+        "mit-linkedin",
+        "asu-linkedin-tips",
+        "sc-linkedin-guide",
+        "wisc-linkedin-job-search"
       ]
     },
     {
@@ -941,7 +959,11 @@
       "resources": [
         "good-first-issue",
         "first-contributions",
-        "hacktoberfest"
+        "hacktoberfest",
+        "gsoc",
+        "mlh-fellowship",
+        "outreachy",
+        "lfx-mentorship"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1000,7 +1022,9 @@
       ],
       "resources": [
         "github-pages",
-        "behance"
+        "behance",
+        "rookie-awards",
+        "google-ux-design-cert"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1017,7 +1041,10 @@
       ],
       "doneWhen": "Your site is live with 3 project write-ups and linked from your resume.",
       "guides": [
-        "github-pages-quickstart"
+        "github-pages-quickstart",
+        "tufts-online-portfolio",
+        "wpi-online-portfolio",
+        "binghamton-portfolio-guide"
       ]
     },
     {
@@ -1062,7 +1089,8 @@
         "muck-rack",
         "daily-targum",
         "google-tech-writing",
-        "write-the-docs"
+        "write-the-docs",
+        "rutgers-prssa"
       ],
       "splittable": true,
       "lateOk": true,
@@ -1078,7 +1106,8 @@
       ],
       "doneWhen": "You have 3–5 published pieces collected on one page you can link from your resume.",
       "guides": [
-        "muck-rack-portfolio-guide"
+        "muck-rack-portfolio-guide",
+        "arizona-clip-advice"
       ],
       "phases": {
         "start": [
@@ -1134,7 +1163,10 @@
         "neuroscience-behavior"
       ],
       "resources": [
-        "kaggle"
+        "kaggle",
+        "kaggle-learn-intro-ml",
+        "wids-datathon",
+        "drivendata-competitions"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1150,7 +1182,9 @@
       ],
       "doneWhen": "You have a public notebook or a competition submission you can link to.",
       "guides": [
-        "google-ml-crash-course"
+        "google-ml-crash-course",
+        "kaggle-titanic-tutorial",
+        "kaggle-docs-notebooks"
       ]
     },
     {
@@ -1179,7 +1213,9 @@
       "repeat": null,
       "majors": null,
       "resources": [
-        "orcid"
+        "orcid",
+        "google-scholar",
+        "eastern-psychological-association-meeting"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1223,7 +1259,9 @@
         "exceljet",
         "microsoft-learn",
         "rutgers-microsoft-office",
-        "rutgers-linkedin-learning"
+        "rutgers-linkedin-learning",
+        "aig-actuarial-analyst-job-simulation",
+        "google-data-analytics-cert"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1276,7 +1314,10 @@
       "resources": [
         "cfi-free",
         "rutgers-microsoft-office",
-        "rutgers-linkedin-learning"
+        "rutgers-linkedin-learning",
+        "rbs-road-to-wall-street",
+        "forage-excel-business-finance",
+        "standard-chartered-credit-analyst-job-simulation"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1339,7 +1380,9 @@
         "freecodecamp",
         "codedex",
         "cs50p",
-        "rutgers-linkedin-learning"
+        "rutgers-linkedin-learning",
+        "pcep-python-cert",
+        "google-advanced-data-analytics-cert"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1408,7 +1451,8 @@
         "kaggle-learn-sql",
         "khan-sql",
         "mode-sql",
-        "rutgers-linkedin-learning"
+        "rutgers-linkedin-learning",
+        "google-data-analytics-cert"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1476,7 +1520,11 @@
         "tableau-students",
         "microsoft-learn",
         "powerbi-learn",
-        "rutgers-linkedin-learning"
+        "rutgers-linkedin-learning",
+        "microsoft-pl300-power-bi",
+        "tableau-student-certification",
+        "forage-deloitte-data-analytics",
+        "forage-tata-data-visualisation"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1537,7 +1585,9 @@
         "r4ds",
         "posit-cloud",
         "rutgers-software-portal",
-        "rutgers-linkedin-learning"
+        "rutgers-linkedin-learning",
+        "msk-qsure",
+        "google-data-analytics-cert"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1649,7 +1699,8 @@
         "biomedical-engineering"
       ],
       "resources": [
-        "github-student-pack"
+        "github-student-pack",
+        "missing-semester-git"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1666,7 +1717,8 @@
       "doneWhen": "Every project you work on lives in a Git repository with a clean commit history.",
       "guides": [
         "github-skills-intro",
-        "github-education-apply"
+        "github-education-apply",
+        "pro-git-book"
       ]
     },
     {
@@ -1700,7 +1752,10 @@
       "resources": [
         "onshape-education",
         "solidworks-student",
-        "autodesk-fusion-education"
+        "autodesk-fusion-education",
+        "solidworks-cswa-academic",
+        "onshape-learning-center",
+        "mysolidworks-training"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1799,7 +1854,11 @@
       ],
       "resources": [
         "figma-education",
-        "rutgers-linkedin-learning"
+        "rutgers-linkedin-learning",
+        "google-career-certs",
+        "figma-design-for-beginners",
+        "umich-intro-ux",
+        "google-ux-design-cert"
       ],
       "splittable": false,
       "lateOk": true,
@@ -1816,7 +1875,8 @@
       ],
       "doneWhen": "You have a clickable prototype of one app flow, tested with real people, in your portfolio.",
       "guides": [
-        "figma-education-apply"
+        "figma-education-apply",
+        "nngroup-user-journeys-flows"
       ]
     },
     {
@@ -1994,7 +2054,8 @@
       "repeat": null,
       "majors": null,
       "resources": [
-        "boren"
+        "boren",
+        "critical-language-scholarship"
       ],
       "splittable": true,
       "lateOk": true,
@@ -2054,7 +2115,8 @@
       "resources": [
         "aresty-ra",
         "rutgers-newark-research",
-        "rutgers-camden-research"
+        "rutgers-camden-research",
+        "quest-summer-lab-internship"
       ],
       "splittable": false,
       "lateOk": true,
@@ -2104,7 +2166,10 @@
       "resources": [
         "tryhackme",
         "picoctf",
-        "overthewire"
+        "overthewire",
+        "nccdc",
+        "rutgers-security-club",
+        "national-cyber-league"
       ],
       "splittable": true,
       "lateOk": true,
@@ -2196,7 +2261,120 @@
         "rutgers-getinvolved",
         "rutgers-newark-raiderlink",
         "rutgers-camden-involvement",
-        "rutgers-food-science-club"
+        "rutgers-food-science-club",
+        "beta-alpha-psi",
+        "rutgers-actuarial-club",
+        "rutgers-newark-prelaw-society",
+        "rutgers-camden-gleaner",
+        "model-un",
+        "ift-student-chapters",
+        "usacs",
+        "psi-chi",
+        "rutgers-prssa",
+        "rutgers-cabaret-theatre",
+        "libor-rutgers",
+        "rutgers-finance-society-newark",
+        "rutgers-corporate-finance-society",
+        "rutgers-accounting-association",
+        "rutgers-accounting-society-newark",
+        "rutgers-consulting-group",
+        "rutgers-180-degrees-consulting",
+        "rutgers-newark-consulting-club",
+        "rutgers-newark-ascm-chapter",
+        "rutgers-association-marketing-strategy",
+        "rutgers-form-fashion-retail-marketing",
+        "rutgers-newark-marketing-management-society",
+        "ru-shrm-undergraduate-chapter",
+        "rutgers-sports-business-association",
+        "rutgers-sport-management-club",
+        "naba-rutgers-newark",
+        "rbs-newark-student-organizations",
+        "rsbc-student-engagement",
+        "beta-alpha-psi-rutgers-camden",
+        "rutgers-camden-student-nurses-association",
+        "rbs-newark-marketing-management-society",
+        "rutgers-asme-student-section",
+        "rutgers-iise-chapter",
+        "rutgers-solar-car",
+        "rutgers-vexu-robotics",
+        "rutgers-pi-tau-sigma",
+        "rutgers-bmes-chapter",
+        "rutgers-e-nable",
+        "rutgers-packaging-club",
+        "rutgers-ieee-student-branch",
+        "rutgers-7x24-exchange",
+        "rutgers-asce-student-chapter",
+        "rutgers-arema-chapter",
+        "rutgers-ewb",
+        "rutgers-chi-epsilon",
+        "rutgers-aiche-chapter",
+        "rutgers-chem-e-car-team",
+        "rutgers-omega-chi-epsilon",
+        "rutgers-aiaa-student-branch",
+        "rutgers-rocket-propulsion-lab",
+        "rutgers-star",
+        "rutgers-flight-training-club",
+        "rutgers-tau-beta-pi",
+        "rutgers-swe",
+        "rutgers-she",
+        "rutgers-sase",
+        "rutgers-theta-tau",
+        "rutgers-hkn",
+        "rutgers-student-nurses-association",
+        "sigma-alpha-tau-chapter",
+        "sigma-eta-mu-chapter",
+        "rutgers-pharmacy-student-organizations",
+        "njpha-rutgers-student-chapter",
+        "nami-on-campus",
+        "rutgers-hpo-prehealth-orgs",
+        "rutgers-healthy-dining-team",
+        "rutgers-newark-swso",
+        "njaea",
+        "rutgers-criminal-justice-organization",
+        "rutgers-newark-criminal-justice-club",
+        "rutgers-newark-alpha-phi-sigma",
+        "rutgers-newark-phi-alpha-delta",
+        "rutgers-cj-pre-law-society",
+        "bloustein-public-service-association",
+        "sases-student-membership",
+        "asac-ru",
+        "rutgers-data-science-society",
+        "rutgers-security-club",
+        "rutgers-ai-club",
+        "aws-student-builder-groups",
+        "rucogs",
+        "rutgers-phi-alpha-theta",
+        "rutgers-math-student-groups",
+        "rutgers-camden-psi-chi",
+        "rutgers-camden-alpha-phi-sigma",
+        "rutgers-philosophy-undergrad-resources",
+        "rutgers-sigma-delta-pi",
+        "rutgers-choirs",
+        "rutgers-newark-phi-alpha-theta",
+        "wrnu-rutgers-newark-radio",
+        "rutgers-newark-debate-team",
+        "spaa-pi-alpha-alpha",
+        "rutgers-newark-psi-chi",
+        "rutgers-newark-pi-sigma-alpha",
+        "rutgers-newark-sigma-delta-pi",
+        "colorstack-rutgers-newark",
+        "girls-who-code-rutgers-newark",
+        "maps-rutgers-newark",
+        "rutgers-newark-pre-med-society",
+        "rutgers-newark-history-club",
+        "rutgers-newark-creative-writing-club",
+        "rutgers-newark-chorus",
+        "rutgers-iti-council",
+        "sci-student-organizations",
+        "rutgers-rbs-nb-student-organizations",
+        "rutgers-supply-chain-association",
+        "rutgers-society-of-physics-students",
+        "rutgers-anthropology-club",
+        "design-for-america-rutgers",
+        "ejb-designs",
+        "rutgers-psych-society-psi-chi",
+        "rutgers-camden-honor-societies",
+        "rutgers-camden-theater-season"
       ],
       "splittable": true,
       "lateOk": false,
@@ -2262,7 +2440,107 @@
       "resources": [
         "rutgers-getinvolved",
         "rutgers-newark-raiderlink",
-        "rutgers-camden-involvement"
+        "rutgers-camden-involvement",
+        "rutgers-actuarial-club",
+        "rutgers-newark-prelaw-society",
+        "rutgers-camden-gleaner",
+        "nsna",
+        "apha-asp",
+        "rutgers-food-science-club",
+        "usacs",
+        "psi-chi",
+        "rutgers-prssa",
+        "nafme-collegiate",
+        "rutgers-cabaret-theatre",
+        "libor-rutgers",
+        "rutgers-finance-society-newark",
+        "rutgers-corporate-finance-society",
+        "rutgers-accounting-association",
+        "rutgers-accounting-society-newark",
+        "rutgers-consulting-group",
+        "rutgers-180-degrees-consulting",
+        "rutgers-newark-consulting-club",
+        "rutgers-newark-ascm-chapter",
+        "rutgers-association-marketing-strategy",
+        "rutgers-form-fashion-retail-marketing",
+        "rutgers-newark-marketing-management-society",
+        "ru-shrm-undergraduate-chapter",
+        "rutgers-sports-business-association",
+        "rutgers-sport-management-club",
+        "naba-rutgers-newark",
+        "rbs-newark-student-organizations",
+        "rsbc-student-engagement",
+        "beta-alpha-psi-rutgers-camden",
+        "rsbc-peer-mentorship",
+        "rutgers-camden-student-nurses-association",
+        "rutgers-camden-scarlet-seal",
+        "rbs-newark-marketing-management-society",
+        "rutgers-asme-student-section",
+        "rutgers-iise-chapter",
+        "rutgers-pi-tau-sigma",
+        "rutgers-bmes-chapter",
+        "rutgers-packaging-club",
+        "rutgers-ieee-student-branch",
+        "rutgers-asce-student-chapter",
+        "rutgers-chi-epsilon",
+        "rutgers-aiche-chapter",
+        "rutgers-omega-chi-epsilon",
+        "rutgers-aiaa-student-branch",
+        "rutgers-tau-beta-pi",
+        "rutgers-swe",
+        "rutgers-she",
+        "rutgers-sase",
+        "rutgers-theta-tau",
+        "rutgers-hkn",
+        "rutgers-student-nurses-association",
+        "rutgers-pharmacy-student-organizations",
+        "sophe-student-membership",
+        "njpha-rutgers-student-chapter",
+        "nami-on-campus",
+        "rutgers-hpo-prehealth-orgs",
+        "rutgers-healthy-dining-team",
+        "rutgers-newark-swso",
+        "rutgers-criminal-justice-organization",
+        "rutgers-newark-criminal-justice-club",
+        "rutgers-newark-phi-alpha-delta",
+        "bloustein-public-service-association",
+        "asac-ru",
+        "rutgers-data-science-society",
+        "rutgers-security-club",
+        "rutgers-ai-club",
+        "aws-student-builder-groups",
+        "rucogs",
+        "rutgers-phi-alpha-theta",
+        "rutgers-math-student-groups",
+        "rutgers-camden-psi-chi",
+        "rutgers-camden-alpha-phi-sigma",
+        "rutgers-philosophy-undergrad-resources",
+        "rutgers-sigma-delta-pi",
+        "apha-asp-midyear-regional-meeting",
+        "hackru",
+        "rutgers-newark-phi-alpha-theta",
+        "wrnu-rutgers-newark-radio",
+        "rutgers-newark-debate-team",
+        "rutgers-newark-psi-chi",
+        "rutgers-newark-pi-sigma-alpha",
+        "rutgers-newark-sigma-delta-pi",
+        "colorstack-rutgers-newark",
+        "girls-who-code-rutgers-newark",
+        "maps-rutgers-newark",
+        "rutgers-newark-pre-med-society",
+        "rutgers-newark-history-club",
+        "rutgers-newark-creative-writing-club",
+        "rutgers-newark-chorus",
+        "rutgers-iti-council",
+        "sci-student-organizations",
+        "rutgers-rbs-nb-student-organizations",
+        "rutgers-supply-chain-association",
+        "rutgers-society-of-physics-students",
+        "rutgers-anthropology-club",
+        "design-for-america-rutgers",
+        "ejb-designs",
+        "rutgers-psych-society-psi-chi",
+        "rutgers-camden-honor-societies"
       ],
       "splittable": true,
       "lateOk": false,
@@ -2327,7 +2605,25 @@
         "rutgers-ces",
         "rutgers-newark-career",
         "rutgers-camden-career",
-        "teamwork-online"
+        "teamwork-online",
+        "nj-film-opportunities",
+        "eagleton-poll",
+        "coroflot",
+        "playbill-jobs",
+        "smlr-career-services-job-listings",
+        "rutgers-newark-on-campus-employment",
+        "rutgers-newark-it-student-jobs",
+        "rutgers-camden-campus-center-jobs",
+        "rutgers-camden-it-student-jobs",
+        "rutgers-cait",
+        "rutgers-learning-centers-tutor",
+        "rutgers-newark-america-reads",
+        "njschooljobs",
+        "rutgers-libraries-student-jobs",
+        "rupd-community-service-officer",
+        "ejb-jobs-board",
+        "rutgers-oit-student-consultant",
+        "rutgers-spec-cs-job-board"
       ],
       "splittable": true,
       "lateOk": true,
@@ -2374,7 +2670,33 @@
         "rutgers-volunteer-engagement",
         "rutgers-newark-oucp",
         "rutgers-newark-community-engagement",
-        "idealist-volunteer"
+        "idealist-volunteer",
+        "beta-alpha-psi",
+        "crisis-text-line",
+        "translators-without-borders",
+        "siggraph-student-volunteers",
+        "rutgers-180-degrees-consulting",
+        "jumpstart-rutgers-camden",
+        "rutgers-camden-civic-engagement-certificate",
+        "rutgers-rcommunity-givepulse",
+        "rutgers-soe-cares",
+        "rutgers-e-nable",
+        "rutgers-ewb",
+        "rutgers-engineers-in-action",
+        "rutgers-hpo-rwj-volunteer-intensive",
+        "rutgers-health-service-corps",
+        "nj-medical-reserve-corps",
+        "nami-on-campus",
+        "nami-mercer-internship",
+        "st-huberts-volunteer",
+        "casa-nj",
+        "caring-contact-crisis-line",
+        "njdoc-volunteer-services",
+        "njas-farmers-against-hunger",
+        "loc-by-the-people",
+        "zooniverse-volunteer",
+        "maps-rutgers-newark",
+        "datakind-volunteer"
       ],
       "splittable": true,
       "lateOk": true,
@@ -2426,7 +2748,84 @@
         "rutgers-camden-research",
         "rutgers-camden-cs-research-academy",
         "socra-ccrp",
-        "eagleton-poll"
+        "eagleton-poll",
+        "rutgers-camden-u-rise",
+        "walter-rand-institute",
+        "fda-orise",
+        "doe-suli",
+        "alcohol-studies",
+        "psi-chi",
+        "ruccs",
+        "brain-health-institute",
+        "rutgers-ssw-institutes",
+        "nsf-reu",
+        "rutgers-criminal-justice-school",
+        "dimacs-reu",
+        "leadership-alliance",
+        "rutgers-newark-suri",
+        "rutgers-newark-pathway-to-scientists",
+        "rutgers-camden-spark-curca",
+        "robeson-library-undergraduate-research-award",
+        "rutgers-camden-biology-day",
+        "rutgers-camden-cure",
+        "rutgers-soe-slade-scholars",
+        "rutgers-soe-student-research",
+        "winlab-summer-internship",
+        "rutgers-cait",
+        "njsgc-summer-internships",
+        "rutgers-ifh-summer-research-internship",
+        "penn-ldi-sumr",
+        "msk-qsure",
+        "rutgers-psychology-research-labs",
+        "umn-mncore",
+        "nyu-dentistry-reohs",
+        "md-anderson-discover-vet",
+        "purdue-veterinary-scholars-undergrad",
+        "oregon-state-vetmed-surp",
+        "ejb-jobs-board",
+        "iftsa-undergraduate-research-competition",
+        "rutgers-envsci-opportunities",
+        "seed2s",
+        "rutgers-sci-hci-lab",
+        "rutgers-camden-disc",
+        "rutgers-life-sciences-research-options",
+        "rutgers-english-honors",
+        "rutgers-history-honors",
+        "rutgers-polisci-honors",
+        "rutgers-sociology-research-opportunities",
+        "rutgers-economics-honors-research",
+        "rutgers-math-undergraduate-research",
+        "rutgers-physics-undergraduate-research",
+        "rutgers-chemistry-research-projects",
+        "rutgers-camden-research-pathways",
+        "rutgers-newark-honors-neuroscience-research",
+        "rutgers-anthropology-honors",
+        "rutgers-anthropology-funding-internships",
+        "rutgers-philosophy-honors",
+        "eastern-psychological-association-meeting",
+        "winlab",
+        "rutgers-surf-summer-research",
+        "rutgers-newark-beckman-scholars",
+        "sasn-physics-undergraduate-research",
+        "sasn-chemical-research-course",
+        "sasn-environmental-science-undergraduate-research",
+        "rutgers-newark-psychology-research-assistant",
+        "sasn-undergraduate-summer-research-fellowship",
+        "rutgers-newark-wgs-internship-research",
+        "rutgers-newark-archaeological-field-school-italy",
+        "rutgers-nursing-honors-program",
+        "abrcms",
+        "douglass-super",
+        "rutgers-cs-independent-study",
+        "rutgers-spec-cs-job-board",
+        "rutgers-ece-research-opportunities",
+        "ruccs-undergraduate-program",
+        "rad-collaboratory-surf",
+        "rutgers-nb-chancellor-surf",
+        "rsbc-honors-thesis",
+        "dls-surf",
+        "smlr-honors-program",
+        "sebs-student-research"
       ],
       "splittable": true,
       "lateOk": false,
@@ -2499,7 +2898,12 @@
         "aresty-summer-science",
         "rutgers-camden-research-grants",
         "rutgers-camden-u-rise",
-        "walter-rand-institute"
+        "walter-rand-institute",
+        "rutgers-newark-mcnair",
+        "rutgers-newark-suri",
+        "rutgers-newark-pathway-to-scientists",
+        "rutgers-surf-summer-research",
+        "btaa-srop"
       ],
       "splittable": false,
       "lateOk": true,
@@ -2549,7 +2953,28 @@
         "aresty-funding",
         "rutgers-camden-research-grants",
         "rutgers-newark-honors-college",
-        "rutgers-camden-honors-college"
+        "rutgers-camden-honors-college",
+        "cook-scholars",
+        "rutgers-biology-honors",
+        "rutgers-english-honors",
+        "rutgers-history-honors",
+        "rutgers-polisci-honors",
+        "rutgers-sociology-honors",
+        "rutgers-economics-honors-research",
+        "rutgers-physics-undergraduate-research",
+        "rutgers-chemistry-honors",
+        "rutgers-anthropology-honors",
+        "rutgers-anthropology-funding-internships",
+        "rutgers-philosophy-honors",
+        "sas-interdisciplinary-honors-thesis",
+        "rutgers-newark-psychology-honors",
+        "rutgers-nursing-honors-program",
+        "ncur",
+        "henry-rutgers-scholar-award",
+        "rutgers-cs-independent-study",
+        "ruccs-undergraduate-program",
+        "rsbc-honors-thesis",
+        "smlr-honors-program"
       ],
       "splittable": true,
       "lateOk": true,
@@ -2669,7 +3094,12 @@
       "resources": [
         "github-pages",
         "cs50",
-        "freecodecamp"
+        "freecodecamp",
+        "rutgers-soe-cares",
+        "rutgers-e-nable",
+        "drivendata-competitions",
+        "rucogs",
+        "break-through-tech-ai"
       ],
       "splittable": true,
       "lateOk": true,
@@ -2738,7 +3168,15 @@
       ],
       "resources": [
         "hackru",
-        "mlh-hackathons"
+        "mlh-hackathons",
+        "nccdc",
+        "picoctf",
+        "global-game-jam",
+        "itch-io-jams",
+        "wids-datathon",
+        "asa-datafest",
+        "ludum-dare",
+        "national-cyber-league"
       ],
       "splittable": false,
       "lateOk": true,
@@ -2785,7 +3223,22 @@
       ],
       "resources": [
         "formula-sae",
-        "rutgers-formula-racing"
+        "rutgers-formula-racing",
+        "chem-e-car",
+        "aiaa-dbf",
+        "rutgers-solar-car",
+        "rutgers-vexu-robotics",
+        "asme-student-design-competition",
+        "rutgers-asce-student-chapter",
+        "rutgers-ewb",
+        "rutgers-engineers-in-action",
+        "rutgers-chem-e-car-team",
+        "rutgers-rocket-propulsion-lab",
+        "rutgers-ru-airborne",
+        "rutgers-ru-autonomous",
+        "rutgers-star",
+        "aiche-cheme-cube",
+        "nibib-debut-challenge"
       ],
       "splittable": true,
       "lateOk": false,
@@ -2838,7 +3291,15 @@
       ],
       "resources": [
         "cfa-institute",
-        "ama"
+        "ama",
+        "prssa-bateman-competition",
+        "rutgers-consulting-group",
+        "rutgers-newark-consulting-club",
+        "purdue-hr-competition-conference",
+        "rsbc-ru-student-executive",
+        "uxpa-nj-chapter",
+        "emory-global-health-case-competition",
+        "dia-student-membership"
       ],
       "splittable": false,
       "lateOk": true,
@@ -2882,7 +3343,45 @@
       "repeat": null,
       "majors": null,
       "resources": [
-        "forage"
+        "forage",
+        "forage-jpmorgan-investment-banking",
+        "forage-excel-business-finance",
+        "forage-citi-finance",
+        "forage-pwc-us-audit",
+        "forage-ey-audit",
+        "forage-kpmg-us-audit",
+        "forage-bcg-strategy-consulting",
+        "forage-ge-aerospace-supply-chain",
+        "forage-walmart-area-manager",
+        "forage-omnichannel-marketing",
+        "forage-red-bull-off-premise-sales",
+        "ge-aerospace-hr-job-simulation",
+        "aig-actuarial-analyst-job-simulation",
+        "wells-fargo-commercial-banking-job-simulation",
+        "standard-chartered-credit-analyst-job-simulation",
+        "hpe-presales-job-simulation",
+        "forage-deloitte-data-analytics",
+        "forage-tata-data-visualisation",
+        "forage-quantium-data-analytics",
+        "forage-bp-digital-design-ux",
+        "forage-bcg-experience-design",
+        "forage-accenture-product-design",
+        "forage-red-bull-on-premise-sales",
+        "forage-walmart-advanced-software-engineering",
+        "forage-hpe-software-engineering",
+        "forage-lja-civil-engineering",
+        "forage-jnj-robotics-controls",
+        "forage-pfizer-molecule-to-market",
+        "forage-walmart-pharmacy-technician",
+        "forage-bcg-social-impact",
+        "forage-bcg-climate-sustainability",
+        "run-careers-arts-media-entertainment",
+        "forage-ge-aerospace-explore-engineering",
+        "forage-ge-aerospace-electrical-engineering",
+        "forage-siemens-mobility-industrial-engineer",
+        "forage-lifearc-chemistry",
+        "forage-lifearc-biology-research",
+        "forage-lifearc-technology-transfer"
       ],
       "splittable": false,
       "lateOk": true,
@@ -2933,7 +3432,8 @@
         "rutgers-newark-handshake",
         "rutgers-camden-handshake",
         "rbs-newark-career-management",
-        "rsbc-seed-internships"
+        "rsbc-seed-internships",
+        "attra-farm-internships"
       ],
       "splittable": false,
       "lateOk": true,
@@ -2989,7 +3489,92 @@
         "rutgers-camden-career",
         "rutgers-sport-management-internship",
         "teamwork-online",
-        "prh-internships"
+        "prh-internships",
+        "nj-film-commission-internship",
+        "employer-prudential",
+        "cdc-lewis-scholars",
+        "nj-attorney-general",
+        "idealist",
+        "fda-orise",
+        "shakespeare-nj-internships",
+        "disney-college-program-performer",
+        "rutgers-translation-interpreting-certificate",
+        "pixar-internships",
+        "harpercollins-internships",
+        "rutgers-business-technical-writing-minor",
+        "goldman-sachs-summer-analyst",
+        "jpmorgan-ib-summer-analyst",
+        "jnj-finance-internship-fldp",
+        "jnj-hr-leadership-development-programs",
+        "bofa-chief-people-organization-summer-analyst",
+        "smlr-hrm-internship-credit",
+        "prudential-actuarial-internship-asap",
+        "travelers-actuarial-leadership-development-program",
+        "wells-fargo-commercial-banking-summer-internship",
+        "spaa-ba-internships",
+        "rutgers-cbe-coops-internships",
+        "basf-early-career",
+        "dow-students",
+        "exxonmobil-internships",
+        "winlab-summer-internship",
+        "nokia-us-early-careers",
+        "pseg-internships",
+        "analog-devices-internships",
+        "panynj-summer-internships",
+        "bd-early-talent",
+        "njsgc-summer-internships",
+        "brooke-owens-fellowship",
+        "patti-grace-smith-fellowship",
+        "njdoh-internships",
+        "njdoh-phel-internship",
+        "alliance-gc-summer-internship",
+        "jhu-gc-undergrad-internship",
+        "uiowa-gc-summer-internship",
+        "usc-sc-gc-summer-internship",
+        "quest-summer-lab-internship",
+        "nj-dcf-internship",
+        "breakthrough-teaching-fellowship",
+        "loc-junior-fellows",
+        "rutgers-public-history-internship",
+        "met-museum-internships",
+        "smithsonian-libraries-archives-internships",
+        "smithsonian-nmah-internships",
+        "njnonprofits-job-listings",
+        "rutgers-spaa-ba-internship",
+        "rutgers-cj-job-postings",
+        "secret-service-student-programs",
+        "njrc-summer-internship",
+        "nj-governors-office-internship",
+        "ejb-jobs-board",
+        "dvrpc-internships",
+        "mondelez-taste-the-future",
+        "campbells-internships",
+        "pepsico-students",
+        "agcareers",
+        "bayer-internships",
+        "corteva-internships",
+        "nrcs-pathways",
+        "epa-internships",
+        "langan-internships",
+        "njdep-spark-internships",
+        "aecom-early-careers",
+        "wsp-internships",
+        "rutgers-envsci-opportunities",
+        "census-pathways-internship",
+        "nsa-student-programs",
+        "jpmc-design-dev-summer",
+        "outreachy",
+        "paper-mill-playhouse-internships",
+        "television-academy-foundation-internships",
+        "academy-gold-rising",
+        "nbcuniversal-internships",
+        "hachette-book-group-internships",
+        "macmillan-internships",
+        "rutgers-newark-writing-internship",
+        "rutgers-newark-journalism-internship",
+        "pfizer-futures",
+        "sanofi-us-early-careers",
+        "iqvia-internships"
       ],
       "splittable": false,
       "lateOk": true,
@@ -3049,7 +3634,14 @@
         "employer-jnj",
         "employer-merck",
         "rutgers-packaging-coop",
-        "employer-colgate"
+        "employer-colgate",
+        "rutgers-cbe-coops-internships",
+        "dow-students",
+        "exxonmobil-internships",
+        "nokia-us-early-careers",
+        "pseg-internships",
+        "analog-devices-internships",
+        "sanofi-us-early-careers"
       ],
       "splittable": false,
       "lateOk": false,
@@ -3114,7 +3706,14 @@
       "resources": [
         "rutgers-health-professions-office",
         "rutgers-newark-preprofessional",
-        "rutgers-camden-prehealth"
+        "rutgers-camden-prehealth",
+        "rutgers-hpo-alumni-shadowing",
+        "rsdm-gateway-to-dentistry",
+        "penn-dental-intro-to-dentistry",
+        "turtle-back-zoo-prevet",
+        "alliance-gc-summer-internship",
+        "rutgers-gc-rotation-course",
+        "rutgers-intern-for-a-day"
       ],
       "splittable": true,
       "lateOk": true,
@@ -3131,7 +3730,8 @@
       ],
       "doneWhen": "You've logged 40+ hours of shadowing with notes from each session.",
       "guides": [
-        "aamc-shadowing"
+        "aamc-shadowing",
+        "adea-godental-shadowing-request"
       ],
       "phases": {
         "start": [
@@ -3193,7 +3793,10 @@
       "resources": [
         "scribe-jobs",
         "emt",
-        "employer-rwjbarnabas"
+        "employer-rwjbarnabas",
+        "rutgers-hpo-rwj-volunteer-intensive",
+        "nj-cna-certification",
+        "nha-phlebotomy-cpt"
       ],
       "splittable": true,
       "lateOk": true,
@@ -3257,7 +3860,9 @@
       ],
       "resources": [
         "employer-rwjbarnabas",
-        "employer-hackensack-meridian"
+        "employer-hackensack-meridian",
+        "atlantic-health-nursing-externship",
+        "cooper-nursing-extern-graduate-programs"
       ],
       "splittable": false,
       "lateOk": true,
@@ -3306,7 +3911,9 @@
       ],
       "resources": [
         "pharmacy-tech",
-        "apha-asp"
+        "apha-asp",
+        "cvs-pharmacy-intern",
+        "walgreens-pharmacy-intern"
       ],
       "splittable": true,
       "lateOk": true,
@@ -3351,7 +3958,9 @@
         "social-work"
       ],
       "resources": [
-        "nasw"
+        "nasw",
+        "rutgers-bcwep",
+        "rutgers-ssw-practicum"
       ],
       "splittable": false,
       "lateOk": false,
@@ -3459,7 +4068,23 @@
         "congress-internships",
         "eagleton-washington-award",
         "twc",
-        "walter-rand-institute"
+        "walter-rand-institute",
+        "dot-internship",
+        "white-house-internship",
+        "nj-attorney-general",
+        "vsfs",
+        "nj-dca-government-internship",
+        "nj-parole-internships",
+        "us-pretrial-nj-internship",
+        "spaa-ba-internships",
+        "panynj-summer-internships",
+        "njdot-summer-student-jobs",
+        "njdoh-internships",
+        "njdoh-phel-internship",
+        "nj-dcf-internship",
+        "rutgers-spaa-ba-internship",
+        "nj-governors-office-internship",
+        "dvrpc-internships"
       ],
       "splittable": false,
       "lateOk": true,
@@ -3509,7 +4134,12 @@
         "psychology"
       ],
       "resources": [
-        "nj-step"
+        "nj-step",
+        "us-pretrial-nj-internship",
+        "casa-nj",
+        "rupd-community-service-officer",
+        "njrc-summer-internship",
+        "njdoc-volunteer-services"
       ],
       "splittable": false,
       "lateOk": true,
@@ -3557,7 +4187,8 @@
         "gilman",
         "boren",
         "rutgers-newark-global-experiences",
-        "rutgers-camden-international"
+        "rutgers-camden-international",
+        "rutgers-newark-archaeological-field-school-italy"
       ],
       "splittable": false,
       "lateOk": false,
@@ -3602,7 +4233,8 @@
       "majors": null,
       "resources": [
         "scarletpitch",
-        "rbs-business-plan"
+        "rbs-business-plan",
+        "rsbc-ru-student-executive"
       ],
       "splittable": false,
       "lateOk": true,
@@ -3645,7 +4277,11 @@
       "deadline": null,
       "repeat": null,
       "majors": null,
-      "resources": [],
+      "resources": [
+        "rutgers-camden-class",
+        "rutgers-learning-centers-tutor",
+        "rutgers-newark-america-reads"
+      ],
       "splittable": true,
       "lateOk": true,
       "integrated": false,
@@ -3692,7 +4328,16 @@
         "rutgers-ces",
         "rutgers-newark-career",
         "rutgers-camden-career",
-        "handshake"
+        "handshake",
+        "rutgers-actuarial-club",
+        "rutgers-camden-meet-the-firms",
+        "sevt-conference-career-fair",
+        "rutgers-newark-raider-career-fair",
+        "rbs-newark-career-fair",
+        "rutgers-camden-fall-career-fair",
+        "rutgers-camden-spring-career-fair",
+        "lsac-law-school-forums",
+        "rutgers-winter-career-mega-fair"
       ],
       "splittable": false,
       "lateOk": false,
@@ -3750,7 +4395,23 @@
         "rutgers-ces",
         "rutgers-newark-career",
         "rutgers-camden-career",
-        "handshake"
+        "handshake",
+        "njcpa",
+        "rutgers-actuarial-club",
+        "rutgers-camden-meet-the-firms",
+        "njcpa-accelerating-scholars",
+        "sevt-conference-career-fair",
+        "rutgers-newark-raider-career-fair",
+        "rbs-newark-career-fair",
+        "rutgers-camden-fall-career-fair",
+        "rutgers-camden-spring-career-fair",
+        "adea-godental-virtual-fair",
+        "rutgers-ces-healthcare-life-sciences-community",
+        "rutgers-ces-arts-media-communications-community",
+        "rutgers-ces-education-law-government-community",
+        "rutgers-winter-career-mega-fair",
+        "rutgers-ces-industry-connect",
+        "rutgers-ces-food-ag-environment-community"
       ],
       "splittable": false,
       "lateOk": true,
@@ -3798,7 +4459,36 @@
       "repeat": null,
       "majors": null,
       "resources": [
-        "linkedin-alumni-tool"
+        "linkedin-alumni-tool",
+        "adplist",
+        "aiga-philadelphia-feedback",
+        "libor-rutgers",
+        "rutgers-sports-business-association",
+        "rutgers-sport-management-club",
+        "rutgers-mae-mentoring-program",
+        "nsgc-find-a-genetic-counselor",
+        "ift-student-membership",
+        "uxpa-nj-chapter",
+        "rutgers-student-alumni-career-connect",
+        "nyc-translators-circle",
+        "rbs-teamup-mentoring",
+        "rbs-ufirst-group-mentoring",
+        "smlr-mentorship-program",
+        "sas-first-together-mentorship",
+        "rutgers-intern-for-a-day",
+        "cientifico-latino-gsmi",
+        "purdue-gradtrack",
+        "state-dept-diplomat-in-residence-ny",
+        "hbanj-prelaw-mentorship",
+        "usitt-gateway-program",
+        "grammy-u",
+        "apsa-mentoring-program",
+        "nextgen-psych-scholars",
+        "run-careers-arts-media-entertainment",
+        "run-careers-nonprofit-social-justice-education",
+        "run-careers-government-law-public-policy",
+        "run-careers-data-technology",
+        "braven-rutgers-newark"
       ],
       "splittable": true,
       "lateOk": true,
@@ -3862,7 +4552,63 @@
       "resources": [
         "aresty-ra",
         "rutgers-newark-research",
-        "rutgers-camden-research"
+        "rutgers-camden-research",
+        "rutgers-newark-mcnair",
+        "rutgers-camden-u-rise",
+        "ruccs",
+        "rutgers-newark-suri",
+        "rutgers-newark-pathway-to-scientists",
+        "rutgers-camden-spark-curca",
+        "rutgers-camden-biology-day",
+        "rutgers-camden-cure",
+        "rutgers-soe-slade-scholars",
+        "rutgers-soe-student-research",
+        "rutgers-psychology-research-labs",
+        "rutgers-sci-hci-lab",
+        "rutgers-camden-disc",
+        "rutgers-biology-honors",
+        "rutgers-life-sciences-research-options",
+        "rutgers-english-honors",
+        "rutgers-history-honors",
+        "rutgers-polisci-honors",
+        "rutgers-sociology-honors",
+        "rutgers-sociology-research-opportunities",
+        "rutgers-economics-honors-research",
+        "rutgers-math-undergraduate-research",
+        "rutgers-physics-undergraduate-research",
+        "rutgers-chemistry-honors",
+        "rutgers-chemistry-research-projects",
+        "rutgers-camden-research-pathways",
+        "rutgers-newark-honors-neuroscience-research",
+        "rutgers-anthropology-honors",
+        "rutgers-philosophy-honors",
+        "sas-interdisciplinary-honors-thesis",
+        "walter-rand-institute",
+        "rutgers-camden-cs-research-academy",
+        "rutgers-newark-beckman-scholars",
+        "sasn-physics-undergraduate-research",
+        "express-newark-design-consortium",
+        "sasn-chemical-research-course",
+        "sasn-environmental-science-undergraduate-research",
+        "rutgers-newark-psychology-honors",
+        "rutgers-newark-psychology-research-assistant",
+        "sasn-undergraduate-summer-research-fellowship",
+        "rutgers-newark-wgs-internship-research",
+        "rutgers-newark-archaeological-field-school-italy",
+        "rutgers-nursing-honors-program",
+        "rutgers-newark-journalism-internship",
+        "rutgers-newark-chorus",
+        "rutgers-byrne-seminars",
+        "douglass-super",
+        "rutgers-cs-independent-study",
+        "rutgers-ece-research-opportunities",
+        "ruccs-undergraduate-program",
+        "rad-collaboratory-surf",
+        "rutgers-nb-chancellor-surf",
+        "rsbc-honors-thesis",
+        "dls-surf",
+        "smlr-honors-program",
+        "sebs-student-research"
       ],
       "splittable": true,
       "lateOk": true,
@@ -3925,7 +4671,49 @@
         "seo-career",
         "inroads",
         "awis",
-        "amwa-premed"
+        "amwa-premed",
+        "asme",
+        "wicys",
+        "adplist",
+        "segd-student",
+        "alta-emerging-translator-mentorship",
+        "wia-mentorship",
+        "rbs-road-to-wall-street",
+        "rutgers-corporate-finance-society",
+        "rbs-road-to-consulting",
+        "rbs-road-to-supply-chain-leadership",
+        "rsbc-peer-mentorship",
+        "rutgers-mae-mentoring-program",
+        "rutgers-swe",
+        "brooke-owens-fellowship",
+        "patti-grace-smith-fellowship",
+        "rutgers-hpo-alumni-shadowing",
+        "ashp-student-membership",
+        "ascls-developing-professional",
+        "adlm-trainee-membership",
+        "trials-program",
+        "seed2s",
+        "uxpa-mentorship",
+        "lfx-mentorship",
+        "rutgers-student-alumni-career-connect",
+        "awm-mentor-network",
+        "usitt",
+        "ispe-student-membership",
+        "nyc-translators-circle",
+        "rbs-teamup-mentoring",
+        "rbs-ufirst-group-mentoring",
+        "smlr-mentorship-program",
+        "sas-first-together-mentorship",
+        "rutgers-intern-for-a-day",
+        "cientifico-latino-gsmi",
+        "purdue-gradtrack",
+        "hbanj-prelaw-mentorship",
+        "usitt-gateway-program",
+        "grammy-u",
+        "apsa-mentoring-program",
+        "rutgers-summer-institute-diversity-philosophy",
+        "nextgen-psych-scholars",
+        "dia-student-membership"
       ],
       "splittable": false,
       "lateOk": true,
@@ -3983,7 +4771,122 @@
         "insights-association",
         "aiga",
         "aces-editing",
-        "usitt"
+        "usitt",
+        "prssa",
+        "asifa-east",
+        "write-the-docs",
+        "nabj",
+        "nahj",
+        "aaja",
+        "aicpa",
+        "njcpa",
+        "beta-alpha-psi",
+        "naba",
+        "ama",
+        "ascm",
+        "shrm",
+        "asme",
+        "bmes",
+        "ieee",
+        "asce-student",
+        "aiche-student",
+        "aiaa",
+        "nsna",
+        "nbna",
+        "nahn",
+        "apha-asp",
+        "ncpa",
+        "apha",
+        "psi-chi",
+        "apa-students",
+        "aps",
+        "phi-alpha",
+        "acjs",
+        "apa-planning-students",
+        "saa-student-membership",
+        "aam-museum-careers",
+        "uxpa",
+        "iabc-student",
+        "graphic-artists-guild-student",
+        "segd-student",
+        "nafme-collegiate",
+        "ndeo-student",
+        "ata-student",
+        "alta-student",
+        "imia-student",
+        "wia-mentorship",
+        "acm-sigdoc",
+        "fma-student-membership",
+        "rutgers-newark-ascm-chapter",
+        "cscmp-student-membership",
+        "ru-shrm-undergraduate-chapter",
+        "cas-student-central",
+        "rma-student-membership",
+        "aapor-student-membership",
+        "wise-student-membership",
+        "naba-rutgers-newark",
+        "beta-alpha-psi-rutgers-camden",
+        "rutgers-camden-student-nurses-association",
+        "rutgers-asme-student-section",
+        "sme-student-membership",
+        "iise-student-membership",
+        "rutgers-bmes-chapter",
+        "rutgers-ieee-student-branch",
+        "rutgers-7x24-exchange",
+        "rutgers-asce-student-chapter",
+        "rutgers-arema-chapter",
+        "rutgers-aiche-chapter",
+        "rutgers-aiaa-student-branch",
+        "ispe-student-membership",
+        "ieee-pes-scholarship-plus",
+        "ite-student-membership",
+        "rutgers-student-nurses-association",
+        "sigma-alpha-tau-chapter",
+        "sigma-eta-mu-chapter",
+        "ashp-student-membership",
+        "sophe-student-membership",
+        "njpha-rutgers-student-chapter",
+        "abct-student-membership",
+        "abai-student-membership",
+        "asda-predental-membership",
+        "ascp-student-membership",
+        "ascls-developing-professional",
+        "adlm-trainee-membership",
+        "and-student-membership",
+        "naswnj-annual-conference",
+        "nabsw",
+        "njaea",
+        "cec-student-membership",
+        "nctm-student-membership",
+        "ala-student-membership",
+        "aspa-annual-conference",
+        "asc-annual-meeting",
+        "rutgers-newark-alpha-phi-sigma",
+        "aca-student-membership",
+        "ift-student-membership",
+        "iafp-student-membership",
+        "rca-student-membership",
+        "sases-student-membership",
+        "gcsaa-student-membership",
+        "asas-student-membership",
+        "ashs-student-membership",
+        "awma-student-membership",
+        "wef-student-membership",
+        "asa-student-membership",
+        "ixda",
+        "isaca-student-membership",
+        "aaai-student-membership",
+        "nsna-annual-convention",
+        "apha-annual-meeting-pharmacy",
+        "apha-asp-midyear-regional-meeting",
+        "fnce",
+        "nyc-translators-circle",
+        "dvta-student",
+        "grammy-u",
+        "dia-student-membership",
+        "raps-student-membership",
+        "socra-membership",
+        "scb-student-membership"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4033,7 +4936,61 @@
         "anitab-ghc",
         "tapia",
         "sacnas",
-        "wicys"
+        "wicys",
+        "write-the-docs",
+        "nabj",
+        "nahj",
+        "aaja",
+        "naba",
+        "apha",
+        "prssa-icon",
+        "segd-student",
+        "kcactf-region-2",
+        "ndeo-student",
+        "ata-student",
+        "alta-student",
+        "siggraph-student-volunteers",
+        "awp-conference",
+        "acm-sigdoc",
+        "fma-student-membership",
+        "cscmp-student-membership",
+        "purdue-hr-competition-conference",
+        "shrm-annual-conference-students",
+        "aapor-student-membership",
+        "wise-student-membership",
+        "sevt-conference-career-fair",
+        "abct-student-membership",
+        "abai-student-membership",
+        "fnce-for-students",
+        "naswnj-annual-conference",
+        "cswe-annual-conference",
+        "njaea",
+        "nctm-student-membership",
+        "ala-student-membership",
+        "njla-conference",
+        "aspa-annual-conference",
+        "asc-annual-meeting",
+        "ift-first",
+        "ashs-student-membership",
+        "acm-chi-conference",
+        "igda-foundation-questline-gdc",
+        "aaai-27-undergraduate-consortium",
+        "nsna-annual-convention",
+        "ashp-midyear-clinical-meeting",
+        "apha-annual-meeting-pharmacy",
+        "apha-asp-midyear-regional-meeting",
+        "fnce",
+        "ache-congress",
+        "ncemsf-conference",
+        "amsa-annual-convention",
+        "snma-amec",
+        "adea-godental-recruitment-event",
+        "eastern-psychological-association-meeting",
+        "mid-atlantic-acsm-annual-meeting",
+        "usitt-gateway-program",
+        "abrcms",
+        "ncur",
+        "tws-student-travel-grants"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4079,7 +5036,41 @@
       "resources": [
         "rutgers-handshake",
         "rutgers-newark-handshake",
-        "rutgers-camden-handshake"
+        "rutgers-camden-handshake",
+        "rutgers-accounting-association",
+        "rutgers-accounting-society-newark",
+        "rutgers-camden-meet-the-firms",
+        "njcpa-accelerating-scholars",
+        "rutgers-newark-ascm-chapter",
+        "rutgers-association-marketing-strategy",
+        "rutgers-newark-marketing-management-society",
+        "cas-student-central",
+        "rma-student-membership",
+        "naba-rutgers-newark",
+        "rbs-newark-marketing-management-society",
+        "adea-godental-virtual-fair",
+        "penn-gc-prospective-student-events",
+        "fnce-for-students",
+        "met-museum-internships",
+        "lsac-law-school-forums",
+        "cleo-pipeline-programs",
+        "rutgers-cj-pre-law-society",
+        "bloustein-public-service-association",
+        "rutgers-ces-healthcare-life-sciences-community",
+        "rutgers-ces-arts-media-communications-community",
+        "rutgers-ces-education-law-government-community",
+        "rutgers-ces-industry-connect",
+        "rutgers-ces-teas-community",
+        "rutgers-ces-food-ag-environment-community",
+        "abrcms",
+        "idealist-grad-fairs",
+        "ppia-virtual-grad-fair",
+        "state-dept-diplomat-in-residence-ny",
+        "run-careers-arts-media-entertainment",
+        "run-careers-nonprofit-social-justice-education",
+        "run-careers-government-law-public-policy",
+        "run-careers-data-technology",
+        "rutgers-supply-chain-association"
       ],
       "splittable": true,
       "lateOk": true,
@@ -4186,7 +5177,9 @@
         "nutritional-sciences"
       ],
       "resources": [
-        "emt"
+        "emt",
+        "nj-oems-emt-education",
+        "ncemsf-conference"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4231,7 +5224,8 @@
         "social-work"
       ],
       "resources": [
-        "rbt"
+        "rbt",
+        "apf-free-rbt-training"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4276,7 +5270,8 @@
         "biological-sciences"
       ],
       "resources": [
-        "pharmacy-tech"
+        "pharmacy-tech",
+        "nha-excpt"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4366,7 +5361,8 @@
         "exercise-science"
       ],
       "resources": [
-        "ches"
+        "ches",
+        "sophe-student-membership"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4458,7 +5454,8 @@
       "resources": [
         "comptia",
         "isc2-cc",
-        "professor-messer-security-plus"
+        "professor-messer-security-plus",
+        "google-cybersecurity-cert"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4511,7 +5508,9 @@
       "resources": [
         "aws-educate",
         "azure-for-students",
-        "google-cloud-students"
+        "google-cloud-students",
+        "aws-cloud-practitioner",
+        "microsoft-az900"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4557,7 +5556,12 @@
         "economics"
       ],
       "resources": [
-        "google-career-certs"
+        "google-career-certs",
+        "google-data-analytics-cert",
+        "google-advanced-data-analytics-cert",
+        "google-ux-design-cert",
+        "google-it-support-cert",
+        "google-cybersecurity-cert"
       ],
       "splittable": true,
       "lateOk": true,
@@ -4603,7 +5607,8 @@
         "biomedical-engineering"
       ],
       "resources": [
-        "solidworks-student"
+        "solidworks-student",
+        "solidworks-cswa-academic"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4653,7 +5658,8 @@
         "industrial-engineering"
       ],
       "resources": [
-        "fe-exam"
+        "fe-exam",
+        "rutgers-soe-professional-licensing"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4668,7 +5674,9 @@
         "Take the exam, then apply for Engineer in Training status once you pass."
       ],
       "doneWhen": "You've taken the FE exam.",
-      "guides": [],
+      "guides": [
+        "ieee-yp-pe-guide"
+      ],
       "majorRule": "only"
     },
     {
@@ -4701,7 +5709,8 @@
         "health-administration"
       ],
       "resources": [
-        "lean-six-sigma"
+        "lean-six-sigma",
+        "iise-lean-six-sigma-green-belt"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4808,7 +5817,8 @@
         "sociology"
       ],
       "resources": [
-        "citi-training"
+        "citi-training",
+        "nih-obssr-gcp-social-behavioral"
       ],
       "splittable": false,
       "lateOk": true,
@@ -4954,7 +5964,9 @@
       ],
       "resources": [
         "comptia",
-        "cisco-netacad"
+        "cisco-netacad",
+        "google-it-support-cert",
+        "comptia-network-plus"
       ],
       "splittable": false,
       "lateOk": true,
@@ -5049,7 +6061,11 @@
       "repeat": null,
       "majors": null,
       "resources": [
-        "rbs-professional-selling"
+        "rbs-professional-selling",
+        "rutgers-translation-interpreting-certificate",
+        "rutgers-business-technical-writing-minor",
+        "rutgers-public-history-certificate",
+        "rutgers-translation-studies-minor"
       ],
       "splittable": false,
       "lateOk": false,
@@ -5246,7 +6262,11 @@
         "fulbright",
         "gilman",
         "boren",
-        "udall"
+        "udall",
+        "rangel-graduate",
+        "pickering",
+        "critical-language-scholarship",
+        "ppia-junior-summer-institute"
       ],
       "splittable": false,
       "lateOk": true,
@@ -5292,7 +6312,10 @@
       "resources": [
         "lawhub",
         "aamc-premed",
-        "ms-jd-prelaw"
+        "ms-jd-prelaw",
+        "rwjms-biomedical-careers-program",
+        "aamc-fee-assistance-program",
+        "trials-program"
       ],
       "splittable": true,
       "lateOk": true,
@@ -5408,7 +6431,15 @@
         "aba-required-disclosures",
         "rutgers-ces",
         "rutgers-newark-career",
-        "rutgers-camden-career"
+        "rutgers-camden-career",
+        "rutgers-ba-ms-pa",
+        "rutgers-shp-pa",
+        "adea-godental-virtual-fair",
+        "adea-official-guide-dental-schools",
+        "aavmc-pre-vet-students",
+        "penn-gc-prospective-student-events",
+        "nsgc-prospective-student-fair",
+        "adea-godental-recruitment-event"
       ],
       "splittable": false,
       "lateOk": true,
@@ -5573,7 +6604,10 @@
       ],
       "resources": [
         "ashp-residency",
-        "rpif"
+        "rpif",
+        "aacp",
+        "ashp-student-membership",
+        "ashp-midyear-clinical-meeting"
       ],
       "splittable": false,
       "lateOk": true,
@@ -5627,7 +6661,10 @@
         "iopp-scholarships",
         "pmmi-foundation-scholarships",
         "wifle-scholarship",
-        "awesome-scholarship"
+        "awesome-scholarship",
+        "smart-scholarship",
+        "lagrant-foundation-scholarship",
+        "ieee-pes-scholarship-plus"
       ],
       "splittable": true,
       "lateOk": true,
@@ -5681,7 +6718,36 @@
         "big4-early",
         "google-early-careers",
         "microsoft-students",
-        "girls-who-invest"
+        "girls-who-invest",
+        "shpep",
+        "rangel-sep",
+        "lsac-plus",
+        "wifle-scholarship",
+        "pixar-internships",
+        "rbs-road-to-wall-street",
+        "goldman-sachs-possibilities-series",
+        "goldman-sachs-emerging-leaders-series",
+        "jpmorganchase-fellowship",
+        "rbs-road-to-consulting",
+        "bain-consulting-kickstart",
+        "rbs-road-to-supply-chain-leadership",
+        "prudential-actuarial-internship-asap",
+        "patti-grace-smith-fellowship",
+        "rwjms-biomedical-careers-program",
+        "rsdm-gateway-to-dentistry",
+        "penn-dental-intro-to-dentistry",
+        "msu-cvm-enrichment-summer-program",
+        "cleo-pipeline-programs",
+        "break-through-tech-ai",
+        "noaa-hollings",
+        "breakthrough-teaching-fellowship",
+        "nbcuniversal-internships",
+        "macmillan-internships",
+        "fti-consulting-impact",
+        "rutgers-summer-institute-diversity-philosophy",
+        "rutgers-surf-summer-research",
+        "braven-rutgers-newark",
+        "douglass-super"
       ],
       "splittable": false,
       "lateOk": false,
@@ -5736,7 +6802,9 @@
         "amgen-scholars",
         "leadership-alliance",
         "nih-sip",
-        "doe-suli"
+        "doe-suli",
+        "rutgers-surf-summer-research",
+        "btaa-srop"
       ],
       "splittable": false,
       "lateOk": false,
@@ -5855,7 +6923,66 @@
         "rbs-newark-career-management",
         "rsbc-seed-internships",
         "citizens-commercial-banker-program",
-        "bofa-enterprise-credit-summer-analyst"
+        "bofa-enterprise-credit-summer-analyst",
+        "nj-film-commission-internship",
+        "prh-internships",
+        "employer-prudential",
+        "teamwork-online",
+        "employer-jnj",
+        "employer-kenvue",
+        "nasa-internships",
+        "employer-merck",
+        "cdc-lewis-scholars",
+        "employer-bms",
+        "prsa-jobcenter",
+        "coroflot",
+        "shakespeare-nj-internships",
+        "playbill-jobs",
+        "pixar-internships",
+        "harpercollins-internships",
+        "goldman-sachs-summer-analyst",
+        "jpmorgan-ib-summer-analyst",
+        "jnj-finance-internship-fldp",
+        "rutgers-camden-meet-the-firms",
+        "jnj-hr-leadership-development-programs",
+        "bofa-chief-people-organization-summer-analyst",
+        "smlr-career-services-job-listings",
+        "cas-student-central",
+        "prudential-actuarial-internship-asap",
+        "travelers-actuarial-leadership-development-program",
+        "wells-fargo-commercial-banking-summer-internship",
+        "naba-rutgers-newark",
+        "basf-early-career",
+        "dow-students",
+        "exxonmobil-internships",
+        "nokia-us-early-careers",
+        "pseg-internships",
+        "analog-devices-internships",
+        "panynj-summer-internships",
+        "bd-early-talent",
+        "njdoh-internships",
+        "rutgers-ifh-summer-research-internship",
+        "penn-ldi-sumr",
+        "msk-qsure",
+        "mondelez-taste-the-future",
+        "campbells-internships",
+        "pepsico-students",
+        "agcareers",
+        "bayer-internships",
+        "corteva-internships",
+        "langan-internships",
+        "njdep-spark-internships",
+        "aecom-early-careers",
+        "wsp-internships",
+        "paper-mill-playhouse-internships",
+        "television-academy-foundation-internships",
+        "nbcuniversal-internships",
+        "hachette-book-group-internships",
+        "macmillan-internships",
+        "pfizer-futures",
+        "sanofi-us-early-careers",
+        "novartis-student-internships",
+        "regeneron-internships"
       ],
       "splittable": true,
       "lateOk": false,
@@ -5910,7 +7037,14 @@
         "usajobs-resume-help",
         "federal-pathways",
         "wrp",
-        "fbi-honors"
+        "fbi-honors",
+        "us-marshals-dea",
+        "vsfs",
+        "secret-service-student-programs",
+        "nrcs-pathways",
+        "epa-internships",
+        "nsa-student-programs",
+        "state-dept-diplomat-in-residence-ny"
       ],
       "splittable": false,
       "lateOk": true,
@@ -5960,7 +7094,38 @@
         "levels-fyi",
         "glassdoor",
         "rutgers-newark-handshake",
-        "rutgers-camden-handshake"
+        "rutgers-camden-handshake",
+        "nj-film-opportunities",
+        "write-the-docs",
+        "teamwork-online",
+        "cdc-phap",
+        "idealist",
+        "americorps",
+        "teach-for-america",
+        "nj-alternate-route",
+        "aam-museum-careers",
+        "prsa-jobcenter",
+        "coroflot",
+        "playbill-jobs",
+        "jnj-hr-leadership-development-programs",
+        "smlr-career-services-job-listings",
+        "travelers-actuarial-leadership-development-program",
+        "cooper-nursing-extern-graduate-programs",
+        "cvs-pharmacy-intern",
+        "walgreens-pharmacy-intern",
+        "rutgers-bcwep",
+        "city-year",
+        "njschooljobs",
+        "nj-doe-education-vacancies",
+        "rutgers-nj-alternate-route",
+        "njnonprofits-job-listings",
+        "public-allies",
+        "rutgers-cj-job-postings",
+        "ift-career-center",
+        "agcareers",
+        "nj-watershed-ambassadors",
+        "conservation-job-board",
+        "aecom-early-careers"
       ],
       "splittable": true,
       "lateOk": true,
@@ -6057,7 +7222,33 @@
       "deadline": null,
       "repeat": null,
       "majors": null,
-      "resources": [],
+      "resources": [
+        "aamc-msar",
+        "aptra",
+        "apa-students",
+        "adea-aadsas",
+        "ada-dat",
+        "cswe",
+        "advanced-standing-msw",
+        "rutgers-pre-law",
+        "rutgers-camden-prelaw",
+        "aba-required-disclosures",
+        "rutgers-sci-mi",
+        "ala-accredited-programs",
+        "aamc-fee-assistance-program",
+        "amcas",
+        "aacomas",
+        "psychologycas",
+        "asda-predental-membership",
+        "rutgers-ssw-msw-apply",
+        "lsac-law-school-forums",
+        "trials-program",
+        "amsa-annual-convention",
+        "snma-amec",
+        "mid-atlantic-acsm-annual-meeting",
+        "idealist-grad-fairs",
+        "ppia-virtual-grad-fair"
+      ],
       "splittable": false,
       "lateOk": true,
       "integrated": false,
@@ -6113,7 +7304,10 @@
         "glassdoor",
         "rutgers-ces",
         "rutgers-newark-career",
-        "rutgers-camden-career"
+        "rutgers-camden-career",
+        "bls-ooh",
+        "graphic-artists-guild-student",
+        "hesaa-teacher-loan-redemption"
       ],
       "splittable": false,
       "lateOk": true,
@@ -6130,7 +7324,11 @@
       ],
       "doneWhen": "You've compared your offers and accepted one on the best terms you could reach.",
       "guides": [
-        "mit-negotiation"
+        "mit-negotiation",
+        "aiche-salary-survey",
+        "ascp-wage-survey",
+        "bls-ooh-data-scientists",
+        "bls-ooh-web-digital-designers"
       ]
     },
     {
@@ -6262,7 +7460,8 @@
       "resources": [
         "global-game-jam",
         "itch-io-jams",
-        "igda"
+        "igda",
+        "ludum-dare"
       ],
       "splittable": false,
       "lateOk": true,
@@ -6314,7 +7513,9 @@
       ],
       "resources": [
         "kicad",
-        "hdlbits"
+        "hdlbits",
+        "rutgers-vexu-robotics",
+        "rutgers-ieee-student-branch"
       ],
       "splittable": true,
       "lateOk": true,
@@ -6388,7 +7589,9 @@
         "emt",
         "scribe-jobs",
         "employer-rwjbarnabas",
-        "employer-hackensack-meridian"
+        "employer-hackensack-meridian",
+        "nj-cna-certification",
+        "nha-phlebotomy-cpt"
       ],
       "splittable": true,
       "lateOk": true,
@@ -6575,7 +7778,11 @@
       ],
       "resources": [
         "rutgers-prevet",
-        "vmcas"
+        "vmcas",
+        "st-huberts-volunteer",
+        "turtle-back-zoo-prevet",
+        "md-anderson-discover-vet",
+        "uk-pre-vet-experience-day"
       ],
       "splittable": true,
       "lateOk": true,
@@ -6638,7 +7845,8 @@
       "resources": [
         "vmcas",
         "rutgers-prevet",
-        "rutgers-health-professions-office"
+        "rutgers-health-professions-office",
+        "aavmc-pre-vet-students"
       ],
       "splittable": true,
       "lateOk": true,
@@ -6714,7 +7922,8 @@
         "dicas",
         "cdr-graduate-degree",
         "rutgers-dietetics-option",
-        "rutgers-dietetic-internship"
+        "rutgers-dietetic-internship",
+        "and-foundation-scholarships"
       ],
       "splittable": false,
       "lateOk": true,
@@ -6775,7 +7984,14 @@
       "resources": [
         "uab-gc-virtual-shadowing",
         "rutgers-gc-certificate",
-        "rutgers-gcmp"
+        "rutgers-gcmp",
+        "crisis-text-line",
+        "alliance-gc-summer-internship",
+        "jhu-gc-undergrad-internship",
+        "uiowa-gc-summer-internship",
+        "usc-sc-gc-summer-internship",
+        "nsgc-find-a-genetic-counselor",
+        "rutgers-gc-rotation-course"
       ],
       "splittable": true,
       "lateOk": true,
@@ -6837,7 +8053,8 @@
       "majors": null,
       "resources": [
         "gc-admissions-match",
-        "rutgers-gcmp"
+        "rutgers-gcmp",
+        "nsgc-prospective-student-fair"
       ],
       "splittable": false,
       "lateOk": true,
@@ -6894,7 +8111,9 @@
       ],
       "resources": [
         "rutgers-shp-mls",
-        "ascp-boc-mls"
+        "ascp-boc-mls",
+        "ascp-lab-student-scholarship",
+        "naacls-program-search"
       ],
       "splittable": false,
       "lateOk": true,
@@ -7001,7 +8220,8 @@
       ],
       "resources": [
         "ache-student-membership",
-        "rutgers-bloustein-ha-internship"
+        "rutgers-bloustein-ha-internship",
+        "ache-congress"
       ],
       "splittable": false,
       "lateOk": true,
@@ -7106,7 +8326,9 @@
       "resources": [
         "iftsa-product-development",
         "ift-student-chapters",
-        "rutgers-food-science-club"
+        "rutgers-food-science-club",
+        "iftsa-smart-snacks-for-kids",
+        "iftsa-developing-solutions"
       ],
       "splittable": false,
       "lateOk": true,
@@ -7164,7 +8386,8 @@
       ],
       "resources": [
         "rutgers-geography-gis-certificate",
-        "rutgers-environmental-geomatics-certificate"
+        "rutgers-environmental-geomatics-certificate",
+        "njdep-spark-internships"
       ],
       "splittable": true,
       "lateOk": true,
@@ -7274,7 +8497,9 @@
         "rwfm-tamu-job-board",
         "usajobs",
         "federal-pathways",
-        "nsf-reu"
+        "nsf-reu",
+        "nj-watershed-ambassadors",
+        "conservation-job-board"
       ],
       "splittable": false,
       "lateOk": true,
@@ -7327,7 +8552,8 @@
       "resources": [
         "rutgers-gardens-internship",
         "nj-pesticide-pacer",
-        "usda-hep-camp"
+        "usda-hep-camp",
+        "attra-farm-internships"
       ],
       "splittable": false,
       "lateOk": true,
@@ -7378,7 +8604,8 @@
       ],
       "resources": [
         "soa-exams",
-        "rutgers-actuarial-club"
+        "rutgers-actuarial-club",
+        "cas-student-central"
       ],
       "splittable": true,
       "lateOk": true,
@@ -7538,7 +8765,8 @@
       ],
       "resources": [
         "ncsc-sales-competition",
-        "rbs-professional-selling"
+        "rbs-professional-selling",
+        "fsu-other-sales-competitions-list"
       ],
       "splittable": false,
       "lateOk": true,
@@ -7701,7 +8929,8 @@
         "nj-future-internships",
         "apa-aicp-one-path",
         "apa-planning-students",
-        "idealist"
+        "idealist",
+        "dvrpc-internships"
       ],
       "splittable": false,
       "lateOk": true,
@@ -7759,7 +8988,8 @@
         "nj-parole-internships",
         "us-pretrial-nj-internship",
         "nj-caigp",
-        "vera"
+        "vera",
+        "njrc-summer-internship"
       ],
       "splittable": false,
       "lateOk": true,
@@ -7825,7 +9055,12 @@
         "rutgers-volunteer-engagement",
         "rutgers-newark-community-engagement",
         "rutgers-camden-community-engagement",
-        "idealist-volunteer"
+        "idealist-volunteer",
+        "rutgers-newark-oucp",
+        "jumpstart-rutgers-camden",
+        "breakthrough-teaching-fellowship",
+        "city-year",
+        "rutgers-newark-america-reads"
       ],
       "splittable": true,
       "lateOk": true,
@@ -7994,7 +9229,13 @@
         "zimmerli-internships",
         "saa-student-membership",
         "aam-museum-careers",
-        "idealist-volunteer"
+        "idealist-volunteer",
+        "loc-junior-fellows",
+        "rutgers-libraries-student-jobs",
+        "rutgers-public-history-internship",
+        "met-museum-internships",
+        "smithsonian-libraries-archives-internships",
+        "smithsonian-nmah-internships"
       ],
       "splittable": true,
       "lateOk": true,
@@ -8103,7 +9344,12 @@
       ],
       "resources": [
         "aiga",
-        "behance"
+        "behance",
+        "society-illustrators-student-competition",
+        "one-club-young-ones",
+        "dandad-new-blood",
+        "adplist",
+        "aiga-philadelphia-feedback"
       ],
       "splittable": true,
       "lateOk": true,
@@ -8170,7 +9416,8 @@
       "resources": [
         "blender",
         "asifa-east",
-        "society-illustrators-student-competition"
+        "society-illustrators-student-competition",
+        "rookie-awards"
       ],
       "splittable": true,
       "lateOk": true,
@@ -8287,7 +9534,10 @@
       "resources": [
         "setc-auditions",
         "usitt",
-        "actors-equity-open-access"
+        "actors-equity-open-access",
+        "playbill-jobs",
+        "disney-college-program-performer",
+        "aspen-music-festival-school"
       ],
       "splittable": true,
       "lateOk": true,
@@ -8343,7 +9593,9 @@
       "resources": [
         "cchi",
         "nbcmi",
-        "nj-courts-interpreter"
+        "nj-courts-interpreter",
+        "imia-student",
+        "uc-davis-connecting-worlds"
       ],
       "splittable": true,
       "lateOk": true,

@@ -41,7 +41,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -79,7 +79,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -115,7 +115,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -151,7 +151,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -187,7 +187,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -223,7 +223,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -261,7 +261,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -297,7 +297,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -345,7 +345,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -385,10 +385,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 200,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -428,7 +427,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -470,7 +469,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -518,7 +517,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -569,7 +568,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -605,7 +604,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -639,7 +638,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -682,7 +681,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -720,7 +719,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -755,10 +754,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -793,7 +791,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -829,10 +827,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -865,7 +862,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -904,7 +901,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -939,7 +936,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -979,7 +976,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -1017,7 +1014,7 @@
       "statusNote": "The 2026 cycle was postponed pending State Department updates.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1054,7 +1051,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1095,7 +1092,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1134,7 +1131,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1174,7 +1171,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1213,10 +1210,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-03",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1251,7 +1247,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1287,7 +1283,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1324,7 +1320,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1365,7 +1361,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1406,7 +1402,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1443,7 +1439,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1480,7 +1476,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1518,7 +1514,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1556,7 +1552,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1594,7 +1590,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1632,7 +1628,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1670,7 +1666,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1711,7 +1707,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1752,7 +1748,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1793,10 +1789,10 @@
         "how": "Use the contact or apply page on the home site."
       },
       "status": "ended",
-      "statusNote": "Ran its final cohort in summer 2026 after its funder (RWJF) ended support. Kept here so the site can suggest alternatives.",
+      "statusNote": "Ran its final cohort in summer 2026 after RWJF ended funding; there is no 2027 cohort (shpep.org and AAMC both say so). Kept so the site can suggest alternatives.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": []
@@ -1834,9 +1830,1056 @@
       "statusNote": "Funded for FY2026 after a proposed elimination, but some campus grants were cut and race-based criteria were removed.",
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": null,
         "note": "Site refused the automated check (CERT_HAS_EXPIRED); open it by hand."
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-red-bull-on-premise-sales",
+      "name": "Red Bull On-Premise Sales Job Simulation (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "marketing",
+        "sport-management",
+        "communication",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Red Bull simulation (about 1-2 hours) on selling to bars and venues, including account planning and handling customer objections.",
+      "url": "https://www.theforage.com/simulations/red-bull/on-premise-sales-waza",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-walmart-advanced-software-engineering",
+      "name": "Walmart USA Advanced Software Engineering (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "data-science",
+        "electrical-computer-engineering",
+        "information-systems",
+        "mathematics",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Walmart simulation (3-4 hours): implement a heap in Java, design a database and work on software design problems.",
+      "url": "https://www.theforage.com/simulations/walmart/software-engineering-fceb",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-hpe-software-engineering",
+      "name": "Hewlett Packard Enterprise Software Engineering (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "data-science",
+        "electrical-computer-engineering",
+        "information-systems",
+        "mathematics",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced HPE simulation (about 4-6 hours): build a small REST web service in Java Spring Boot, with GET and POST endpoints and unit tests.",
+      "url": "https://www.theforage.com/simulations/hewlett-packard-enterprise/software-engineering-pcij",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-lja-civil-engineering",
+      "name": "LJA Civil Engineering Job Simulation (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "civil-engineering",
+        "urban-planning-design",
+        "environmental-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced LJA simulation (2-3 hours): as a junior civil engineer on a land development team, work on a preliminary site design for water, sewer and storm systems.",
+      "url": "https://www.theforage.com/simulations/lja/civil-engineering-np8u",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-jnj-robotics-controls",
+      "name": "Johnson & Johnson Robotics and Controls (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "mechanical-engineering",
+        "electrical-computer-engineering",
+        "biomedical-engineering",
+        "aerospace-engineering",
+        "industrial-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Johnson & Johnson MedTech simulation (3-4 hours): diagnose delays and improve responsiveness and precision in a surgical robot arm's controls.",
+      "url": "https://www.theforage.com/simulations/johnson-and-johnson/robotics-controls-aozc",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-pfizer-molecule-to-market",
+      "name": "Pfizer UK Molecule to Market (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "genetics",
+        "biotechnology",
+        "cell-biology-neuroscience",
+        "pharmacy",
+        "marketing",
+        "public-health"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Pfizer UK simulation (4-6 hours) on bringing a new medicine to market: development pathway, NHS reimbursement and health economics, and brand launch planning.",
+      "url": "https://www.theforage.com/simulations/pfizer-uk/molecule-market-prll",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-walmart-pharmacy-technician",
+      "name": "Walmart USA Pharmacy Technician (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "pharmacy",
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "nursing"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Walmart simulation (under an hour): act as a pharmacy technician in a busy store pharmacy, prioritizing tasks, working with the pharmacist and keeping patients safe.",
+      "url": "https://www.theforage.com/simulations/walmart/pharmacy-technician-hhpz",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-bcg-social-impact",
+      "name": "BCG Social Impact (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "sociology",
+        "social-work",
+        "public-policy",
+        "political-science",
+        "anthropology",
+        "environmental-studies",
+        "womens-gender-studies",
+        "public-health",
+        "public-administration"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced BCG simulation (3-4 hours): use data to advise a global retailer on how to make its supplier base more diverse.",
+      "url": "https://www.theforage.com/simulations/bcg/social-impact-imzt",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "awm-mentor-network",
+      "name": "AWM Mentor Network (Association for Women in Mathematics)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "mathematics",
+        "statistics",
+        "data-science",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "women",
+        "nonbinary"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free matching with a mathematician mentor for study and career advice; open to women and gender non-conforming students, request a mentor online.",
+      "url": "https://awm-math.org/?p=243",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use 'Request a Mentor' on the AWM Mentor Network page."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://awm-math.org/programs/mentor-network/"
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-bcg-climate-sustainability",
+      "name": "BCG Climate & Sustainability (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "environmental-sciences",
+        "environmental-studies",
+        "marine-sciences",
+        "plant-science",
+        "agriculture-food-systems",
+        "urban-planning-design",
+        "chemical-engineering",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced BCG simulation (3-4 hours): build a client's emissions baseline in Excel and plan how it reaches net zero.",
+      "url": "https://www.theforage.com/simulations/bcg/climate-sustainability-irs7",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "loc-by-the-people",
+      "name": "By the People transcription volunteering (Library of Congress)",
+      "type": "volunteer",
+      "scope": "national",
+      "majors": [
+        "history",
+        "art-history",
+        "english",
+        "anthropology",
+        "religion",
+        "womens-gender-studies",
+        "political-science",
+        "spanish",
+        "french",
+        "philosophy"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free online volunteering: transcribe and review handwritten letters, diaries and records from Library of Congress collections, on your own schedule.",
+      "url": "https://crowd.loc.gov/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Create a free account on crowd.loc.gov and pick a campaign."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "zooniverse-volunteer",
+      "name": "Zooniverse people-powered research (volunteer)",
+      "type": "volunteer",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "physics",
+        "environmental-sciences",
+        "marine-sciences",
+        "animal-science",
+        "plant-science",
+        "genetics",
+        "environmental-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free online volunteering on real research projects (galaxies, wildlife cameras, museum specimens); registered users can print a certificate of hours.",
+      "url": "https://www.zooniverse.org/get-involved/volunteer",
+      "applyUrl": null,
+      "contact": {
+        "how": "Register on zooniverse.org and choose a project."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "cientifico-latino-gsmi",
+      "name": "Científico Latino Graduate School Mentorship Initiative (GSMI)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "biological-sciences",
+        "psychology",
+        "neuroscience-behavior",
+        "mathematics",
+        "chemistry",
+        "physics",
+        "statistics",
+        "data-science",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "cell-biology-neuroscience",
+        "genetics",
+        "biotechnology",
+        "environmental-sciences",
+        "marine-sciences",
+        "plant-science",
+        "animal-science",
+        "food-science",
+        "nutritional-sciences",
+        "cognitive-science",
+        "economics",
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "late May (May 31 in 2026)",
+      "summary": "Free one-on-one mentoring from a STEM grad student while you apply to master's or PhD programs (Sept-Dec), plus mock interviews and fee waivers.",
+      "url": "https://www.cientificolatino.com/gsmi",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up on the GSMI page in spring of the year you apply; questions to gsmi@cientificolatino.com."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "purdue-gradtrack",
+      "name": "Purdue Engineering GradTrack (grad school application mentoring)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "industrial-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "early May",
+      "summary": "Free online program for U.S. undergrads heading to engineering grad school: two Purdue grad-student mentors and fall sessions on applying.",
+      "url": "https://engineering.purdue.edu/Engr/Academics/Graduate/gradtrack",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "idealist-grad-fairs",
+      "name": "Idealist Grad School Fairs (public service graduate programs)",
+      "type": "event",
+      "scope": "national",
+      "majors": [
+        "political-science",
+        "public-policy",
+        "public-administration",
+        "social-work",
+        "sociology",
+        "urban-planning-design",
+        "public-health",
+        "criminal-justice",
+        "womens-gender-studies",
+        "anthropology",
+        "history",
+        "economics",
+        "psychology",
+        "english",
+        "spanish",
+        "health-administration"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "NYC fair in late September (Sept 29 in 2026); free attendee registration on the Idealist page",
+      "summary": "Free in-person fair (New York City, late September) where graduate programs in public service, social work, policy, education and nonprofit work answer questions.",
+      "url": "https://www.idealist.org/grad-schools/attend",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "ppia-virtual-grad-fair",
+      "name": "PPIA graduate school fairs and Future Leaders Expo",
+      "type": "event",
+      "scope": "national",
+      "majors": [
+        "political-science",
+        "public-policy",
+        "public-administration",
+        "social-work",
+        "sociology",
+        "urban-planning-design",
+        "public-health",
+        "criminal-justice",
+        "womens-gender-studies",
+        "anthropology",
+        "history",
+        "economics",
+        "psychology",
+        "english",
+        "spanish",
+        "health-administration",
+        "philosophy"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "virtual fair in October (Oct 22 in 2026); free student registration opens about a week before",
+      "summary": "Free virtual and in-person fairs where PPIA partner schools in public policy and international affairs, plus fellowship programs, meet students.",
+      "url": "https://www.ppiaprogram.org/virtualfair",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ppiaprogram.org/pathways"
+      },
+      "tags": []
+    },
+    {
+      "id": "apsa-mentoring-program",
+      "name": "APSA Mentoring Program (American Political Science Association)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "political-science",
+        "public-policy"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": "short enrollment windows at the start of fall and spring semesters (Aug 1-15 in 2025)",
+      "summary": "Free match with an experienced political scientist for advice on grad school admissions, research and applied careers; open to undergraduates.",
+      "url": "https://apsanet.org/mentor",
+      "applyUrl": null,
+      "contact": {
+        "how": "Enroll during an open window on the APSA mentoring page; questions to mentoring@apsanet.org."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://apsanet.org/diversity/apsa-mentoring-program/"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-summer-institute-diversity-philosophy",
+      "name": "Rutgers Summer Institute for Diversity in Philosophy",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "philosophy",
+        "cognitive-science",
+        "political-science",
+        "religion"
+      ],
+      "years": [
+        2,
+        3
+      ],
+      "identity": [
+        "underrepresented"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "summer",
+      "typicalDeadline": "early May (May 9 in 2026)",
+      "summary": "One-week July program in New Brunswick for undergraduates from underrepresented backgrounds who are weighing grad school in philosophy: talks, faculty and grad-program advice.",
+      "url": "https://www.philosophy.rutgers.edu/summer-institute",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "nextgen-psych-scholars",
+      "name": "Next-Gen Psych Scholars Program (University of Minnesota)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "psychology",
+        "neuroscience-behavior",
+        "cognitive-science",
+        "cell-biology-neuroscience"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [
+        "underrepresented"
+      ],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "late May",
+      "summary": "Free virtual program run by psychology grad students that pairs underrepresented undergraduates with a mentor while they prepare grad school applications.",
+      "url": "https://icd.umn.edu/next-gen-psych-scholars",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-ge-aerospace-explore-engineering",
+      "name": "GE Aerospace Explore Engineering (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "mechanical-engineering",
+        "aerospace-engineering",
+        "electrical-computer-engineering",
+        "industrial-engineering",
+        "chemical-engineering",
+        "civil-engineering",
+        "biomedical-engineering",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced GE Aerospace simulation (3-4 hours): compare energy sources for a next-generation propulsion system and write a short recommendation memo.",
+      "url": "https://www.theforage.com/simulations/ge-aerospace/engineering-xadc",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-ge-aerospace-electrical-engineering",
+      "name": "GE Aerospace Explore Electrical Engineering (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "electrical-computer-engineering",
+        "physics",
+        "computer-science",
+        "mechanical-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced GE Aerospace simulation (3-4 hours): work as an intern in its Edison engineering program on electrical engineering tasks.",
+      "url": "https://www.theforage.com/simulations/ge-aerospace/explore-electrical-engineering-ftgs",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-siemens-mobility-industrial-engineer",
+      "name": "Siemens Mobility Operations Industrial Engineer (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "industrial-engineering",
+        "mechanical-engineering",
+        "packaging-engineering",
+        "supply-chain",
+        "business-analytics-it"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced Siemens Mobility simulation (2-3 hours, intermediate): use lean methods to improve a factory process.",
+      "url": "https://www.theforage.com/simulations/siemens-mobility/operations-industrial-engineering-xh22",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-lifearc-chemistry",
+      "name": "LifeArc Chemistry (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "chemistry",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "chemical-engineering",
+        "pharmacy"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced LifeArc simulation: design candidate PROTAC molecules against a cancer-related protein and interpret the validation data.",
+      "url": "https://www.theforage.com/simulations/life-arc/chemistry-w0ox",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-lifearc-biology-research",
+      "name": "LifeArc Life Sciences: Biology Research (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "biological-sciences",
+        "cell-biology-neuroscience",
+        "genetics",
+        "molecular-biology-biochemistry",
+        "biotechnology",
+        "biochemistry",
+        "neuroscience-behavior",
+        "cognitive-science"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced LifeArc simulation (7-8 hours): optimise conditions for a lab experiment, analyse the data and present the results.",
+      "url": "https://www.theforage.com/simulations/life-arc/life-sciences-biology-research-5t8f",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-lifearc-technology-transfer",
+      "name": "LifeArc Technology Transfer (Forage)",
+      "type": "program",
+      "scope": "national",
+      "majors": [
+        "biotechnology",
+        "biological-sciences",
+        "chemistry",
+        "biochemistry",
+        "food-science",
+        "animal-science",
+        "plant-science"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free self-paced LifeArc simulation (2-3 hours): as a technology transfer associate, judge how a lab discovery could become a product, license or company.",
+      "url": "https://www.theforage.com/simulations/life-arc/technology-transfer-icij",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up free on Forage and start any time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "datakind-volunteer",
+      "name": "DataKind data science volunteering",
+      "type": "volunteer",
+      "scope": "national",
+      "majors": [
+        "data-science",
+        "statistics",
+        "computer-science",
+        "business-analytics-it",
+        "mathematics",
+        "information-technology"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Remote skilled volunteering on data projects for nonprofits (health, food security, benefits access); build a Rosterfy profile, then apply to open roles.",
+      "url": "https://www.datakind.org/join-us/volunteer/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Build a volunteer profile in DataKind's Rosterfy portal and apply to open project roles."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
       },
       "tags": []
     }

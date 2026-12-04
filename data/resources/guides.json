@@ -28,7 +28,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -64,7 +64,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -100,7 +100,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -136,7 +136,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -172,7 +172,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -206,7 +206,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -242,7 +242,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -278,7 +278,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -314,7 +314,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -350,7 +350,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -386,7 +386,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -420,7 +420,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -456,7 +456,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -492,7 +492,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -528,7 +528,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -564,7 +564,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -600,7 +600,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -636,7 +636,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -672,7 +672,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -708,7 +708,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -744,7 +744,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -781,7 +781,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -817,7 +817,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -853,7 +853,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -889,7 +889,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -925,7 +925,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": null,
         "note": "Site refused the automated check (UND_ERR_HEADERS_OVERFLOW); open it by hand."
       },
@@ -962,7 +962,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -998,7 +998,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1034,7 +1034,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1070,7 +1070,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -1094,7 +1094,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1128,7 +1128,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "finalUrl": "https://oneill.indiana.edu/"
       },
@@ -1163,7 +1163,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1196,7 +1196,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1244,7 +1244,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1280,7 +1280,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200,
         "note": "Confirmed by search; automated check was refused (bot wall)."
       },
@@ -1316,7 +1316,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -1353,7 +1353,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1389,7 +1389,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 200
       },
       "tags": [
@@ -1425,12 +1425,1161 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-04",
         "httpStatus": 403,
         "note": "Confirmed by search; automated check was refused (HTTP 403)."
       },
       "tags": [
         "guide"
+      ]
+    },
+    {
+      "id": "duke-linkedin-guide",
+      "name": "Duke Career Center: LinkedIn guide",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "A career center walkthrough of each LinkedIn profile section, from headline and photo to experience and skills, written for students.",
+      "url": "https://careerhub.students.duke.edu/resources/linkedin-guide/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then fill in your profile one section at a time."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "lmu-linkedin-checklist",
+      "name": "LMU Career Center: LinkedIn profile checklist",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Checklist of every profile section to fill in: photo, headline, summary, experience, education, volunteer work, skills, honors, courses, recommendations.",
+      "url": "https://careers.lmu.edu/resources/linkedin-profile-checklist/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Go down the list and check off each section on your profile."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "umich-lsa-linkedin",
+      "name": "U-M LSA Opportunity Hub: LinkedIn for students",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How a liberal arts student with little work history can build a LinkedIn profile around classes, projects, and campus roles.",
+      "url": "https://prod.lsa.umich.edu/opportunityhub/students/career-resources/LinkedIn.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "tufts-using-linkedin",
+      "name": "Tufts Career Center: Using LinkedIn",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How to find alumni, send connection requests with a personal note, and turn connections into conversations.",
+      "url": "https://careers.tufts.edu/resources/using-linkedin/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then send five personal connection requests this week."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "northwestern-linkedin-networking",
+      "name": "Northwestern Career Advancement: LinkedIn job searching and networking",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How to use the alumni tool to filter by location, industry, and major, and how to reach out to the people you find.",
+      "url": "https://www.northwestern.edu/careers/jobs-internships/linkedin-job-searching-and-networking.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "furman-linkedin-networking-guide",
+      "name": "Furman Career Services: LinkedIn networking guide (PDF)",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Sample connection notes to alumni and professionals, with what to say about your school and major and what to ask.",
+      "url": "https://www.furman.edu/career-services/wp-content/uploads/sites/81/2021/11/LinkedIn_Networking_Guide.pdf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Adapt one of the sample notes for your first requests."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "asu-linkedin-tips",
+      "name": "ASU Career Services: Tips for optimizing a LinkedIn profile",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Includes what to post as a student: a finished project and what you learned from it, published work with sources tagged, and field news.",
+      "url": "https://career.eoss.asu.edu/blog/2024/02/11/unlocking-career-opportunities-tips-and-tricks-for-optimizing-a-linkedin-profile/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Pick one project from this semester and post about it."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "sc-linkedin-guide",
+      "name": "University of South Carolina Career Center: Gamecock's Guide to LinkedIn Literacy (PDF)",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "A 2026 handout on building a profile and writing posts, including adding a photo to a post and what to share.",
+      "url": "https://cms.sc.edu/about/offices_and_divisions/career_center/documents/career-center-linkedin-feb-26.pdf",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "wisc-linkedin-job-search",
+      "name": "UW–Madison Continuing Studies: Use LinkedIn for a successful job search",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Ideas for posts beyond job news: thanking a professor, featuring a place you volunteer, and sharing articles in your field.",
+      "url": "https://dcs.wisc.edu/blog/use-linkedin-for-a-successful-job-search",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "psu-30-second-intro",
+      "name": "Penn State Engineering Career Resources: 30-second introduction",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How to build a 30-second introduction from facts on your resume and end it by asking about next steps.",
+      "url": "https://career.engr.psu.edu/students/30-second-introduction.aspx",
+      "applyUrl": null,
+      "contact": {
+        "how": "Write yours with the outline, then say it aloud until it fits in 30 seconds."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "tufts-elevator-pitch",
+      "name": "Tufts Career Center: How to give a great elevator pitch (with examples)",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Sample elevator pitches for different situations and a simple structure to write your own.",
+      "url": "https://careers.tufts.edu/blog/2022/08/17/how-to-give-a-great-elevator-pitch-with-examples/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "umass-elevator-pitch",
+      "name": "UMass Amherst Career Development: Elevator pitch",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Fill-in-the-blank template and sample scripts for introducing yourself at a career fair or networking event.",
+      "url": "https://www.umass.edu/careers/resources/elevator-pitch",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "pro-git-book",
+      "name": "Pro Git (free online book)",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "data-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "The official Git book, free to read online: setup, commits, branches, remotes, and GitHub, chapter by chapter.",
+      "url": "https://git-scm.com/book/en/v2",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read chapters 1 to 3, then put a class project under Git."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "missing-semester-git",
+      "name": "MIT Missing Semester: Version control and Git",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "data-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "MIT's 2026 lecture notes and video on how Git works underneath, so commands like branch and merge make sense.",
+      "url": "https://missing.csail.mit.edu/2026/version-control/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Watch the lecture and do the exercises at the end."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "id": "tufts-online-portfolio",
+      "name": "Tufts Career Center: Online portfolios, who, what, how and why",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "marketing",
+        "communication",
+        "graphic-design",
+        "art",
+        "digital-studies",
+        "filmmaking",
+        "english",
+        "journalism"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "What to put in an online portfolio for your field, which platform to use, and who should review it before you share it.",
+      "url": "https://careers.tufts.edu/resources/what-is-an-online-portfolio/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, pick your three projects, then build the site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "wpi-online-portfolio",
+      "name": "WPI Career Development Center: Building an online portfolio",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "marketing",
+        "communication",
+        "graphic-design",
+        "art",
+        "digital-studies",
+        "filmmaking",
+        "english",
+        "journalism"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Platform options (WordPress, Wix, Squarespace, Webflow), linking GitHub work, and adding a PDF resume that matches the site.",
+      "url": "https://cdc.wpi.edu/channels/building-an-online-portfolio/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (UND_ERR_CONNECT_TIMEOUT).",
+        "httpStatus": null
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "binghamton-portfolio-guide",
+      "name": "Binghamton Fleishman Center: Online portfolio guide",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "marketing",
+        "communication",
+        "graphic-design",
+        "art",
+        "digital-studies",
+        "filmmaking",
+        "english",
+        "journalism"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "A step-by-step guide, updated summer 2025, to planning, building, and publishing a student portfolio site.",
+      "url": "https://careertools.binghamton.edu/resources/online-portfolio-resource-updated-summer-2025/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://careertools.binghamton.edu/resources/online-portfolio-resource/"
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "harvard-college-resume-cover-letter-guide",
+      "name": "Harvard College: Guide to resumes and cover letters",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Harvard's undergraduate guide with sample cover letters, a paragraph-by-paragraph outline, and resume examples.",
+      "url": "https://careerservices.fas.harvard.edu/resources/harvard-college-guide-to-resumes-cover-letters/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the outline to write a template you can tailor for each job."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "ucla-cover-letter-template",
+      "name": "UCLA Career Center: Cover letter template",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "An annotated cover letter that explains what each paragraph should do, so you can build your own reusable template.",
+      "url": "https://career.ucla.edu/resources/cover-letter-template/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "harvard-strong-resume",
+      "name": "Harvard College: Guide to creating a strong resume",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "How to write and format each resume section, with action verbs and sample resumes from Harvard's career office.",
+      "url": "https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check your resume against it before you book a review."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "harvard-bullet-point-template",
+      "name": "Harvard Career Services: Bullet point resume template",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "all"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Harvard College's bullet-point resume template (Word, accessible Word, or Google Docs) for a first draft: each role described in bullets, most recent first.",
+      "url": "https://careerservices.fas.harvard.edu/resources/bullet-point-resume-template/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "kaggle-titanic-tutorial",
+      "name": "Kaggle: Titanic tutorial (first competition)",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "economics",
+        "finance",
+        "public-health",
+        "psychology",
+        "biological-sciences",
+        "supply-chain",
+        "marketing",
+        "accounting",
+        "human-resource-management",
+        "neuroscience-behavior",
+        "data-science",
+        "statistics",
+        "mathematics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Kaggle's own walkthrough for joining the Titanic competition, writing a notebook, and making your first submission.",
+      "url": "https://www.kaggle.com/code/alexisbcook/titanic-tutorial",
+      "applyUrl": null,
+      "contact": {
+        "how": "Follow it to submit once, then improve the model and publish your notebook."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "kaggle-learn-intro-ml",
+      "name": "Kaggle Learn: Intro to Machine Learning",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "economics",
+        "finance",
+        "public-health",
+        "psychology",
+        "biological-sciences",
+        "supply-chain",
+        "marketing",
+        "accounting",
+        "human-resource-management",
+        "neuroscience-behavior",
+        "data-science",
+        "statistics",
+        "mathematics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "A free 3-hour course in 7 lessons, from how models work to your first competition entry, with a certificate.",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "applyUrl": null,
+      "contact": {
+        "how": "Take Python first if you need it, then this course."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
+      },
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "id": "kaggle-docs-notebooks",
+      "name": "Kaggle docs: Notebooks",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "computer-science",
+        "information-technology",
+        "economics",
+        "finance",
+        "public-health",
+        "psychology",
+        "biological-sciences",
+        "supply-chain",
+        "marketing",
+        "accounting",
+        "human-resource-management",
+        "neuroscience-behavior",
+        "data-science",
+        "statistics",
+        "mathematics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Kaggle's help on creating a notebook, adding data, saving versions, and changing it from private to public.",
+      "url": "https://www.kaggle.com/docs/notebooks",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it, then do the step."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "blocked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "note": "Site refused the automated check (bot wall); open it by hand."
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "figma-design-for-beginners",
+      "name": "Figma: Design for beginners course",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "information-technology",
+        "psychology",
+        "marketing",
+        "communication",
+        "computer-science",
+        "graphic-design",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Figma's own beginner course, with a practice file, that takes you from a blank file to a designed app screen.",
+      "url": "https://help.figma.com/hc/en-us/articles/30848209492887",
+      "applyUrl": null,
+      "contact": {
+        "how": "Duplicate the course file and follow the lessons."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://help.figma.com/hc/en-us/articles/30848209492887-Course-overview-Figma-Design-for-beginners-2025"
+      },
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "id": "nngroup-user-journeys-flows",
+      "name": "Nielsen Norman Group: User journeys vs. user flows",
+      "type": "guide",
+      "scope": "national",
+      "majors": [
+        "information-technology",
+        "psychology",
+        "marketing",
+        "communication",
+        "computer-science",
+        "graphic-design",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free article on what a user flow is, how it differs from a journey map, and how to draw one for a single task in an app.",
+      "url": "https://www.nngroup.com/articles/user-journeys-vs-user-flows/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Read it before you sketch your app flow."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "guide"
+      ]
+    },
+    {
+      "id": "umich-intro-ux",
+      "name": "University of Michigan: Introduction to user experience principles and processes",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "information-technology",
+        "psychology",
+        "marketing",
+        "communication",
+        "computer-science",
+        "graphic-design",
+        "digital-studies"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "University of Michigan's self-paced Coursera course (six modules, about two hours each) on the UX design process, from research to prototypes and testing; a fee applies for the certificate.",
+      "url": "https://online.umich.edu/courses/introduction-to-user-experience-principles-and-processes",
+      "applyUrl": null,
+      "contact": {
+        "how": "Audit it for free; pay only if you want the certificate."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "id": "onshape-learning-center",
+      "name": "Onshape Learning Center: CAD Basics pathway",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced CAD courses (short videos plus practice) with a certificate for each finished pathway; needs a free account.",
+      "url": "https://www.onshape.com/en/education/student-resources",
+      "applyUrl": null,
+      "contact": {
+        "how": "Start with CAD Basics, then Onshape Fundamentals."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "id": "mysolidworks-training",
+      "name": "MySolidWorks training library",
+      "type": "course",
+      "scope": "national",
+      "majors": [
+        "mechanical-engineering",
+        "biomedical-engineering",
+        "packaging-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "More than 400 SOLIDWORKS lessons and learning paths, free to anyone with a 3DEXPERIENCE ID since July 2026.",
+      "url": "https://my.solidworks.com/training/catalog",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign in and follow a beginner learning path."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": [
+        "course"
       ]
     }
   ]

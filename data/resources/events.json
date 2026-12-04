@@ -1,0 +1,609 @@
+{
+  "_about": "Resources for career fairs, competitions, hackathons, and conferences by area and semester, added in phase 5 (docs/EXPANSION_PLAN.md). Resources with `paths` show only to students on those paths.",
+  "resources": [
+    {
+      "id": "nsna-annual-convention",
+      "name": "NSNA Annual Convention",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "nursing-clinical"
+      ],
+      "majors": [
+        "nursing"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "early spring (convention late March or early April)",
+      "summary": "Yearly spring meeting of the National Student Nurses' Association (2027: March 31 to April 3, Orlando) with NCLEX and career sessions; student registration fee plus travel.",
+      "url": "https://www.nsna.org/meetings.html",
+      "applyUrl": null,
+      "contact": {
+        "how": "Ask the Rutgers student nurses' association about group travel, then register on the NSNA meetings page."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "ashp-midyear-clinical-meeting",
+      "name": "ASHP Midyear Clinical Meeting and Residency Showcase",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "pharmacist"
+      ],
+      "majors": [
+        "pharmacy"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "early fall (meeting in early December)",
+      "summary": "December meeting of health-system pharmacists (2026: Dec. 6-9, Orlando) where students meet residency programs at the Residency Showcase; student registration fee plus travel.",
+      "url": "https://www.ashp.org/midyear",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "apha-annual-meeting-pharmacy",
+      "name": "APhA Annual Meeting and Exposition",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "pharmacist"
+      ],
+      "majors": [
+        "pharmacy"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "winter (meeting in March)",
+      "summary": "The American Pharmacists Association's spring meeting (2027: March 19-22, Charlotte) with APhA-ASP sessions and an exhibit hall; a reduced student registration fee applies.",
+      "url": "https://aphameeting.pharmacist.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "apha-asp-midyear-regional-meeting",
+      "name": "APhA-ASP Midyear Regional Meeting",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "pharmacist"
+      ],
+      "majors": [
+        "pharmacy"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "early fall (meetings in early November)",
+      "summary": "Fall regional meetings only for student pharmacists, with chapter leadership training, policy proposals and a career expo; member registration about $150 plus travel.",
+      "url": "https://mrm.pharmacist.com",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "fnce",
+      "name": "Food & Nutrition Conference & Expo (FNCE)",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "registered-dietitian"
+      ],
+      "majors": [
+        "nutritional-sciences",
+        "exercise-science",
+        "public-health"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "late summer (conference in October)",
+      "summary": "The Academy of Nutrition and Dietetics' October conference; student members pay about $165 to $205 for the week, can volunteer as student hosts, and can apply for travel stipends.",
+      "url": "https://www.eatrightpro.org/events/fnce",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "ache-congress",
+      "name": "ACHE Congress on Healthcare Leadership",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "healthcare-administration"
+      ],
+      "majors": [
+        "health-administration",
+        "public-health",
+        "public-administration"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "winter (congress in March)",
+      "summary": "The American College of Healthcare Executives' main yearly meeting (2027: March, Nashville); student associates pay a reduced registration fee and meet hospital leaders.",
+      "url": "https://congress.ache.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "ncemsf-conference",
+      "name": "NCEMSF Annual Conference",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "medicine",
+        "physician-assistant"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "exercise-science",
+        "public-health",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "winter (conference in February)",
+      "summary": "Yearly conference of the National Collegiate EMS Foundation for campus EMS squads (2027: Feb. 19-21, Philadelphia) with skills workshops and competitions; registration fee plus travel.",
+      "url": "https://www.ncemsf.org/conference",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ncemsf.org/conference/conference"
+      },
+      "tags": []
+    },
+    {
+      "id": "amsa-annual-convention",
+      "name": "AMSA Annual Convention",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "medicine"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "exercise-science",
+        "public-health",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "fall (convention in December)",
+      "summary": "The American Medical Student Association's yearly convention, open to premeds, with sessions on applying to medical school; registration fee, premed AMSA membership $35 a year.",
+      "url": "https://www.amsa.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "snma-amec",
+      "name": "SNMA Annual Medical Education Conference (AMEC)",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "medicine"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "exercise-science",
+        "public-health",
+        "psychology"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "winter (conference in late March)",
+      "summary": "The Student National Medical Association's yearly conference (2027: late March, Las Vegas); its Premedical Fair brings medical schools and postbac programs together; registration fee plus travel.",
+      "url": "https://www.snma.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "emory-global-health-case-competition",
+      "name": "Emory Morningside Global Health Case Competition",
+      "type": "competition",
+      "scope": "national",
+      "majors": [
+        "public-health",
+        "biological-sciences",
+        "economics",
+        "nutritional-sciences",
+        "anthropology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "late fall (applications usually October to November)",
+      "summary": "Multidisciplinary student teams get a global health case and present solutions in Atlanta each March; one team per university.",
+      "url": "https://globalhealth.emory.edu/programs/case-competitions/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Ask Rutgers global health faculty whether Rutgers is sending a team this year, since each university sends one."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://sph.emory.edu/departments/global-health/impact-lab"
+      },
+      "tags": []
+    },
+    {
+      "id": "nsgc-prospective-student-fair",
+      "name": "NSGC Prospective Genetic Counselor Student Fair",
+      "type": "event",
+      "scope": "national",
+      "paths": [
+        "genetic-counseling"
+      ],
+      "majors": [
+        "genetics",
+        "biological-sciences",
+        "psychology",
+        "molecular-biology-biochemistry"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "September (one-day online fair)",
+      "summary": "Free online fair from NSGC and the genetic counseling program educators (GCEA): a student panel, then live Q&A with individual programs about the Match and applying.",
+      "url": "https://studentfair.nsgc.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "adea-godental-recruitment-event",
+      "name": "ADEA GoDental Recruitment Event",
+      "type": "event",
+      "scope": "national",
+      "paths": [
+        "dentistry"
+      ],
+      "majors": [
+        "biological-sciences",
+        "biochemistry",
+        "molecular-biology-biochemistry",
+        "neuroscience-behavior",
+        "cell-biology-neuroscience",
+        "chemistry",
+        "genetics",
+        "exercise-science",
+        "public-health",
+        "psychology"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "winter (Saturday before the ADEA Annual Session in March)",
+      "summary": "Predental students meet representatives of 50+ U.S. and Canadian dental schools in one room; ADEA offers up to $250 travel help for need.",
+      "url": "https://www.adea.org/godental/events/recruitment-event",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "eastern-psychological-association-meeting",
+      "name": "Eastern Psychological Association Annual Meeting",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "clinical-mental-health",
+        "research-phd"
+      ],
+      "majors": [
+        "psychology",
+        "neuroscience-behavior",
+        "cognitive-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "December 1 (all submissions, including undergraduate posters)",
+      "summary": "Regional psychology meeting each spring (Philadelphia, Feb. 25-27, 2027) with an undergraduate poster session; presenting needs a faculty sponsor and EPA associate membership, which covers registration.",
+      "url": "https://www.easternpsychological.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (UND_ERR_CONNECT_TIMEOUT).",
+        "httpStatus": null
+      },
+      "tags": []
+    },
+    {
+      "id": "mid-atlantic-acsm-annual-meeting",
+      "name": "Mid-Atlantic ACSM Annual Meeting",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "allied-health"
+      ],
+      "majors": [
+        "exercise-science",
+        "nutritional-sciences",
+        "biological-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "September (abstracts), October (early registration)",
+      "summary": "Regional sports medicine meeting each November in Harrisburg with undergraduate posters, a College Bowl and a grad program fair; student registration about $75 to $110.",
+      "url": "https://midatlantic.acsm.org",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "uk-pre-vet-experience-day",
+      "name": "University of Kentucky Pre-Vet Experience Day",
+      "type": "event",
+      "scope": "national",
+      "paths": [
+        "veterinary-medicine"
+      ],
+      "majors": [
+        "animal-science",
+        "biological-sciences"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "winter (event in mid-February)",
+      "summary": "One-day visit for college pre-vet students to veterinary focus sites (equine, food animal, and more) run by UK's animal sciences department.",
+      "url": "https://afs.mgcafe.uky.edu/undergraduate/pre-veterinary-advising/pre-vet-experience-day",
+      "applyUrl": null,
+      "contact": {
+        "how": "Check the official page for this year's dates and registration."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    }
+  ]
+}

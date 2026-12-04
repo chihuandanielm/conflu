@@ -1,0 +1,2683 @@
+{
+  "_about": "Resources for the career paths in business and finance, added in phase 5 (docs/EXPANSION_PLAN.md). Resources with `paths` show only to students on those paths.",
+  "resources": [
+    {
+      "id": "libor-rutgers",
+      "name": "Little Investment Bankers of Rutgers (LIBOR)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "investment-banking"
+      ],
+      "majors": [
+        "finance",
+        "economics",
+        "accounting",
+        "mathematics",
+        "statistics",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers Business School's largest student finance club, founded in 1993; prepares members for front-office Wall Street roles and runs an annual alumni finance summit in New York.",
+      "url": "https://myrbs.business.rutgers.edu/node/2121",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://myrbs.business.rutgers.edu/undergraduate-new-brunswick/libor"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-finance-society-newark",
+      "name": "Rutgers Finance Society (Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "investment-banking",
+        "corporate-finance"
+      ],
+      "majors": [
+        "finance",
+        "economics",
+        "accounting",
+        "mathematics",
+        "statistics",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student-run finance club at Rutgers Business School-Newark that helps members prepare for and network into finance careers.",
+      "url": "https://raiderlink.newark.rutgers.edu/RFS/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email rutgersfinancesociety@gmail.com or find it on RaiderLink."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/rfs/home/"
+      },
+      "tags": []
+    },
+    {
+      "id": "rbs-road-to-wall-street",
+      "name": "Road to Wall Street (Rutgers Business School)",
+      "type": "pipeline_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb",
+        "newark"
+      ],
+      "paths": [
+        "investment-banking",
+        "corporate-finance"
+      ],
+      "majors": [
+        "finance",
+        "economics",
+        "accounting",
+        "mathematics",
+        "statistics"
+      ],
+      "years": [
+        1,
+        2
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "early December of first year",
+      "summary": "Selective RBS program (about 70 a year) for NB and Newark students of any school: three mentors from sophomore year, a course on financial modeling, and internship help. First-years apply in fall.",
+      "url": "https://www.business.rutgers.edu/road-to-success/wall-street",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "goldman-sachs-possibilities-series",
+      "name": "Goldman Sachs Possibilities Series",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "investment-banking"
+      ],
+      "majors": [
+        "finance",
+        "economics",
+        "accounting",
+        "mathematics",
+        "statistics",
+        "physics"
+      ],
+      "years": [
+        1
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": null,
+      "summary": "Goldman Sachs learning program for first-year undergraduates at US colleges (formerly the Possibilities Summits) on the firm's businesses, ahead of summer internship recruiting.",
+      "url": "https://www.goldmansachs.com/careers/students/programs-and-internships/americas/possibilities-series",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "goldman-sachs-emerging-leaders-series",
+      "name": "Goldman Sachs Emerging Leaders Series",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "investment-banking"
+      ],
+      "majors": [
+        "finance",
+        "economics",
+        "accounting",
+        "mathematics",
+        "statistics",
+        "physics"
+      ],
+      "years": [
+        2
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Five-month Goldman Sachs program for second-year undergraduates of any major, with sessions on the firm and its divisions ahead of summer analyst recruiting.",
+      "url": "https://www.goldmansachs.com/careers/students/programs-and-internships/americas/emerging-leaders-series",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "jpmorganchase-fellowship",
+      "name": "JPMorganChase Fellowship Program",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "investment-banking"
+      ],
+      "majors": [
+        "finance",
+        "economics",
+        "accounting",
+        "mathematics",
+        "statistics",
+        "physics"
+      ],
+      "years": [
+        2
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Five-week paid summer program for sophomores at JPMorganChase offices, with tracks such as investment banking; fellows are considered for a summer internship offer the next year.",
+      "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/jpmcfellowship",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "broken",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
+      },
+      "tags": []
+    },
+    {
+      "id": "goldman-sachs-summer-analyst",
+      "name": "Goldman Sachs Summer Analyst Program",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "investment-banking"
+      ],
+      "majors": [
+        "finance",
+        "economics",
+        "accounting",
+        "mathematics",
+        "statistics",
+        "physics"
+      ],
+      "years": [
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Nine-to-ten-week paid summer internship, usually in the third year, across Goldman Sachs divisions including investment banking and global markets.",
+      "url": "https://www.goldmansachs.com/careers/students/programs-and-internships",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "jpmorgan-ib-summer-analyst",
+      "name": "J.P. Morgan Investment Banking Summer Analyst Program",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "investment-banking"
+      ],
+      "majors": [
+        "finance",
+        "economics",
+        "accounting",
+        "mathematics",
+        "statistics",
+        "physics"
+      ],
+      "years": [
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": null,
+      "summary": "Paid summer internship in J.P. Morgan's investment bank working on M&A and capital markets deals, mainly for students in their third year.",
+      "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/investment-banking-summer-analyst",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-jpmorgan-investment-banking",
+      "name": "J.P. Morgan Investment Banking Job Simulation (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "investment-banking"
+      ],
+      "majors": [
+        "finance",
+        "economics",
+        "accounting"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced simulation of J.P. Morgan investment banking tasks (M&A target screening, deal process, financial analysis); takes about 3-4 hours.",
+      "url": "https://www.theforage.com/simulations/jpmorgan/investment-banking-hkyd",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "fma-student-membership",
+      "name": "Financial Management Association (FMA) student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "investment-banking",
+        "corporate-finance"
+      ],
+      "majors": [
+        "finance",
+        "economics",
+        "accounting"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "spring",
+      "typicalDeadline": "early March (conference)",
+      "summary": "Finance student membership (about $35 a year national dues, plus any local chapter dues) with chapters, an honor society for 3.5+ GPAs, and the spring Finance Leaders Conference in New York.",
+      "url": "https://www.fma.org/student-membership-benefits",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-corporate-finance-society",
+      "name": "Rutgers Corporate Finance Society",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "corporate-finance"
+      ],
+      "majors": [
+        "finance",
+        "accounting",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student club for corporate finance and treasury careers: resume and interview workshops, speaker panels, networking, and a mentored fellowship program.",
+      "url": "https://myrbs.business.rutgers.edu/node/4145",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email rucorporatefinancesociety@gmail.com or find it on getINVOLVED."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://myrbs.business.rutgers.edu/undergraduate-new-brunswick/rutgers-corporate-finance-society"
+      },
+      "tags": []
+    },
+    {
+      "id": "jnj-finance-internship-fldp",
+      "name": "Johnson & Johnson Finance Internship and Finance Leadership Development Program",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "corporate-finance"
+      ],
+      "majors": [
+        "finance",
+        "accounting",
+        "economics",
+        "business-analytics-it"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "summer",
+      "typicalDeadline": "fall (2027 postings close around late October 2026)",
+      "summary": "Paid 10-week summer finance internships at J&J (many in NJ; $26-$29 an hour in 2027) that feed its rotational Finance Leadership Development Program for graduates.",
+      "url": "https://www.careers.jnj.com/en/student-opportunities/leadership-development-programs/finance-leadership-development-program/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-excel-business-finance",
+      "name": "Excel Skills for Business Finance (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "corporate-finance"
+      ],
+      "majors": [
+        "finance",
+        "accounting",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced Forage simulation where you build a connected five-year financial forecast in Excel for a growing business.",
+      "url": "https://www.theforage.com/simulations/forage/sponsored-content-excel-skills-for-busi-xue7",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-citi-finance",
+      "name": "Citi Finance Job Simulation (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "corporate-finance"
+      ],
+      "majors": [
+        "finance",
+        "accounting",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced Citi simulation (5-6 hours) on business KPIs, financial risk, building and analyzing financial statements, and forecasting sales.",
+      "url": "https://www.theforage.com/company/citi",
+      "applyUrl": null,
+      "contact": {
+        "how": "Open the Finance simulation from Citi's Forage page."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-pwc-us-audit",
+      "name": "PwC US Audit Job Simulation (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "public-accounting"
+      ],
+      "majors": [
+        "accounting",
+        "finance"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced PwC simulation of audit team work: purchasing processes, testing, and process documentation.",
+      "url": "https://www.theforage.com/simulations/pwc-us/audit-w3fr",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-ey-audit",
+      "name": "EY Audit Job Simulation (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "public-accounting"
+      ],
+      "majors": [
+        "accounting",
+        "finance"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced EY simulation where you work as an auditor on a financial statement audit, including fraud detection and professional skepticism.",
+      "url": "https://www.theforage.com/simulations/ey/audit-k5kl",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-kpmg-us-audit",
+      "name": "KPMG U.S. Career Catalyst: Audit (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "majors": [
+        "accounting",
+        "finance",
+        "business-analytics-it",
+        "economics",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced KPMG simulation of an audit of a multinational manufacturer from start to finish: materiality, confirmations, internal controls.",
+      "url": "https://www.theforage.com/simulations/kpmg-us/audit-gsyv",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-accounting-association",
+      "name": "Rutgers Accounting Association (RUAA)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "public-accounting"
+      ],
+      "majors": [
+        "accounting",
+        "finance"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "RBS-New Brunswick student club that links accounting students with the profession through firm events and networking.",
+      "url": "https://myrbs.business.rutgers.edu/undergraduate-new-brunswick/accounting-association",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-accounting-society-newark",
+      "name": "Rutgers Accounting Society (Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "public-accounting"
+      ],
+      "majors": [
+        "accounting",
+        "finance"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers Business School-Newark student club for exploring the accounting profession, with firm events and networking.",
+      "url": "https://raiderlink.newark.rutgers.edu/RAS/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up on its RaiderLink page."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/ras/home/"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-meet-the-firms",
+      "name": "Rutgers-Camden Meet the Firms (accounting)",
+      "type": "event",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "paths": [
+        "public-accounting"
+      ],
+      "majors": [
+        "accounting"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "late September (event)",
+      "summary": "Fall evening event in Camden where accounting firms recruit accounting majors for internships and jobs; send your resume for approval first and meet a GPA bar (3.25 for most).",
+      "url": "https://camden.rutgers.edu/event/meet-firms-accounting-recruitment-event",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "njcpa-accelerating-scholars",
+      "name": "NJCPA Accelerating Scholars in Accounting (ASA)",
+      "type": "event",
+      "scope": "new_jersey",
+      "paths": [
+        "public-accounting"
+      ],
+      "majors": [
+        "accounting",
+        "finance"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "mid-May (event)",
+      "summary": "Free NJCPA spring event for college accounting students with workshops and networking with NJ firms; needs free NJCPA student membership.",
+      "url": "https://www.njcpa.org/build-career/become-a-cpa/asa",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.njcpa.org/learn/explore/search/event-details"
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-bcg-strategy-consulting",
+      "name": "BCG Strategy Consulting Job Simulation (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "majors": [
+        "economics",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "leadership-management",
+        "information-systems",
+        "political-science",
+        "computer-science",
+        "industrial-engineering",
+        "mathematics",
+        "statistics",
+        "philosophy",
+        "history",
+        "physics"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced BCG simulation (about 1-2 hours) where you generate ideas to help a fictional luxury clothing company grow sales revenue.",
+      "url": "https://www.theforage.com/simulations/bcg/strategy-consulting-jk76",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-consulting-group",
+      "name": "Rutgers Consulting Group",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "consulting"
+      ],
+      "majors": [
+        "economics",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "leadership-management",
+        "information-systems",
+        "political-science",
+        "computer-science",
+        "industrial-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "RBS-New Brunswick club whose Consulting Analyst Program puts students on pro bono projects for real clients, with case interview prep.",
+      "url": "https://myrbs.business.rutgers.edu/undergraduate-new-brunswick/rutgers-consulting",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rbs-road-to-consulting",
+      "name": "Road to Consulting (Rutgers Business School)",
+      "type": "pipeline_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb",
+        "newark"
+      ],
+      "paths": [
+        "consulting"
+      ],
+      "majors": [
+        "economics",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "leadership-management",
+        "information-systems",
+        "political-science",
+        "computer-science",
+        "industrial-engineering"
+      ],
+      "years": [
+        1,
+        2
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "spring of first or second year",
+      "summary": "Two-year RBS consulting pipeline with a consulting course, case prep, and client projects; New Brunswick and Newark students of any major apply in spring of first or second year.",
+      "url": "https://business.rutgers.edu/road-to-success/consulting",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-180-degrees-consulting",
+      "name": "180 Degrees Consulting, Rutgers branch",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "consulting"
+      ],
+      "majors": [
+        "economics",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "leadership-management",
+        "information-systems",
+        "political-science",
+        "computer-science",
+        "industrial-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers branch of a global student network that does pro bono consulting projects for nonprofits and social enterprises.",
+      "url": "https://180dc.org/branches/rutgers-univeristy",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-consulting-club",
+      "name": "Consulting Club (Rutgers-Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "consulting"
+      ],
+      "majors": [
+        "economics",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "leadership-management",
+        "information-systems",
+        "political-science",
+        "computer-science",
+        "industrial-engineering"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers-Newark business student club that builds consulting skills through workshops, case competitions, mentorship, and networking.",
+      "url": "https://raiderlink.newark.rutgers.edu/ConsultingClub/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Find it on RaiderLink."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/consultingclub/home/"
+      },
+      "tags": []
+    },
+    {
+      "id": "bain-consulting-kickstart",
+      "name": "Bain Consulting Kickstart",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "consulting"
+      ],
+      "majors": [
+        "economics",
+        "finance",
+        "marketing",
+        "supply-chain",
+        "business-analytics-it",
+        "leadership-management",
+        "information-systems",
+        "political-science",
+        "computer-science",
+        "industrial-engineering"
+      ],
+      "years": [
+        2
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "fall",
+      "typicalDeadline": "2026 applications closed; check in 2027",
+      "summary": "Free Bain program introducing consulting and Bain's recruiting to sophomores at four-year US and Canadian universities.",
+      "url": "https://www.bain.com/careers/work-with-us/internships-programs/consulting-kickstart/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": "Bain's page says 2026 applications are closed and 2027 details will be posted. Some recruiting sites report sophomore consulting programs canceled for the class of 2029; Bain's own page does not say so. Check the page before planning on it.",
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-ascm-chapter",
+      "name": "ASCM Student Chapter (Rutgers-Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "supply-chain-ops"
+      ],
+      "majors": [
+        "supply-chain",
+        "industrial-engineering",
+        "business-analytics-it",
+        "information-systems",
+        "economics",
+        "packaging-engineering",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers-Newark student chapter of the Association for Supply Chain Management (about 80 members) linking students with corporate partners.",
+      "url": "https://myrbs.business.rutgers.edu/undergraduate-newark/association-for-supply-chain-management",
+      "applyUrl": null,
+      "contact": {
+        "how": "Sign up on its RaiderLink page or email runascm@gmail.com."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rbs-road-to-supply-chain-leadership",
+      "name": "Road to Supply Chain Leadership (Rutgers Business School)",
+      "type": "pipeline_program",
+      "scope": "rutgers",
+      "campuses": [
+        "nb",
+        "newark"
+      ],
+      "paths": [
+        "supply-chain-ops"
+      ],
+      "majors": [
+        "supply-chain"
+      ],
+      "years": [
+        1,
+        2
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Industry-sponsored RBS program for supply chain majors, with training, site visits, and mentoring by professionals from sponsor companies.",
+      "url": "https://www.business.rutgers.edu/road-to-success/supply-chain-leadership",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-ge-aerospace-supply-chain",
+      "name": "GE Aerospace Explore Supply Chain Job Simulation (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "supply-chain-ops"
+      ],
+      "majors": [
+        "supply-chain",
+        "industrial-engineering",
+        "business-analytics-it",
+        "information-systems",
+        "economics",
+        "packaging-engineering",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced GE Aerospace simulation (about 3-4 hours) as a supply chain engineer: use engineering data to size turbine blades and decide what to do with defective ones.",
+      "url": "https://www.theforage.com/simulations/ge-aerospace/supply-chain-n0yr",
+      "applyUrl": null,
+      "contact": {
+        "how": "Open the Supply Chain & Logistics simulation from GE Aerospace's Forage page."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-walmart-area-manager",
+      "name": "Walmart USA Area Manager Job Simulation (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "supply-chain-ops"
+      ],
+      "majors": [
+        "supply-chain",
+        "industrial-engineering",
+        "business-analytics-it",
+        "information-systems",
+        "economics",
+        "packaging-engineering",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free 1-2 hour Walmart simulation of a distribution area manager's work: reading freight flow reports and keeping freight moving safely.",
+      "url": "https://www.theforage.com/simulations/walmart/area-manager-68sx",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "cscmp-student-membership",
+      "name": "CSCMP student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "supply-chain-ops"
+      ],
+      "majors": [
+        "supply-chain",
+        "industrial-engineering",
+        "business-analytics-it",
+        "information-systems",
+        "economics",
+        "packaging-engineering",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Council of Supply Chain Management Professionals student membership ($40 a year, full-time students): regional roundtables, research, and the annual EDGE conference.",
+      "url": "https://cscmp.org/CSCMP/Join/Student_Membership.aspx",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-association-marketing-strategy",
+      "name": "Rutgers Association of Marketing & Strategy (RAMS)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "marketing-brand"
+      ],
+      "majors": [
+        "marketing",
+        "communication",
+        "leadership-management",
+        "graphic-design",
+        "sport-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "RBS marketing club open to students interested in brands and strategy, with hands-on projects and industry contacts.",
+      "url": "https://myrbs.business.rutgers.edu/node/826",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://myrbs.business.rutgers.edu/mba/rutgers-association-marketing-strategy"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-form-fashion-retail-marketing",
+      "name": "Fashion Organization of Retail and Marketing (FORM)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "marketing-brand"
+      ],
+      "majors": [
+        "marketing",
+        "communication",
+        "leadership-management",
+        "graphic-design",
+        "sport-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "RBS-New Brunswick pre-professional club for fashion and retail careers, with networking sessions and workshops with industry professionals; open to any major.",
+      "url": "https://myrbs.business.rutgers.edu/undergraduate-new-brunswick/form",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-newark-marketing-management-society",
+      "name": "Marketing and Management Society (Rutgers-Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "marketing-brand"
+      ],
+      "majors": [
+        "marketing",
+        "communication",
+        "leadership-management",
+        "graphic-design",
+        "sport-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers Business School-Newark student club with corporate, social and service events that expose members to marketing and other industries.",
+      "url": "https://raiderlink.newark.rutgers.edu/MMS/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Email rutgersmms@gmail.com or come to a general body meeting."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/mms/home/"
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-omnichannel-marketing",
+      "name": "Omnichannel Marketing Job Simulation (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "marketing-brand"
+      ],
+      "majors": [
+        "marketing",
+        "communication",
+        "leadership-management",
+        "graphic-design",
+        "sport-management"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free self-paced simulation (about 5-6 hours) where you build an integrated marketing plan and creative brief for a product launch.",
+      "url": "https://www.theforage.com/simulations/forage/sponsored-content-omnichannel-marketing-5iep",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "forage-red-bull-off-premise-sales",
+      "name": "Red Bull Off-Premise Sales Job Simulation (Forage)",
+      "type": "tool",
+      "scope": "national",
+      "paths": [
+        "marketing-brand"
+      ],
+      "majors": [
+        "marketing",
+        "communication",
+        "leadership-management",
+        "graphic-design",
+        "sport-management"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free 1-2 hour Red Bull simulation where you prepare recommendations to grow a key store account for the brand.",
+      "url": "https://www.theforage.com/simulations/red-bull/off-premise-sales-wob6",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "ru-shrm-undergraduate-chapter",
+      "name": "RU SHRM Undergraduate Student Chapter (SMLR)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "human-resources"
+      ],
+      "majors": [
+        "human-resource-management",
+        "psychology",
+        "leadership-management",
+        "labor-employment-relations"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers' undergraduate SHRM chapter, advised in SMLR; join by emailing the chapter, with HR workshops and links to New Jersey SHRM professional chapters.",
+      "url": "https://smlr.rutgers.edu/node/5464",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "purdue-hr-competition-conference",
+      "name": "Purdue HR Competition and Conference",
+      "type": "competition",
+      "scope": "national",
+      "paths": [
+        "human-resources"
+      ],
+      "majors": [
+        "human-resource-management",
+        "psychology",
+        "leadership-management",
+        "labor-employment-relations"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "mid-September (late registration to early October)",
+      "summary": "Annual November HR case competition with an undergraduate division plus a one-day HR conference; teams from any school register by mid-September ($125 per team, $175 late).",
+      "url": "https://business.purdue.edu/events/hr-competition-and-conference/home.php",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "ge-aerospace-hr-job-simulation",
+      "name": "GE Aerospace Explore Human Resources job simulation (Forage)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "human-resources"
+      ],
+      "majors": [
+        "human-resource-management",
+        "psychology",
+        "leadership-management",
+        "labor-employment-relations"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free, self-paced 3-4 hour HR job simulation by GE Aerospace on Forage: compensation metrics like compa-ratio and pay ranges, Excel work on HR data, and coaching a leader.",
+      "url": "https://www.theforage.com/simulations/ge-aerospace/human-resources-8hl7",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "jnj-hr-leadership-development-programs",
+      "name": "Johnson & Johnson Human Resources Leadership Development Programs",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "human-resources"
+      ],
+      "majors": [
+        "human-resource-management",
+        "psychology",
+        "leadership-management",
+        "labor-employment-relations"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": "fall (2027 internship postings closed in October 2026)",
+      "summary": "J&J's two-year HR rotational programs and 10-12 week HR internships at its New Jersey (New Brunswick) or Tampa, FL hubs; undergraduates apply to the Foundational track, grad students to the Experienced track.",
+      "url": "https://www.careers.jnj.com/en/early-career-programs/leadership-development-programs/human-resources-leadership-development-programs/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "bofa-chief-people-organization-summer-analyst",
+      "name": "Bank of America Chief People Organization Summer Analyst Program",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "human-resources"
+      ],
+      "majors": [
+        "human-resource-management",
+        "psychology",
+        "leadership-management",
+        "labor-employment-relations",
+        "communication",
+        "economics"
+      ],
+      "years": [
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": "late September",
+      "summary": "Ten-week paid HR summer internship on one of Bank of America's people teams (talent, benefits, learning), in Charlotte or New York, with training and mentoring.",
+      "url": "https://careers.bankofamerica.com/en-us/students/programs/chief-people-organization",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "smlr-career-services-job-listings",
+      "name": "SMLR Career Services job and internship listings",
+      "type": "job_board",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "human-resources"
+      ],
+      "majors": [
+        "human-resource-management",
+        "psychology",
+        "leadership-management",
+        "labor-employment-relations"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "SMLR's career team posts a curated list of HR and labor relations jobs and internships twice a week, alongside Handshake.",
+      "url": "https://www.smlr.rutgers.edu/about-smlr/career-services/job-listings",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "shrm-annual-conference-students",
+      "name": "SHRM HR-X Live! (formerly SHRM Annual Conference) student registration",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "human-resources"
+      ],
+      "majors": [
+        "human-resource-management",
+        "psychology",
+        "leadership-management",
+        "labor-employment-relations"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "summer",
+      "typicalDeadline": "spring",
+      "summary": "SHRM's June national HR conference, renamed HR-X Live! for 2027 (June 27-30, Chicago); SHRM student members pay a flat $695 student rate.",
+      "url": "https://annual.shrm.org/student",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "cas-student-central",
+      "name": "CAS Student Central (Casualty Actuarial Society)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "actuarial"
+      ],
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free student membership from the Casualty Actuarial Society: practice exams and study resources, webinars, networking events, and internship and scholarship listings.",
+      "url": "https://www.casact.org/university-programs/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "aig-actuarial-analyst-job-simulation",
+      "name": "AIG Actuarial Analyst job simulation (Forage)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "actuarial"
+      ],
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free, self-paced Forage simulation by AIG: price a Marine Liability line from claims data, the way AIG's Specialty Lines actuarial team does.",
+      "url": "https://www.theforage.com/simulations/aig/actuarial-analyst-dcil",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "prudential-actuarial-internship-asap",
+      "name": "Prudential Actuarial Internship Program (AIP) and Actuarial Success Awareness Program (ASAP)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "actuarial"
+      ],
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": null,
+      "summary": "Prudential's paid 10-week actuarial internship in Newark, NJ, plus ASAP, a 2-day virtual program for first- and second-year STEM students that leads to internship interviews.",
+      "url": "https://jobs.prudential.com/students",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "travelers-actuarial-leadership-development-program",
+      "name": "Travelers Actuarial Leadership Development Program (ALDP)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "actuarial"
+      ],
+      "majors": [
+        "mathematics",
+        "statistics",
+        "economics",
+        "finance",
+        "data-science"
+      ],
+      "years": [
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": "September",
+      "summary": "Travelers' five-year actuarial rotational program and paid summer internship (Hartford, CT or St. Paul, MN) in pricing, reserving, and risk work, with exam support; postings open late summer.",
+      "url": "https://careers.travelers.com/students-grads/development-programs/leadership-development-programs",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "wells-fargo-commercial-banking-job-simulation",
+      "name": "Wells Fargo Commercial Banking job simulation (Forage)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "commercial-banking-credit"
+      ],
+      "majors": [
+        "finance",
+        "accounting",
+        "economics",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free, self-paced Forage simulation by Wells Fargo: analyze a business client's finances, weigh credit risk, and shape a banking solution.",
+      "url": "https://www.theforage.com/simulations/wells-fargo/commercial-banking-vrde",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "standard-chartered-credit-analyst-job-simulation",
+      "name": "Standard Chartered Virtual Credit Analyst job simulation",
+      "type": "employer_program",
+      "scope": "international",
+      "paths": [
+        "commercial-banking-credit"
+      ],
+      "majors": [
+        "finance",
+        "accounting",
+        "economics",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free 3-4 hour simulation by Standard Chartered on Forage: lead an annual credit review of a corporate client and flag the risks.",
+      "url": "https://sc.com/en/global-careers/early-careers/our-programmes/virtual-credit-analyst-job-simulation",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rma-student-membership",
+      "name": "Risk Management Association (RMA) student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "commercial-banking-credit"
+      ],
+      "majors": [
+        "finance",
+        "accounting",
+        "economics",
+        "leadership-management"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Free membership in the credit risk professionals' association for business and finance students heading into banking; RMA also runs student scholarships.",
+      "url": "https://www.rmahq.org/studentresources",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200,
+        "finalUrl": "https://www.prosightfa.org/academic-resources/"
+      },
+      "tags": []
+    },
+    {
+      "id": "wells-fargo-commercial-banking-summer-internship",
+      "name": "Wells Fargo Commercial Banking Summer Internship (Early Careers)",
+      "type": "internship",
+      "scope": "national",
+      "paths": [
+        "commercial-banking-credit"
+      ],
+      "majors": [
+        "finance",
+        "accounting",
+        "economics",
+        "leadership-management"
+      ],
+      "years": [
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "paid",
+      "season": "fall",
+      "typicalDeadline": "late September",
+      "summary": "Paid 10-week commercial banking internship for juniors, opening with an induction week of training, then work with relationship and credit teams.",
+      "url": "https://www.wellsfargojobs.com/en/early-careers/undergraduate-programs/commercial-banking/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-04",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
+      },
+      "tags": []
+    },
+    {
+      "id": "aapor-student-membership",
+      "name": "AAPOR student membership (American Association for Public Opinion Research)",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "market-social-research"
+      ],
+      "majors": [
+        "sociology",
+        "psychology",
+        "political-science",
+        "economics",
+        "statistics",
+        "communication",
+        "marketing"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student membership in the survey and polling research society ($20 first year, $30 after); student conference awards, a paper prize, and conference volunteer roles.",
+      "url": "https://aapor.org/membership/for-students/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "hpe-presales-job-simulation",
+      "name": "Hewlett Packard Enterprise Presales job simulation (Forage)",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "sales-business-development"
+      ],
+      "majors": [
+        "marketing",
+        "leadership-management",
+        "communication",
+        "finance",
+        "supply-chain",
+        "economics",
+        "information-technology",
+        "business-analytics-it"
+      ],
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "year-round",
+      "typicalDeadline": null,
+      "summary": "Free, self-paced Forage simulation by HPE: research solutions for a new presales opportunity and prepare your first conversation with a business customer.",
+      "url": "https://www.theforage.com/simulations/hewlett-packard-enterprise/presales-hp1a",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "fsu-other-sales-competitions-list",
+      "name": "FSU Sales Institute list of collegiate sales competitions",
+      "type": "directory",
+      "scope": "national",
+      "paths": [
+        "sales-business-development"
+      ],
+      "majors": [
+        "marketing",
+        "leadership-management",
+        "communication",
+        "finance",
+        "supply-chain",
+        "economics"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Florida State Sales Institute's list of other intercollegiate sales role-play competitions, to find ones a Rutgers student or team can enter.",
+      "url": "https://salesinstitute.wertheim.fsu.edu/events/other-sales-competitions",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-sports-business-association",
+      "name": "Rutgers Sports Business Association (RBS)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "sports-business"
+      ],
+      "majors": [
+        "sport-management",
+        "marketing",
+        "communication",
+        "exercise-science",
+        "finance",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers Business School club for students heading into sports business: networking with industry professionals, a club blog and podcast, and media credentials to Rutgers home games.",
+      "url": "https://myrbs.business.rutgers.edu/node/4200",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://myrbs.business.rutgers.edu/students/undergraduate/undergraduate-new-brunswick/student-organizations/rutgers-sports-business"
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-sport-management-club",
+      "name": "Rutgers Sport Management Club (Kinesiology)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "nb"
+      ],
+      "paths": [
+        "sports-business"
+      ],
+      "majors": [
+        "sport-management",
+        "marketing",
+        "communication",
+        "exercise-science"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Department club for sport management students: industry networking, resume and cover letter workshops, a speaker series on sports industry news, and socials.",
+      "url": "https://kines.rutgers.edu/opportunities/smclub",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "wise-student-membership",
+      "name": "Women in Sports and Events (WISE) student membership",
+      "type": "professional_org",
+      "scope": "national",
+      "paths": [
+        "sports-business"
+      ],
+      "majors": [
+        "sport-management",
+        "marketing",
+        "communication",
+        "exercise-science",
+        "leadership-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Student tier ($40 a year, full-time students) of the sports business network for women: local chapter events and networking; the mentor program and leadership certificates are for full members.",
+      "url": "https://www.wiseworks.org/join",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.wiseworks.org/about/membership"
+      },
+      "tags": []
+    },
+    {
+      "id": "sevt-conference-career-fair",
+      "name": "SEVT Conference and Career Fair (Sport and Entertainment Venues Tomorrow, South Carolina)",
+      "type": "conference",
+      "scope": "national",
+      "paths": [
+        "sports-business"
+      ],
+      "majors": [
+        "sport-management",
+        "marketing",
+        "communication",
+        "exercise-science"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "fee",
+      "season": "fall",
+      "typicalDeadline": "early November",
+      "summary": "University of South Carolina's November conference on sports and live-event venues, with a career fair; students pay a reduced rate ($150 early in 2026).",
+      "url": "https://www.sc.edu/study/colleges_schools/hrsm/conferences/sevt/",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "naba-rutgers-newark",
+      "name": "NABA Rutgers–Newark chapter",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "public-accounting",
+        "corporate-finance"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "business-analytics-it",
+        "information-systems"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [
+        "black"
+      ],
+      "interests": [
+        "accounting",
+        "finance"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Newark chapter of the National Association of Black Accountants: firm events, workshops, convention interviews, and scholarships; open to all majors.",
+      "url": "https://raiderlink.newark.rutgers.edu/NABA/",
+      "applyUrl": null,
+      "contact": {
+        "email": "naba.rutgers@gmail.com"
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://raiderlink.newark.rutgers.edu/naba/naba-website/"
+      },
+      "tags": []
+    },
+    {
+      "id": "beta-alpha-psi-rutgers-camden",
+      "name": "Beta Alpha Psi, Kappa Gamma chapter (Rutgers–Camden)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "paths": [
+        "public-accounting"
+      ],
+      "majors": [
+        "accounting",
+        "finance",
+        "business-analytics-it"
+      ],
+      "years": [
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "accounting",
+        "finance"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Honor and professional group for Camden business majors in accounting, finance and information systems; needs a 2.75 GPA and a 300-level accounting or finance course.",
+      "url": "https://www.bap.org/active-chapters/234",
+      "applyUrl": null,
+      "contact": {
+        "email": "kahya@camden.rutgers.edu",
+        "how": "Ask Dr. Emel Kahya or Nathan Levinson (nlevinso@camden.rutgers.edu) about applying."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rutgers-camden-cure",
+      "name": "Center for Urban Research and Education (CURE), Rutgers–Camden",
+      "type": "lab_or_center",
+      "scope": "rutgers",
+      "campuses": [
+        "camden"
+      ],
+      "paths": [
+        "market-social-research"
+      ],
+      "majors": [
+        "sociology",
+        "urban-planning-design",
+        "public-policy",
+        "political-science",
+        "criminal-justice",
+        "economics"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "research",
+        "urban-studies"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "Rutgers–Camden center for research on Camden, Philadelphia and other cities; undergraduates can email CURE to ask about joining its research projects.",
+      "url": "https://cure.camden.rutgers.edu",
+      "applyUrl": null,
+      "contact": {},
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "rbs-newark-marketing-management-society",
+      "name": "Marketing and Management Society (RBS–Newark)",
+      "type": "club",
+      "scope": "rutgers",
+      "campuses": [
+        "newark"
+      ],
+      "paths": [
+        "sales-business-development"
+      ],
+      "majors": [
+        "marketing",
+        "leadership-management",
+        "human-resource-management"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "identity": [],
+      "interests": [
+        "marketing",
+        "business"
+      ],
+      "pay": "free",
+      "season": null,
+      "typicalDeadline": null,
+      "summary": "RBS–Newark club with info sessions, speakers, workshops, community service, and internship connections for marketing and management students.",
+      "url": "https://myrbs.business.rutgers.edu/undergraduate-newark/marketing-management-society",
+      "applyUrl": null,
+      "contact": {
+        "how": "Join through RaiderLink (raiderlink.newark.rutgers.edu/MMS/) or email rutgersmms@gmail.com."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200
+      },
+      "tags": []
+    },
+    {
+      "id": "fti-consulting-impact",
+      "name": "FTI Consulting IMPACT Leadership Program",
+      "type": "employer_program",
+      "scope": "national",
+      "paths": [
+        "consulting"
+      ],
+      "majors": [
+        "economics",
+        "finance",
+        "accounting",
+        "business-analytics-it",
+        "leadership-management",
+        "information-systems",
+        "political-science",
+        "mathematics",
+        "statistics"
+      ],
+      "years": [
+        2
+      ],
+      "identity": [],
+      "interests": [],
+      "pay": "free",
+      "season": "spring",
+      "typicalDeadline": "January to mid-February (Jan 12-Feb 11 in 2026)",
+      "summary": "Two-day virtual leadership program for sophomores (3.0 GPA, U.S. work authorization) with workshops and networking; attendees can be invited to interview for FTI internships.",
+      "url": "https://fticonsulting.com/careers/early-talent",
+      "applyUrl": null,
+      "contact": {
+        "how": "Use the contact or apply page on the home site."
+      },
+      "status": "active",
+      "statusNote": null,
+      "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-04",
+        "httpStatus": 200,
+        "finalUrl": "https://www.fticonsulting.com/careers/early-careers"
+      },
+      "tags": []
+    }
+  ]
+}

@@ -50,6 +50,8 @@ export interface Resource {
   years: Year[];
   identity: string[];           // empty = open to everyone; see vocab.json → identity
   interests: string[];
+  /** Engine 0.18.0: the career paths (track ids) this resource is for; when set, only students on them see it. */
+  paths?: string[];
   pay: string | null;
   season: string | null;
   typicalDeadline: string | null;
