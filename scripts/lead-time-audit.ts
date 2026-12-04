@@ -51,6 +51,8 @@ const STUDENT_ONLY = new Set(["e-research-assistant", "e-join-orgs", "e-org-lead
 // Practising alongside the real thing is fine (a mock interview during the job search), so only goals whose whole
 // point is to come first are listed: a practice fair, programs for first- and second-years, early internships, and
 // exploring careers once the student is applying for jobs in one.
+/** Groundwork that may share its first term with what it prepares for (allow list, with the reason in ALGORITHM.md). */
+const SAME_TERM_OK = new Set(["n-career-fair-first>n-career-fair-target"]);
 const PREPARES_FOR: Record<string, string[]> = {
   "n-career-fair-first": ["n-career-fair-target", "e-internship-target", "ap-fulltime"],
   "ap-early-programs": ["e-internship-target", "ap-internship-target"],
@@ -104,6 +106,8 @@ function check(p: Plan, input: PlanInput, student: string) {
     const keeps = id in (data.tracks.find((x) => x.id === input.trackId)?.boosts ?? {});
     for (const target of keeps ? [] : PREPARES_FOR[id] ?? []) {
       const tt = placed.get(target);
+      // Intended (docs/ALGORITHM.md Step 4c): the look-first fair and the target fair may share a term.
+      if (!done.has(target) && tt && Math.min(...tt) === start && SAME_TERM_OK.has(`${id}>${target}`)) continue;
       if (done.has(target) || (tt && Math.min(...tt) <= start)) { add("L4 groundwork with or after what it prepares for", id, start, `${target} ${done.has(target) ? "is done" : `starts ${T[Math.min(...tt!)]}`}`); break; }
     }
     // L7: a goal written for one major shown to another (a career path's weights can pull it in).
