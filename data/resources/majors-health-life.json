@@ -362,7 +362,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Tuition and stipend in exchange for working at a facility with a critical shortage of nurses after graduation.",
-      "url": "https://bhw.hrsa.gov/funding/apply-scholarship/nurse-corps",
+      "url": "https://bhw.hrsa.gov/programs/nurse-corps/scholarship/apply",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -370,10 +370,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "note": "URL updated from search results (phase 6); the old URL refused the automated check."
       },
       "tags": []
     },
@@ -402,10 +401,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 200,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -607,10 +606,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -642,10 +641,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 403
       },
       "tags": []
     },

@@ -192,7 +192,7 @@ For every goal:
 4. Skip instances already at strength 1.
 5. Send to the **backlog**, with the reason, if: the window opens after the horizon; the window has closed and the goal isn't `lateOk`; or `weight < threshold` (and not a gate).
 
-**Final year (engine 0.8.0).** The track's `outcome` (`job` or `grad-school`) makes `ap-fulltime` or `ap-grad-apps` a must-do once the student is in year 4, and a "by graduation" plan also covers G1–G2, where only goals that run past graduation (and the steps they need) can go.
+**Final year (engine 0.8.0).** The track's `outcome` (`job` or `grad-school`) makes `ap-fulltime` or `ap-grad-apps` a must-do once the student is in year 4, and a "by graduation" plan also covers G1–G2, where only goals that run past graduation (and the steps they need) can go. A step a post-graduation goal needs (a resume, mock interview, or 30-second introduction for the job search; a school list, personal statement, or letters for applications after graduation) may be placed in G1–G2 when the goal it feeds is planned with or after it or queued as next; `npm run audit:lead-time` (L5) checks exactly that (phase 6: all 5,222 such placements in its grid feed a planned or queued goal).
 
 **Horizon squeeze.** `runway = termsInHorizon / termsUntilGraduation`. `threshold = 0.45 + 0.35 × (1 − runway)`. A shorter horizon raises the bar, so a 1-year plan contains fewer, higher-impact goals instead of a compressed 4-year list.
 
@@ -204,6 +204,7 @@ A goal in `skippedGoals` (or one round of it, `id@Y2`) never becomes a candidate
 
 - A goal with `majorRule: "only"` and a `majors` list without the student's major is never a candidate, even when the track boosts or gates it. If the track expects it, one notice names it: "Social work practice usually includes "Complete your BSW field placement", which is only open to students in that degree program. An advisor can tell you whether a change of major makes sense."
 - A goal whose `supersededBy` goal is already done (strength 1) goes to the hidden `past` queue: "What it prepares for is already done."
+- Intended (phase 6): the look-first career fair (`n-career-fair-first`) and the target-list fair (`n-career-fair-target`) may share a term. A student who reaches the first fair late (47 of 798,720 plans in `npm run audit:lead-time`, mostly first-years at 5 hours a week planning past graduation, both in sophomore spring) can walk one fair to look around and work a target list at the same or the next fair that term. The audit's L4 rule allows exactly this pair in the same term; the first fair after the target fair has started, or once it is done, is still flagged.
 - A zero-hour ongoing goal (a minor) with fewer than `minTermsLeft` school terms left goes to `past`.
 - A plan that reaches the final year always has its outcome (`ap-fulltime`, or `ap-grad-apps` for grad-school tracks) as a candidate, even when the track doesn't weight it above the threshold, so a junior's research plan ends in applications.
 - A goal with `needsProgram` (engine 0.15.0) is a candidate only when the student can use one of its listed resources: available at their campus (`availableAt`), not ended, and open to their major. The Rutgers packaging certificate is planned only for New Brunswick mechanical, biomedical, and supply chain students, never for packaging majors (who have the degree) or students at another school.
@@ -217,13 +218,15 @@ Any selected goal pulls in its unfinished prerequisites (strength under 0.5) eve
 
 ```
 coverage(g)    = Σ_c comp_g[c] × gap[c]  /  (Σ_c comp_g[c] × max_c gap[c])      ∈ [0, 1]
-eligibility(g) = 1.15 if any attached resource the student can use targets one of their identity tags, else 1
+eligibility(g) = 1.15 if any attached resource the student would see on the step targets one of their identity tags, else 1
 focus(g)       = 1.3 for applications/network goals when runway ≤ 0.5, else 1
 static(g)      = weight × (1 + 0.5 × coverage) × eligibility × focus × stale
 stale(g)       = 0.6 if the goal's ideal window ended more than 3 terms ago and it isn't a gate or a prerequisite of a selected goal, else 1
 ```
 
 Coverage rewards goals that hit the student's **biggest** gaps, not just any gap.
+
+Eligibility (engine 0.18.1) counts only resources the step's cards could show this student: not ended, at their campus, legally open to them, and for their major or path by the same rules as the cards ("Resources on each card", section 5: a `paths` resource only on its paths; otherwise `all`, the student's major, or, on the path's own steps, one of the path's usual majors). A program for another school's majors (an SAS or RBS mentoring program for an engineering student) no longer raises the step.
 
 ### Step 7 — Term-by-term scheduling
 
@@ -506,6 +509,9 @@ Drawn by `layoutConfluence()` in `src/app/map/confluence-map.js` (design/DESIGN.
 38. Engine 0.14.0 (`test/experience.test.ts`): juniors with decent experience get at least 20% fewer foundation goals, and first-years fewer with more advanced ones; nothing the student has finished comes back; a started goal carries `started`; a goal with under an hour left is done. `scripts/simulate.ts` rules R27–R33 guard the timing, lead-time, round, final-semester, and experience work in CI.
 42. Engine 0.17.0 (`test/bridge.test.ts`): every path has bridge steps and per-major notes for real majors outside it; a usual major's plan is the same with or without bridge data; an English major on the software path gets Python, data structures, and a project, the notice, and CS50 for Python, while non-path steps keep the major filter; bridge steps explain themselves and others don't; a major's own note and steps appear; no step only a degree program gives crosses over; `a-bridge-courses` is planned for students from another major and nobody else. `npm run simulate` R34 flags an off-major plan with a semester to spare and no bridge step.
 43. Engine 0.18.0 (`test/resource-paths.test.ts`): a resource with `paths` shows to English, psychology, and CS students on that path and never on another path or on exploring; every resource's `paths` are real paths.
+44. Engine 0.18.1 (`test/engine.test.ts`, "identity boost counts only programs..."): a first-generation, low-income aerospace engineering junior at New Brunswick gets no identity boost on informational interviews from SAS or RBS mentoring; an economics major on the same path does.
+45. Data 2026.12.04-2 (`test/timing.test.ts`, now T1–T6): no T3 or T5 text in the timing grid. Recruiting notes say "the spring before senior year" or "for junior year" instead of "in junior year", the internship application goal is titled "for sophomore summer", the bank credit note gives no month, and the IFT FIRST step says "held each summer".
+46. Data 2026.12.04-3 (no planning change; the baseline pins link states): of 58 links the automated check marked `blocked`, 42 confirmed live by search and 5 moved to the URL search shows (Nurse Corps, NJ Legislature, USAJOBS resume help, Eagleton Washington award, Cook Scholars), all `search-confirmed`; 11 stay `blocked` for a hand check. Status notes rechecked for Rutgers–Newark journalism (paused for redesign, current majors only), Científico Latino GSMI (cycle closed; summary limited to what search showed) and Bain Consulting Kickstart (no source confirms a cancellation).
 41. Data 2026.12.02-3 (`test/paths.test.ts`): 64 paths plus "still exploring", each in one of 8 areas with at least 2 paths per area; the 37 approved paths and their 38 new goals exist and are used; each new major's own path lists it and the phase 2 stand-ins are gone; the changes to existing paths in docs/CAREER_PATHS_RESEARCH.md hold; programs that have ended are not listed; every new path builds a real plan for its own major and for psychology.
 40. Engine 0.16.0 (`test/rounds.test.ts`): a physician assistant or veterinary student applying after a gap year has CASPA or VMCAS in the year after graduation; a this-cycle applicant writes the statement before CASPA; a senior applying this cycle still gets the personal statement.
 39. Engine 0.15.0 (`test/coverage.test.ts`): across every major, path, school, and two years, every planned goal has a resource, a guide, or `findOnCampus`; students at another school get the up-front note and never a `needsProgram` goal they can't enroll in; the hint shows only at another school or when nothing else is listed.

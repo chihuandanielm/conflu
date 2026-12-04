@@ -263,3 +263,16 @@ test("engine 0.8.1: a goal done late never explains itself as 'early'", () => {
     }
   }
 });
+
+test("identity boost counts only programs the student's major or path would see (engine 0.18.1)", () => {
+  const fg = { ...base, identity: ["first-generation", "low-income"], school: "rutgers-nb" as const, year: 3 as const, weeklyHours: 20 };
+  // Aerospace engineering: the only first-generation mentoring on n-info-interviews is for SAS and RBS majors.
+  const aero = placed(buildPlan({ ...fg, majorId: "aerospace-engineering", trackId: "aerospace-defense-engineering" }, data))
+    .filter((x) => x.goalId === "n-info-interviews");
+  assert.ok(aero.length, "n-info-interviews is placed for this student");
+  for (const x of aero) assert.equal(x.score.eligibility, 1, "raised by a program for other majors");
+  // Economics is an SAS major: SAS First Together mentoring shows on the card, so the step is raised.
+  const econ = placed(buildPlan({ ...fg, majorId: "economics", trackId: "aerospace-defense-engineering" }, data))
+    .filter((x) => x.goalId === "n-info-interviews");
+  assert.ok(econ.length && econ.every((x) => x.score.eligibility > 1));
+});

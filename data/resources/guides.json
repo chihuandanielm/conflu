@@ -924,10 +924,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": null,
-        "note": "Site refused the automated check (UND_ERR_HEADERS_OVERFLOW); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": null
       },
       "tags": [
         "guide"
@@ -1315,10 +1315,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 403
       },
       "tags": [
         "guide"

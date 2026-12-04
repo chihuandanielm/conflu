@@ -771,10 +771,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -810,10 +810,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 200,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -842,7 +842,7 @@
       "season": "summer",
       "typicalDeadline": null,
       "summary": "One-time grants of up to $6,000 for summer internships in government or nonprofits.",
-      "url": "https://eagleton.rutgers.edu/students",
+      "url": "https://cypp.rutgers.edu/dcaward",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -850,10 +850,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 200,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "note": "URL updated from search results (phase 6); the old URL refused the automated check."
       },
       "tags": []
     },
@@ -1600,7 +1599,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Independent research and senior honors thesis program for School of Environmental and Biological Sciences students.",
-      "url": "https://sebs.rutgers.edu/gh-cook-scholars",
+      "url": "https://sebshonors.rutgers.edu/gh-cook-scholars/",
       "applyUrl": null,
       "contact": {
         "how": "Apply in the spring of junior year; the thesis is defended in senior spring."
@@ -1608,10 +1607,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "note": "URL updated from search results (phase 6); the old URL refused the automated check."
       },
       "tags": []
     },
@@ -1731,10 +1729,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -1987,10 +1985,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": null,
-        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -2201,10 +2199,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 405,
-        "note": "Site refused the automated check (HTTP 405); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 405
       },
       "tags": []
     },
@@ -2481,10 +2479,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 200,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 200
       },
       "tags": []
     },

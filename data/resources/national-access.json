@@ -790,10 +790,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -975,10 +975,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 403
       },
       "tags": []
     },
@@ -2354,14 +2354,14 @@
       "pay": "free",
       "season": "spring",
       "typicalDeadline": "late May (May 31 in 2026)",
-      "summary": "Free one-on-one mentoring from a STEM grad student while you apply to master's or PhD programs (Sept-Dec), plus mock interviews and fee waivers.",
+      "summary": "Free one-on-one mentoring from a STEM grad student or scientist while you apply to STEM master's or PhD programs in the fall.",
       "url": "https://www.cientificolatino.com/gsmi",
       "applyUrl": null,
       "contact": {
         "how": "Sign up on the GSMI page in spring of the year you apply; questions to gsmi@cientificolatino.com."
       },
       "status": "active",
-      "statusNote": null,
+      "statusNote": "Applications for this cycle are closed; Científico Latino says the next round opens early next year.",
       "verification": {
         "state": "search-confirmed",
         "checkedOn": "2026-12-04",
