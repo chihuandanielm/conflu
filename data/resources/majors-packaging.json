@@ -151,10 +151,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": null,
-        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": null
       },
       "tags": []
     },
@@ -191,10 +191,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": null,
-        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": null
       },
       "tags": []
     },

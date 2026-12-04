@@ -802,11 +802,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-04",
-        "httpStatus": 200,
-        "finalUrl": "https://www.gammaiotasigma.org/mission-and-values",
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "httpStatus": 200
       },
       "tags": []
     },
