@@ -61,6 +61,17 @@ describe("PDF", () => {
     expect(one).not.toContain("What you have");
   }, 60_000);
 
+  it("notes a resource whose link is marked broken, instead of printing it as if it works", async () => {
+    const ai: PlanInput = { ...input, trackId: "ai-ml-engineering", school: "rutgers-nb" };
+    const { plan, buf } = await render(ai, "New Brunswick");
+    const broken = tailoredResources(plan, ai).filter((t) => t.resource.verification.state === "broken");
+    expect(broken.length, "this plan lists a resource with a broken link").toBeGreaterThan(0);
+    if (!hasPdftotext) return;
+    const all = text(buf).replace(/\s+/g, " ");
+    expect(all).toContain("This link failed when last");
+    expect(all.split("This link failed when last").length - 1).toBe(broken.length);
+  }, 60_000);
+
   it("keeps the core (map, where you stand, the semesters, and the resources to start with) within 10 pages", async () => {
     // Engine 0.9.0: the draft map (more options) too; its options are listed briefly, so the core still fits.
     for (const inp of [input, { ...input, year: 1 as const, semester: 1 as const, weeklyHours: 15 }, { ...input, draft: true }, { ...input, year: 1 as const, semester: 1 as const, weeklyHours: 15, draft: true }]) {

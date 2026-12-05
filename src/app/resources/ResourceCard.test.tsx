@@ -1,0 +1,36 @@
+import { render, screen } from "@testing-library/react";
+import { describe, expect, it } from "vitest";
+import { resourceById } from "../data/resources.ts";
+import { ResourceCard } from "./ResourceCard.tsx";
+import { groupOf, type Tailored } from "./tailor.ts";
+
+const card = (id: string, identity: string[] = [], forYou = false) => {
+  const r = resourceById.get(id)!;
+  const t: Tailored = { resource: r, group: groupOf(r), forYou, goalIds: [], goals: [], score: 0 };
+  return render(<ResourceCard t={t} identity={identity} />);
+};
+const BROKEN = "This link failed when last checked. Search for the name to find the current page.";
+
+describe("resource card", () => {
+  it("says so when a link is marked broken, instead of showing it as if it works", () => {
+    const broken = [...resourceById.values()].find((r) => r.verification.state === "broken" && r.status === "active");
+    expect(broken, "the data has an active resource with a broken link").toBeTruthy();
+    card(broken!.id);
+    expect(screen.getByText(BROKEN)).toBeInTheDocument();
+  });
+
+  it("shows no such note for a working link", () => {
+    const ok = [...resourceById.values()].find((r) => r.verification.state === "link-checked")!;
+    card(ok.id);
+    expect(screen.queryByText(BROKEN)).toBeNull();
+  });
+
+  it("labels another group's program 'check eligibility' for a student who answered, and not her own (engine 0.19.0)", () => {
+    const { unmount } = card("aamn", ["women"]);
+    expect(screen.getByText(/Check eligibility\./)).toBeInTheDocument();
+    unmount();
+    card("aamn", ["men"], true);
+    expect(screen.queryByText(/Check eligibility\./)).toBeNull();
+    expect(screen.getByText("For students like you")).toBeInTheDocument();
+  });
+});

@@ -1,4 +1,4 @@
-import { lastChecked, needsEligibilityCheck } from "../data/resources.ts";
+import { brokenLinkNote, lastChecked, needsEligibilityCheck } from "../data/resources.ts";
 import { audience, contactParts, shortUrl } from "./format.ts";
 import { payLabel, seasonLabel, whereLabel, type Tailored } from "./tailor.ts";
 
@@ -16,6 +16,7 @@ const FILLER = /^use the contact or apply page on the home site\.?$/i;
 export function ResourceCard({ t, identity, inDrawer = false }: { t: Tailored; identity: string[]; inDrawer?: boolean }) {
   const r = t.resource;
   const checked = lastChecked(r);
+  const broken = brokenLinkNote(r);
   const facts = [payLabel(r.pay), seasonLabel(r.season), r.typicalDeadline ? `Typical deadline: ${r.typicalDeadline}` : null].filter(Boolean);
   const contact = contactParts(r);
   const how = contact.find((c) => c.label === "How" && !FILLER.test(c.value.trim()));
@@ -61,6 +62,7 @@ export function ResourceCard({ t, identity, inDrawer = false }: { t: Tailored; i
           ))}
         </div>
         <p className="fact mt-2 break-all">{links.map((l) => shortUrl(l.url)).filter((u, i, a) => a.indexOf(u) === i).join("  ")}</p>
+        {broken && <p className="notice mt-2 text-small">{broken}</p>}
       </div>
       {/* 9. Small print. */}
       {!inDrawer && checked && <p className="fact">Link last checked {checked}</p>}

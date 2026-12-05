@@ -1,7 +1,7 @@
 import { SectionHead } from "../results/SectionHead.tsx";
 
 const LOOK_FOR: { title: string; text: string }[] = [
-  { title: "Major courses", text: "Which major requirements are done, in progress, or still open. Check prerequisite chains: a course that unlocks the next one sets your pace." },
+  { title: "Major courses", text: "Which major requirements are done, in progress, or still open. Check prerequisite chains: a course the next one requires sets your pace." },
   { title: "General education", text: "The requirements outside your major. They are easy to put off, and then they crowd your last year." },
   { title: "Credits by year", text: "Your total credits against what your degree needs. Most bachelor's degrees need about 120, so about 30 a year keeps a four-year pace." },
 ];

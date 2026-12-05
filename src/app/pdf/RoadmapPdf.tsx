@@ -9,7 +9,7 @@ import { layoutConfluence, type MapLayout } from "../map/confluence-map.js";
 import { PALETTE } from "../palette.ts";
 import { audience, contactParts, shortUrl } from "../resources/format.ts";
 import { byGroup, payLabel, seasonLabel, whereLabel, type Tailored } from "../resources/tailor.ts";
-import { lastChecked } from "../data/resources.ts";
+import { brokenLinkNote, lastChecked } from "../data/resources.ts";
 import { howTo } from "../state/steps.ts";
 import { inWorkOrder } from "../results/order.ts";
 import { byImportance } from "../results/EditMap.tsx";
@@ -229,6 +229,7 @@ function ResourceBox({ t }: { t: Tailored }) {
       {[r.url, ...(r.applyUrl && r.applyUrl !== r.url ? [r.applyUrl] : [])].map((u, i) => (
         <Link key={u} src={u} style={[s.fact, s.link]}>{i ? "Apply: " : ""}{shortUrl(u)}</Link>
       ))}
+      {brokenLinkNote(r) && <Text style={[s.notice, { fontSize: 8.5 }]}>{brokenLinkNote(r)}</Text>}
       <Text style={s.fact}>{whereLabel(r).toLowerCase()}  {r.type.replace(/[_-]+/g, " ")}</Text>
       {r.summary && <Text style={s.small}>{r.summary}</Text>}
       <Text style={s.small}>{audience(r)}</Text>

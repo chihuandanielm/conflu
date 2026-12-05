@@ -32,7 +32,7 @@ The dev server prints a local URL. Other commands:
 | `npm run serve` | Serves `dist/` locally, compressed, the way GitHub Pages does |
 | `npm run validate` | Data integrity: references, vocabularies, UI groupings |
 | `npm test` | Engine invariants and link-checker tests (Node's built-in runner) |
-| `npm run simulate` | 260 varied students across every major and school, checked against 21 rules; CI fails on any issue |
+| `npm run simulate` | 808 varied students (4 for every major at every school) checked against 35 rules (R0–R34); CI fails on any issue |
 | `npm run test:ui` | Vitest and Testing Library: components, intake, results, the confluence map layout, resources, PDF, contrast |
 | `npm run e2e` | Playwright: builds for `/conflu/`, serves it like GitHub Pages, runs the full flow on desktop and phone |
 | `npm run samples` | Regenerates `docs/sample-plans.md` |
