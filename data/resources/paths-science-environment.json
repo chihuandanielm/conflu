@@ -1379,8 +1379,8 @@
       "verification": {
         "state": "search-confirmed",
         "checkedOn": "2026-12-05",
-        "note": "Confirmed by search; automated check was refused (HTTP 403).",
-        "httpStatus": 403
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },

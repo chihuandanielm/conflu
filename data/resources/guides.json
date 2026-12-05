@@ -2026,10 +2026,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "broken",
         "checkedOn": "2026-12-05",
-        "httpStatus": null,
-        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": [
         "guide"
