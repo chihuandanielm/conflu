@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.20.0";
+export const ENGINE_VERSION = "0.21.0";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -18,6 +18,7 @@ export const K = {
   thresholdBase: 0.45,      // minimum weight to make the plan with a full runway
   maxShare: 0.5,            // first pass: one goal may take at most this share of a term's free hours
   pinBonus: 1.25,           // gates and deadline-driven goals get this multiplier
+  directoryBonus: 1.5,      // on a goal that is mostly clubs, the campus directory of every club leads them
   quickWinHours: 3,         // goals this small that are due go first; they cost almost nothing
   focusBoost: 1.3,          // short time frames favor applications and networking over long-build goals
   focusRunway: 0.5,
@@ -763,6 +764,9 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
 
   function rankResources(g: Goal, t: number) {
     const year = Math.min(4, yearOfIdx(t));
+    // Engine 0.21.0: on a goal that is mostly single clubs ("Join 1–2 organizations", "Lead an organization"), the
+    // campus's directory of every club leads them, even when it has been renamed (status changed, no +1 active).
+    const clubGoal = g.resources.filter((rid) => resources.get(rid)?.type === "club").length * 2 > g.resources.length;
     return g.resources.map((rid) => resources.get(rid)).filter((r): r is ResourceLite => !!r)
       .filter((r) => r.status !== "ended")
       .filter((r) => forStudent(r, g))
@@ -773,7 +777,8 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
       // already dropped other campuses' resources, so this always means the student's own campus.
       .map((r) => ({ r, s: (r.scope === "rutgers" ? 3 : 0) + (r.scope === "new_jersey" && input.location === "nj" ? 2 : 0)
         + (r.scope === "national" ? 1 : 0) + (r.status === "active" ? 1 : 0) + (VERIFIED.has(r.verification.state) ? 0.5 : 0)
-        + (r.identity.some((x) => identity.has(x)) ? 2 : 0) + (r.paths ? 2 : r.majors.includes("all") || r.majors.includes(input.majorId) ? 0 : -0.25) }))
+        + (r.identity.some((x) => identity.has(x)) ? 2 : 0) + (r.paths ? 2 : r.majors.includes("all") || r.majors.includes(input.majorId) ? 0 : -0.25)
+        + (clubGoal && r.type === "directory" ? K.directoryBonus : 0) }))
       .sort((a, b) => b.s - a.s || a.r.id.localeCompare(b.r.id)).slice(0, 4)
       .map(({ r }) => ({ id: r.id, name: r.name, url: r.url, ...(r.status !== "active" ? { note: r.statusNote ?? r.status } : {}) }));
   }

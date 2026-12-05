@@ -250,3 +250,27 @@ test("advanced-standing-msw points to a national page, not one school's (audit D
   assert.doesNotMatch(r.url, /rutgers\.edu/);
   assert.match(r.url, /^https:\/\/www\.cswe\.org\//);
 });
+
+test("on \"Join 1–2 organizations\" the campus's club directory leads its ties (audit UI3; engine 0.21.0)", () => {
+  // Before 0.21.0 all-major clubs tied with the directory sorted by id, so a Newark Public Administration student's
+  // "Go to" line led with ColorStack and the Chorus instead of RaiderLink, the list of every club.
+  const DIR = { nb: "rutgers-getinvolved", newark: "rutgers-newark-raiderlink", camden: "rutgers-camden-involvement" } as const;
+  let checked = 0;
+  for (const campus of ["nb", "newark", "camden"] as const) {
+    for (const m of majors.filter((x) => x.offeredAt[campus])) {
+      const p = buildPlan({ ...base, majorId: m.id, trackId: "exploring", year: 1, today: "2026-09-15", school: SCHOOL[campus] }, data);
+      const it = p.terms.flatMap((t) => t.items).find((i) => i.goalId.split("@")[0] === "e-join-orgs");
+      if (!it) continue;
+      const ids = it.resources.map((r) => r.id);
+      const lead = ids.findIndex((id) => res.get(id)!.type === "directory");
+      assert.ok(lead !== -1, `${campus} ${m.id}: a directory is on the card (${ids.join(", ")})`);
+      // Only a resource that ranks above a general card for a stronger reason (a path's own, or one for the student's
+      // group) may come before it; no identity is given here, so only path resources.
+      for (const id of ids.slice(0, lead)) assert.ok(res.get(id)!.paths, `${campus} ${m.id}: ${id} comes before the directory`);
+      if (campus === "newark" && m.id === "public-administration") assert.equal(ids[0], DIR.newark);
+      checked++;
+    }
+  }
+  assert.ok(checked > 50, `checked ${checked} plans`);
+  assert.equal(ENGINE_VERSION, "0.21.0");
+});
