@@ -16,3 +16,7 @@ None of these is wired into the site yet; `public/favicon.svg` is still the old 
 
 - `sheet-18.html`, `svg-18/`: twelve variations (a to l), made with `make-icons-18.py` and `make-sheet.py svg-18 sheet-18.html "Leap over the sun: 12 variations"`.
 - `export.mjs` takes these too, with the folder in the name: `node design/app-icons/export.mjs ../svg-18/b-confluence-below` (or copy the chosen one into `svg/`).
+
+## Quieter variations on 18b, "confluence below"
+
+- `sheet-18b.html`, `svg-18b/`: ten variations (b1 to b10), made with `make-icons-18b.py` and `make-sheet.py svg-18b sheet-18b.html "Confluence below: 10 quieter variations"`.

@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = sys.argv[1] if len(sys.argv) > 1 else "svg"
 OUTFILE = sys.argv[2] if len(sys.argv) > 2 else "sheet.html"
 TITLE = sys.argv[3] if len(sys.argv) > 3 else "Conflu app icons: 20 candidates"
-names = sorted(f[:-4] for f in os.listdir(os.path.join(ROOT, SRC)) if f.endswith(".svg"))
+names = sorted((f[:-4] for f in os.listdir(os.path.join(ROOT, SRC)) if f.endswith(".svg")), key=lambda n: (len(n.split("-")[0]), n))
 FONT = lambda p: "data:font/woff2;base64," + base64.b64encode(open(os.path.join(ROOT, "../../node_modules/@fontsource", p), "rb").read()).decode()
 NOTES = {
  "01-fish-on-the-line": "The logo, distilled: the fish on its line, dots, the goal's ring.",
@@ -40,6 +40,16 @@ NOTES = {
  "j-violet-water": "The bands become violet water, the fish turns bone.",
  "k-big-sun": "The sun fills the icon so it holds up at 16 px.",
  "l-one-colour": "One colour, the shape Android uses for themed icons.",
+ "b1-as-it-was": "Variation b as it was, for comparison.",
+ "b2-plain-sun": "No stripes: a plain sun, keeping the horizon and the three colours.",
+ "b3-bone-streams": "One-colour streams and no horizon line; the stripes stay.",
+ "b4-bare": "Plain sun, bone streams, the fish. Nothing else.",
+ "b5-two-streams": "Two streams join into one short river under the sun.",
+ "b6-half-sun": "A setting half sun where the streams meet, the fish above it.",
+ "b7-bold": "Fewer, thicker parts so it holds at 16 px.",
+ "b8-up-the-river": "The streams join one river that runs up into the sun; the fish leaps up it.",
+ "b9-daylight": "Bone paper, a setting ochre half sun, charcoal streams.",
+ "b10-one-colour": "One colour, for Android's themed icons.",
 }
 SQUIRCLE = "M512 0C846 0 1024 0 1024 512 1024 1024 846 1024 512 1024 178 1024 0 1024 0 512 0 0 178 0 512 0Z"
 cards = []
