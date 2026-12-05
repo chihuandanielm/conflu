@@ -96,12 +96,17 @@ describe("draft map, not for me, finalize (engine 0.9.0)", () => {
     const camden: Answers = { ...emptyAnswers(), status: "college-student", school: "rutgers-camden", majorId: "economics", year: 4, semester: 1,
       yearTerm: "4F", trackId: "commercial-banking-credit", horizon: "after-graduation", enrollment: "full-time", weeklyHours: 10, summer: "part",
       experience: ["recommenders", "linkedin-strong", "thesis"], graduation: "year-later" } as Answers;
-    const cases: [Answers, string][] = [[{ ...cs, year: 2, semester: 1, yearTerm: "2F", weeklyHours: 10 } as Answers, "p-github-setup"], [camden, "p-writing-portfolio"]];
-    for (const [a, g] of cases) for (const fin of [false, true]) {
-      const s0 = fin ? finalize(createSaved(a, "2026-12-05"), "2026-12-05") : createSaved(a, "2026-12-05");
+    // Fix-check: a goal placed only while the other was out (f-handshake-profile) must not stay after Undo.
+    const art: Answers = { ...emptyAnswers(), status: "college-student", school: "rutgers-nb", majorId: "art-history", year: 1, semester: 1,
+      yearTerm: "1F", trackId: "packaging-cpg", horizon: "6mo", enrollment: "full-time", weeklyHours: 2, summer: "none",
+      experience: ["pharm-intern", "writing-clips", "virtual-sim", "job"] } as Answers;
+    const cases: [Answers, string, string][] = [[{ ...cs, year: 2, semester: 1, yearTerm: "2F", weeklyHours: 10 } as Answers, "p-github-setup", "2026-12-05"],
+      [camden, "p-writing-portfolio", "2026-12-05"], [art, "e-join-orgs", "2027-06-20"]];
+    for (const [a, g, day] of cases) for (const fin of [false, true]) {
+      const s0 = fin ? finalize(createSaved(a, day), day) : createSaved(a, day);
       expect(placements(s0.plan)[g], `${g} is planned`).toBeDefined();
-      expect(placements(undoSkip(skipGoal(s0, g, "2026-12-05"), g, "2026-12-05").plan), `${a.school} ${g} skip+undo`).toEqual(placements(s0.plan));
-      expect(placements(undoDone(markDone(s0, g, "2026-12-05"), g, "2026-12-05").plan), `${a.school} ${g} done+undo`).toEqual(placements(s0.plan));
+      expect(placements(undoSkip(skipGoal(s0, g, day), g, day).plan), `${a.school} ${g} skip+undo`).toEqual(placements(s0.plan));
+      expect(placements(undoDone(markDone(s0, g, day), g, day).plan), `${a.school} ${g} done+undo`).toEqual(placements(s0.plan));
     }
   });
 });

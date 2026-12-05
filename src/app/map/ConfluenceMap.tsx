@@ -92,7 +92,7 @@ export function ConfluenceMap({ model, done, fontSize, label, termOf, onOpen }: 
                   </>
                 );
                 return onOpen
-                  ? <button type="button" onClick={() => onOpen(l.id)} className={`group absolute block cursor-pointer bg-transparent p-0 ${align}`} style={place}>{body}</button>
+                  ? <button type="button" onClick={() => onOpen(l.id)} className={`group absolute block cursor-pointer bg-transparent p-0 after:absolute after:inset-x-0 after:-inset-y-1 after:content-[''] ${align}`} style={place}>{body}</button>
                   : <span className={`absolute block ${align}`} style={place}>{body}</span>;
               })()}
             </li>

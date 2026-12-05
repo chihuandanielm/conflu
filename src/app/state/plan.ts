@@ -62,7 +62,8 @@ export const isOutdated = (s: SavedPlan) => s.dataVersion !== dataVersion || s.e
 /** Re-run with today's date and current data, keeping placements stable (around `anchor`, when given). */
 export function refresh(s: SavedPlan, today: string, anchor?: Record<string, TermCode>): SavedPlan {
   const n = normalize(s);
-  const previousPlan = anchor ? { ...placements(n.plan), ...anchor } : placements(n.plan);
+  // Undo re-plans from where goals were before the change alone, so a goal placed only while the other was out goes too.
+  const previousPlan = anchor ?? placements(n.plan);
   return { ...n, previousPlan, engineVersion: ENGINE_VERSION, dataVersion,
     plan: compute(n.answers, n.completedGoals, previousPlan, today, { skipped: n.skipped, draft: !n.finalized }) };
 }

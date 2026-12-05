@@ -31,6 +31,11 @@ describe("tap targets (design/DESIGN.md §9)", () => {
     expect(edit?.text).toMatch(/after:-inset-y-3\.5/);
   });
 
+  it("gives the map's goal names a hit area at least 48px tall (they draw about 41px)", () => {
+    const map = lines.find((l) => l.at.startsWith("map/ConfluenceMap.tsx") && /<button type="button" onClick=\{\(\) => onOpen\(l\.id\)\}/.test(l.text));
+    expect(map?.text).toMatch(/after:-inset-y-1\b/);
+  });
+
   it("fills the drawer's progress bar with transform, not width", () => {
     expect(lines.filter((l) => /transition-\[width\]/.test(l.text)).map((l) => l.at)).toEqual([]);
   });

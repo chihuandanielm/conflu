@@ -113,7 +113,7 @@ test("README counts and the ALGORITHM.md constants table match the data and the 
   const list = Array.isArray(tracks) ? tracks : tracks.tracks;
   const readme = readFileSync(`${root}README.md`, "utf8");
   assert.match(readme, new RegExp(`\\(${res.filter((r: { paths?: string[] }) => r.paths?.length).length} of them named for the career paths`));
-  assert.match(readme, new RegExp(`\\*\\*${list.filter((t: { area?: string }) => t.area).length} career paths\\*\\* in 8 areas, plus "still exploring"`));
+  assert.match(readme, new RegExp(`\\*\\*${list.filter((t: { area?: string }) => t.area).length} career paths\\*\\* \\(including Packaging Engineering\\) in 8 areas, plus "still exploring"`));
   const engine = readFileSync(`${root}src/engine/engine.ts`, "utf8");
   const k = engine.slice(engine.indexOf("const K"), engine.indexOf("};", engine.indexOf("const K")));
   const names = [...k.matchAll(/^\s+(\w+):/gm)].map((m) => m[1]);

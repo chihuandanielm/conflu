@@ -83,3 +83,10 @@ test("records a broken apply link on the resource, and clears it once the link w
   assert.equal(merge(prev, ok, "2026-12-05", { state: "blocked", httpStatus: 403, why: "HTTP 403" }).applyBroken, undefined);
   assert.equal(merge(prev, ok, "2026-12-05").applyBroken, undefined);
 });
+
+test("a refused check of a search-confirmed page still clears applyBroken once the Apply link works", () => {
+  const prev = { url: "https://x.org", applyUrl: "https://x.org/apply", verification: { state: "search-confirmed", checkedOn: "x", applyBroken: true } };
+  const v = merge(prev, { state: "blocked", httpStatus: 403, finalUrl: "https://x.org", why: "HTTP 403" }, "2026-12-05", { state: "link-checked", httpStatus: 200 });
+  assert.equal(v.state, "search-confirmed");
+  assert.equal(v.applyBroken, undefined);
+});

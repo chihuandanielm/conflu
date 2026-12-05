@@ -62,7 +62,8 @@ export function merge(prev, result, day, apply = null) {
   const moved = final && normalize(final) !== normalize(stableUrl(prev.url)) ? { finalUrl: final } : {};
   const base = { checkedOn: day, httpStatus: result.httpStatus, ...moved, ...(apply?.state === "broken" ? { applyBroken: true } : {}) };
   if (result.state === "blocked" && prev.verification?.state === "search-confirmed") {
-    return { ...prev.verification, ...base, state: "search-confirmed", note: `Confirmed by search; automated check was refused (${result.why}).` };
+    const { applyBroken: _old, ...kept } = prev.verification; // the new apply result decides, not the old one
+    return { ...kept, ...base, state: "search-confirmed", note: `Confirmed by search; automated check was refused (${result.why}).` };
   }
   const note = result.state === "link-checked" ? undefined
     : result.state === "blocked" ? `Site refused the automated check (${result.why}); open it by hand.`
