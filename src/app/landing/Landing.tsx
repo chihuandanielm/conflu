@@ -25,8 +25,8 @@ const hasPainted = () => { try { return sessionStorage.getItem(PAINTED_KEY) === 
  * button; the logo large; and the privacy and data note. Every way out runs the same exit: the words fade, the page
  * returns to the top while nothing shows, and the next screen fades in.
  */
-export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinuePlan, mapReady = false }: {
-  onStart: () => void; hasProgress: boolean; onResume: () => void; onStartOver: () => void; onContinuePlan?: () => void;
+export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinuePlan, mapReady = false, onExplore }: {
+  onStart: () => void; onExplore?: () => void; hasProgress: boolean; onResume: () => void; onStartOver: () => void; onContinuePlan?: () => void;
   /** The student has a saved plan and has finalized its map: the way back in is "See my map" (it opens the Map tab). */
   mapReady?: boolean;
 }) {
@@ -97,6 +97,11 @@ export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinu
                 {(onContinuePlan || hasProgress) && (
                   <button type="button" onClick={leave(onStartOver)} className="btn btn--text -ml-2 mt-1 self-start">Start over</button>
                 )}
+                {onExplore && !onContinuePlan && (
+                  <button type="button" onClick={leave(onExplore)} className="btn btn--text -ml-2 mt-1 self-start text-left">
+                    Not sure what you want to do yet? Find a direction<span aria-hidden="true" className="ml-2 font-mono">-&gt;</span>
+                  </button>
+                )}
               </div>
             </div>
             <figure className="relative m-0">
@@ -129,6 +134,18 @@ export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinu
               <span className="block font-display text-[1.75rem] leading-[1.05] font-bold min-[760px]:text-[2.25rem]">No sign-up or account needed</span>
             </p>
           </section>
+
+          {/* For students without a goal yet: the "Not sure yet?" page (src/app/explore). */}
+          {onExplore && (
+            <section aria-labelledby="explore-h" className="grid items-center gap-6 border-t-[1.5px] border-blue py-10 min-[900px]:grid-cols-[1fr_auto] min-[900px]:py-14">
+              <div>
+                <p className="kicker">for students still deciding</p>
+                <h2 id="explore-h" className="mt-4 text-[2.25rem] leading-none text-ink min-[760px]:text-[3rem]">No goal yet? Start one step earlier.</h2>
+                <p className="mt-4 max-w-[36em]">Six steps, about six weeks: take a career quiz, see the workday, talk to someone who does it, and pick a direction for now. For high school and college students.</p>
+              </div>
+              {cta("Find a direction", onExplore, "outline")}
+            </section>
+          )}
 
           <section className="flex flex-wrap items-center justify-between gap-6 border-[1.5px] border-blue bg-sand px-5 py-10 text-ink min-[760px]:px-14 min-[760px]:py-16">
             <h2 className="text-[2.75rem] leading-none text-ink min-[760px]:text-[4rem]">Visualize your goal</h2>

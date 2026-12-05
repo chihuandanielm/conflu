@@ -72,7 +72,7 @@ const s = StyleSheet.create({
  * parallel streams that join at a green dot and run on to a ring with a small dot beside it), the name in Quantico,
  * and a faint drafting rule with ticks that ends in a dot at each side.
  */
-const Masthead = () => {
+export const Masthead = () => {
   const rule = 168, ticks = Array.from({ length: 15 }, (_, i) => 6 + i * 11.14);
   return (
     <View style={{ height: MAST, alignItems: "center" }}>

@@ -3,6 +3,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { IntakeFlow, INTAKE_KEY } from "./intake/IntakeFlow.tsx";
 import type { Answers } from "./intake/model.ts";
 import { ResultsPage } from "./results/ResultsPage.tsx";
+import { Explore } from "./explore/Explore.tsx";
 import { clearSaved, createSaved, isOutdated, loadSaved, persist, refresh, type SavedPlan } from "./state/plan.ts";
 import { remove } from "./state/storage.ts";
 import { STEPS_KEY } from "./state/steps.ts";
@@ -10,10 +11,14 @@ import { COURSES_KEY } from "./requirements/requirements.ts";
 import { parseShareHash } from "./state/share.ts";
 import { todayISO } from "./today.ts";
 
-type View = { name: "intake"; startAt?: "review"; key: number; shared?: Answers } | { name: "results"; tab?: "map" };
+type View = { name: "intake"; startAt?: "review" | "study"; key: number; shared?: Answers } | { name: "results"; tab?: "map" } | { name: "explore" };
+
+/** The "Not sure yet?" page has its own address, so a counselor can share it. It is the only hash that stays. */
+const EXPLORE_HASH = "#explore";
 
 /** A shared link opens the review screen pre-filled. The hash is cleared at once so answers don't linger in the address bar. */
 function initialView(): View {
+  if (typeof window !== "undefined" && window.location.hash === EXPLORE_HASH) return { name: "explore" };
   const shared = typeof window !== "undefined" ? parseShareHash(window.location.hash) : null;
   if (window.location.hash) history.replaceState(null, "", window.location.pathname + window.location.search);
   return shared ? { name: "intake", startAt: "review", key: 0, shared } : { name: "intake", key: 0 };
@@ -34,8 +39,22 @@ export function App() {
     setView((v) => ({ name: "intake", key: (v.name === "intake" ? v.key : 0) + 1 }));
   }, []);
 
+  // Keep the address in step: #explore while the page shows, nothing otherwise. Typing #explore opens it.
+  useEffect(() => {
+    const want = view.name === "explore" ? EXPLORE_HASH : "";
+    if (window.location.hash !== want) history.replaceState(null, "", window.location.pathname + window.location.search + want);
+  }, [view.name]);
+  useEffect(() => {
+    const onHash = () => { if (window.location.hash === EXPLORE_HASH) setView({ name: "explore" }); };
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
+  }, []);
+  const toLanding = useCallback(() => setView((v) => ({ name: "intake", key: (v.name === "intake" ? v.key : 0) + 1 })), []);
+
   let screen: ReactNode;
-  if (view.name === "intake") {
+  if (view.name === "explore") {
+    screen = <Explore onBack={toLanding} onBuild={() => setView({ name: "intake", startAt: "study", key: Date.now() })} />;
+  } else if (view.name === "intake") {
     screen = (
       <IntakeFlow key={view.key} startAt={view.startAt} initialAnswers={view.shared}
         onBuild={(a: Answers) => { update(createSaved(a, todayISO(), saved)); setView({ name: "results" }); }}
@@ -46,6 +65,7 @@ export function App() {
           setView({ name: "results", ...(saved.finalized ? { tab: "map" as const } : {}) });
         } : undefined}
         mapReady={!!saved?.finalized}
+        onExplore={() => setView({ name: "explore" })}
         onStartOver={startOver} />
     );
   } else if (!saved) {

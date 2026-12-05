@@ -1,0 +1,92 @@
+import { act, fireEvent, render, screen, within } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { App } from "../App.tsx";
+import { sitesIn } from "./model.ts";
+
+const settle = async () => { for (let i = 0; i < 6; i++) { act(() => { vi.advanceTimersByTime(500); }); await act(async () => {}); } };
+const heading = () => screen.getByRole("heading", { level: 1, name: /Not sure yet\? Find a direction/ });
+
+describe("the Not sure yet? page", () => {
+  beforeEach(() => { localStorage.clear(); sessionStorage.clear(); history.replaceState(null, "", "/"); vi.useFakeTimers(); });
+  afterEach(() => { vi.useRealTimers(); history.replaceState(null, "", "/"); });
+
+  it("opens from the landing's hero link and its own section, and gets the #explore address", async () => {
+    render(<App />);
+    fireEvent.click(screen.getByRole("button", { name: /Not sure what you want to do yet\? Find a direction/ }));
+    await settle();
+    expect(heading()).toBeInTheDocument();
+    expect(window.location.hash).toBe("#explore");
+    fireEvent.click(screen.getByRole("button", { name: /Back to the start/ }));
+    await settle();
+    expect(window.location.hash).toBe("");
+    fireEvent.click(screen.getByRole("button", { name: /^Find a direction/ }));
+    await settle();
+    expect(heading()).toBeInTheDocument();
+  });
+
+  it("opens straight from a shared #explore link", () => {
+    history.replaceState(null, "", "/#explore");
+    render(<App />);
+    expect(heading()).toBeInTheDocument();
+  });
+
+  it("shows the three quizzes and five workday sites, each with a focus and a link that opens in a new tab", () => {
+    history.replaceState(null, "", "/#explore");
+    render(<App />);
+    for (const s of [...sitesIn("quiz"), ...sitesIn("workday")]) {
+      const card = screen.getByRole("article", { name: s.name });
+      expect(within(card).getByText(s.focus)).toBeInTheDocument();
+      const a = within(card).getByRole("link");
+      expect(a).toHaveAttribute("href", s.url);
+      expect(a).toHaveAttribute("target", "_blank");
+      expect(a.getAttribute("rel")).toMatch(/noopener/);
+    }
+  });
+
+  it("picking a stage shows where to start and only the links for that stage; nothing is saved", () => {
+    history.replaceState(null, "", "/#explore");
+    render(<App />);
+    expect(screen.queryByText("Start here")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "In high school" }));
+    expect(screen.getByRole("button", { name: "In high school" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByText("Start here")).toBeInTheDocument();
+    expect(screen.getByText(/Take the BigFuture Career Quiz/)).toBeInTheDocument();
+    const plan = screen.getByRole("region", { name: "Six steps to a direction" });
+    expect(within(plan).queryByText(/Rutgers/)).toBeNull();
+    expect(within(plan).getByRole("link", { name: /CyberStart America/ })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Later in college, or changing course" }));
+    expect(within(plan).getByRole("heading", { name: "Start from what you already like" })).toBeInTheDocument();
+    expect(within(plan).getAllByText(/Not at Rutgers\?/).length).toBeGreaterThan(0);
+    expect(localStorage.length).toBe(0);
+  });
+
+  it("rows in the longer list open to show what they focus on", () => {
+    history.replaceState(null, "", "/#explore");
+    render(<App />);
+    const row = screen.getByRole("button", { name: /My Next Move/ });
+    expect(row).toHaveAttribute("aria-expanded", "false");
+    const li = row.closest("li")!;
+    expect(within(li).queryByText(/Plain-language profiles of 900\+ careers/)).toBeNull();
+    fireEvent.click(row);
+    expect(row).toHaveAttribute("aria-expanded", "true");
+    expect(within(li).getByText(/Plain-language profiles of 900\+ careers/)).toBeInTheDocument();
+  });
+
+  it("ticking a step counts it as done", () => {
+    history.replaceState(null, "", "/#explore");
+    render(<App />);
+    expect(screen.getByText("0 of 6 steps done")).toBeInTheDocument();
+    fireEvent.click(screen.getAllByRole("checkbox")[0]);
+    expect(screen.getByText("1 of 6 steps done")).toBeInTheDocument();
+  });
+
+  it("'Build my plan' goes to the first question", async () => {
+    history.replaceState(null, "", "/#explore");
+    render(<App />);
+    fireEvent.click(screen.getByRole("button", { name: /^Build my plan/ }));
+    await settle();
+    expect(window.location.hash).toBe("");
+    expect(screen.queryByRole("heading", { level: 1, name: /Not sure yet/ })).toBeNull();
+    expect(screen.getByRole("progressbar", { name: "Intake progress" })).toBeInTheDocument();
+  });
+});
