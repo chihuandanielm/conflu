@@ -48,7 +48,8 @@ test("every site says what it focuses on, what it costs, and what it needs", () 
     assert.ok(COSTS.includes(s.cost), `${at}: cost is one of ${COSTS}`);
     assert.ok(ACCOUNTS.includes(s.account), `${at}: account is one of ${ACCOUNTS}`);
     assert.ok(s.stages.length && s.stages.every((x) => STAGES.includes(x)), `${at}: stages`);
-    assert.ok(["link-checked", "search-confirmed"].includes(s.verification.state) && /^\d{4}-\d{2}-\d{2}$/.test(s.verification.checkedOn), `${at}: verified`);
+    // any state the weekly link check writes (scripts/check-links.mjs): this test must not depend on the nightly link states
+    assert.ok(["link-checked", "search-confirmed", "blocked", "broken"].includes(s.verification.state) && /^\d{4}-\d{2}-\d{2}$/.test(s.verification.checkedOn), `${at}: verified`);
     if (s.logo) assert.ok(existsSync(join(root, "public", s.logo)), `${at}: logo file ${s.logo} exists in public/`);
   }
 });
