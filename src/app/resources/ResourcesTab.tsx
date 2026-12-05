@@ -3,7 +3,7 @@ import type { Plan, PlanInput } from "../../engine/types.ts";
 import { campuses } from "../data/dataset.ts";
 import { SectionHead } from "../results/SectionHead.tsx";
 import { ResourceCard } from "./ResourceCard.tsx";
-import { applyFilters, byGroup, GROUPS, noFilters, scopeLabel, tailoredResources, type ResourceFilters } from "./tailor.ts";
+import { applyFilters, byGroup, emptyHint, GROUPS, noFilters, scopeLabel, tailoredResources, type ResourceFilters } from "./tailor.ts";
 
 const PER_GROUP = 6;
 
@@ -92,7 +92,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
       <p className="fact" aria-live="polite">Showing {shown.length} of {all.length} resources.</p>
 
       {groups.length === 0 ? (
-        <p className="notice">Nothing matches these filters. Try “Any” pay, “Everywhere”, or “Whole plan”.</p>
+        <p className="notice">{emptyHint(f)}</p>
       ) : groups.map((g) => {
         const expanded = open.has(g.id);
         const items = expanded ? g.items : g.items.slice(0, PER_GROUP);

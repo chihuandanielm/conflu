@@ -4,7 +4,7 @@ import type { PlanInput } from "../../engine/types.ts";
 import { dataset, goals } from "../data/dataset.ts";
 import { needsEligibilityCheck } from "../data/resources.ts";
 import { audience } from "./format.ts";
-import { applyFilters, noFilters, tailoredResources, whereLabel } from "./tailor.ts";
+import { applyFilters, emptyHint, noFilters, tailoredResources, whereLabel } from "./tailor.ts";
 
 const base: PlanInput = { status: "college-student", majorId: "computer-science", year: 2, trackId: "software-engineering",
   horizon: "graduation", today: "2026-11-15", weeklyHours: 10, location: "nj", school: "rutgers-nb" };
@@ -104,5 +104,15 @@ describe("tailored resources", () => {
   it("describes who a resource is for", () => {
     const r = dataset.resources.find((x) => x.id === "fafsa")!;
     expect(audience(r as never)).toMatch(/any major/);
+  });
+});
+
+describe("the empty-list hint (audit UI4)", () => {
+  it("names only the filters that are on", () => {
+    expect(emptyHint({ ...noFilters, forYou: true })).toBe("Nothing matches these filters. Try turning off “For students like me”.");
+    expect(emptyHint({ ...noFilters, group: "jobs" as never, goals: ["x"] })).toBe("Nothing matches these filters. Try “All types” or “Whole plan”.");
+    expect(emptyHint({ ...noFilters, scope: "nj", pay: "free", forYou: true }))
+      .toBe("Nothing matches these filters. Try “Everywhere”, “Any” pay, or turning off “For students like me”.");
+    expect(emptyHint(noFilters)).toBe("Nothing matches these filters.");
   });
 });
