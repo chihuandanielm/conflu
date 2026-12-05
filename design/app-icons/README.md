@@ -24,3 +24,7 @@ None of these is wired into the site yet; `public/favicon.svg` is still the old 
 ## Leaping fish, water that reads as water
 
 - `sheet-18c.html`, `svg-18c/`: seven variations (c1 to c7) that keep the leaping fish and draw the confluence as water (waves, ripples, a reflection, `~`) instead of thin lines, which read as a tripod. Made with `make-icons-18c.py` and `make-sheet.py svg-18c sheet-18c.html "Leaping fish, water that reads as water"`.
+
+## Mono water and the big leap
+
+- `sheet-18d.html`, `svg-18d/`: eleven mockups (d1 to d11) built on c5 (mono water) and c7 (big leap). Made with `make-icons-18d.py` and `make-sheet.py svg-18d sheet-18d.html "Mono water and the big leap: 11 mockups"`.

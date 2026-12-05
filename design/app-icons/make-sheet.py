@@ -58,6 +58,17 @@ NOTES = {
  "c5-mono-water": "The river and tributaries set in ~, like the landing painting.",
  "c6-daylight-waves": "The merging waves on bone paper, in charcoal and violet.",
  "c7-big-leap": "No sun: a big ochre fish arcs out of a pool where two currents meet.",
+ "d1-c5-as-it-was": "c5 as it was, for comparison.",
+ "d2-c7-as-it-was": "c7 as it was, for comparison.",
+ "d3-big-leap-mono-water": "The two together: the big ochre fish leaps out of ~ water that runs in from both sides.",
+ "d4-bigger-tildes": "c5 with fewer, bigger ~ so it holds at small sizes.",
+ "d5-glyph-fish": "The leaping fish itself set in mono characters, over ~ water.",
+ "d6-big-leap-tilde-ripples": "The big leap with a ~ in the pool in place of drawn rings.",
+ "d7-big-leap-with-drops": "The big leap with drops of water trailing back to the pool.",
+ "d8-big-leap-daylight": "The big leap on bone paper: violet fish, charcoal ~ water.",
+ "d9-mono-water-daylight": "c5 on bone paper: charcoal ~, violet tributaries, the ochre sun.",
+ "d10-ascii-fish-leaps": "The progress bar's ><> leaps over the sun and the ~ water.",
+ "d11-big-leap-one-colour": "The big leap in one colour, for Android's themed icons.",
 }
 SQUIRCLE = "M512 0C846 0 1024 0 1024 512 1024 1024 846 1024 512 1024 178 1024 0 1024 0 512 0 0 178 0 512 0Z"
 cards = []
