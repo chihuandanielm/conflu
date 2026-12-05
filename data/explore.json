@@ -240,7 +240,9 @@
       ],
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200,
+        "note": "Confirmed by search; automated check was refused (bot wall)."
       }
     },
     {
@@ -262,8 +264,9 @@
         "later"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200
       }
     },
     {
@@ -285,8 +288,9 @@
         "later"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200
       }
     },
     {
@@ -307,8 +311,9 @@
         "later"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200
       }
     },
     {
@@ -331,7 +336,9 @@
       ],
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "httpStatus": 403,
+        "note": "Confirmed by search; automated check was refused (HTTP 403)."
       }
     },
     {
@@ -354,7 +361,9 @@
       ],
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "httpStatus": 403,
+        "note": "Confirmed by search; automated check was refused (HTTP 403)."
       }
     },
     {
@@ -376,8 +385,9 @@
         "later"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200
       }
     },
     {
@@ -399,8 +409,9 @@
       ],
       "note": "International students: paid work needs CPT or OPT approval first. Ask your international student office before you apply.",
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200
       }
     },
     {
@@ -422,8 +433,9 @@
         "later"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200
       }
     },
     {
@@ -444,8 +456,9 @@
         "later"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200
       }
     },
     {
@@ -468,7 +481,9 @@
       ],
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "httpStatus": 403,
+        "note": "Confirmed by search; automated check was refused (HTTP 403)."
       }
     },
     {
@@ -490,8 +505,9 @@
         "later"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200
       }
     },
     {
@@ -513,8 +529,9 @@
         "later"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200
       }
     },
     {
@@ -535,8 +552,10 @@
         "early"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "broken",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       }
     },
     {
@@ -557,8 +576,10 @@
         "later"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200,
+        "finalUrl": "https://www.extern.com/home"
       }
     },
     {
@@ -578,8 +599,11 @@
         "hs"
       ],
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-05"
+        "state": "broken",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 404,
+        "finalUrl": "https://www.nationalcyberscholarship.org/",
+        "note": "Link failed (HTTP 404); needs a new URL."
       }
     }
   ]
