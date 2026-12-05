@@ -39,7 +39,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -79,7 +79,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -120,7 +120,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -159,7 +159,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -200,8 +200,8 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-04",
-        "note": "Confirmed by search (phase 6); automated check was refused.",
+        "checkedOn": "2026-12-05",
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
       "tags": []
@@ -242,7 +242,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -283,7 +283,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -325,7 +325,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -366,7 +366,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -404,7 +404,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200,
         "finalUrl": "https://hdlbits.01xz.net/wiki/Main_Page"
       },
@@ -444,7 +444,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -483,7 +483,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -524,7 +524,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200,
         "finalUrl": "https://dca.njoag.gov/pels/"
       },
@@ -561,7 +561,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -598,7 +598,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -637,10 +637,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-04",
-        "note": "Confirmed by search; automated check was refused (HTTP 403).",
-        "httpStatus": 403
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "httpStatus": 200
       },
       "tags": []
     }

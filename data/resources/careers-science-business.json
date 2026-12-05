@@ -37,7 +37,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -76,7 +76,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -115,7 +115,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -155,7 +155,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -194,7 +194,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200,
         "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/iftsa-mars-product-development-competition"
       },
@@ -234,7 +234,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200,
         "finalUrl": "https://www.ift.org/advance-your-career/students/student-chapters"
       },
@@ -274,7 +274,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": [],
@@ -311,7 +311,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": [
@@ -354,7 +354,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": [],
@@ -396,7 +396,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200,
         "finalUrl": "https://deenr.rutgers.edu/undergraduate/ecology-evolution-natural-resources/certificate/environmental-geomatics"
       },
@@ -439,7 +439,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -481,7 +481,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -520,7 +520,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -559,7 +559,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": [],
@@ -600,7 +600,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -641,7 +641,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -681,7 +681,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": [
@@ -720,7 +720,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": [],
@@ -761,7 +761,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": [],
@@ -803,9 +803,10 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-04",
-        "note": "Confirmed by search (phase 6); automated check was refused.",
-        "httpStatus": 200
+        "checkedOn": "2026-12-05",
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200,
+        "finalUrl": "https://www.gammaiotasigma.org/mission-and-values"
       },
       "tags": []
     },
@@ -841,7 +842,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -877,7 +878,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200,
         "finalUrl": "https://careers.bankofamerica.com/en-us/errors/404"
       },
@@ -920,7 +921,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200,
         "finalUrl": "https://learn.qualtrics.com/"
       },
@@ -963,7 +964,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200,
         "finalUrl": "https://www.insightsassociation.org/About-Us/Joining-IA/Educators-Students-and-Job-Seekers"
       },
@@ -1003,7 +1004,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": []
@@ -1042,7 +1043,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": [],
@@ -1090,7 +1091,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1130,7 +1131,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": [],
@@ -1164,7 +1165,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 200
       },
       "tags": [],
