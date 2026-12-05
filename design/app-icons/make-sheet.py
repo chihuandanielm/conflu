@@ -81,6 +81,18 @@ NOTES = {
  "e10-river-at-night": "The daylight river on umber, in bone lines under the ochre sun.",
  "e11-wider-lines": "Fewer, thicker rules so the water still shows at 32 px.",
  "e12-one-colour": "One colour, for Android's themed icons.",
+ "f1-splash-as-it-was": "The splash as you saw it: three streams rise to a pool of ripples.",
+ "f2-splash-three-colours": "The streams in grey-violet, bone and rose, like B.",
+ "f3-splash-ruled-water": "The streams and pool drawn in ruled bone lines, the river's way of drawing water.",
+ "f4-splash-big-fish": "A bigger fish carries the icon; the sun steps back.",
+ "f5-splash-daylight": "On bone paper: the ochre sun with its line, charcoal streams.",
+ "f6-splash-one-colour": "One colour, for Android's themed icons.",
+ "f7-river-as-it-was": "The daylight river as you saw it.",
+ "f8-river-violet-water": "The ruled water in violet, the fish in charcoal.",
+ "f9-river-wider-lines": "Fewer, thicker rules so the water shows at small sizes.",
+ "f10-river-at-night": "On umber: bone lines under the ochre sun.",
+ "f11-river-and-splash": "The two together: the fish leaps from ripples where the streams join.",
+ "f12-river-one-colour": "One colour, for Android's themed icons.",
 }
 SQUIRCLE = "M512 0C846 0 1024 0 1024 512 1024 1024 846 1024 512 1024 178 1024 0 1024 0 512 0 0 178 0 512 0Z"
 cards = []
