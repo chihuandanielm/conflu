@@ -437,9 +437,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "httpStatus": 202,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -520,8 +521,8 @@
       "verification": {
         "state": "search-confirmed",
         "checkedOn": "2026-12-05",
-        "note": "Confirmed by search; automated check was refused (HTTP 403).",
-        "httpStatus": 403
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1326,9 +1327,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1457,9 +1458,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
+        "httpStatus": 200
       },
       "tags": []
     },

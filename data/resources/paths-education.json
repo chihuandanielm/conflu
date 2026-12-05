@@ -120,10 +120,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200,
-        "finalUrl": "https://breakthroughcollaborative.org/apply-fellow/"
+        "httpStatus": 202,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -155,9 +155,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
+        "state": "broken",
         "checkedOn": "2026-12-05",
-        "note": "Opened by the site owner by hand on 2026-12-05; the automated check fails on this site."
+        "httpStatus": 307,
+        "note": "Link failed (HTTP 307); needs a new URL."
       },
       "tags": []
     },

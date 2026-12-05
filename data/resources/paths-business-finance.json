@@ -249,9 +249,9 @@
       "status": "active",
       "statusNote": "The listing says applications are closed right now; check it for the next round.",
       "verification": {
-        "state": "unverified",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1747,9 +1747,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -2671,10 +2672,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200,
-        "finalUrl": "https://www.fticonsulting.com/careers/early-careers"
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     }
