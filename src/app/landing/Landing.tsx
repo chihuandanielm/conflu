@@ -19,7 +19,7 @@ const hasPainted = () => { try { return sessionStorage.getItem(PAINTED_KEY) === 
 
 /**
  * The landing (docs/DESIGN_RESEARCH.md, direction A "Field guide"): a catalogue-style page on bone paper. A masthead with
- * the script logo and small type in the corners; the headline with "now." on the ochre "look here first" band; the
+ * the script logo and small type in the corners; the headline with "now." on the sage-green "look here first" band; the
  * button; and the painted confluence in a window with crop marks and a ruler. Then the story of how it works, which
  * plays as the visitor scrolls (story/Story.tsx) and ends on a finished sample plan; the numbers behind it; a closing
  * button; the logo large; and the privacy and data note. Every way out runs the same exit: the words fade, the page

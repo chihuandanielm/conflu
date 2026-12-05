@@ -27,7 +27,8 @@ added only where a student needs it: simulated students walked the site in charc
 missing answer, a picked answer, where to look first, links in goal rows, done). Each accent has one job and is used
 for nothing else. No white, no tints made with opacity, no shadows. The paper has a faint dot grain (an SVG tile).
 
-The token names are kept from the first palette so class names stay stable.
+The token names are kept from the first palette so class names stay stable. On 2026-12-05 the "look here first" pair changed from ochre (#E2C38A fill, #96773D line) to sage green #B5CBB6 and blue
+#6882B2, because the ochre read too close to Claude's own colours; the tokens are still called `--sand` and `--ochre`.
 
 | Token | Hex | Job | Share of a screen |
 |---|---|---|---|
@@ -35,21 +36,21 @@ The token names are kept from the first palette so class names stay stable.
 | `--ink` | `#34302C` | Words: warm charcoal. Every sentence, label and fact. | the text |
 | `--blue` | `#34302C` | Structure, in the same charcoal: headings, rules, borders, buttons, tabs, filters. | lines |
 | `--violet` | `#545684` | **Yours, or a way out.** The answers you picked (radios, checklist picks, "Already done?" picks), links, a must-do dot, the focus ring. | a few marks |
-| `--sand` | `#E2C38A` | **Look here first** (an ochre fill, ink on it). The headline's "this semester." band, the "Do this now" title bar, a missing answer's panel, the sample plan's note, the closing panel on the landing. | a little |
-| `--ochre` | `#96773D` | The line for "look here first": the bar beside a missing answer or a notice, and the hours meter. Never words. | almost none |
+| `--sand` | `#B5CBB6` | **Look here first** (a sage-green fill, ink on it). The headline's "this semester." band, the "Do this now" title bar, a missing answer's panel, the sample plan's note, the closing panel on the landing. | a little |
+| `--ochre` | `#6882B2` | The line for "look here first", in blue: the bar beside a missing answer or a notice, and the hours meter. Never words. | almost none |
 | `--green` | `#356B61` | **Done** (verdigris). Ticks, the drawer's progress bar, done dots, the on-track label (paper text on it). | almost none |
 | `--umber` | `#2B2420` | The dark ground inside the landing's window, behind the ASCII painting. | one window |
 
 Rules that follow from the jobs:
 
-1. **Sentences are ink on paper (10.2:1) or ink on the ochre fill (7.7:1)**, past the 7:1 of WCAG AAA. Paper text on violet (5.4:1) or on green (4.8:1) is for short labels: a picked answer, a done label.
+1. **Sentences are ink on paper (10.2:1) or ink on the sage-green fill (7.6:1)**, past the 7:1 of WCAG AAA. Paper text on violet (5.4:1) or on green (4.8:1) is for short labels: a picked answer, a done label.
 2. **Violet means it's yours, or it takes you somewhere.** A picked answer is a violet fill with paper text, so it never looks like the Continue button or a tab. Links are violet text. Tabs, filters and the experience tabs are views, not answers, so they stay charcoal.
-3. **Ochre means look here first.** This semester's panel and "Do this now" read as one warm block; a missing answer gets the ochre bar and panel. Ochre never decorates.
+3. **Sage green means look here first.** This semester's panel and "Do this now" read as one sage-green block; a missing answer gets the blue bar and the sage-green panel. Neither colour decorates.
 4. **Green means done.** As a fill it only sits behind a tick, a done label or a progress gauge; as a line, only beside "Done when".
 5. **Meaning never rests on colour alone.** A must-do has a filled dot and the word "must-do". A picked answer is also a filled block (`aria-checked`). A missing answer also has words saying what to pick.
 6. **Nothing moves when pressed or hovered.** Hover fills a button or underlines a row's title; rows never shift sideways.
 
-`src/app/contrast.test.ts` reads the tokens: it fails if ink on paper or on the ochre fill falls under 7:1, if charcoal or violet on paper, paper on violet or paper on green falls under 4.5:1, if the ochre line or green falls under 3:1 against paper, if any other colour appears, if words are set in sand, ochre or green, if a sand fill carries anything but ink, or if a violet or green fill carries anything but paper-coloured text.
+`src/app/contrast.test.ts` reads the tokens: it fails if ink on paper or on the sage-green fill falls under 7:1, if charcoal or violet on paper, paper on violet or paper on green falls under 4.5:1, if the blue line or green falls under 3:1 against paper, if any other colour appears, if words are set in sand, ochre or green, if a sand fill carries anything but ink, or if a violet or green fill carries anything but paper-coloured text.
 
 ## 3. Type
 
@@ -137,7 +138,7 @@ Direction A, "Field guide" (2026-11-24, docs/DESIGN_RESEARCH.md): a catalogue pa
   - Each step teaches one colour's job. When its action is done, drafting corners snap in around it and the window's title bar shows a swatch and a mono label: "your pick", "look here first", "your goal", "done". No tints, no dimming.
   - The end, **Your plan, start to finish**: the sample's whole results page rises in once, frozen. No button of its own: the closing panel, just after, has it.
   - Every screen is the app's own component with the sample's real plan, `inert` and `aria-hidden`; each caption has a screen-reader line saying what it shows. "Skip to the finished plan" jumps to the end.
-- **Then:** three numbers from the data and a fourth cell, "No sign-up or account needed"; an ochre closing panel, "Visualize your goal", with the button; the logo (up to 490 px, centred), and **Privacy and data**, centred (a closed `details`): what the site keeps and where, the outside services (GitHub Pages, Formspree), the security settings. No link out.
+- **Then:** three numbers from the data and a fourth cell, "No sign-up or account needed"; a sage-green closing panel, "Visualize your goal", with the button; the logo (up to 490 px, centred), and **Privacy and data**, centred (a closed `details`): what the site keeps and where, the outside services (GitHub Pages, Formspree), the security settings. No link out.
 - **Leaving:** every button runs the same exit. The words fade (0.35 s), the page jumps to the top while nothing shows, then the next screen fades in.
 
 ### 7.2 Questions

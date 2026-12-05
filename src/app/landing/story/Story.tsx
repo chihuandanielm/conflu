@@ -40,7 +40,7 @@ const d = (n: number) => ({ "--d": `${ms(n)}ms` }) as CSSProperties;
  * plan. Four short steps, each a caption beside the app's own screen, frozen (inert, hidden from assistive tech; the
  * caption says what it shows). Nothing is pinned: each step's scene plays once, on a clock of about 2 s, when the step
  * comes into view, and stays finished. A spine down the left grows with the scroll and pops a dot as each step plays;
- * it ends in the logo's ring at the finished plan. Each step teaches one colour's job (violet picks, ochre "look here
+ * it ends in the logo's ring at the finished plan. Each step teaches one colour's job (violet picks, sage-green "look here
  * first", the map, verdigris done), marked by drafting corners and a label in the window's bar. With reduced motion
  * nothing moves and every scene shows finished.
  */
