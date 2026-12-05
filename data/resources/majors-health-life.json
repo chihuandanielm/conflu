@@ -704,19 +704,18 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Paid AmeriCorps roles in public health organizations.",
-      "url": "https://www.americorps.gov/about/what-we-do/healthy-futures",
+      "url": "https://chronicdisease.org/cahc/public-health-americorps/",
       "applyUrl": null,
       "contact": {
         "how": "Search open Public Health AmeriCorps roles on the home site.",
         "email": "publichealth@americorps.gov"
       },
       "status": "changed",
-      "statusNote": "AmeriCorps now sends its Public Health AmeriCorps page to its Healthy Futures focus area; search current listings there.",
+      "statusNote": "AmeriCorps' own page now goes to its Healthy Futures area; this link is a Public Health AmeriCorps program page on chronicdisease.org.",
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "note": "Opened by hand by the owner, who gave this page in place of the AmeriCorps one."
       },
       "tags": []
     },

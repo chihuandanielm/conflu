@@ -275,7 +275,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Federal TRIO program at Rutgers–Newark that prepares first-generation, low-income, and underrepresented undergraduates for doctoral study through mentored research and graduate school preparation.",
-      "url": "https://afc.newark.rutgers.edu",
+      "url": "https://afc.newark.rutgers.edu/mcnair/",
       "applyUrl": null,
       "contact": {
         "how": "Apply through the Academic Foundations Center."
@@ -284,8 +284,8 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-04",
-        "httpStatus": 200
+        "checkedOn": "2026-12-05",
+        "note": "Opened by hand by the owner: the program's own page in the Academic Foundations Center site."
       },
       "tags": []
     },

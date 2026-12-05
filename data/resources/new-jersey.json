@@ -543,9 +543,9 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-05",
         "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "note": "Opened by hand by the owner: Prudential's careers site said it was temporarily unavailable; URL kept. Recheck later."
       },
       "tags": [
         "employer"

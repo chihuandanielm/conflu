@@ -60,7 +60,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Filter Rutgers alumni by employer, city, and field to find people for informational interviews.",
-      "url": "https://www.linkedin.com/school/rutgers-university/people/",
+      "url": "https://www.linkedin.com/school/rutgersu/alumni/",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -68,10 +68,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-04",
-        "httpStatus": 999,
-        "note": "Site refused the automated check (HTTP 999); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "note": "Opened by hand by the owner: the Rutgers alumni page moved to /school/rutgersu/alumni/ (needs a LinkedIn login)."
       },
       "tags": [],
       "campuses": [
@@ -371,10 +370,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-04",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-05",
+        "note": "Opened by hand by the owner; the site refuses automated checks."
       },
       "tags": []
     },

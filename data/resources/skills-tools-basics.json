@@ -145,41 +145,6 @@
       "tags": []
     },
     {
-      "id": "linkedin",
-      "name": "LinkedIn profile and alumni search",
-      "type": "tool",
-      "scope": "national",
-      "majors": [
-        "all"
-      ],
-      "years": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "identity": [],
-      "interests": [],
-      "pay": "free",
-      "season": null,
-      "typicalDeadline": null,
-      "summary": "Use the Rutgers alumni page to find graduates in your target field and ask for informational interviews.",
-      "url": "https://www.linkedin.com/school/rutgers-university/people/",
-      "applyUrl": null,
-      "contact": {
-        "how": "Use the contact or apply page on the home site."
-      },
-      "status": "active",
-      "statusNote": null,
-      "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-04",
-        "httpStatus": 999,
-        "note": "Site refused the automated check (HTTP 999); open it by hand."
-      },
-      "tags": []
-    },
-    {
       "id": "idealist",
       "name": "Idealist",
       "type": "job_board",
