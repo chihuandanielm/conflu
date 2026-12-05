@@ -35,8 +35,8 @@ The token names are kept from the first palette so class names stay stable. On 2
 | `--sage` | `#E8E3D7` | Paper: bone. Every background. | most of it |
 | `--ink` | `#34302C` | Words: warm charcoal. Every sentence, label and fact. | the text |
 | `--blue` | `#34302C` | Structure, in the same charcoal: headings, rules, borders, buttons, tabs, filters. | lines |
-| `--violet` | `#545684` | **Yours, or a way out.** The answers you picked (radios, checklist picks, "Already done?" picks), links, a must-do dot, the focus ring. | a few marks |
-| `--sand` | `#B5CBB6` | **Look here first** (a sage-green fill, ink on it). The headline's "this semester." band, the "Do this now" title bar, a missing answer's panel, the sample plan's note, the closing panel on the landing. | a little |
+| `--violet` | `#545684` | **Yours, or a way out.** The answers you picked (radios, checklist picks, "Already done?" picks), links, the focus ring. | a few marks |
+| `--sand` | `#B5CBB6` | **Look here first** (a sage-green fill, ink on it). The headline's "get there." band, the "Do this now" title bar, a missing answer's panel, the sample plan's note, the closing panel on the landing. | a little |
 | `--ochre` | `#6882B2` | The line for "look here first", in blue: the bar beside a missing answer or a notice, and the hours meter. Never words. | almost none |
 | `--green` | `#356B61` | **Done** (verdigris). Ticks, the drawer's progress bar, done dots, the on-track label (paper text on it). | almost none |
 | `--umber` | `#2B2420` | The dark ground inside the landing's window, behind the ASCII painting. | one window |
@@ -83,17 +83,18 @@ Sentence case everywhere. No all-caps labels, no letter-spaced eyebrows, no deco
 - **Rows for choices and goals, boxes for resources.** A list of options or goals is a ruled list: a 1.5px blue line above the first row and under each row. A resource (a program, office, tool or guide the student will leave the site to use) gets a box, because it is a thing to pick up and act on: see 7.4b. Nothing else is boxed.
 - **Drafting corners** (`.corners` in `tokens.css`): four small corner marks frame the question sheet. They frame without boxing. Use them on the question sheet only.
 - **The shore** (`.shore`): a 1.5px dotted sand rule between major parts of a page, and across the map at each semester.
-- **The dot** (`.dot`): 11px. Open ring = a goal. Solid blue = a must-do. Solid green = done.
+- **The dot** (`.dot`): 11px. Open ring = a goal. Solid charcoal (`--blue`) = a must-do, in lists, on the map and in the PDF. Solid green = done.
 
 ## 5. Words
 
 The landing page explains the site in plain sentences a student would say to a friend. The pattern to keep when the wording changes:
 
-1. The name of the site, small, as plain text.
-2. The headline: "Many streams, one plan."
-3. One or two sentences on what you tell it and what it gives back.
-4. One or two sentences on time, privacy and what kind of thing the result is. The phrase "a general trajectory, not a blueprint" stays.
+1. The logo, and "a career plan, one semester at a time" small, in mono.
+2. A short kicker saying who it is for: "for college students".
+3. The headline: "You know your goal, see how to get there." The last words sit on the "look here first" band.
+4. One sentence on what you tell it and what it gives back: "Know where you stand, then tell Conflu your end goal, and you'll get a structured plan with clear resources."
 5. The button.
+6. Lower down, after the story: the numbers behind it and "No sign-up or account needed", then privacy in plain sentences. The phrase "a general trajectory, not a blueprint" stays in the PDF's footer.
 
 Not used anywhere: bullets drawn with symbols, taglines, three-word slogans in a row, icons beside every sentence, words like "journey", "unlock", "seamless", "empower", exclamation marks. Buttons say what they do ("Start", "Continue", "Build my plan", "Open this goal", "Mark as done").
 

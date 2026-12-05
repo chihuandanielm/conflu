@@ -121,3 +121,16 @@ test("README counts and the ALGORITHM.md constants table match the data and the 
   const table = algo.slice(algo.indexOf("## 6. Tunable constants"), algo.indexOf("## 7."));
   assert.deepEqual(names.filter((n) => !new RegExp(`\\b${n}\\b`).test(table)), []);
 });
+
+test("DESIGN.md §5 describes the landing as it is: its headline, its sentence, and the sand band (audit PT6)", () => {
+  const design = readFileSync(join(root, "design/DESIGN.md"), "utf8");
+  const words = design.slice(design.indexOf("## 5. Words"), design.indexOf("## 6."));
+  const landing = readFileSync(join(root, "src/app/landing/Landing.tsx"), "utf8");
+  const h1 = landing.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)![1].replace(/<[^>]+>|\{" "\}/g, " ").replace(/\s+/g, " ").trim();
+  assert.equal(h1, "You know your goal, see how to get there.");
+  assert.ok(words.includes(`"${h1}"`), "§5 quotes the landing's headline");
+  const lead = landing.match(/<p className="mt-6[^"]*">([^<]+)<\/p>/)![1];
+  assert.ok(words.includes(lead), "§5 quotes the landing's sentence");
+  assert.ok(!/Many streams, one plan/.test(design), "the old headline is gone");
+  assert.ok(design.includes(`The headline's "get there." band`), "§2's sand row names the band the landing draws");
+});
