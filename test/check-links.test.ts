@@ -71,3 +71,15 @@ test("redirect addresses drop one-time tokens so repeated runs record the same t
     { state: "link-checked", httpStatus: 200, finalUrl: "https://example.org/apply?utm_source=x&sessionid=abc123&state=zz" }, "2026-11-16");
   assert.equal(same.finalUrl, undefined);
 });
+
+// Audit DM4: the checker used to report a broken applyUrl and then forget it. It now records applyBroken, so the card
+// and the PDF stop showing a dead Apply link as if it worked.
+test("records a broken apply link on the resource, and clears it once the link works", () => {
+  const prev = { url: "https://x.org", applyUrl: "https://x.org/apply", verification: { state: "link-checked", checkedOn: "x" } };
+  const ok = { state: "link-checked", httpStatus: 200, finalUrl: "https://x.org" };
+  const gone = { state: "broken", httpStatus: 404, finalUrl: "https://x.org/apply", why: "HTTP 404" };
+  assert.equal(merge(prev, ok, "2026-12-05", gone).applyBroken, true);
+  assert.equal(merge({ ...prev, verification: { ...prev.verification, applyBroken: true } }, ok, "2026-12-05", ok).applyBroken, undefined);
+  assert.equal(merge(prev, ok, "2026-12-05", { state: "blocked", httpStatus: 403, why: "HTTP 403" }).applyBroken, undefined);
+  assert.equal(merge(prev, ok, "2026-12-05").applyBroken, undefined);
+});

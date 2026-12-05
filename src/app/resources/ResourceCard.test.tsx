@@ -34,3 +34,14 @@ describe("resource card", () => {
     expect(screen.getByText("For students like you")).toBeInTheDocument();
   });
 });
+
+describe("a broken Apply link (audit DM4)", () => {
+  it("is not shown as a working button; the card says so and keeps Visit site", () => {
+    const found = [...resourceById.values()].find((r) => r.applyUrl && r.applyUrl !== r.url)!;
+    const r = { ...found, verification: { ...found.verification, state: "link-checked" as const, applyBroken: true as const } };
+    render(<ResourceCard t={{ resource: r, group: groupOf(r), forYou: false, goalIds: [], goals: [], score: 0 }} identity={[]} />);
+    expect(screen.queryByRole("link", { name: /^Apply/ })).toBeNull();
+    expect(screen.getByRole("link", { name: /^Visit site/ })).toBeInTheDocument();
+    expect(screen.getByText(/The Apply link failed when last checked/)).toBeInTheDocument();
+  });
+});

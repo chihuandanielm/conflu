@@ -226,6 +226,6 @@ test("clubs for named groups of students carry those identity tags (ColorStack, 
 // Audit DM2: typicalDeadline is the usual timing. A dated example says which year it was ("Dec. 4 in 2026"), and status
 // text (closed, check next year) belongs in statusNote.
 test("typical deadlines give the usual timing, not this year's status", () => {
-  const bad = data.resources.filter((r) => /^\s*20\d\d|closed;|check in 20\d\d|\(20\d\d [a-z]+: /i.test(r.typicalDeadline ?? "")).map((r) => `${r.id}: ${r.typicalDeadline}`);
+  const bad = data.resources.filter((r) => /^\s*20\d\d|closed;|check in 20\d\d|\(20\d\d [a-z]+: /i.test((r as { typicalDeadline?: string | null }).typicalDeadline ?? "")).map((r) => `${r.id}: ${(r as { typicalDeadline?: string | null }).typicalDeadline}`);
   assert.deepEqual(bad, []);
 });

@@ -9,7 +9,7 @@ import { layoutConfluence, type MapLayout } from "../map/confluence-map.js";
 import { PALETTE } from "../palette.ts";
 import { audience, contactParts, shortUrl } from "../resources/format.ts";
 import { byGroup, payLabel, seasonLabel, whereLabel, type Tailored } from "../resources/tailor.ts";
-import { brokenLinkNote, lastChecked } from "../data/resources.ts";
+import { brokenApplyNote, brokenLinkNote, lastChecked } from "../data/resources.ts";
 import { howTo, type StepProgress } from "../state/steps.ts";
 import { doNow, inWorkOrder } from "../results/order.ts";
 import { byImportance } from "../results/EditMap.tsx";
@@ -227,10 +227,11 @@ function ResourceBox({ t }: { t: Tailored }) {
   return (
     <View style={{ width: (W - 9) / 2, borderWidth: 1.5, borderColor: C.blue, padding: 9, marginBottom: 9, gap: 2.5 }} wrap={false}>
       <Text style={{ fontSize: 10.5, lineHeight: 1.2 }}>{r.name}{t.forYou ? "  (for students like you)" : ""}</Text>
-      {[r.url, ...(r.applyUrl && r.applyUrl !== r.url ? [r.applyUrl] : [])].map((u, i) => (
+      {[r.url, ...(r.applyUrl && r.applyUrl !== r.url && !brokenApplyNote(r) ? [r.applyUrl] : [])].map((u, i) => (
         <Link key={u} src={u} style={[s.fact, s.link]}>{i ? "Apply: " : ""}{shortUrl(u)}</Link>
       ))}
       {brokenLinkNote(r) && <Text style={[s.notice, { fontSize: 8.5 }]}>{brokenLinkNote(r)}</Text>}
+      {brokenApplyNote(r) && <Text style={[s.notice, { fontSize: 8.5 }]}>{brokenApplyNote(r)}</Text>}
       <Text style={s.fact}>{whereLabel(r).toLowerCase()}  {r.type.replace(/[_-]+/g, " ")}</Text>
       {r.summary && <Text style={s.small}>{r.summary}</Text>}
       <Text style={s.small}>{audience(r)}</Text>
