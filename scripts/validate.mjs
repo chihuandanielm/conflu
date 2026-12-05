@@ -220,6 +220,23 @@ for (const m of majors) for (const c of Object.keys(m.offeredAt)) if (!reqKeys.h
 const uncovered = [...majorIds].filter((m) => !tracks.some((t) => t.suggestedMajors.includes(m)));
 if (uncovered.length) errors.push(`tracks: majors with no suggested track: ${uncovered.join(", ")}`);
 
+// ---- the "Not sure yet?" page (data/explore.json; test/explore.test.ts checks the same and more) ----
+const explore = JSON.parse(readFileSync(join(root, "data/explore.json"), "utf8"));
+const siteIds = new Set();
+for (const x of explore.sites) {
+  const at = `explore › ${x.id}`;
+  if (!/^[a-z0-9-]+$/.test(x.id) || siteIds.has(x.id)) errors.push(`${at}: id must be kebab-case and unique`);
+  siteIds.add(x.id);
+  if (!["quiz", "workday", "more"].includes(x.group)) errors.push(`${at}: unknown group "${x.group}"`);
+  if (!/^https:\/\//.test(x.url)) errors.push(`${at}: url must start with https://`);
+  for (const k of ["name", "by", "focus", "what", "time", "cost", "costNote", "account"]) if (!x[k]) errors.push(`${at}: missing ${k}`);
+  if (!vocab.verificationStates.includes(x.verification?.state)) errors.push(`${at}: unknown verification state`);
+}
+for (const st of explore.steps) for (const l of st.links) {
+  if (l.site && !siteIds.has(l.site)) errors.push(`explore › step ${st.id}: unknown site ${l.site}`);
+  if (l.resource && !allResources.has(l.resource)) errors.push(`explore › step ${st.id}: unknown resource ${l.resource}`);
+}
+
 if (errors.length) {
   console.error(errors.join("\n"));
   console.error(`\n${errors.length} problem(s) in ${total} resources.`);

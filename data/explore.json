@@ -1,0 +1,586 @@
+{
+  "_about": "The Not sure yet? page (docs/EXPLORE_DESIGN.md): career quizzes, places to see the workday, and a six-step plan to pick a direction, by stage. Facts found by web search 2026-12-05. The planning engine never reads this file; steps link sites here or resources in data/resources by id.",
+  "stages": [
+    {
+      "id": "hs",
+      "label": "In high school",
+      "start": "Take the BigFuture Career Quiz: 10 to 15 minutes, no account needed.",
+      "pace": "1 to 2 hours a week",
+      "total": "about 6 weeks"
+    },
+    {
+      "id": "early",
+      "label": "Year 1 or 2 of college",
+      "start": "Take the O*NET Interest Profiler: 60 short questions, no account.",
+      "pace": "about 2 hours a week",
+      "total": "about 6 weeks"
+    },
+    {
+      "id": "later",
+      "label": "Later in college, or changing course",
+      "start": "Write down the two classes you liked most and why, then look up those topics on My Next Move.",
+      "pace": "about 2 hours a week",
+      "total": "about 4 weeks"
+    }
+  ],
+  "steps": [
+    {
+      "id": "quiz",
+      "title": "Take a career quiz",
+      "titleFor": {
+        "later": "Start from what you already like"
+      },
+      "time": "about 30 minutes",
+      "do": {
+        "all": "Take one of the three quizzes below. If you have time, take a second one. Write down the ten or so careers you'd like to know more about.",
+        "later": "List the classes, projects or jobs you liked most and what you liked about them. Look those topics up on My Next Move, or take one quiz, and write down the careers that use them."
+      },
+      "doneWhen": "You have a list of about ten careers.",
+      "links": [
+        {
+          "site": "bigfuture-career-quiz"
+        },
+        {
+          "site": "onet-interest-profiler"
+        },
+        {
+          "site": "careerexplorer"
+        },
+        {
+          "site": "my-next-move",
+          "stages": [
+            "later"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shortlist",
+      "title": "Keep three to five careers",
+      "time": "1 to 2 hours",
+      "do": {
+        "all": "For each career on your list, read what the work is, the pay, and the training it needs. Keep three to five that came up more than once or caught your eye, and write one reason next to each."
+      },
+      "doneWhen": "You have three to five careers written down, each with one reason.",
+      "links": [
+        {
+          "site": "bls-ooh"
+        },
+        {
+          "site": "my-next-move"
+        },
+        {
+          "site": "explore-health-careers"
+        }
+      ]
+    },
+    {
+      "id": "workday",
+      "title": "Watch the workday",
+      "time": "2 to 3 hours over one or two weeks",
+      "do": {
+        "all": "Watch a short video of each career you kept. For your top one or two, do a free job simulation. After each, write down what gave you energy and what drained it.",
+        "hs": "Watch a short video of each career you kept, and read what a normal day looks like. After each, write down what sounded fun and what didn't."
+      },
+      "doneWhen": "You've seen every career on your list at work, and noted what you liked and didn't.",
+      "links": [
+        {
+          "site": "careeronestop-videos"
+        },
+        {
+          "site": "career-girls"
+        },
+        {
+          "site": "forage",
+          "stages": [
+            "early",
+            "later"
+          ]
+        },
+        {
+          "site": "pathful-explore",
+          "stages": [
+            "hs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "title": "Hear from someone who does it",
+      "time": "about 1 hour a week for two or three weeks",
+      "do": {
+        "all": "Ask one person in your top career for a 20-minute conversation about their day. You don't need to know anyone yet: alumni and career advisers can introduce you, and you can ask questions on CareerVillage.",
+        "hs": "Ask a teacher, school counselor or family friend to introduce you to someone in your top career, or post a question on CareerVillage. Ask what a normal day is like and what they studied."
+      },
+      "doneWhen": "You've talked with one person in the work, or read real answers from people who do it.",
+      "links": [
+        {
+          "site": "careervillage"
+        },
+        {
+          "resource": "tufts-info-interview"
+        },
+        {
+          "resource": "rutgers-student-alumni-career-connect",
+          "stages": [
+            "early",
+            "later"
+          ]
+        },
+        {
+          "resource": "rutgers-ces",
+          "stages": [
+            "early",
+            "later"
+          ]
+        },
+        {
+          "resource": "rutgers-camden-career",
+          "stages": [
+            "early",
+            "later"
+          ]
+        },
+        {
+          "resource": "rutgers-newark-career",
+          "stages": [
+            "early",
+            "later"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "try",
+      "title": "Try a small piece of it",
+      "time": "a few hours to a few weeks",
+      "do": {
+        "all": "Do one short thing that looks like the work: a class, a club, a project, a volunteer shift, a day shadowing someone, or a paid micro-internship.",
+        "hs": "Do one short thing that looks like the work: a class or club at school, a volunteer shift, or a free program like CyberStart America if security interests you."
+      },
+      "doneWhen": "You've done one real piece of the work and know whether you want more of it.",
+      "links": [
+        {
+          "site": "cyberstart-america",
+          "stages": [
+            "hs"
+          ]
+        },
+        {
+          "resource": "idealist-volunteer"
+        },
+        {
+          "resource": "rutgers-intern-for-a-day",
+          "stages": [
+            "early",
+            "later"
+          ]
+        },
+        {
+          "resource": "rutgers-getinvolved",
+          "stages": [
+            "early",
+            "later"
+          ]
+        },
+        {
+          "resource": "rutgers-camden-involvement",
+          "stages": [
+            "early",
+            "later"
+          ]
+        },
+        {
+          "resource": "rutgers-volunteer-engagement",
+          "stages": [
+            "early",
+            "later"
+          ]
+        },
+        {
+          "site": "parker-dewey",
+          "stages": [
+            "early",
+            "later"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decide",
+      "title": "Pick a direction for now",
+      "time": "about 1 hour",
+      "do": {
+        "all": "Choose the career that gave you the most energy. It's a direction, not a promise: you can change it after a semester. Then build your plan for it. If you're still between two, pick Still exploring and the plan keeps both open.",
+        "hs": "Choose the direction that gave you the most energy, and look for colleges and majors that lead there. Once you start college, come back and build your plan for it."
+      },
+      "doneWhen": "You can finish the sentence: For now, I'm heading toward ___ because ___.",
+      "links": []
+    }
+  ],
+  "sites": [
+    {
+      "id": "careerexplorer",
+      "group": "quiz",
+      "name": "CareerExplorer career test",
+      "by": "CareerExplorer (Sokanu)",
+      "url": "https://www.careerexplorer.com/career-test/",
+      "host": "careerexplorer.com",
+      "focus": "Matches your interests, personality and the work setting you like to hundreds of careers.",
+      "what": "A ranked list of careers that fit you, each with what the work is like.",
+      "time": "about 20 to 30 minutes",
+      "cost": "free-extras",
+      "costNote": "Free. A longer report costs money; you don't need it.",
+      "account": "to-save",
+      "stages": [
+        "hs",
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "onet-interest-profiler",
+      "group": "quiz",
+      "name": "O*NET Interest Profiler",
+      "by": "U.S. Department of Labor",
+      "url": "https://onetinterestprofiler.org/",
+      "host": "onetinterestprofiler.org",
+      "focus": "Scores what kinds of work you'd enjoy on six interest areas, then lists careers by the training they take.",
+      "what": "60 short questions about work you would like or dislike. Your six interest scores, and careers that fit them.",
+      "time": "60 short questions",
+      "cost": "free",
+      "costNote": "Free, from the federal government.",
+      "account": "none",
+      "stages": [
+        "hs",
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "bigfuture-career-quiz",
+      "group": "quiz",
+      "name": "BigFuture Career Quiz",
+      "by": "College Board",
+      "url": "https://bigfuture.collegeboard.org/career-search/career-quiz",
+      "host": "bigfuture.collegeboard.org",
+      "focus": "A short quiz on what you enjoy that suggests careers and the college majors that lead to them.",
+      "what": "30 career matches to explore.",
+      "time": "about 10 to 15 minutes",
+      "cost": "free",
+      "costNote": "Free.",
+      "account": "to-save",
+      "stages": [
+        "hs",
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "forage",
+      "group": "workday",
+      "name": "Forage job simulations",
+      "by": "Forage",
+      "url": "https://www.theforage.com",
+      "host": "theforage.com",
+      "focus": "Business, finance, consulting, tech, law and engineering work at large companies.",
+      "what": "Self-paced tasks modeled on a real job at a named company. No application needed.",
+      "time": "about 2 to 6 hours each",
+      "cost": "free",
+      "costNote": "Free.",
+      "account": "free-account",
+      "stages": [
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "careeronestop-videos",
+      "group": "workday",
+      "name": "CareerOneStop career videos",
+      "by": "U.S. Department of Labor",
+      "url": "https://www.careeronestop.org/Videos/careeronestop-videos.aspx",
+      "host": "careeronestop.org",
+      "focus": "Short videos of people at work in about 800 careers across 16 fields.",
+      "what": "500+ videos of about 90 seconds each, captioned in English and Spanish.",
+      "time": "about 2 minutes a video",
+      "cost": "free",
+      "costNote": "Free.",
+      "account": "none",
+      "stages": [
+        "hs",
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "bls-ooh",
+      "group": "workday",
+      "name": "Occupational Outlook Handbook",
+      "by": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/ooh/",
+      "host": "bls.gov",
+      "focus": "What the day involves for each job: duties, tools, hours, and where the work happens.",
+      "what": "Read the What they do and Work environment tabs for a career; pay, training and outlook are on the next tabs.",
+      "time": "about 10 minutes a career",
+      "cost": "free",
+      "costNote": "Free.",
+      "account": "none",
+      "stages": [
+        "hs",
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "career-girls",
+      "group": "workday",
+      "name": "Career Girls",
+      "by": "Career Girls (nonprofit)",
+      "url": "https://www.careergirls.org",
+      "host": "careergirls.org",
+      "focus": "Women in many fields describe their typical workday, their schooling, and what got in their way.",
+      "what": "13,000+ short interview clips. You can watch without signing up.",
+      "time": "a few minutes a clip",
+      "cost": "free",
+      "costNote": "Free.",
+      "account": "none",
+      "stages": [
+        "hs",
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "parker-dewey",
+      "group": "workday",
+      "name": "Parker Dewey micro-internships",
+      "by": "Parker Dewey",
+      "url": "https://www.parkerdewey.com",
+      "host": "parkerdewey.com",
+      "focus": "Paid short projects for real companies, 5 to 40 hours each, mostly remote.",
+      "what": "For college students and recent graduates: apply to a project, do the work, get paid.",
+      "time": "5 to 40 hours a project",
+      "cost": "pays-you",
+      "costNote": "Free to join; the company pays you.",
+      "account": "free-account",
+      "stages": [
+        "early",
+        "later"
+      ],
+      "note": "International students: paid work needs CPT or OPT approval first. Ask your international student office before you apply.",
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "my-next-move",
+      "group": "more",
+      "name": "My Next Move",
+      "by": "U.S. Department of Labor (O*NET)",
+      "url": "https://www.mynextmove.org",
+      "host": "mynextmove.org",
+      "focus": "Plain-language profiles of 900+ careers: what you'd do, skills, pay and outlook.",
+      "what": "Search by keyword or industry. Profiles include the CareerOneStop video for the career.",
+      "time": "about 5 minutes a career",
+      "cost": "free",
+      "costNote": "Free.",
+      "account": "none",
+      "stages": [
+        "hs",
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "onet-online",
+      "group": "more",
+      "name": "O*NET OnLine",
+      "by": "U.S. Department of Labor",
+      "url": "https://www.onetonline.org",
+      "host": "onetonline.org",
+      "focus": "The detailed version: the tasks, tools and work conditions of each occupation.",
+      "what": "Good once you have a shortlist and want the specifics.",
+      "time": "about 10 minutes a career",
+      "cost": "free",
+      "costNote": "Free.",
+      "account": "none",
+      "stages": [
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "careervillage",
+      "group": "more",
+      "name": "CareerVillage",
+      "by": "CareerVillage (nonprofit)",
+      "url": "https://www.careervillage.org",
+      "host": "careervillage.org",
+      "focus": "Ask a career question and get answers from working professionals.",
+      "what": "190,000+ professionals answer questions. Read past answers on any career.",
+      "time": "a few days for answers",
+      "cost": "free",
+      "costNote": "Free.",
+      "account": "to-save",
+      "stages": [
+        "hs",
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "explore-health-careers",
+      "group": "more",
+      "name": "Explore Health Careers",
+      "by": "ExploreHealthCareers.org",
+      "url": "https://explorehealthcareers.org",
+      "host": "explorehealthcareers.org",
+      "focus": "Clinical and non-clinical health careers: what the work is and the training it takes.",
+      "what": "Useful if you're weighing pre-med against other ways to work in health.",
+      "time": "about 10 minutes a career",
+      "cost": "free",
+      "costNote": "Free.",
+      "account": "none",
+      "stages": [
+        "hs",
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "roadtrip-nation",
+      "group": "more",
+      "name": "Roadtrip Nation",
+      "by": "Roadtrip Nation",
+      "url": "https://roadtripnation.com",
+      "host": "roadtripnation.com",
+      "focus": "Interviews with people about how they found their way into their work.",
+      "what": "Long-form stories, good when you want to hear how a path really went.",
+      "time": "a few minutes a clip",
+      "cost": "school-access",
+      "costNote": "Short clips are free; the full archive needs a school membership or a fee.",
+      "account": "none",
+      "stages": [
+        "hs",
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "pathful-explore",
+      "group": "more",
+      "name": "Pathful Explore (formerly Virtual Job Shadow)",
+      "by": "Pathful",
+      "url": "https://pathful.com/explore",
+      "host": "pathful.com",
+      "focus": "Job-shadow videos of 3 to 5 minutes that follow people through their workday.",
+      "what": "Made for schools; many high schools subscribe.",
+      "time": "3 to 5 minutes a video",
+      "cost": "school-access",
+      "costNote": "Only through a school that subscribes. Ask your school counselor for a login.",
+      "account": "school-login",
+      "stages": [
+        "hs",
+        "early"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "extern",
+      "group": "more",
+      "name": "Extern",
+      "by": "Extern",
+      "url": "https://www.extern.com",
+      "host": "extern.com",
+      "focus": "Remote project externships with companies, part-time over about 6 to 12 weeks.",
+      "what": "Closer to a real internship than a simulation: a project, deadlines and feedback.",
+      "time": "6 to 12 weeks, part-time",
+      "cost": "trial-then-paid",
+      "costNote": "A short free trial, then a paid plan, unless your school covers it.",
+      "account": "free-account",
+      "stages": [
+        "early",
+        "later"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "cyberstart-america",
+      "group": "more",
+      "name": "CyberStart America",
+      "by": "National Cyber Scholarship Foundation",
+      "url": "https://www.cyberstartamerica.org",
+      "host": "cyberstartamerica.org",
+      "focus": "A free cybersecurity game of puzzles and challenges for high school students.",
+      "what": "For grades 9 to 12, age 13 and up.",
+      "time": "a few hours, at your own pace",
+      "cost": "free",
+      "costNote": "Free.",
+      "account": "free-account",
+      "stages": [
+        "hs"
+      ],
+      "verification": {
+        "state": "search-confirmed",
+        "checkedOn": "2026-12-05"
+      }
+    }
+  ]
+}
