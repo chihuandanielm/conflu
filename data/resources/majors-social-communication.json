@@ -597,8 +597,8 @@
       "pay": null,
       "season": null,
       "typicalDeadline": null,
-      "summary": "BSW graduates can often finish an MSW in one year; plan field placements and GPA with this in mind.",
-      "url": "https://socialwork.rutgers.edu",
+      "summary": "A BSW from a CSWE-accredited program can qualify you for advanced standing, which lets many students finish an MSW in about a year; plan field placements and GPA with this in mind.",
+      "url": "https://www.cswe.org/prepare-your-education",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -606,9 +606,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "search-confirmed",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "note": "Confirmed by search: CSWE says a BSW holder may be eligible for an advanced standing program that allows you to complete your MSW in just 1 year. Not fetched from this environment."
       },
       "tags": [
         "requirement"

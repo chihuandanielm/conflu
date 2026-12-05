@@ -2332,42 +2332,6 @@
       "tags": []
     },
     {
-      "id": "rpif",
-      "name": "Rutgers Pharmaceutical Industry Fellowship (RPIF)",
-      "type": "fellowship",
-      "scope": "rutgers",
-      "campuses": [
-        "nb"
-      ],
-      "majors": [
-        "pharmacy"
-      ],
-      "years": [
-        "grad"
-      ],
-      "identity": [],
-      "interests": [
-        "pharma-industry"
-      ],
-      "pay": "salary",
-      "season": null,
-      "typicalDeadline": null,
-      "summary": "Post-PharmD industry fellowships with pharma partners. Plan for it from P1/P2 year: networking and grades matter.",
-      "url": "https://pharmafellows.rutgers.edu",
-      "applyUrl": null,
-      "contact": {
-        "how": "Use the contact or apply page on the home site."
-      },
-      "status": "active",
-      "statusNote": null,
-      "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-05",
-        "httpStatus": 200
-      },
-      "tags": []
-    },
-    {
       "id": "nj-step",
       "name": "NJ-STEP (Scholarship and Transformative Education in Prisons)",
       "type": "program",

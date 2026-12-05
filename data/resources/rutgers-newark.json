@@ -1591,41 +1591,6 @@
       "tags": []
     },
     {
-      "id": "spaa-pi-alpha-alpha",
-      "name": "Pi Alpha Alpha Honor Society (Rutgers SPAA)",
-      "type": "club",
-      "scope": "rutgers",
-      "campuses": [
-        "newark"
-      ],
-      "majors": [
-        "public-administration",
-        "public-policy"
-      ],
-      "years": [
-        4
-      ],
-      "identity": [],
-      "interests": [
-        "policy"
-      ],
-      "pay": "free",
-      "season": null,
-      "typicalDeadline": null,
-      "summary": "Public affairs honor society; SPAA invites undergraduates with a 3.5 cumulative GPA in the semester before graduation and inducts them at its awards ceremony.",
-      "url": "https://spaa.newark.rutgers.edu/paa",
-      "applyUrl": null,
-      "contact": {},
-      "status": "active",
-      "statusNote": null,
-      "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-05",
-        "httpStatus": 200
-      },
-      "tags": []
-    },
-    {
       "id": "sasn-environmental-science-undergraduate-research",
       "name": "Undergraduate Research in Earth & Environmental Sciences (Rutgers–Newark)",
       "type": "research_program",

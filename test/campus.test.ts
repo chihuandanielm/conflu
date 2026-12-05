@@ -229,3 +229,24 @@ test("typical deadlines give the usual timing, not this year's status", () => {
   const bad = data.resources.filter((r) => /^\s*20\d\d|closed;|check in 20\d\d|\(20\d\d [a-z]+: /i.test((r as { typicalDeadline?: string | null }).typicalDeadline ?? "")).map((r) => `${r.id}: ${(r as { typicalDeadline?: string | null }).typicalDeadline}`);
   assert.deepEqual(bad, []);
 });
+
+test("a goal lists no resource whose years keep it off every card for that goal (audit HE4)", () => {
+  // rankResources keeps a resource only in the years it lists, so one whose years fall outside the goal's window is
+  // never shown. The owner removed spaa-pi-alpha-alpha, rpif and socra-ccrp. city-year (years [4] on a goal that ends
+  // in year 3 spring) is the same case and is left for the owner to decide.
+  const yr = (c: string) => (c.startsWith("G") ? 5 : +c[0]);
+  const out: string[] = [];
+  for (const g of data.goals) {
+    const e = yr(g.window.earliest), l = Math.max(e, Math.min(4, yr(g.window.latest)));
+    for (const id of g.resources) if (!res.get(id)!.years.map(Number).some((y) => y >= e && y <= l)) out.push(`${g.id}:${id}`);
+  }
+  assert.deepEqual(out, ["e-classroom-experience:city-year"]);
+  for (const id of ["spaa-pi-alpha-alpha", "rpif", "socra-ccrp"]) assert.equal(res.has(id), false, `${id} is removed`);
+});
+
+test("advanced-standing-msw points to a national page, not one school's (audit DM5)", () => {
+  const r = res.get("advanced-standing-msw")!;
+  assert.equal(r.scope, "national");
+  assert.doesNotMatch(r.url, /rutgers\.edu/);
+  assert.match(r.url, /^https:\/\/www\.cswe\.org\//);
+});

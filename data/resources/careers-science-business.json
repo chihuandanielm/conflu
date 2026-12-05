@@ -43,45 +43,6 @@
       "tags": []
     },
     {
-      "id": "socra-ccrp",
-      "name": "SOCRA Certified Clinical Research Professional (CCRP)",
-      "type": "certification",
-      "scope": "national",
-      "majors": [
-        "biological-sciences",
-        "public-health",
-        "psychology",
-        "neuroscience-behavior",
-        "cell-biology-neuroscience",
-        "nutritional-sciences",
-        "genetics",
-        "exercise-science",
-        "health-administration"
-      ],
-      "years": [
-        "alumni"
-      ],
-      "identity": [],
-      "interests": [],
-      "pay": "fee",
-      "season": null,
-      "typicalDeadline": null,
-      "summary": "Certification for working research staff; the usual route needs two years of full-time clinical research work (or 3,500 part-time hours) in the last five years. Plan for it after your first job.",
-      "url": "https://socra.org/certification/ccrp-certification/candidate-eligibility/",
-      "applyUrl": null,
-      "contact": {
-        "how": "Use the contact or apply page on the home site."
-      },
-      "status": "active",
-      "statusNote": null,
-      "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-05",
-        "httpStatus": 200
-      },
-      "tags": []
-    },
-    {
       "id": "fspca-pcqi-nsf",
       "name": "FSPCA Preventive Controls for Human Food (PCQI) training, NSF",
       "type": "certificate_program",
