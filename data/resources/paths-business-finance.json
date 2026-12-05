@@ -241,18 +241,17 @@
       "season": "summer",
       "typicalDeadline": null,
       "summary": "Five-week paid summer program for sophomores at JPMorganChase offices, with tracks such as investment banking; fellows are considered for a summer internship offer the next year.",
-      "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/jpmcfellowship",
+      "url": "https://jobs.technyc.org/companies/j-p-morgan-3/jobs/61926603-2026-jpmorganchase-fellowship-program-commercial-investment-bank-global-markets-track",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
       },
       "status": "active",
-      "statusNote": null,
+      "statusNote": "The listing says applications are closed right now; check it for the next round.",
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1748,9 +1747,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -2672,10 +2672,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200,
-        "finalUrl": "https://www.fticonsulting.com/careers/early-careers"
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     }

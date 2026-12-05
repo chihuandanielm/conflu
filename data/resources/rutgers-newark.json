@@ -1100,16 +1100,15 @@
       "season": "spring",
       "typicalDeadline": "spring (main hiring round)",
       "summary": "Paid help-desk and tech support jobs with Rutgers–Newark IT; most hiring happens in the spring for the next year.",
-      "url": "https://mytech.newark.rutgers.edu/ITSCjobs",
+      "url": "https://mytech.newark.rutgers.edu/post/student-employment-at-run-it",
       "applyUrl": null,
       "contact": {},
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },

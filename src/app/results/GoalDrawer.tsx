@@ -3,7 +3,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { LEGAL } from "../../engine/engine.ts";
 import type { PlanItem, PlanTerm } from "../../engine/types.ts";
 import type { Resource } from "../../types.ts";
-import { resourceById } from "../data/resources.ts";
+import { brokenLinkNote, resourceById } from "../data/resources.ts";
 import { factLine } from "../map/facts.ts";
 import { ResourceCard } from "../resources/ResourceCard.tsx";
 import { groupOf, type Tailored } from "../resources/tailor.ts";
@@ -20,7 +20,8 @@ const CAREER_OFFICE = /\b(?:your |the )?(?:campus )?career (?:center|centre|offi
  * A step with the place it names linked: a place whose name appears in the step, or "your career center" when one of
  * the goal's places is a career office. The step stays plain text when it names no place.
  */
-export function linkStep(step: string, places: Resource[]): ReactNode {
+export function linkStep(step: string, allPlaces: Resource[]): ReactNode {
+  const places = allPlaces.filter((r) => !brokenLinkNote(r)); // a broken link is never shown as working (audit D3)
   const named = places.map((r) => ({ r, at: step.toLowerCase().indexOf(r.name.toLowerCase()), len: r.name.length })).find((x) => x.at >= 0);
   const career = !named && places.find((r) => /career/i.test(r.name) && r.type === "campus_office");
   const m = career ? CAREER_OFFICE.exec(step) : null;

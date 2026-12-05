@@ -437,9 +437,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "httpStatus": 202,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -520,8 +521,8 @@
       "verification": {
         "state": "search-confirmed",
         "checkedOn": "2026-12-05",
-        "note": "Confirmed by search; automated check was refused (HTTP 403).",
-        "httpStatus": 403
+        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1318,7 +1319,7 @@
       "season": null,
       "typicalDeadline": "fall: late August; summer: check page",
       "summary": "Internships in the Office of the Governor in spring, summer, and fall; the state's intern page lists hourly pay ($21 for undergraduates). Apply with a cover letter, resume, and writing sample.",
-      "url": "https://www.nj.gov/governor/admin/internship.shtml",
+      "url": "https://www.nj.gov/governor/contact/intern/",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1326,10 +1327,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1450,7 +1450,7 @@
       "season": "summer",
       "typicalDeadline": null,
       "summary": "Paid internships at the Philadelphia-area regional planning agency (covers South Jersey) in transportation, environmental, and engagement planning; applications accepted year-round.",
-      "url": "https://www.dvrpc.org/humanresources/internships/",
+      "url": "https://www.dvrpc.org/planning-intern",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1458,10 +1458,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },

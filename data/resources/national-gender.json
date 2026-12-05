@@ -3,6 +3,9 @@
   "resources": [
     {
       "scope": "national",
+      "paths": [
+        "medicine"
+      ],
       "years": [
         1,
         2,
@@ -81,6 +84,9 @@
     },
     {
       "scope": "national",
+      "paths": [
+        "law-school"
+      ],
       "years": [
         1,
         2,
@@ -242,6 +248,10 @@
     },
     {
       "scope": "national",
+      "paths": [
+        "federal-law-enforcement",
+        "corrections-probation"
+      ],
       "years": [
         2,
         3,
@@ -296,10 +306,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200,
-        "finalUrl": "https://lwtsquad.com/lwtsummit-2027/"
+        "httpStatus": 202,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": [],
       "id": "lesbians-who-tech",

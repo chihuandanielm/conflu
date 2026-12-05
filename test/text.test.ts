@@ -94,3 +94,12 @@ test("phases in the data point at real steps", () => {
 });
 
 void (null as unknown as PlanItem);
+
+// design/DESIGN.md §5: no "unlock", "seamless" or "empower" in what students read ("journey" is left to the scan, which
+// knows the UX term "journey map"). Resource summaries and the degree audit's notes.
+test("no banned words in resource summaries or the degree audit notes (DESIGN.md §5)", () => {
+  const banned = /\b(unlock(s|ed|ing)?|seamless(ly)?|empower(s|ed|ing|ment)?)\b/i;
+  for (const r of data.resources) assert.doesNotMatch(r.summary ?? "", banned, `${r.id} summary`);
+  const audit = readFileSync(join(root, "src/app/requirements/DegreeAudit.tsx"), "utf8").replace(/^\s*(\/\/|\*|\/\*).*$/gm, "");
+  assert.doesNotMatch(audit, banned, "src/app/requirements/DegreeAudit.tsx");
+});

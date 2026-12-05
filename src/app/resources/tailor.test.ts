@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { buildPlan } from "../../engine/engine.ts";
 import type { PlanInput } from "../../engine/types.ts";
 import { dataset, goals } from "../data/dataset.ts";
+import { needsEligibilityCheck } from "../data/resources.ts";
 import { audience } from "./format.ts";
 import { applyFilters, noFilters, tailoredResources, whereLabel } from "./tailor.ts";
 
@@ -37,20 +38,22 @@ describe("tailored resources", () => {
     expect(citizenOnly(run())).toBeGreaterThan(0);
   });
 
-  it("identity answers only narrow group programs to the student's groups, and flag them", () => {
-    // ALGORITHM.md §5: group programs show to students who skipped identity (labeled "check eligibility");
-    // once a student answers, only programs for their groups (or broad "underrepresented" ones) remain.
-    // The same plan both times, so only the identity filter differs (identity also reorders the plan itself).
+  it("identity answers only add: every group program stays, matches are flagged, others need an eligibility check", () => {
+    // ALGORITHM.md principle 5 and §5 (engine 0.19.0): answering never removes a program. Programs for the student's
+    // groups are "for students like you"; other groups' programs stay, labelled "check eligibility" on the card.
+    // The same plan both times, so only the identity rule differs (identity also reorders the plan itself).
     const plan = buildPlan(base, dataset);
     const without = tailoredResources(plan, base);
-    const withId = tailoredResources(plan, { ...base, identity: ["first-generation", "low-income"] });
+    const answered = { ...base, identity: ["women"] };
+    const withId = tailoredResources(plan, answered);
     const kept = new Set(withId.map((t) => t.resource.id));
-    for (const t of without) if (!kept.has(t.resource.id)) {
-      const groups = t.resource.identity.filter((x) => !["us-citizen", "us-citizen-or-pr", "nj-resident"].includes(x));
-      expect(groups.length, `${t.resource.id} was dropped but is open to everyone`).toBeGreaterThan(0);
-      expect(groups.some((g) => ["first-generation", "low-income", "underrepresented", "underrepresented-stem"].includes(g)), t.resource.id).toBe(false);
-    }
-    expect(withId.some((t) => t.forYou)).toBe(true);
+    for (const t of without) expect(kept.has(t.resource.id), `${t.resource.id} was dropped when the student answered`).toBe(true);
+    const groupOnly = withId.filter((t) => t.resource.identity.some((x) => !["us-citizen", "us-citizen-or-pr", "nj-resident", "underrepresented", "underrepresented-stem"].includes(x)));
+    expect(groupOnly.some((t) => !t.forYou), "some other group's program is listed").toBe(true);
+    for (const t of groupOnly) expect(needsEligibilityCheck(t.resource, answered.identity)).toBe(!t.forYou);
+    const mine = applyFilters(withId, { ...noFilters, forYou: true });
+    expect(mine.length).toBeGreaterThan(0);
+    expect(mine.every((t) => t.resource.identity.includes("women"))).toBe(true);
     expect(run().some((t) => t.forYou)).toBe(false);
   });
 

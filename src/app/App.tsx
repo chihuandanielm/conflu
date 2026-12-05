@@ -5,6 +5,8 @@ import type { Answers } from "./intake/model.ts";
 import { ResultsPage } from "./results/ResultsPage.tsx";
 import { clearSaved, createSaved, isOutdated, loadSaved, persist, refresh, type SavedPlan } from "./state/plan.ts";
 import { remove } from "./state/storage.ts";
+import { STEPS_KEY } from "./state/steps.ts";
+import { COURSES_KEY } from "./requirements/requirements.ts";
 import { parseShareHash } from "./state/share.ts";
 import { todayISO } from "./today.ts";
 
@@ -27,7 +29,8 @@ export function App() {
 
   const update = useCallback((s: SavedPlan) => { setSaved(s); persist(s); }, []);
   const startOver = useCallback(() => {
-    remove(INTAKE_KEY); clearSaved(); setSaved(null);
+    // Ticked steps and courses go too, so the next student on a shared computer starts clean.
+    remove(INTAKE_KEY); remove(STEPS_KEY); remove(COURSES_KEY); clearSaved(); setSaved(null);
     setView((v) => ({ name: "intake", key: (v.name === "intake" ? v.key : 0) + 1 }));
   }, []);
 

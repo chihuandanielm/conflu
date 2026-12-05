@@ -33,7 +33,7 @@ export function Privacy() {
             <dt className="label">Share links</dt>
             <dd>Your answers go after the # in the link. Browsers don't send that part to servers. Identity, gender and citizenship answers are left out.</dd>
             <dt className="label">PDF</dt>
-            <dd>Made in your browser.</dd>
+            <dd>Made in your browser. It marks programs matched to your optional “About you” answers, and marks none if you skip those questions.</dd>
           </dl>
           <p className="kicker mt-2">outside services</p>
           <dl className="grid gap-x-5 gap-y-2 min-[600px]:grid-cols-[9em_1fr]">

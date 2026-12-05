@@ -210,6 +210,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
                 className="mt-1 min-h-11 w-full border-0 border-b-[1.5px] border-blue bg-sage font-mono text-fact" />
             </div>
           )}
+          <p className="mt-3 max-w-[640px] text-small">The PDF marks programs matched to your optional “About you” answers, and marks none if you skip those questions.</p>
           {pdfState === "error" && <p id="pdf-error" role="alert" className="notice mt-3 bg-sage text-small">The PDF couldn't be created. Try again, or use your browser's print option.</p>}
           {pdfState === "stale" && <div className="mt-3 bg-sage"><ReloadNotice id="pdf-error" /></div>}
         </div>
@@ -365,7 +366,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
       </div>
 
       <AnimatePresence>
-        {open && <GoalDrawer key={open.item.goalId} item={open.item} term={open.term} identity={answers.identity} onClose={close} onDone={done} onSkip={skip}
+        {open && <GoalDrawer key={open.item.goalId} item={open.item} term={open.term} identity={input.identity ?? []} onClose={close} onDone={done} onSkip={skip}
           progress={progress} onToggleStep={onToggleStep} weeks={open.term.code === plan.terms[0]?.code ? termWeeks(open.term, hours) : undefined} />}
       </AnimatePresence>
     </div>

@@ -1746,9 +1746,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": [
         "guide"
@@ -1810,7 +1811,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Sample elevator pitches for different situations and a simple structure to write your own.",
-      "url": "https://careers.tufts.edu/blog/2022/08/17/how-to-give-a-great-elevator-pitch-with-examples/",
+      "url": "https://careers.nutrition.tufts.edu/blog/2022/08/17/how-to-give-a-great-elevator-pitch-with-examples/",
       "applyUrl": null,
       "contact": {
         "how": "Read it, then do the step."
@@ -1818,10 +1819,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": [
         "guide"
@@ -2027,10 +2027,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
+        "state": "broken",
         "checkedOn": "2026-12-05",
-        "note": "Confirmed by search; automated check was refused (UND_ERR_CONNECT_TIMEOUT).",
-        "httpStatus": null
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": [
         "guide"

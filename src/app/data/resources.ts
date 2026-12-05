@@ -4,13 +4,19 @@ import { resources } from "./dataset.ts";
 
 export const resourceById = new Map<string, Resource>(resources.map((r) => [r.id, r]));
 
-/** Group-specific programs shown to a student who skipped the identity questions get a "check eligibility" label (ALGORITHM.md §5). */
+/** A group-specific program none of the student's answers match (all of them, when they skipped) gets a
+ *  "check eligibility" label (ALGORITHM.md §5, engine 0.19.0). `studentIdentity` is the plan input's identity, gender tags included. */
 export function needsEligibilityCheck(r: Resource, studentIdentity: string[]): boolean {
   const groups = r.identity.filter((x) => !LEGAL.has(x) && x !== "underrepresented" && x !== "underrepresented-stem");
-  return groups.length > 0 && studentIdentity.length === 0;
+  return groups.length > 0 && !groups.some((x) => studentIdentity.includes(x));
 }
 
 /** "link last checked {date}" only when the link checker actually loaded it. */
 export function lastChecked(r: Resource): string | null {
   return r.verification.state === "link-checked" && r.verification.checkedOn ? r.verification.checkedOn : null;
+}
+
+/** A link the checker marked broken is never shown as if it works: the card and the PDF say so (data/resources, verification.state). */
+export function brokenLinkNote(r: Resource): string | null {
+  return r.verification.state === "broken" ? "This link failed when last checked. Search for the name to find the current page." : null;
 }

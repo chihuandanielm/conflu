@@ -24,7 +24,7 @@
       "season": "spring",
       "typicalDeadline": "early spring (convention late March or early April)",
       "summary": "Yearly spring meeting of the National Student Nurses' Association (2027: March 31 to April 3, Orlando) with NCLEX and career sessions; student registration fee plus travel.",
-      "url": "https://www.nsna.org/meetings.html",
+      "url": "https://www.nsna.org/",
       "applyUrl": null,
       "contact": {
         "how": "Ask the Rutgers student nurses' association about group travel, then register on the NSNA meetings page."
@@ -32,10 +32,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -438,9 +437,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "httpStatus": 202,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
