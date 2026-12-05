@@ -856,9 +856,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -1028,10 +1029,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "httpStatus": 200,
+        "finalUrl": "https://www.wef.org/community/student-membership/"
       },
       "tags": []
     },
@@ -1378,8 +1379,8 @@
       "verification": {
         "state": "search-confirmed",
         "checkedOn": "2026-12-05",
-        "note": "Confirmed by search; automated check was refused (bot wall).",
-        "httpStatus": 200
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },

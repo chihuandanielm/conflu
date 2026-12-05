@@ -437,10 +437,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -521,8 +520,8 @@
       "verification": {
         "state": "search-confirmed",
         "checkedOn": "2026-12-05",
-        "note": "Confirmed by search; automated check was refused (bot wall).",
-        "httpStatus": 200
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },
