@@ -288,7 +288,7 @@ Rules:
 - Headings are focused by script when a screen or question changes, as today.
 - Targets are at least 48px tall (42px for the secondary buttons in the results header).
 - The map's names are buttons in document order; the drawing itself is `role="img"` with a label.
-- Colour is never the only signal (section 2, rule 6).
+- Colour is never the only signal (section 2, rule 5).
 
 ## 10. When the content changes
 

@@ -379,6 +379,7 @@ From the goal's `resources`:
 | Constant | Value | Effect of raising it |
 |---|---|---|
 | realism | 0.8 | Assumes more of the stated hours get used |
+| weeks | F 14, S 14, U 10, G 14 | More hours in each kind of term (fall, spring, summer, after graduation) |
 | competencyGain | 0.35 | Each finished goal closes gaps faster |
 | coverageAlpha | 0.5 | Gap-filling goals win more often |
 | eligibilityBoost | 0.15 | Identity-matched programs rank higher |
@@ -386,15 +387,20 @@ From the goal's `resources`:
 | thresholdBase / thresholdSqueeze | 0.45 / 0.35 | Fewer goals make the plan / short horizons get leaner |
 | earlyFloor, lateCeiling, pastLatest | 0.55, 0.6, 0.5 | Shape of urgency over a window |
 | maxShare | 0.5 | Less room for any single goal per term |
+| minChunk | 4 | Fewer, larger partial placements; a term with less free time than this takes no partial goal |
 | pinBonus | 1.25 | Gates and deadlines jump the queue more |
 | quickWinHours | 3 | More tasks treated as quick wins |
 | focusBoost / focusRunway | 1.3 / 0.5 | Short plans lean harder on applications and networking |
 | blockHours / fullBlockHours | 300 / 350 | What counts as a full-time commitment |
 | coopFlexShare | 0.3 | Free time left during a co-op semester |
+| gateWeight | 0.95 | Weight floor for must-do goals |
 | prereqInherit | 0.9 | How strongly a prerequisite inherits its dependent's weight |
 | staleTerms | 3 | How long past its ideal window a goal counts as a stale catch-up |
 | staleDiscount | 0.6 | Share of score stale catch-ups keep (lower puts an upper-year student's own goals further ahead) |
 | blockingBoost | 1.4 | Priority for prerequisites of goals due now or next term |
+| goalCapBase / goalCapPerHours / goalCapMin / goalCapMax | 2 / 4 / 3 / 6 | More goals per term: at most goalCapBase + weekly hours / goalCapPerHours, between the min and max |
+| finalTermCap | 3 | More goals in the last semester before graduation (must-dos are always added) |
+| sameTermPrereqHours | 6 | Larger prerequisites can finish early in a term and let their dependent start the same term |
 | draftCapScale / draftCapMax | 2 / 10 | More options per term on the draft map (0.9.0) |
 | importanceHigh / importanceMedium | 0.85 / 0.65 | Weight needed for "high" and "medium" importance |
 
@@ -457,7 +463,7 @@ Drawn by `layoutConfluence()` in `src/app/map/confluence-map.js` (design/DESIGN.
 | Pre-med junior with too few hours | Plan fills the hours they have with the highest-priority goals; the rest is an ordered "up next" queue, and must-dos that wait get a note on how to fit them sooner |
 | International student | No FAFSA or aid-eligibility goal, no citizen-only programs, CPT/OPT warning |
 | Student skipped identity questions | Group-specific programs still show, labeled to check eligibility |
-| Student answered some identity questions | Programs for their groups rank first, marked for students like them; other groups' programs still show, labeled to check eligibility (engine 0.19.0) |
+| Student answered some identity questions | Programs for their groups get +2 in the resource ranking (§5), so they usually rank near the top, marked for students like them; other groups' programs still show, labeled to check eligibility (engine 0.19.0) |
 | Co-op | Waits for its ideal window, uses two consecutive terms, cuts that term's free time, and replaces the target internship |
 | Part-time summers | Half-block goals (research, explore internships) still fit; full internships don't, with a warning |
 | Track goal outside the major | A track boost overrides a goal's major restriction (econ student on the software track gets coding goals) |

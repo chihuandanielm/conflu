@@ -103,3 +103,21 @@ test("no banned words in resource summaries or the degree audit notes (DESIGN.md
   const audit = readFileSync(join(root, "src/app/requirements/DegreeAudit.tsx"), "utf8").replace(/^\s*(\/\/|\*|\/\*).*$/gm, "");
   assert.doesNotMatch(audit, banned, "src/app/requirements/DegreeAudit.tsx");
 });
+
+// Audit PT4/PT5 (2026-12-05): the docs' counts and constants follow the data and the engine.
+test("README counts and the ALGORITHM.md constants table match the data and the engine", async () => {
+  const { readFileSync, readdirSync } = await import("node:fs");
+  const root = new URL("..", import.meta.url).pathname;
+  const res = readdirSync(`${root}data/resources`).flatMap((f) => { const j = JSON.parse(readFileSync(`${root}data/resources/${f}`, "utf8")); return Array.isArray(j) ? j : j.resources; });
+  const tracks = JSON.parse(readFileSync(`${root}data/tracks.json`, "utf8"));
+  const list = Array.isArray(tracks) ? tracks : tracks.tracks;
+  const readme = readFileSync(`${root}README.md`, "utf8");
+  assert.match(readme, new RegExp(`\\(${res.filter((r: { paths?: string[] }) => r.paths?.length).length} of them named for the career paths`));
+  assert.match(readme, new RegExp(`\\*\\*${list.filter((t: { area?: string }) => t.area).length} career paths\\*\\* in 8 areas, plus "still exploring"`));
+  const engine = readFileSync(`${root}src/engine/engine.ts`, "utf8");
+  const k = engine.slice(engine.indexOf("const K"), engine.indexOf("};", engine.indexOf("const K")));
+  const names = [...k.matchAll(/^\s+(\w+):/gm)].map((m) => m[1]);
+  const algo = readFileSync(`${root}docs/ALGORITHM.md`, "utf8");
+  const table = algo.slice(algo.indexOf("## 6. Tunable constants"), algo.indexOf("## 7."));
+  assert.deepEqual(names.filter((n) => !new RegExp(`\\b${n}\\b`).test(table)), []);
+});

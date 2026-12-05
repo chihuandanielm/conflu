@@ -18,10 +18,10 @@ export const K = {
   thresholdBase: 0.45,      // minimum weight to make the plan with a full runway
   maxShare: 0.5,            // first pass: one goal may take at most this share of a term's free hours
   pinBonus: 1.25,           // gates and deadline-driven goals get this multiplier
-  quickWinHours: 3,
+  quickWinHours: 3,         // goals this small that are due go first; they cost almost nothing
   focusBoost: 1.3,          // short time frames favor applications and networking over long-build goals
   focusRunway: 0.5,
-  coopFlexShare: 0.3,       // share of normal free hours left during a co-op semester         // goals this small that are due go first; they cost almost nothing
+  coopFlexShare: 0.3,       // share of normal free hours left during a co-op semester
   thresholdSqueeze: 0.35,   // extra threshold as the horizon shrinks
   earlyFloor: 0.55,         // urgency before the ideal window opens
   lateCeiling: 0.6,         // max extra urgency as the latest term approaches
@@ -125,7 +125,8 @@ interface Node {
 export function buildPlan(input: PlanInput, data: Dataset): Plan {
   const T = data.terms, idx = (c: TermCode) => T.indexOf(c);
   const goals = byId(data.goals);
-  const pathTrack = data.tracks.find((t) => t.id === input.trackId) as Track;
+  const pathTrack = data.tracks.find((t) => t.id === input.trackId);
+  if (!pathTrack) throw new Error(`Unknown track ${input.trackId}`);
   // Engine 0.17.0: any major can take any path. From a major outside the path's usual ones, the bridge raises the weight
   // of the skills that major doesn't usually give (never lowers one), and they cross major restrictions like boosts.
   const offPath = !!pathTrack.bridge && !pathTrack.suggestedMajors.includes(input.majorId);
@@ -146,7 +147,6 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   // Engine 0.18.0: a resource for named paths shows only on them, to any major on them.
   const forStudent = (r: ResourceLite, g: Goal) => (r.paths ? r.paths.includes(track.id)
     : r.majors.includes("all") || r.majors.includes(input.majorId) || (pathGoal(g.id) && r.majors.some((m) => track.suggestedMajors.includes(m))));
-  if (!track) throw new Error(`Unknown track ${input.trackId}`);
   const resources = byId(data.resources);
   const warnings: string[] = [];
   const identity = identitySet(input);
