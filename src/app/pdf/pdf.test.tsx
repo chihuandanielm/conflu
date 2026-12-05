@@ -31,10 +31,12 @@ describe("PDF", () => {
 
   const fonts = { regular: "public/fonts/quantico-400.ttf", bold: "public/fonts/quantico-700.ttf", mono: "public/fonts/ibm-plex-mono-400.ttf",
     display: "public/fonts/barlow-semi-condensed-600.ttf", displayBold: "public/fonts/barlow-semi-condensed-700.ttf" };
-  const render = async (inp: PlanInput, campus = "Rutgers–Newark") => {
+  const render = async (inp: PlanInput, campus = "Rutgers–Newark", brokenIds: string[] = []) => {
     registerFonts(fonts);
     const plan = buildPlan(inp, dataset);
-    const buf = await renderToBuffer(<RoadmapPdf plan={plan} input={inp} date="2026-11-15" resources={tailoredResources(plan, inp)}
+    const resources = tailoredResources(plan, inp).map((t) => brokenIds.includes(t.resource.id)
+      ? { ...t, resource: { ...t.resource, verification: { ...t.resource.verification, state: "broken" as const } } } : t);
+    const buf = await renderToBuffer(<RoadmapPdf plan={plan} input={inp} date="2026-11-15" resources={resources}
       summary={{ track: "Software engineering", trackId: inp.trackId, campus, major: "Computer Science", year: inp.year, horizon: "By graduation", hours: inp.weeklyHours ?? 5, have: ["I have a resume"] }} />);
     expect(buf.subarray(0, 5).toString()).toBe("%PDF-");
     return { plan, buf };
@@ -62,14 +64,13 @@ describe("PDF", () => {
   }, 60_000);
 
   it("notes a resource whose link is marked broken, instead of printing it as if it works", async () => {
+    // The data may have no broken link at a given moment, so the test marks one the plan lists.
     const ai: PlanInput = { ...input, trackId: "ai-ml-engineering", school: "rutgers-nb" };
-    const { plan, buf } = await render(ai, "New Brunswick");
-    const broken = tailoredResources(plan, ai).filter((t) => t.resource.verification.state === "broken");
-    expect(broken.length, "this plan lists a resource with a broken link").toBeGreaterThan(0);
+    const { plan, buf } = await render(ai, "New Brunswick", ["rutgers-ai-club"]);
+    expect(tailoredResources(plan, ai).some((t) => t.resource.id === "rutgers-ai-club"), "this plan lists the club").toBe(true);
     if (!hasPdftotext) return;
     const all = text(buf).replace(/\s+/g, " ");
-    expect(all).toContain("This link failed when last");
-    expect(all.split("This link failed when last").length - 1).toBe(broken.length);
+    expect(all.split("This link failed when last").length - 1).toBe(1);
   }, 60_000);
 
   it("keeps the core (map, where you stand, the semesters, and the resources to start with) within 10 pages", async () => {

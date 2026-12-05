@@ -798,7 +798,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Student-led club on recent advances in AI, listed by the Rutgers CS department.",
-      "url": "https://rutgers.campuslabs.com/engage/organization/ruai",
+      "url": "https://linktr.ee/rutgersai",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -806,10 +806,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },

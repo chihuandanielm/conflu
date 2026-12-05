@@ -1810,7 +1810,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Sample elevator pitches for different situations and a simple structure to write your own.",
-      "url": "https://careers.tufts.edu/blog/2022/08/17/how-to-give-a-great-elevator-pitch-with-examples/",
+      "url": "https://careers.nutrition.tufts.edu/blog/2022/08/17/how-to-give-a-great-elevator-pitch-with-examples/",
       "applyUrl": null,
       "contact": {
         "how": "Read it, then do the step."
@@ -1818,10 +1818,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": [
         "guide"

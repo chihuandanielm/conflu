@@ -155,10 +155,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 307,
-        "note": "Link failed (HTTP 307); needs a new URL."
+        "note": "Opened by the site owner by hand on 2026-12-05; the automated check fails on this site."
       },
       "tags": []
     },

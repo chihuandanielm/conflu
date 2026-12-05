@@ -24,7 +24,7 @@
       "season": "spring",
       "typicalDeadline": "early spring (convention late March or early April)",
       "summary": "Yearly spring meeting of the National Student Nurses' Association (2027: March 31 to April 3, Orlando) with NCLEX and career sessions; student registration fee plus travel.",
-      "url": "https://www.nsna.org/meetings.html",
+      "url": "https://www.nsna.org/",
       "applyUrl": null,
       "contact": {
         "how": "Ask the Rutgers student nurses' association about group travel, then register on the NSNA meetings page."
@@ -32,10 +32,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },
@@ -180,11 +179,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "Opened by the site owner by hand on 2026-12-05; the automated check fails on this site."
       },
       "tags": []
     },

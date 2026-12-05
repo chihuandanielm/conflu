@@ -29,7 +29,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Rutgers chapter of the American Society of Mechanical Engineers; runs talks, projects and ASME student activities for mechanical and aerospace majors.",
-      "url": "https://rutgers.campuslabs.com/engage/organization/asme",
+      "url": "https://sections.asme.org/student-sections",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -37,10 +37,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },
@@ -318,7 +317,7 @@
       "season": "academic-year",
       "typicalDeadline": null,
       "summary": "ASME's yearly undergraduate team design-and-build challenge with a new problem each year, run at ASME E-Fests; students must be ASME student members.",
-      "url": "https://efests.asme.org/competitions/student-design-competition-(sdc)",
+      "url": "https://efests.asme.org/istudent-design-competition",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -326,10 +325,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },
@@ -1052,7 +1050,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "AIAA division at Rutgers that designs and builds a remote-controlled aircraft for the AIAA Design/Build/Fly competition.",
-      "url": "https://aiaa.rutgers.edu/ruairborne.html",
+      "url": "https://aiaa.rutgers.edu/",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1060,10 +1058,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },
@@ -1095,7 +1092,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "AIAA division at Rutgers that builds autonomous drones for the Student Unmanned Aerial Systems (SUAS) competition.",
-      "url": "https://aiaa.rutgers.edu/ruautonomous.html",
+      "url": "https://sites.google.com/view/aiaaruautonomous/home?pli=1&authuser=0",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1103,10 +1100,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },
@@ -1178,7 +1174,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "AIAA division at Rutgers for students interested in learning to fly.",
-      "url": "https://aiaa.rutgers.edu/ruftc.html",
+      "url": "https://rumakers.rutgers.edu/rupilots/",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1186,10 +1182,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },

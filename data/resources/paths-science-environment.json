@@ -360,7 +360,7 @@
       "season": "summer",
       "typicalDeadline": "early fall (rolling through February)",
       "summary": "Paid 12-week summer internships, including R&D in food science and chemical engineering, mostly at the East Hanover, NJ office; applications open in September.",
-      "url": "https://www.mondelezinternational.com/United-States/Early-Careers/",
+      "url": "https://www.mondelezinternational.com/careers/early-careers/united-states/",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -368,10 +368,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },
@@ -1869,7 +1868,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Membership ($75 a year) in the Society of Clinical Research Associates, which runs the CCRP exam and a yearly clinical research conference.",
-      "url": "https://www.socra.org/membership/applications-and-renewals/apply-for-new-membership/",
+      "url": "https://socra.org/member-portal-2/#benefit",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1877,10 +1876,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },
@@ -1999,7 +1997,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Student membership (dues set by income) in the conservation biology society, with local chapters and student awards and events at its ICCB congress.",
-      "url": "https://conbio.org/membership/about-scb-membership/individual-membership",
+      "url": "https://conbio.org/membership/become-a-member",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -2007,10 +2005,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     }

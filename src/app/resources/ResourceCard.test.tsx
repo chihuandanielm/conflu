@@ -4,8 +4,9 @@ import { resourceById } from "../data/resources.ts";
 import { ResourceCard } from "./ResourceCard.tsx";
 import { groupOf, type Tailored } from "./tailor.ts";
 
-const card = (id: string, identity: string[] = [], forYou = false) => {
-  const r = resourceById.get(id)!;
+const card = (id: string, identity: string[] = [], forYou = false, state?: "broken") => {
+  const found = resourceById.get(id)!;
+  const r = state ? { ...found, verification: { ...found.verification, state } } : found;
   const t: Tailored = { resource: r, group: groupOf(r), forYou, goalIds: [], goals: [], score: 0 };
   return render(<ResourceCard t={t} identity={identity} />);
 };
@@ -13,9 +14,8 @@ const BROKEN = "This link failed when last checked. Search for the name to find 
 
 describe("resource card", () => {
   it("says so when a link is marked broken, instead of showing it as if it works", () => {
-    const broken = [...resourceById.values()].find((r) => r.verification.state === "broken" && r.status === "active");
-    expect(broken, "the data has an active resource with a broken link").toBeTruthy();
-    card(broken!.id);
+    // The data may have no broken link at a given moment, so the test marks one itself.
+    card("rutgers-ai-club", [], false, "broken");
     expect(screen.getByText(BROKEN)).toBeInTheDocument();
   });
 

@@ -1681,7 +1681,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Current Camden catalog list of honor societies and their entry rules, such as Athenaeum (3.7 GPA for seniors), Phi Beta Kappa, Pi Gamma Mu (social sciences) and Pi Mu Epsilon (math).",
-      "url": "https://camden-undergrad-25-26.catalogs.rutgers.edu/schools/school-of-arts-and-sciences-camden/camden-college-of-arts-and-sciences/about/honors-and-awards/honor-societies",
+      "url": "https://catalogs.rutgers.edu/generated/cam-ug_0305/pg250.html",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1689,10 +1689,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },

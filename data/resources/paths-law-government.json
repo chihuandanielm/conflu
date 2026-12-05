@@ -1318,7 +1318,7 @@
       "season": null,
       "typicalDeadline": "fall: late August; summer: check page",
       "summary": "Internships in the Office of the Governor in spring, summer, and fall; the state's intern page lists hourly pay ($21 for undergraduates). Apply with a cover letter, resume, and writing sample.",
-      "url": "https://www.nj.gov/governor/admin/internship.shtml",
+      "url": "https://www.nj.gov/governor/contact/intern/",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1326,10 +1326,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },
@@ -1450,7 +1449,7 @@
       "season": "summer",
       "typicalDeadline": null,
       "summary": "Paid internships at the Philadelphia-area regional planning agency (covers South Jersey) in transportation, environmental, and engagement planning; applications accepted year-round.",
-      "url": "https://www.dvrpc.org/humanresources/internships/",
+      "url": "https://www.dvrpc.org/planning-intern",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1458,10 +1457,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "unverified",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
       },
       "tags": []
     },
