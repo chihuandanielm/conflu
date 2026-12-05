@@ -32,9 +32,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -179,9 +179,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
+        "state": "broken",
         "checkedOn": "2026-12-05",
-        "note": "Opened by the site owner by hand on 2026-12-05; the automated check fails on this site."
+        "httpStatus": 404,
+        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": []
     },
@@ -435,9 +437,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "httpStatus": 202,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },

@@ -37,9 +37,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -325,9 +325,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1058,9 +1058,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1100,9 +1100,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1182,9 +1182,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "unverified",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "note": "New URL from the site owner's hand check on 2026-12-05; the next automated check will confirm it."
+        "httpStatus": null,
+        "note": "Site refused the automated check (ERR_TLS_CERT_ALTNAME_INVALID); open it by hand."
       },
       "tags": []
     },

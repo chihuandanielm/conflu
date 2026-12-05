@@ -545,10 +545,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "note": "Confirmed by search; automated check was refused (timed out).",
-        "httpStatus": null
+        "httpStatus": 200
       },
       "tags": []
     },
