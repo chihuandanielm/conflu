@@ -45,3 +45,24 @@ describe("a broken Apply link (audit DM4)", () => {
     expect(screen.getByText(/The Apply link failed when last checked/)).toBeInTheDocument();
   });
 });
+
+describe("a status note on an active resource (audit DM1/DM3)", () => {
+  it("is shown, so a student sees 'applications closed' before applying", () => {
+    card("jpmorganchase-fellowship");
+    expect(resourceById.get("jpmorganchase-fellowship")!.status).toBe("active");
+    expect(screen.getByText(/applications are closed right now/)).toBeInTheDocument();
+  });
+
+  it("is shown for every active resource that has one, and nothing is shown for one without", () => {
+    const withNote = [...resourceById.values()].filter((r) => r.status === "active" && r.statusNote);
+    expect(withNote.length).toBeGreaterThan(0);
+    for (const r of withNote) {
+      const { unmount } = card(r.id);
+      expect(screen.getByText(r.statusNote!)).toBeInTheDocument();
+      unmount();
+    }
+    const plain = [...resourceById.values()].find((r) => r.status === "active" && !r.statusNote)!;
+    const { container } = card(plain.id);
+    expect(container.querySelectorAll(".notice")).toHaveLength(0);
+  });
+});

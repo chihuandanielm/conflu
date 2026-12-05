@@ -9,7 +9,7 @@ import { layoutConfluence, type MapLayout } from "../map/confluence-map.js";
 import { PALETTE } from "../palette.ts";
 import { audience, contactParts, shortUrl } from "../resources/format.ts";
 import { byGroup, payLabel, seasonLabel, whereLabel, type Tailored } from "../resources/tailor.ts";
-import { brokenApplyNote, brokenLinkNote, lastChecked } from "../data/resources.ts";
+import { brokenApplyNote, brokenLinkNote, lastChecked, statusNote } from "../data/resources.ts";
 import { howTo, type StepProgress } from "../state/steps.ts";
 import { doNow, inWorkOrder } from "../results/order.ts";
 import { byImportance } from "../results/EditMap.tsx";
@@ -239,7 +239,7 @@ function ResourceBox({ t }: { t: Tailored }) {
       {t.goals.length > 0 && <Text style={s.small}>Helps with: {t.goals.join("; ")}</Text>}
       {contact.length > 0 && <Text style={s.small}>{contact.map((c) => (c.label === "How" ? c.value : `${c.label}: ${c.value}`)).join("  ")}</Text>}
       {checked && <Text style={s.fact}>Link last checked {checked}</Text>}
-      {r.status !== "active" && <Text style={[s.notice, { fontSize: 8.5 }]}>{r.statusNote ?? `Status: ${r.status}`}</Text>}
+      {statusNote(r) && <Text style={[s.notice, { fontSize: 8.5 }]}>{statusNote(r)}</Text>}
     </View>
   );
 }

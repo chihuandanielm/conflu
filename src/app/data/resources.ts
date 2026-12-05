@@ -22,6 +22,12 @@ export function brokenApplyNote(r: Resource): string | null {
   return r.applyUrl && r.verification.applyBroken ? "The Apply link failed when last checked. Use Visit site to find the current application." : null;
 }
 
+/** The resource's status note, shown on its box whatever its status (audit DM1/DM3: an active program can still be
+ *  closed this cycle). A resource that is not active and has no note says its status. */
+export function statusNote(r: Resource): string | null {
+  return r.statusNote ?? (r.status !== "active" ? `Status: ${r.status}` : null);
+}
+
 export function brokenLinkNote(r: Resource): string | null {
   return r.verification.state === "broken" ? "This link failed when last checked. Search for the name to find the current page." : null;
 }
