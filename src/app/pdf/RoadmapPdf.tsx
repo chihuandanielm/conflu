@@ -159,7 +159,8 @@ function PdfMap({ L, k }: { L: MapLayout; k: number }) {
 }
 
 /** One goal, as a piece of its stream: a line down the left (heavier for a must-do), a dot on it, and what to do. */
-function GoalBlock({ it, again, term }: { it: PlanItem; again: boolean; term: string }) {
+/** `broken`: resource ids whose link the checker marked broken; the step line says so instead of showing a working link (audit D3). */
+function GoalBlock({ it, again, term, broken }: { it: PlanItem; again: boolean; term: string; broken: Set<string> }) {
   const how = howTo(it);
   return (
     <View style={{ position: "relative", paddingLeft: 19.5, paddingVertical: 6.75 }} wrap={false}>
@@ -195,7 +196,7 @@ function GoalBlock({ it, again, term }: { it: PlanItem; again: boolean; term: st
           {it.findOnCampus && <Text style={[s.small, { marginTop: 3 }]}>At your school: look for {it.findOnCampus}.</Text>}
           {it.resources.length > 0 && (
             <Text style={[s.fact, { marginTop: 3 }]}>
-              {it.resources.slice(0, 3).map((r, i) => <Text key={r.id}>{i ? "  /  " : ""}<Link src={r.url} style={s.link}>{r.name}</Link></Text>)}
+              {it.resources.slice(0, 3).map((r, i) => <Text key={r.id}>{i ? "  /  " : ""}<Link src={r.url} style={s.link}>{r.name}</Link>{broken.has(r.id) ? " (link failed)" : ""}</Text>)}
             </Text>
           )}
         </>
@@ -265,6 +266,7 @@ export function RoadmapPdf({ plan, input, summary, resources, date, done = [] }:
   // Where to start: the resources this semester's and next semester's goals point to, in the plan's order, at most
   // KEY_RESOURCES; then every other resource in the appendix after the core pages.
   const byId = new Map(resources.map((t) => [t.resource.id, t]));
+  const broken = new Set(resources.filter((t) => brokenLinkNote(t.resource)).map((t) => t.resource.id));
   const key: Tailored[] = [];
   for (const t of plan.terms.slice(0, FULL_TERMS)) for (const it of mine(t))
     for (const r of it.resources) { const hit = byId.get(r.id); if (hit && !key.includes(hit) && key.length < KEY_RESOURCES) key.push(hit); }
@@ -336,7 +338,7 @@ export function RoadmapPdf({ plan, input, summary, resources, date, done = [] }:
             {mine(t).map((it) => {
               const again = told.has(it.goalId);
               told.add(it.goalId);
-              return <GoalBlock key={it.goalId} it={it} again={again} term={t.code} />;
+              return <GoalBlock key={it.goalId} it={it} again={again} term={t.code} broken={broken} />;
             })}
             {extras(t).length > 0 && (
               <View style={{ marginTop: 6 }} wrap={false}>
