@@ -15,7 +15,7 @@ things.
 | Never ask for a name or contact info; the feedback form (`src/app/feedback/`) may ask for the sender's email and posts to Formspree as a plain form | CLAUDE.md | `feedback.test.ts` (CSP form-action); scan S7 |
 | Never invent resources or programs; everything shown comes from `data/` | CLAUDE.md | validate (references); link check |
 | `npm run validate` and `npm test` pass before committing | CLAUDE.md | CI only |
-| Colors: bone paper #E8E3D7 and warm charcoal #34302C; violet #545684 for your picks and links; ochre #E2C38A (fill) and #96773D (line) for "look here first"; verdigris #356B61 for done; umber #2B2420 only inside the landing's window | CLAUDE.md; design/DESIGN.md §2 | `src/app/contrast.test.ts` |
+| Colors: bone paper #E8E3D7 and warm charcoal #34302C; violet #545684 for your picks and links; sage green #B5CBB6 (fill) and blue #6882B2 (line) for "look here first"; verdigris #356B61 for done; umber #2B2420 only inside the landing's window | CLAUDE.md; design/DESIGN.md §2 | `src/app/contrast.test.ts` |
 | "Meaning never rests on colour alone"; "Nothing moves when pressed or hovered" | DESIGN.md §2 rules 5 and 6 | — |
 | Barlow Semi Condensed for headings and bold labels only; Quantico; IBM Plex Mono | CLAUDE.md; DESIGN.md §3 | contrast.test (CSS rules, not per element) |
 | Nothing **on screen** under 15px. The PDF uses smaller point sizes on purpose (`src/app/pdf/RoadmapPdf.tsx`) | CLAUDE.md; DESIGN.md §3 ("The floor: nothing on screen is smaller than 15px") | contrast.test (tokens and `text-[Npx]` classes; not inline styles), map and ProgressBar tests |

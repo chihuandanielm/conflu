@@ -36,3 +36,23 @@ test("every resource's paths are real paths (data 2026.12.03-5)", () => {
   const ids = new Set(data.tracks.map((t) => t.id));
   for (const r of data.resources) for (const p of r.paths ?? []) assert.ok(ids.has(p) && p !== "exploring", `${r.id}: ${p}`);
 });
+
+// Data 2026.12.05-4 (audit D2): programs tied to one field stay on its paths. Before, the major filter's path crossover
+// (engine 0.17.0) put Ms. JD on pre-med test prep, AMWA pre-med on HR, and a law-enforcement scholarship on finance cards.
+const FIELD: Record<string, string[]> = {
+  "ms-jd-prelaw": ["law-school"], "lsac-plus": ["law-school"], "amwa-premed": ["medicine"],
+  "wifle-scholarship": ["federal-law-enforcement", "corrections-probation"],
+  "girls-who-invest": ["investment-banking", "corporate-finance", "commercial-banking-credit"],
+};
+test("field-specific group programs show only on their own paths, to students who answered or skipped (audit D2)", () => {
+  const where = new Map<string, Set<string>>();
+  for (const t of data.tracks) for (const year of [1, 2, 3] as const) for (const identity of [[], ["women"], ["first-generation", "low-income"]]) {
+    const p = buildPlan({ ...at(t.suggestedMajors[0] ?? "economics", t.id), year, semester: undefined, today: "2026-11-13", identity } as PlanInput, data);
+    for (const it of p.terms.flatMap((x) => x.items)) for (const r of it.resources) if (r.id in FIELD) where.set(r.id, (where.get(r.id) ?? new Set()).add(t.id));
+  }
+  for (const [id, paths] of Object.entries(FIELD)) {
+    const seen = [...(where.get(id) ?? [])];
+    assert.ok(seen.length > 0, `${id} still shows somewhere`);
+    for (const t of seen) assert.ok(paths.includes(t), `${id} shows on ${t}`);
+  }
+});

@@ -41,3 +41,14 @@ describe("goal drawer sources and school hints", () => {
     expect(screen.queryByText("At your school:")).toBeNull();
   });
 });
+
+describe("a step never links a place whose link is marked broken (audit D3 variant)", () => {
+  it("keeps the place's name as plain text; the card below says the link failed", async () => {
+    const { linkStep } = await import("./GoalDrawer.tsx");
+    const { resourceById } = await import("../data/resources.ts");
+    const club = resourceById.get("rutgers-ai-club")!;
+    const step = `Go to a meeting of the ${club.name}.`;
+    expect(typeof linkStep(step, [club])).not.toBe("string"); // a working link is linked
+    expect(linkStep(step, [{ ...club, verification: { ...club.verification, state: "broken" } }])).toBe(step);
+  });
+});

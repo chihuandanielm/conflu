@@ -1,4 +1,4 @@
-// Snapshot of 336 New Brunswick plans (every track and year; plain, international, and first-gen + low-income) that
+// Snapshot of 780 New Brunswick plans (every track and year; plain, international, and first-gen + low-income) that
 // test/campus.test.ts compares against, so planning only changes on purpose. Re-run after an intended planning change
 // and say why in the commit: node --experimental-strip-types scripts/nb-baseline.ts
 import { writeFileSync } from "node:fs";

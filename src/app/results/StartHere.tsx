@@ -4,7 +4,7 @@ import { inWorkOrder } from "./order.ts";
 import { placesOf } from "./Places.tsx";
 
 /**
- * Do this now (design/DESIGN.md §7.4 #1): a retro window whose striped title bar is ochre, the "look here first" colour,
+ * Do this now (design/DESIGN.md §7.4 #1): a retro window whose striped title bar is sage green, the "look here first" colour,
  * beside this semester's panel. This term's first goal in work order (a must-do first when one is ready): what it's
  * part of and which step, the step itself in bold, the place to go for it as a framed violet link, and "Open the full goal".
  */

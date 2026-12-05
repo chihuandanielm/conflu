@@ -385,9 +385,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -691,6 +692,11 @@
       "name": "Girls Who Invest",
       "type": "pipeline_program",
       "scope": "national",
+      "paths": [
+        "investment-banking",
+        "corporate-finance",
+        "commercial-banking-credit"
+      ],
       "majors": [
         "finance",
         "economics",
@@ -1589,10 +1595,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": null,
-        "note": "Site refused the automated check (timed out); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1677,6 +1682,9 @@
       "name": "LSAC PLUS Programs",
       "type": "pipeline_program",
       "scope": "national",
+      "paths": [
+        "law-school"
+      ],
       "majors": [
         "political-science",
         "criminal-justice",

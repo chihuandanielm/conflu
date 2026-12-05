@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.18.1";
+export const ENGINE_VERSION = "0.19.0";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -789,15 +789,13 @@ export function citizenshipTags(c: PlanInput["citizenship"]): string[] {
 export const VERIFIED = new Set(["link-checked", "search-confirmed"]);
 export const LEGAL = new Set(["us-citizen", "us-citizen-or-pr", "nj-resident"]);
 
-/** Identity tags only ever add programs. Legal requirements (citizenship, residency) can hide them. */
+/** Identity tags only ever add programs (ALGORITHM.md principle 5): a group program stays whether or not the student
+ *  answered, ranked up when it matches and labelled "check eligibility" on the card when it doesn't (engine 0.19.0).
+ *  Only legal requirements (stated citizenship) can hide one. */
 export function eligibleFor(r: ResourceLite, identity: Set<string>, input: PlanInput): boolean {
   const legal = r.identity.filter((x) => LEGAL.has(x));
   const knownCitizenship = input.citizenship && input.citizenship !== "skip";
-  if (knownCitizenship && legal.some((x) => x !== "nj-resident") && !legal.some((x) => identity.has(x))) return false;
-  const groups = r.identity.filter((x) => !LEGAL.has(x));
-  if (!groups.length) return true;
-  if (!(input.identity ?? []).length) return true; // student skipped identity questions: show, labeled on the card
-  return groups.some((x) => identity.has(x)) || groups.includes("underrepresented") || groups.includes("underrepresented-stem");
+  return !(knownCitizenship && legal.some((x) => x !== "nj-resident") && !legal.some((x) => identity.has(x)));
 }
 /** Rutgers campus for a PlanInput.school value. Missing or unrecognized values keep the pre-0.4 default, New Brunswick. */
 export function campusOf(school: PlanInput["school"]): "nb" | "newark" | "camden" | null {

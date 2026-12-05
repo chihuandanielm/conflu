@@ -129,6 +129,17 @@ if (import.meta.url === `file://${process.argv[1]}` && process.argv.includes("--
     });
     writeFileSync(path, JSON.stringify(data, null, 2) + "\n");
   }
+  // The "Not sure yet?" page's sites (data/explore.json) are checked and recorded the same way.
+  const explorePath = join(root, "data/explore.json");
+  const explore = JSON.parse(readFileSync(explorePath, "utf8"));
+  const exploreResults = await pool(explore.sites, CONCURRENCY, (x) => check(x.url));
+  explore.sites.forEach((x, k) => {
+    x.verification = merge(x, exploreResults[k], today);
+    const s = x.verification.state;
+    if (s === "broken") report.broken.push(`explore.json › ${x.id} › ${x.url} (${exploreResults[k].why})`);
+    else report[s === "blocked" ? "blocked" : "link-checked"]++;
+  });
+  writeFileSync(explorePath, JSON.stringify(explore, null, 2) + "\n");
   report.broken.push(...await checkCatalogs());
   console.log(`Loaded: ${report["link-checked"]}  Blocked (check by hand): ${report.blocked}  Broken: ${report.broken.length}`);
   if (report.moved.length) console.log(`\nRedirected (consider updating):\n${report.moved.join("\n")}`);

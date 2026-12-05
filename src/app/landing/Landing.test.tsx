@@ -49,6 +49,17 @@ describe("coming back with a plan", () => {
     expect(screen.getByRole("tab", { name: /^Plan/ })).toHaveAttribute("aria-selected", "true");
   });
 
+  it("'Start over' also clears ticked steps and courses, so the next student on a shared computer starts clean", async () => {
+    persist(createSaved(SAMPLE_ANSWERS, TODAY));
+    localStorage.setItem("cpm.steps.v1", JSON.stringify({ "f-resume-v1": [0, 1] }));
+    localStorage.setItem("cpm.courses.v1", JSON.stringify({ "computer-science": ["01:198:111"] }));
+    render(<App />);
+    fireEvent.click(screen.getByRole("button", { name: "Start over" })); await leave();
+    expect(localStorage.getItem("cpm.plan.v1")).toBeNull();
+    expect(localStorage.getItem("cpm.steps.v1")).toBeNull();
+    expect(localStorage.getItem("cpm.courses.v1")).toBeNull();
+  });
+
   it("no plan yet: 'Build my plan'", () => {
     render(<App />);
     expect(screen.getAllByRole("button", { name: /^Build my plan/ }).length).toBeGreaterThan(0);
@@ -65,5 +76,7 @@ describe("Privacy and data", () => {
       expect(within(privacy).getByText(term, { selector: "dt" })).toBeInTheDocument();
     expect(within(privacy).getByText(/Only used if you send feedback\. Gets your email, your message and your IP address\./)).toBeInTheDocument();
     expect(privacy.textContent).not.toMatch(/Under the hood|only hears from you|touch your visit/);
+    expect(within(privacy).getByText("PDF", { selector: "dt" }).nextElementSibling!.textContent)
+      .toBe("Made in your browser. It marks programs matched to your optional “About you” answers, and marks none if you skip those questions.");
   });
 });

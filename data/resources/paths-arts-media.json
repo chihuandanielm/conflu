@@ -902,7 +902,7 @@
       "season": "fall",
       "typicalDeadline": "November 30 (applications open September 1)",
       "summary": "Free one-year mentorship pairing an emerging literary translator with an experienced one on a project of their choice; applications run September to November.",
-      "url": "https://literarytranslators.org/applying",
+      "url": "https://literarytranslators.org/2027-alta-emerging-translator-mentorship-program-applications-open/",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -910,10 +910,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },

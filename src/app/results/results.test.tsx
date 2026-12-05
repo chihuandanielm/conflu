@@ -384,3 +384,25 @@ describe("results page", () => {
     expect(screen.getAllByText(/Your school isn't Rutgers/).length).toBeGreaterThan(0);
   });
 });
+
+describe("the goal drawer uses the gender answer too (engine 0.19.0)", () => {
+  it("marks a women's program 'for students like you' for a student who answered gender Woman, without 'check eligibility'", () => {
+    const woman: Answers = { ...cs, majorId: "finance", trackId: "investment-banking", year: 1, semester: 1, yearTerm: "1F", gender: "woman" };
+    const { get } = setup(createSaved(woman, "2026-10-01"));
+    const item = get().plan.terms[0].items.find((i) => i.goalId === "ap-early-programs")!;
+    expect(item.resources.some((r) => r.name === "Girls Who Invest")).toBe(true);
+    fireEvent.click(screen.getAllByRole("button", { name: new RegExp("^" + item.title.replace(/[()]/g, ".")) })[0]);
+    const card = within(screen.getByRole("dialog")).getByRole("heading", { name: /Girls Who Invest/ }).closest("article")!;
+    expect(within(card).getByText("For students like you")).toBeInTheDocument();
+    expect(card.textContent).not.toContain("Check eligibility");
+  });
+});
+
+describe("the PDF says it reflects the optional answers about you", () => {
+  it("says so in one sentence next to Download PDF", () => {
+    setup();
+    const btn = screen.getByRole("button", { name: "Download PDF" });
+    const header = btn.closest("header")!;
+    expect(within(header).getByText("The PDF marks programs matched to your optional “About you” answers, and marks none if you skip those questions.")).toBeInTheDocument();
+  });
+});

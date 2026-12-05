@@ -18,8 +18,8 @@ export const usedPerWeek = (term: Pick<PlanTerm, "code" | "usedHours" | "capacit
 
 /**
  * This semester (design/DESIGN.md §7.4 #1): the left column of the Plan tab, beside "Do this now". The term in large
- * bold type; how much of the student's free time it uses, in words and as an hours meter (one ochre cell per hour used,
- * an open cell per hour left; a cell outlined in ochre past the budget); the numbers in mono; and a control to change
+ * bold type; how much of the student's free time it uses, in words and as an hours meter (one blue cell per hour used,
+ * an open cell per hour left; a cell outlined in blue past the budget); the numbers in mono; and a control to change
  * the hours, which re-plans at once (the hours are a budget the student sets, not a test they had to get right).
  */
 export function StatusStrip({ term, doneCount, weeklyHours, onHours }: {
@@ -34,7 +34,7 @@ export function StatusStrip({ term, doneCount, weeklyHours, onHours }: {
       <p className="fact max-[899px]:hidden">this semester</p>
       <p className="font-display text-[1.5rem] leading-none font-bold min-[900px]:text-[clamp(1.75rem,1.4rem+1.2vw,2.25rem)]">{term.label}</p>
       <p>{termBudget(term, weeklyHours)} <span className="whitespace-nowrap">{standingNumbers(term, doneCount)}.</span></p>
-      {/* The meter: one cell per free hour a week. Ochre is "look here first": what this semester takes. */}
+      {/* The meter: one cell per free hour a week. The blue line colour is "look here first": what this semester takes. */}
       <div aria-hidden="true" className="grid gap-1 min-[900px]:mt-1" style={{ gridTemplateColumns: `repeat(${Math.min(cells, 20)}, minmax(0, 1fr))` }}>
         {Array.from({ length: Math.min(cells, 20) }, (_, i) => (
           <span key={i} className={`h-3.5 border-[1.5px] ${i < used ? (i < weeklyHours ? "border-ochre bg-ochre" : "border-ochre") : "border-blue"}`} />

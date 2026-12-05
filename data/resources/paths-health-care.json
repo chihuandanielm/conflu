@@ -1732,10 +1732,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "search-confirmed",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "note": "Confirmed by search; automated check was refused (HTTP 405).",
-        "httpStatus": 405
+        "httpStatus": 202
       },
       "tags": []
     },
@@ -1808,7 +1807,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "ADEA advice on asking a dentist to let you shadow, by email, phone or in person, and how to follow up.",
-      "url": "https://adea.org/godental/shadowing-request",
+      "url": "https://www.adea.org/godental/Apply/tips-for-preparing-to-enter-dental-school/preparing-for-dental-school/shadowing",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1816,10 +1815,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1930,7 +1928,7 @@
       "season": "summer",
       "typicalDeadline": "late March",
       "summary": "Pre-vet student placement at the Essex County zoo's veterinary hospital in West Orange, which has a treatment area, surgery suite and lab.",
-      "url": "https://turtlebackzoo.com/category/internships",
+      "url": "https://www.turtlebackzoo.com/join-our-team/",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -1938,10 +1936,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2412,7 +2409,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "3-credit Genetics course (special permission, part of the Genetic Counseling Certificate) that places you at a local clinic for a semester, at least 8 hours a week, shadowing a genetic counselor.",
-      "url": "https://genetics.rutgers.edu/academics/undergraduate/course-descriptions/174-genetic-counseling-rotation-01-447-488",
+      "url": "https://genetics.rutgers.edu/academics/undergraduate/course-descriptions/course-descriptions/174-genetic-counseling-rotation-01-447-488",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -2420,10 +2417,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2737,7 +2733,7 @@
       "season": null,
       "typicalDeadline": null,
       "summary": "Student membership for those in an ACEND-accredited program: job and volunteer listings, events and Foundation scholarships; dues are $58 a year.",
-      "url": "https://www.eatrightpro.org/membership/student-member-center",
+      "url": "https://www.eatrightpro.org/student-member-benefit-highlights",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -2777,7 +2773,7 @@
       "season": "fall",
       "typicalDeadline": "early September (stipends)",
       "summary": "The Academy's yearly conference each fall; student members can work as Student Hosts for a $50 full registration, and Foundation stipends help with costs.",
-      "url": "https://www.eatrightpro.org/events/fnce/attendee-info/fnce-for-students",
+      "url": "https://www.eatrightpro.org/events/fnce/attendee-info",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -2817,7 +2813,7 @@
       "season": "spring",
       "typicalDeadline": "opens in February",
       "summary": "One application covers all Academy Foundation scholarships for dietetics students and interns; many favor Academy members, and some are open to nonmembers.",
-      "url": "https://www.eatrightpro.org/membership/student-member-center/scholarships-and-%EF%AC%81nancial-aid",
+      "url": "https://www.eatrightfoundation.org/funding-opportunities/apply/scholarships",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -2825,11 +2821,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "broken",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 404,
-        "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
-        "note": "Link failed (HTTP 404); needs a new URL."
+        "httpStatus": 200
       },
       "tags": []
     },
