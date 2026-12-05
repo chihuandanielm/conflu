@@ -691,6 +691,11 @@
       "name": "Girls Who Invest",
       "type": "pipeline_program",
       "scope": "national",
+      "paths": [
+        "investment-banking",
+        "corporate-finance",
+        "commercial-banking-credit"
+      ],
       "majors": [
         "finance",
         "economics",
@@ -1677,6 +1682,9 @@
       "name": "LSAC PLUS Programs",
       "type": "pipeline_program",
       "scope": "national",
+      "paths": [
+        "law-school"
+      ],
       "majors": [
         "political-science",
         "criminal-justice",
