@@ -11,7 +11,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "../dist");
 const port = Number(process.argv[2] ?? 4321);
 const base = (process.argv[3] ?? "/").replace(/\/?$/, "/");
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml",
-  ".woff": "font/woff", ".woff2": "font/woff2", ".ttf": "font/ttf", ".json": "application/json", ".txt": "text/plain; charset=utf-8" };
+  ".woff": "font/woff", ".woff2": "font/woff2", ".ttf": "font/ttf", ".json": "application/json", ".txt": "text/plain; charset=utf-8",
+  ".png": "image/png", ".ico": "image/x-icon", ".webmanifest": "application/manifest+json" };
 
 createServer((req, res) => {
   const full = decodeURIComponent(new URL(req.url, "http://x").pathname);

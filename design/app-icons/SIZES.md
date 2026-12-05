@@ -63,9 +63,9 @@ The 256 entry is stored as PNG inside the `.ico` (Vista and later). Below 32 px 
 
 GNOME and KDE prefer the scalable SVG and fall back to the nearest PNG. 22 px is the panel and tray size.
 
-## Wiring it into the site (once one is picked)
+## Wiring it into the site (done: g1, the splash; files in final/)
 
-`index.html` today links only `public/favicon.svg` (the old blue icon). For the chosen icon:
+`index.html` now links:
 
 ```html
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -74,8 +74,7 @@ GNOME and KDE prefer the scalable SVG and fall back to the nearest PNG. 22 px is
 <link rel="manifest" href="/manifest.webmanifest">
 ```
 
-and a `manifest.webmanifest` with the icons from `export/<name>/web/manifest-icons.json`, `background_color`
-`#E8E3D7` and `theme_color` `#34302C`. All of it is same-origin, so the CSP needs no change.
+and `public/manifest.webmanifest` lists the 192/512 icons (plain and maskable) with umber `#2B2420` as the background and theme colour. All of it is same-origin, so the CSP needs no change.
 
 ## Sources
 

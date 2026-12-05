@@ -10,7 +10,7 @@ the shore and the How it works spine. Colours are the design tokens only (and th
 - `make-icons.py`, `make-sheet.py`: regenerate the masters and the sheet (`pip install fonttools brotli`, `npm ci` first).
 - `export.mjs`: `node design/app-icons/export.mjs <name>` renders one master to every size, plus `favicon.ico`.
 
-None of these is wired into the site yet; `public/favicon.svg` is still the old blue icon.
+**Chosen: g1, the splash.** Its files for every platform are in `final/` (see `final/README.md`), and the web set is live in `public/`.
 
 ## Variations on 18, "leap over the sun"
 
