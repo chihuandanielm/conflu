@@ -1,5 +1,6 @@
 // "Work through these in order": a term's goals by priority, but never before something they depend on.
 import type { Plan, PlanItem } from "../../engine/types.ts";
+import { nextStep, type StepProgress } from "../state/steps.ts";
 
 export function inWorkOrder(items: PlanItem[], edges: Plan["edges"]): PlanItem[] {
   const byScore = [...items].sort((a, b) => b.score.total - a.score.total || a.goalId.localeCompare(b.goalId));
@@ -17,4 +18,15 @@ export function inWorkOrder(items: PlanItem[], edges: Plan["edges"]): PlanItem[]
   };
   for (const i of byScore) emit(i);
   return out;
+}
+
+/**
+ * Do this now: this term's first goal in work order with a step left, a must-do first when one is ready, and its next
+ * step not yet checked. The results page (StartHere.tsx) and the PDF both show this, so they never disagree.
+ */
+export function doNow(term: Plan["terms"][number] | undefined, progress: StepProgress, edges: Plan["edges"]):
+  { it: PlanItem; step: NonNullable<ReturnType<typeof nextStep>> } | undefined {
+  if (!term) return undefined;
+  const ready = inWorkOrder(term.items.filter((i) => !i.option), edges).flatMap((it) => { const step = nextStep(it, progress); return step ? [{ it, step }] : []; });
+  return ready.find((x) => x.it.importance === "must") ?? ready[0];
 }

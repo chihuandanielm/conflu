@@ -10,8 +10,8 @@ import { PALETTE } from "../palette.ts";
 import { audience, contactParts, shortUrl } from "../resources/format.ts";
 import { byGroup, payLabel, seasonLabel, whereLabel, type Tailored } from "../resources/tailor.ts";
 import { brokenLinkNote, lastChecked } from "../data/resources.ts";
-import { howTo } from "../state/steps.ts";
-import { inWorkOrder } from "../results/order.ts";
+import { howTo, type StepProgress } from "../state/steps.ts";
+import { doNow, inWorkOrder } from "../results/order.ts";
 import { byImportance } from "../results/EditMap.tsx";
 import { moreTime, needs, outcomeText } from "../results/summary.ts";
 
@@ -245,20 +245,22 @@ function ResourceBox({ t }: { t: Tailored }) {
 
 export interface PdfProps {
   plan: Plan; input: PlanInput; resources: Tailored[]; date: string; done?: string[];
+  /** Checked steps (cpm.steps.v1), so "Do this now" names the same step as the results page. */
+  progress?: StepProgress;
   summary: { track: string; trackId?: string; campus: string; major: string; year: number; yearLabel?: string; horizon: string; hours: number; have?: string[]; line?: string };
 }
 
 /** Rough height of wrapped text, for fitting the map to what is left of page 1 (react-pdf can't measure ahead). */
 const textHeight = (text: string, size: number, lh: number) => Math.max(1, Math.ceil((text.length * size * 0.52) / W)) * size * lh;
 
-export function RoadmapPdf({ plan, input, summary, resources, date, done = [] }: PdfProps) {
+export function RoadmapPdf({ plan, input, summary, resources, date, done = [], progress = {} }: PdfProps) {
   // The draft map (engine 0.9.0): the map shows every option; the semesters describe in full only what the student's
   // time fits, and list the extra options briefly, so the core stays within 10 pages.
   const mine = (t: Plan["terms"][number]) => inWorkOrder(t.items.filter((i) => !i.option), plan.edges);
   const extras = (t: Plan["terms"][number]) => byImportance(t.items.filter((i) => i.option));
   const draft = plan.terms.some((t) => t.items.some((i) => i.option));
   const now = plan.terms[0];
-  const first = now ? mine(now).find((it) => howTo(it).steps.length) : undefined;
+  const first = doNow(now, progress, plan.edges);
   const line = summary.line ?? `${summary.track} · ${summary.major} · ${summary.yearLabel ?? `Year ${summary.year}`} · ${summary.campus} · ${summary.hours} free hours a week`;
   const outcome = outcomeText(summary.trackId);
   const need = needs(plan);
@@ -317,8 +319,8 @@ export function RoadmapPdf({ plan, input, summary, resources, date, done = [] }:
         {first && (
           <View style={{ marginTop: 15, backgroundColor: C.blue, color: C.sage, padding: 13 }} wrap={false}>
             <Text style={[s.fact, { color: C.sage }]}>Do this now</Text>
-            <Text style={{ fontSize: 13, lineHeight: 1.25, marginTop: 3 }}>{howTo(first).steps[0]}</Text>
-            <Text style={[s.small, { marginTop: 4 }]}>Part of: {first.title}</Text>
+            <Text style={{ fontSize: 13, lineHeight: 1.25, marginTop: 3 }}>{first.step.text}</Text>
+            <Text style={[s.small, { marginTop: 4 }]}>Part of: {first.it.title}{first.it.importance === "must" || first.it.gate ? " · must-do" : ""}</Text>
           </View>
         )}
         {plan.warnings.length > 0 && (

@@ -1,6 +1,6 @@
 import type { Plan, PlanItem, PlanTerm } from "../../engine/types.ts";
-import { howTo, nextStep, type StepProgress } from "../state/steps.ts";
-import { inWorkOrder } from "./order.ts";
+import { howTo, type StepProgress } from "../state/steps.ts";
+import { doNow } from "./order.ts";
 import { placesOf } from "./Places.tsx";
 
 /**
@@ -11,18 +11,16 @@ import { placesOf } from "./Places.tsx";
 export function StartHere({ term, progress, onOpen, edges = [] }: {
   term: PlanTerm | undefined; progress: StepProgress; onOpen: (it: PlanItem, t: PlanTerm) => void; edges?: Plan["edges"];
 }) {
-  if (!term) return null;
-  const ready = inWorkOrder(term.items.filter((i) => !i.option), edges).map((it) => ({ it, step: nextStep(it, progress) })).filter((x) => x.step);
-  const pick = ready.find((x) => x.it.importance === "must") ?? ready[0];
-  if (!pick) return null;
+  const pick = doNow(term, progress, edges);
+  if (!term || !pick) return null;
   const { it, step } = pick;
   const place = placesOf(it, 1)[0] ?? howTo(it).guides.map((g) => ({ id: g.id, name: g.name, url: g.url }))[0];
   return (
     <section aria-labelledby="now-h" className="win">
       <div className="win-bar win-bar--now"><h2 id="now-h">Do this now</h2></div>
       <div className="grid gap-3 p-[clamp(18px,3.2vw,30px)]">
-        <p className="fact">step {step!.n} of {step!.total} · part of <span className="label text-body">{it.title}</span>{it.importance === "must" || it.gate ? " · must-do" : ""}</p>
-        <p className="max-w-[26em] font-display text-[clamp(1.5rem,1.2rem+1.2vw,2.125rem)] leading-[1.1] font-bold">{step!.text}</p>
+        <p className="fact">step {step.n} of {step.total} · part of <span className="label text-body">{it.title}</span>{it.importance === "must" || it.gate ? " · must-do" : ""}</p>
+        <p className="max-w-[26em] font-display text-[clamp(1.5rem,1.2rem+1.2vw,2.125rem)] leading-[1.1] font-bold">{step.text}</p>
         {place && (
           <a href={place.url} target="_blank" rel="noopener noreferrer" className="block w-fit max-w-full border-[1.5px] border-violet px-3.5 py-2.5 no-underline transition-colors duration-[140ms] hover:bg-violet hover:text-sage">
             <span className="fact block">go to</span>
