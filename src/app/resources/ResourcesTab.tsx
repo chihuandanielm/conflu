@@ -58,7 +58,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
 
       {/* On a phone the filters fold behind one button, so the first resource is on the first screen; wide screens show them. */}
       <button type="button" aria-expanded={showFilters} aria-controls={filtersId} onClick={() => setShowFilters((x) => !x)}
-        className="btn btn--small self-start min-[720px]:hidden">
+        className="btn btn--tight self-start min-[720px]:hidden">
         {showFilters ? "Hide filters" : `Filter${filtered ? " (on)" : ""}`}
       </button>
       {/* When: always visible, phone included, because it decides how long the list is. */}

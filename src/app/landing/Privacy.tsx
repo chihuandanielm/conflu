@@ -10,7 +10,7 @@ export function Privacy() {
   return (
     <footer className="mt-12 border-t-[1.5px] border-blue py-8 min-[760px]:mt-16">
       <details className="group mx-auto max-w-[46em]">
-        <summary className="flex min-h-11 cursor-pointer list-none items-center justify-center gap-3 font-display text-[1.375rem] font-bold [&::-webkit-details-marker]:hidden">
+        <summary className="flex min-h-12 cursor-pointer list-none items-center justify-center gap-3 font-display text-[1.375rem] font-bold [&::-webkit-details-marker]:hidden">
           <span aria-hidden="true" className="w-3.5 font-mono text-fact group-open:hidden">+</span>
           <span aria-hidden="true" className="hidden w-3.5 font-mono text-fact group-open:inline">-</span>
           Privacy and data

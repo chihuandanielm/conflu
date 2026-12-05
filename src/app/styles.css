@@ -139,7 +139,10 @@ a { color: var(--violet); text-decoration-color: var(--violet); }
   .btn--solid:hover { background: var(--sage); color: var(--blue); }
   .btn--text { border-color: transparent; padding: 0 8px; text-decoration: underline; text-underline-offset: 4px; }
   .btn--text:hover { background: var(--sage); color: var(--blue); border-color: var(--blue); }
+  /* 42px: only the results header's secondary buttons and a resource box's links (design/DESIGN.md §9, §7.4b). */
   .btn--small { min-height: 42px; padding: 0 16px; }
+  /* Full 48px height with the small button's narrower sides, for rows of buttons anywhere else. */
+  .btn--tight { padding: 0 16px; }
   .btn[disabled] { border-style: dashed; background: var(--sage); color: var(--blue); font-weight: 400; cursor: not-allowed; }
   /* On a solid blue block the roles swap. */
   /* On a solid block (a picked answer) a button keeps the block's colour, in paper-coloured text. */

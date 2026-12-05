@@ -63,10 +63,10 @@ export function DraftBanner({ plan, finalized, weeklyHours, onFinalize, onReopen
         </p>
       )}
       <div className="mt-3 flex flex-wrap gap-2">
-        {onEdit && <Button variant="outline" small onClick={onEdit}>Edit your map</Button>}
+        {onEdit && <Button variant="outline" tight onClick={onEdit}>Edit your map</Button>}
         {finalized
-          ? <Button variant="text" small onClick={onReopen}>Back to the draft</Button>
-          : <Button small onClick={onFinalize}>Finalize my map</Button>}
+          ? <Button variant="text" tight onClick={onReopen}>Back to the draft</Button>
+          : <Button tight onClick={onFinalize}>Finalize my map</Button>}
       </div>
     </section>
   );
@@ -121,15 +121,15 @@ function EditRow({ it, term, onOpen, onDone, onSkip }: { it: PlanItem; term: str
     <li className={`flex flex-wrap items-center gap-x-4 gap-y-2 border-b-[1.5px] border-blue py-3 pr-1 ${must ? "border-l-[3px] pl-3" : "pl-1"}`}>
       <span aria-hidden="true" className={`dot ${must ? "dot--must" : ""}`} />
       <div className="min-w-[12em] flex-1">
-        <button type="button" onClick={onOpen} className="title relative text-left text-[1.1875rem] leading-[1.2] text-blue underline-offset-4 after:absolute after:-inset-y-2.5 after:inset-x-0 after:content-[''] hover:underline">{it.title}</button>
+        <button type="button" onClick={onOpen} className="title relative text-left text-[1.1875rem] leading-[1.2] text-blue underline-offset-4 after:absolute after:-inset-y-3.5 after:inset-x-0 after:content-[''] hover:underline">{it.title}</button>
         <span className="mt-1 flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <span className={`fact px-1.5 ${must ? "bg-blue text-sage" : "border-[1.5px] border-blue"}`}>{IMPORTANCE[it.importance].label}</span>
           <span className="fact">{it.option ? `${factLine({ ...it, gate: false })} · option` : factLine({ ...it, gate: false }, term)}</span>
         </span>
       </div>
       <span className="flex gap-2">
-        <button type="button" className="btn btn--small" aria-label={`Mark as done: ${it.title}`} onClick={() => onDone(it.goalId)}>Mark as done</button>
-        <button type="button" className="btn btn--small" aria-label={`Not for me: ${it.title}`} onClick={() => onSkip(it.goalId)}>
+        <button type="button" className="btn btn--tight" aria-label={`Mark as done: ${it.title}`} onClick={() => onDone(it.goalId)}>Mark as done</button>
+        <button type="button" className="btn btn--tight" aria-label={`Not for me: ${it.title}`} onClick={() => onSkip(it.goalId)}>
           <span aria-hidden="true" className="mr-1.5 font-mono">x</span>Not for me
         </button>
       </span>

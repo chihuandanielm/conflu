@@ -44,7 +44,7 @@ export function StatusStrip({ term, doneCount, weeklyHours, onHours }: {
       <p className="text-small min-[900px]:mt-2">
         <label htmlFor={id}>Free hours a week:</label>{" "}
         <select id={id} value={weeklyHours} onChange={(e) => onHours(Number(e.target.value))}
-          className="min-h-9 cursor-pointer border-[1.5px] border-blue bg-sage px-1.5 font-mono text-fact text-ink">
+          className="min-h-12 cursor-pointer border-[1.5px] border-blue bg-sage px-1.5 font-mono text-fact text-ink">
           {intake.weeklyHours.map((h) => <option key={h} value={h}>{h} hours</option>)}
         </select>
       </p>

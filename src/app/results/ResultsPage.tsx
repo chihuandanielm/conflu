@@ -179,7 +179,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
       {sample && !frozen && (
         <div role="note" aria-label="Sample plan" className="notice mx-auto mt-5 flex max-w-[1000px] flex-wrap items-center gap-x-4 gap-y-2 min-[600px]:mx-5 min-[1040px]:mx-auto">
           <p className="flex-1 basis-[22em]">This is a sample plan for {SAMPLE_WHO}. Try anything; nothing is saved.</p>
-          <button type="button" className="btn btn--small" onClick={onStartOver}>Build my own plan <span aria-hidden="true" className="font-mono">-&gt;</span></button>
+          <button type="button" className="btn btn--tight" onClick={onStartOver}>Build my own plan <span aria-hidden="true" className="font-mono">-&gt;</span></button>
         </div>
       )}
       {/* 0. Header: title, destination, summary, actions. */}
@@ -207,7 +207,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
                 Share link (copied). It opens your answers for review; it never includes your answers about identity, gender, or citizenship.
               </label>
               <input id="share-url" readOnly value={shareUrl} onFocus={(e) => e.currentTarget.select()}
-                className="mt-1 min-h-11 w-full border-0 border-b-[1.5px] border-blue bg-sage font-mono text-fact" />
+                className="mt-1 min-h-12 w-full border-0 border-b-[1.5px] border-blue bg-sage font-mono text-fact" />
             </div>
           )}
           <p className="mt-3 max-w-[640px] text-small">The PDF marks programs matched to your optional “About you” answers, and marks none if you skip those questions.</p>
@@ -241,7 +241,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
                   {outdated && (
                     <div className="notice mt-8 flex flex-wrap items-center gap-3">
                       <p className="flex-1">Your plan was built on older data. Refresh it.</p>
-                      <Button variant="outline" small onClick={() => replan(refresh(saved, todayISO()), (n) => `Plan refreshed${n ? `; ${n} goals changed` : ""}.`)}>Refresh plan</Button>
+                      <Button variant="outline" tight onClick={() => replan(refresh(saved, todayISO()), (n) => `Plan refreshed${n ? `; ${n} goals changed` : ""}.`)}>Refresh plan</Button>
                     </div>
                   )}
                   {/* 1-2. A two-column sheet (design/DESIGN.md §7.4): this semester on the left (the term, the hours meter, the
@@ -278,7 +278,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
                     </div>
                     <div className="pt-8"><ComingUp plan={core} done={saved.completedGoals} onOpen={openItem} /></div>
                     <details className="group mt-3">
-                      <summary className="flex min-h-11 cursor-pointer list-none items-baseline gap-3 border-[1.5px] border-blue px-3 py-2 text-blue group-open:bg-blue group-open:text-sage [&::-webkit-details-marker]:hidden">
+                      <summary className="flex min-h-12 cursor-pointer list-none items-baseline gap-3 border-[1.5px] border-blue px-3 py-2 text-blue group-open:bg-blue group-open:text-sage [&::-webkit-details-marker]:hidden">
                         <span aria-hidden="true" className="w-3.5 font-mono group-open:hidden">+</span>
                         <span aria-hidden="true" className="hidden w-3.5 font-mono group-open:inline">-</span>
                         <span className="label flex-1 text-[1.1875rem]">What you have and what you need</span>
