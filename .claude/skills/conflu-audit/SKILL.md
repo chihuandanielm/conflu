@@ -44,8 +44,16 @@ Copy this checklist into your task list and tick it off.
      styles), what leaves the page on every tab. Screenshots go in the audit folder.
    - **privacy, text and docs**: what leaves the page on every tab and the PDF (not only the e2e pages); inputs asking
      for personal details; banned words and time words in new text; counts in README and ALGORITHM.md against the code.
+   - **promises against behaviour** (always, whatever the scope): list what the site tells students it does (intake
+     help and `why` text in `src/app/intake/copy.ts` and `data/intake.json`, the Privacy section, footers, the
+     principles at the top of docs/ALGORITHM.md) and test each one against the code with a short script on the real
+     data. "Answers only add programs" is a claim you can check: compare a plan with and without the answer. A promise
+     the code breaks is a finding even when every check is green; scans and tests can't see it.
+   - **what the data says about itself**: fields the app ignores, such as a resource with `verification.state`
+     `broken` still shown as a normal card, or a dated fact that has passed.
    Small scope: do the hunt yourself instead of spawning.
-5. **Verify.** Hand every candidate to fresh verifier agents (prompt in references/verify.md); batch findings of
+5. **Verify.** If you can't spawn agents (you are a subagent yourself), do the verifier's steps yourself in a separate
+   pass, label every finding "checked by one agent", and say so in the summary. Otherwise hand every candidate to fresh verifier agents (prompt in references/verify.md); batch findings of
    one kind, up to about 10 per agent. They see the findings, not your reasoning. Keep CONFIRMED; move UNSURE to "Needs verification";
    drop REJECTED and count them in the report. If more than half of one hunter's findings are rejected, re-read that
    hunter's area yourself: it may have missed real ones too.
@@ -103,4 +111,7 @@ Copy this checklist into your task list and tick it off.
   says otherwise, the source wins; fix the table.
 - A check that iterates over a list can pass because the list is empty. When a check is green, make sure it ran on
   something.
+- In this skill's first eval, a run without the skill found a broken promise the skill's run missed: answering any
+  identity question hides every non-matching group program, while the intake text and ALGORITHM.md principle 5 say
+  identity answers only add. The scan had nothing to say about it. Hunt for meaning, not only for patterns.
 - Agents reported "done" for work that wasn't done. The diff and the re-run output are the evidence.
