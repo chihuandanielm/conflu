@@ -20,11 +20,11 @@
    have one job (docs/DESIGN_RESEARCH.md, "Colour with a job"). The token names are kept from the first palette so class
    names stay stable; their values and jobs are:
      sage    paper: bone, the ground of every page
-     ink     sentences: body text, labels, facts (10.2:1 on bone, 7.7:1 on the ochre fill)
+     ink     sentences: body text, labels, facts (10.2:1 on bone, 7.6:1 on the sage-green fill)
      blue    structure: headings, rules, borders, buttons, tabs; the same warm charcoal as ink
      violet  yours, or a way out: the answers you picked, links, a must-do dot (5.4:1 on bone, both ways)
-     sand    look here first: this semester's panel, the "Do this now" title bar, a missing answer (an ochre fill, ink on it)
-     ochre   its line: the bar beside a missing answer or a notice, the hours meter (3.3:1, never words)
+     sand    look here first: this semester's panel, the "Do this now" title bar, a missing answer (a sage-green fill, ink on it)
+     ochre   its line: the bar beside a missing answer or a notice, the hours meter (blue, 3.0:1, never words)
      green   done: ticks, progress, done dots and labels (verdigris; bone on it 4.8:1)
      umber   the dark ground inside the landing's window, behind the ASCII painting
    No other colours, no opacity tints, no shadows. */
@@ -33,8 +33,8 @@
   --ink: #34302C;
   --blue: #34302C;
   --violet: #545684;
-  --sand: #E2C38A;
-  --ochre: #96773D;
+  --sand: #B5CBB6;
+  --ochre: #6882B2;
   --green: #356B61;
   --umber: #2B2420;
   /* Paper grain: a faint 4px dot pattern (one charcoal dot at 8% in an SVG tile, not a gradient). */
@@ -56,8 +56,8 @@
   --color-ink: #34302C;
   --color-blue: #34302C;
   --color-violet: #545684;
-  --color-sand: #E2C38A;
-  --color-ochre: #96773D;
+  --color-sand: #B5CBB6;
+  --color-ochre: #6882B2;
   --color-green: #356B61;
   --color-umber: #2B2420;
   --color-transparent: transparent;
@@ -167,7 +167,7 @@ a { color: var(--violet); text-decoration-color: var(--violet); }
   .tick:checked { background: var(--green); border-color: var(--green); }
   .tick:checked::after { content: ""; width: 9px; height: 5px; border-left: 2px solid var(--sage); border-bottom: 2px solid var(--sage); transform: translateY(-1px) rotate(-45deg); }
 
-  /* Look here first: an ochre panel with ink text (7.7:1) and an ochre line. A missing answer, an outdated plan. */
+  /* Look here first: a sage-green panel with ink text (7.6:1) and a blue line. A missing answer, an outdated plan. */
   .notice { background: var(--sand); color: var(--ink); padding: 12px 16px; border-left: var(--heavy) solid var(--ochre); }
   .notice .btn--text { background: transparent; color: var(--ink); }
   .notice .btn--text:hover { background: var(--sand); color: var(--ink); border-color: var(--ink); }
@@ -175,7 +175,7 @@ a { color: var(--violet); text-decoration-color: var(--violet); }
 
 @layer components {
   /* A retro window (design/DESIGN.md §7): a 1.5px charcoal frame, a striped title bar with two small squares and a
-     centred label. The bar's stripes are paper and one accent: ochre for "Do this now" (look here first), charcoal
+     centred label. The bar's stripes are paper and one accent: sage green for "Do this now" (look here first), charcoal
      hairlines for the landing's painting. The stripes are flat colour bands, not a gradient. */
   .win { border: var(--line) solid var(--blue); background: var(--sage); }
   .win-bar { display: grid; grid-template-columns: 12px 1fr 12px; align-items: center; gap: 10px; min-height: 28px; padding: 0 10px;

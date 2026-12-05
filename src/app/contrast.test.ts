@@ -1,7 +1,7 @@
 // Colour and contrast rules (design/DESIGN.md §2), read from the tokens in styles.css and the class names in the app.
 // Field guide palette: bone paper (sage), warm charcoal for sentences (ink) and structure (blue), and three accents with
-// one job each: violet for your picks and links, the ochre fill (sand) and line (ochre) for "look here first", green
-// (verdigris) for done. Sentences reach 7:1 (WCAG AAA) on paper and on the ochre fill; anything interactive reaches 4.5:1.
+// one job each: violet for your picks and links, the sage-green fill (token sand) and blue line (token ochre) for "look here first", green
+// (verdigris) for done. Sentences reach 7:1 (WCAG AAA) on paper and on the "look here first" fill; anything interactive reaches 4.5:1.
 // Nothing is ever set under 15px.
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -15,7 +15,7 @@ const lum = (hex: string) => {
 };
 const ratio = (a: string, b: string) => { const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
 
-const PALETTE = { sage: "#E8E3D7", ink: "#34302C", blue: "#34302C", violet: "#545684", sand: "#E2C38A", ochre: "#96773D", green: "#356B61", umber: "#2B2420" };
+const PALETTE = { sage: "#E8E3D7", ink: "#34302C", blue: "#34302C", violet: "#545684", sand: "#B5CBB6", ochre: "#6882B2", green: "#356B61", umber: "#2B2420" };
 const AAA = 7, AA = 4.5;
 
 const files = (dir: string): string[] => readdirSync(dir).flatMap((f) => {
@@ -52,7 +52,7 @@ describe("colour (DESIGN.md §2)", () => {
     expect(ratio(token(fg), token(bg))).toBeGreaterThanOrEqual(AA);
   });
 
-  it("the ochre line and the done green stand apart from the paper as marks (3:1, non-text)", () => {
+  it("the look-here-first line (token ochre) and the done green stand apart from the paper as marks (3:1, non-text)", () => {
     expect(ratio(token("ochre"), token("sage"))).toBeGreaterThanOrEqual(3);
     expect(ratio(token("green"), token("sage"))).toBeGreaterThanOrEqual(3);
   });
