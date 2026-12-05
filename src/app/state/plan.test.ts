@@ -89,4 +89,19 @@ describe("draft map, not for me, finalize (engine 0.9.0)", () => {
     expect(n.finalized).toBe(true);
     expect(n.skipped).toEqual([]);
   });
+
+  // Audit 2026-12-05 (UI1/P03), ALGORITHM.md §4: "Undo is removing it from skippedGoals; the plan is then exactly what it
+  // was." Undo re-planned from the plan without the goal, whose slot other goals had taken.
+  it("Undo after 'Not for me' or 'Mark as done' puts the plan back as it was", () => {
+    const camden: Answers = { ...emptyAnswers(), status: "college-student", school: "rutgers-camden", majorId: "economics", year: 4, semester: 1,
+      yearTerm: "4F", trackId: "commercial-banking-credit", horizon: "after-graduation", enrollment: "full-time", weeklyHours: 10, summer: "part",
+      experience: ["recommenders", "linkedin-strong", "thesis"], graduation: "year-later" } as Answers;
+    const cases: [Answers, string][] = [[{ ...cs, year: 2, semester: 1, yearTerm: "2F", weeklyHours: 10 } as Answers, "p-github-setup"], [camden, "p-writing-portfolio"]];
+    for (const [a, g] of cases) for (const fin of [false, true]) {
+      const s0 = fin ? finalize(createSaved(a, "2026-12-05"), "2026-12-05") : createSaved(a, "2026-12-05");
+      expect(placements(s0.plan)[g], `${g} is planned`).toBeDefined();
+      expect(placements(undoSkip(skipGoal(s0, g, "2026-12-05"), g, "2026-12-05").plan), `${a.school} ${g} skip+undo`).toEqual(placements(s0.plan));
+      expect(placements(undoDone(markDone(s0, g, "2026-12-05"), g, "2026-12-05").plan), `${a.school} ${g} done+undo`).toEqual(placements(s0.plan));
+    }
+  });
 });

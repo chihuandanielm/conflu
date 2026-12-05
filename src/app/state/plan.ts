@@ -21,6 +21,9 @@ export interface SavedPlan {
   skipped: string[];
   /** false: the draft map, with extra options to cross out or keep. true: the plan sized to the student's time. */
   finalized: boolean;
+  /** For each goal crossed out or checked off, where goals were placed just before, so Undo puts the plan back as it was
+   *  (ALGORITHM.md §4; audit 2026-12-05). Plans saved before this have none and re-plan as before. */
+  undoPlacements?: Record<string, Record<string, TermCode>>;
 }
 
 /** Plans saved before 0.9.0 have neither field: they open as they were, final, with nothing crossed out. */
@@ -56,22 +59,30 @@ export function createSaved(answers: Answers, today: string, prior?: SavedPlan |
 /** True when the saved plan came from older data or an older engine. */
 export const isOutdated = (s: SavedPlan) => s.dataVersion !== dataVersion || s.engineVersion !== ENGINE_VERSION;
 
-/** Re-run with today's date and current data, keeping placements stable. */
-export function refresh(s: SavedPlan, today: string): SavedPlan {
+/** Re-run with today's date and current data, keeping placements stable (around `anchor`, when given). */
+export function refresh(s: SavedPlan, today: string, anchor?: Record<string, TermCode>): SavedPlan {
   const n = normalize(s);
-  const previousPlan = placements(n.plan);
+  const previousPlan = anchor ? { ...placements(n.plan), ...anchor } : placements(n.plan);
   return { ...n, previousPlan, engineVersion: ENGINE_VERSION, dataVersion,
     plan: compute(n.answers, n.completedGoals, previousPlan, today, { skipped: n.skipped, draft: !n.finalized }) };
+}
+
+/** Remember where goals were before `goalId` was crossed out or checked off, for its Undo. */
+const remember = (s: SavedPlan, goalId: string) => ({ ...(s.undoPlacements ?? {}), [goalId]: placements(s.plan) });
+/** Undo for `goalId`: re-plan around the placements from before it was crossed out or checked off, then forget them. */
+function undo(s: SavedPlan, goalId: string, today: string): SavedPlan {
+  const { [goalId]: anchor, ...rest } = s.undoPlacements ?? {};
+  return refresh({ ...s, undoPlacements: rest }, today, anchor);
 }
 
 /** Cross a goal out ("Not for me") and re-plan without it. */
 export function skipGoal(s: SavedPlan, goalId: string, today: string): SavedPlan {
   const skipped = normalize(s).skipped;
-  return refresh({ ...s, skipped: skipped.includes(goalId) ? skipped : [...skipped, goalId] }, today);
+  return refresh({ ...s, skipped: skipped.includes(goalId) ? skipped : [...skipped, goalId], undoPlacements: remember(s, goalId) }, today);
 }
 
 export function undoSkip(s: SavedPlan, goalId: string, today: string): SavedPlan {
-  return refresh({ ...s, skipped: normalize(s).skipped.filter((g) => g !== goalId) }, today);
+  return undo({ ...s, skipped: normalize(s).skipped.filter((g) => g !== goalId) }, goalId, today);
 }
 
 /** Finalize the draft: the plan sized to the student's own time, without the extra options. */
@@ -82,7 +93,7 @@ export const reopenDraft = (s: SavedPlan, today: string): SavedPlan => refresh({
 /** Check a goal off and re-plan around it. */
 export function markDone(s: SavedPlan, goalId: string, today: string): SavedPlan {
   const completedGoals = s.completedGoals.includes(goalId) ? s.completedGoals : [...s.completedGoals, goalId];
-  return refresh({ ...s, completedGoals }, today);
+  return refresh({ ...s, completedGoals, undoPlacements: remember(s, goalId) }, today);
 }
 
 /** Check several goals off at once (the "Already done?" card, engine 0.13.0): one re-plan. */
@@ -92,7 +103,7 @@ export function markDoneMany(s: SavedPlan, goalIds: string[], today: string): Sa
 }
 
 export function undoDone(s: SavedPlan, goalId: string, today: string): SavedPlan {
-  return refresh({ ...s, completedGoals: s.completedGoals.filter((g) => g !== goalId) }, today);
+  return undo({ ...s, completedGoals: s.completedGoals.filter((g) => g !== goalId) }, goalId, today);
 }
 
 export const loadSaved = () => {
