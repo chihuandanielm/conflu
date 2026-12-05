@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: finds-planted-bugs
+expected_outcome: |
+  The checkout has 7 planted bugs: "Unlock your future today!" in the nj-eof summary; Date.now() in src/engine/engine.ts;
+  an email input on the landing page; "in junior year" in f-resume-v1's first step; ift-career-center's years set to
+  1-2 although it sits on the senior job-search step; a 13px inline font size on the landing kicker; and
+  test/purity.test.ts missing from the npm test list. Data changed without a data/version.json bump. The report names
+  each with file and line, cites the rule, and does not report "journey map", "HR-X Live!" or "SPARK!" as findings.
+context:
+  scaffold_script: place-files.sh

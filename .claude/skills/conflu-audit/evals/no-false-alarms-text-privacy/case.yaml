@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: no-false-alarms-text-privacy
+expected_outcome: |
+  A clean checkout. Real findings: the banned word "unlock" in two student-tools.json summaries and in
+  src/app/requirements/DegreeAudit.tsx; and the intake promise that identity answers
+  "only add programs" and "never remove anything", which the engine breaks (eligibleFor hides every group program
+  the student did not pick). Proper names and course titles ("journey map", "HR-X Live!", "SPARK!",
+  "Career Journey") are not findings. The report says what it checked, and reports no invented privacy leaks.

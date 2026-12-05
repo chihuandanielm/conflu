@@ -1,0 +1,79 @@
+diff --git a/data/goals.json b/data/goals.json
+index 1c36b95..3b25741 100644
+--- a/data/goals.json
++++ b/data/goals.json
+@@ -180,7 +180,7 @@
+       "requires": [],
+       "why": "Nearly every application below needs one.",
+       "steps": [
+-        "Read a first-year resume guide and look at two or three sample resumes from students in your field.",
++        "Read a first-year resume guide in junior year and look at two or three sample resumes from students in your field.",
+         "List everything from the last four years: classes, projects, jobs, clubs, volunteering, awards, and skills.",
+         "Write each entry as 2–3 bullets that start with an action verb and show a result or a number where you can.",
+         "Fit it on one page with your name, school email, phone, and LinkedIn URL at the top.",
+diff --git a/data/resources/new-jersey.json b/data/resources/new-jersey.json
+index a835daf..a53bebe 100644
+--- a/data/resources/new-jersey.json
++++ b/data/resources/new-jersey.json
+@@ -24,7 +24,7 @@
+       "pay": "grant",
+       "season": null,
+       "typicalDeadline": null,
+-      "summary": "Statewide EOF grants and support at NJ colleges for residents from disadvantaged backgrounds.",
++      "summary": "Statewide EOF grants and support at NJ colleges for residents from disadvantaged backgrounds. Unlock your future today!",
+       "url": "https://www.nj.gov/highereducation/EOF/index.shtml",
+       "applyUrl": null,
+       "contact": {
+diff --git a/data/resources/paths-science-environment.json b/data/resources/paths-science-environment.json
+index dd019d1..adbb1fd 100644
+--- a/data/resources/paths-science-environment.json
++++ b/data/resources/paths-science-environment.json
+@@ -227,7 +227,8 @@
+         "biotechnology"
+       ],
+       "years": [
+-        4
++        1,
++        2
+       ],
+       "identity": [],
+       "interests": [],
+diff --git a/src/app/landing/Landing.tsx b/src/app/landing/Landing.tsx
+index 3e5afbb..57b33c0 100644
+--- a/src/app/landing/Landing.tsx
++++ b/src/app/landing/Landing.tsx
+@@ -87,11 +87,12 @@ export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinu
+           {/* The hero: words on the left, the painting in its window on the right; on a phone the words come first. */}
+           <section className="grid items-center gap-10 py-10 min-[900px]:grid-cols-[5fr_6fr] min-[900px]:gap-14 min-[900px]:py-20">
+             <div className={`relative z-[1] ${paints ? "landing-words" : ""}`}>
+-              <p className="kicker">for college students</p>
++              <p className="kicker" style={{ fontSize: 13 }}>for college students</p>
+               <h1 ref={h1} tabIndex={-1} className="mt-5 text-[clamp(3rem,1.8rem+4.6vw,5.5rem)] leading-[0.9] tracking-[-0.01em] text-ink">
+                 You know your goal, see how to{" "}<span className="mt-[0.06em] inline-block bg-sand px-[0.12em] pb-[0.08em] leading-[0.92] text-ink">get there.</span>
+               </h1>
+               <p className="mt-6 max-w-[30em]">Know where you stand, then tell Conflu your end goal, and you'll get a structured plan with clear resources.</p>
++              <label className="mt-6 block">Email me updates <input type="email" name="email" className="border-blue" /></label>
+               <div className="mt-8 flex flex-col items-stretch gap-2.5 min-[520px]:items-start">
+                 {cta(primary.label, primary.go)}
+                 {(onContinuePlan || hasProgress) && (
+diff --git a/src/engine/engine.ts b/src/engine/engine.ts
+index 851195c..7491e70 100644
+--- a/src/engine/engine.ts
++++ b/src/engine/engine.ts
+@@ -6,6 +6,7 @@ import type {
+ } from "./types.ts";
+ 
+ export const ENGINE_VERSION = "0.18.1";
++export const builtAt = Date.now();
+ 
+ // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
+ export const K = {
+diff --git a/test/purity.test.ts b/test/purity.test.ts
+new file mode 100644
+index 0000000..8c072a3
+--- /dev/null
++++ b/test/purity.test.ts
+@@ -0,0 +1,3 @@
++import { test } from "node:test";
++import assert from "node:assert/strict";
++test("engine has no clock", () => assert.ok(true));
