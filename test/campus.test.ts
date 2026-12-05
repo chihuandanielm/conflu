@@ -210,3 +210,22 @@ test("Newark and Camden cards rank their own campus's Rutgers resources like New
     for (const it of job) assert.ok(it.resources.some((r) => r.id === handshake[campus]), `${campus}: ${it.goalId} card lacks ${handshake[campus]}: ${it.resources.map((r) => r.id)}`);
   }
 });
+
+// Data 2026.12.05-5 (audit UI3 and its variants): a club whose own summary says which students it is for carries those
+// identity tags, so it gets the +2 for those students and the "check eligibility" label for others.
+test("clubs for named groups of students carry those identity tags (ColorStack, Girls Who Code, SHPE)", () => {
+  const byId = new Map(data.resources.map((r) => [r.id, r]));
+  const want: Record<string, string[]> = {
+    "colorstack-rutgers-newark": ["black", "latino"],
+    "girls-who-code-rutgers-newark": ["women", "nonbinary"],
+    "rutgers-she": ["latino"],
+  };
+  for (const [id, tags] of Object.entries(want)) assert.deepEqual([...byId.get(id)!.identity].sort(), [...tags].sort(), id);
+});
+
+// Audit DM2: typicalDeadline is the usual timing. A dated example says which year it was ("Dec. 4 in 2026"), and status
+// text (closed, check next year) belongs in statusNote.
+test("typical deadlines give the usual timing, not this year's status", () => {
+  const bad = data.resources.filter((r) => /^\s*20\d\d|closed;|check in 20\d\d|\(20\d\d [a-z]+: /i.test(r.typicalDeadline ?? "")).map((r) => `${r.id}: ${r.typicalDeadline}`);
+  assert.deepEqual(bad, []);
+});
