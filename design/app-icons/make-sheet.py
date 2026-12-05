@@ -50,6 +50,14 @@ NOTES = {
  "b8-up-the-river": "The streams join one river that runs up into the sun; the fish leaps up it.",
  "b9-daylight": "Bone paper, a setting ochre half sun, charcoal streams.",
  "b10-one-colour": "One colour, for Android's themed icons.",
+ "c1-river-in-perspective": "A river narrowing to the horizon under the sun, a tributary joining from each side.",
+ "c1-from-above": "Seen from above: three streams join one wide river, the fish leaps out where they meet.",
+ "c2-merging-waves": "Three wave lines come in at different heights and become one.",
+ "c3-reflection": "A half sun on the horizon, its reflection broken on the water, currents sweeping in.",
+ "c4-the-splash": "Streams meet in a pool of ripples; the fish leaps out of it toward the sun.",
+ "c5-mono-water": "The river and tributaries set in ~, like the landing painting.",
+ "c6-daylight-waves": "The merging waves on bone paper, in charcoal and violet.",
+ "c7-big-leap": "No sun: a big ochre fish arcs out of a pool where two currents meet.",
 }
 SQUIRCLE = "M512 0C846 0 1024 0 1024 512 1024 1024 846 1024 512 1024 178 1024 0 1024 0 512 0 0 178 0 512 0Z"
 cards = []

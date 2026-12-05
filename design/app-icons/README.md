@@ -20,3 +20,7 @@ None of these is wired into the site yet; `public/favicon.svg` is still the old 
 ## Quieter variations on 18b, "confluence below"
 
 - `sheet-18b.html`, `svg-18b/`: ten variations (b1 to b10), made with `make-icons-18b.py` and `make-sheet.py svg-18b sheet-18b.html "Confluence below: 10 quieter variations"`.
+
+## Leaping fish, water that reads as water
+
+- `sheet-18c.html`, `svg-18c/`: seven variations (c1 to c7) that keep the leaping fish and draw the confluence as water (waves, ripples, a reflection, `~`) instead of thin lines, which read as a tripod. Made with `make-icons-18c.py` and `make-sheet.py svg-18c sheet-18c.html "Leaping fish, water that reads as water"`.
