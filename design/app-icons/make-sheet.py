@@ -93,6 +93,18 @@ NOTES = {
  "f10-river-at-night": "On umber: bone lines under the ochre sun.",
  "f11-river-and-splash": "The two together: the fish leaps from ripples where the streams join.",
  "f12-river-one-colour": "One colour, for Android's themed icons.",
+ "g1-as-it-was": "The splash as it was, for comparison.",
+ "g2-striped-sun": "B's banded sun behind the splash.",
+ "g3-no-sun": "No sun: a bigger ochre fish leaps straight out of the splash.",
+ "g4-half-sun": "The sun sets on a horizon behind the pool.",
+ "g5-goal-ring": "The sun becomes the site's goal ring; the fish leaps through it.",
+ "g6-crown-of-drops": "Water thrown up in a crown as the fish breaks the surface.",
+ "g7-curving-streams": "Each stream bends like a river instead of running straight.",
+ "g8-wider-ripples": "More rings, thinner streams: the pool carries more of the icon.",
+ "g9-mono-ripples": "The pool's ripples set as ~, like the landing painting.",
+ "g10-steep-leap": "The fish rises almost straight up, a trail of drops behind it.",
+ "g11-violet-sun": "Colours swapped: a violet sun and an ochre fish.",
+ "g12-in-the-window": "The splash inside the landing's retro window.",
 }
 SQUIRCLE = "M512 0C846 0 1024 0 1024 512 1024 1024 846 1024 512 1024 178 1024 0 1024 0 512 0 0 178 0 512 0Z"
 cards = []

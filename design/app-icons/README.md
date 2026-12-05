@@ -38,3 +38,7 @@ None of these is wired into the site yet; `public/favicon.svg` is still the old 
 
 - `sheet-18f.html`, `svg-18f/`: twelve mockups (f1 to f12) on the first versions of the splash (three streams rising to the pool) and the daylight river (the first ruled-line river), the ones the owner picked. Made with `make-icons-18f.py` and `make-sheet.py svg-18f sheet-18f.html "The splash and the daylight river, as first drawn: 12 mockups"`.
 - The e set (`svg-18e/`) was built on the later redraws by mistake; it's kept for reference.
+
+## The splash: 12 more variations
+
+- `sheet-18g.html`, `svg-18g/`: twelve more takes on the first splash (g1 to g12). Made with `make-icons-18g.py` and `make-sheet.py svg-18g sheet-18g.html "The splash: 12 more variations"`.
