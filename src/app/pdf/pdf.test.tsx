@@ -70,7 +70,9 @@ describe("PDF", () => {
     expect(tailoredResources(plan, ai).some((t) => t.resource.id === "rutgers-ai-club"), "this plan lists the club").toBe(true);
     if (!hasPdftotext) return;
     const all = text(buf).replace(/\s+/g, " ");
-    expect(all.split("This link failed when last").length - 1).toBe(1);
+    // Every box for a broken link carries the note: the one the test marks, plus any the live link check marked.
+    const brokenNow = tailoredResources(plan, ai).filter((t) => t.resource.id === "rutgers-ai-club" || t.resource.verification.state === "broken").length;
+    expect(all.split("This link failed when last").length - 1).toBe(brokenNow);
     // Audit D3: the semesters' step lines name the same resource with a short mark, not as a working link.
     expect(plan.terms.slice(0, 2).some((t) => t.items.some((i) => i.resources.slice(0, 3).some((r) => r.id === "rutgers-ai-club"))), "a step line names the club").toBe(true);
     expect(all).toMatch(/Rutgers Artificial Intelligence Club \(RUAI\) \(link failed\)/);

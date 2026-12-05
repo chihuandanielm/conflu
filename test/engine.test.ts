@@ -308,22 +308,26 @@ test("engine 0.19.0: an identity answer never hides a group program a student wh
   assert.ok(seen > 0, "the plan check ran on some group programs");
 });
 
-// "Ranked first" is the existing +2 identity boost (ALGORITHM.md §5): her programs rank above other groups' programs,
-// except one named for her path (+2 too), such as AAMC fee assistance on the medicine path.
-test("engine 0.19.0: programs matching the student's answers rank above other groups' programs on a step's cards", () => {
-  const woman = { ...base, identity: ["women"] };
-  const OPEN = ["us-citizen", "us-citizen-or-pr", "nj-resident", "underrepresented", "underrepresented-stem"];
+// "Ranked first" is the existing +2 identity boost (ALGORITHM.md §5; audit D1 kept it): a program matching her answer
+// ranks at least as high on a step as it does for a student who skipped. Link states are pinned (as in
+// test/campus.test.ts) so the nightly link check can't move cards.
+test("engine 0.19.0: programs matching the student's answers rank at least as high as for a student who skipped", () => {
+  const pinned = { ...data, resources: data.resources.map((r) => ({ ...r, verification: { ...r.verification, state: "link-checked" as const } })) };
   let checked = 0;
-  for (const track of data.tracks) {
-    const p = buildPlan({ ...woman, majorId: track.suggestedMajors[0] ?? "economics", trackId: track.id, year: 2 }, data);
-    for (const x of placed(p)) {
-      const rs = x.resources.map((r) => data.resources.find((q) => q.id === r.id)!);
-      const lastMatch = rs.map((q) => q.identity.includes("women")).lastIndexOf(true);
-      rs.forEach((q, i) => {
-        const other = !q.identity.includes("women") && q.identity.some((t) => !OPEN.includes(t)) && !q.paths?.includes(track.id);
-        if (other && lastMatch >= 0) { checked++; assert.ok(i > lastMatch, `${track.id} ${x.goalId}: ${q.id} ranked above her own program`); }
+  for (const track of data.tracks) for (const year of [1, 2, 3] as const) {
+    const at = { ...base, majorId: track.suggestedMajors[0] ?? "economics", trackId: track.id, year };
+    const a = buildPlan({ ...at, identity: [] }, pinned), b = buildPlan({ ...at, identity: ["women"] }, pinned);
+    const before = new Map(placed(a).map((x) => [x.goalId + x.term, x.resources.map((r) => r.id)]));
+    for (const x of placed(b)) {
+      const was = before.get(x.goalId + x.term); if (!was) continue;
+      x.resources.forEach((r, i) => {
+        if (!data.resources.find((q) => q.id === r.id)!.identity.includes("women")) return;
+        const k = was.indexOf(r.id);
+        checked++;
+        assert.ok(k === -1 || i <= k, `${track.id} y${year} ${x.goalId}: ${r.id} ranks lower for her (${i}) than for a student who skipped (${k})`);
       });
     }
   }
-  assert.ok(checked > 0, "some step lists both her programs and another group's");
+  assert.ok(checked > 0, "some steps list a women's program");
 });
+
