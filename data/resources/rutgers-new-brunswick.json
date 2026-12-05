@@ -2201,10 +2201,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-05",
-        "httpStatus": 405,
-        "note": "Site refused the automated check (HTTP 405); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -2922,7 +2921,9 @@
         3,
         4
       ],
-      "identity": ["latino"],
+      "identity": [
+        "latino"
+      ],
       "interests": [],
       "pay": null,
       "season": null,

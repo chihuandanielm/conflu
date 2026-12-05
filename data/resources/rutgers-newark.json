@@ -1962,7 +1962,10 @@
         3,
         4
       ],
-      "identity": ["black", "latino"],
+      "identity": [
+        "black",
+        "latino"
+      ],
       "interests": [
         "technology"
       ],
@@ -2004,7 +2007,10 @@
         3,
         4
       ],
-      "identity": ["women", "nonbinary"],
+      "identity": [
+        "women",
+        "nonbinary"
+      ],
       "interests": [
         "technology"
       ],
