@@ -1,0 +1,13 @@
+# App icon candidates
+
+Twenty candidate app icons for Conflu, drawn from the site's own pictures: the logo's fish and line, the
+progress gauge's `><>`, the confluence of streams, the landing painting, the retro window, drafting corners,
+the shore and the How it works spine. Colours are the design tokens only (and the painting's tones, on umber only).
+
+- `sheet.html`: the contact sheet. Each icon through the iOS and Android masks and at Windows 48, 32 and 16 px.
+- `svg/`: the 1024 x 1024 masters.
+- `SIZES.md`: what each platform asks for, and how to wire the chosen one into the site.
+- `make-icons.py`, `make-sheet.py`: regenerate the masters and the sheet (`pip install fonttools brotli`, `npm ci` first).
+- `export.mjs`: `node design/app-icons/export.mjs <name>` renders one master to every size, plus `favicon.ico`.
+
+None of these is wired into the site yet; `public/favicon.svg` is still the old blue icon.

@@ -1,0 +1,85 @@
+"""Builds sheet.html: every icon through each platform's mask and at its smallest real sizes. Run after make-icons.py."""
+import os, base64, re
+ROOT = os.path.dirname(os.path.abspath(__file__))
+names = sorted(f[:-4] for f in os.listdir(os.path.join(ROOT, "svg")) if f.endswith(".svg"))
+FONT = lambda p: "data:font/woff2;base64," + base64.b64encode(open(os.path.join(ROOT, "../../node_modules/@fontsource", p), "rb").read()).decode()
+NOTES = {
+ "01-fish-on-the-line": "The logo, distilled: the fish on its line, dots, the goal's ring.",
+ "02-three-streams": "Three streams join one river that runs to the goal.",
+ "03-ascii-fish": "The progress gauge's fish in mono, over water.",
+ "04-the-painting": "The landing painting as a tiny ASCII landscape.",
+ "05-retro-window": "The retro window, with the sun, river and fish inside.",
+ "06-dots-on-lines": "Stereolab dots on lines: semesters, you, the goal.",
+ "07-ochre-c": "A bold c on the look-here-first ochre, the goal in its mouth.",
+ "08-striped-fish": "The fish cut from parallel water lines.",
+ "09-vanishing-river": "The river runs to a low sun, flat shapes.",
+ "10-drafting-corners": "Drafting corners frame the fish.",
+ "11-gauge-at-night": "Rows of mono water on umber, the fish swimming through.",
+ "12-the-shore": "The map in small: tributaries join at each dotted semester.",
+ "13-ring-and-dot": "You on the line, the goal at its end. Built for 16px.",
+ "14-three-fish": "Three fish converge on one point.",
+ "15-halftone-fish": "The fish in halftone dots on umber.",
+ "16-striped-arch": "The striped n arch: a bridge over the river.",
+ "17-the-spine": "The How it works spine: steps, then the ring.",
+ "18-leap-over-the-sun": "The fish leaps across a sliced ochre sun.",
+ "19-glyph-river": "The eight kinds of goal narrowing into the goal.",
+ "20-bloom": "A line-drawn fish over two watercolour petals.",
+}
+SQUIRCLE = "M512 0C846 0 1024 0 1024 512 1024 1024 846 1024 512 1024 178 1024 0 1024 0 512 0 0 178 0 512 0Z"
+cards = []
+for n in names:
+    svg = open(os.path.join(ROOT, "svg", n + ".svg")).read()
+    uri = "data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode()
+    num, title = n[:2], n[3:].replace("-", " ")
+    cards.append(f'''<article>
+  <h2><span class="num">{num}</span> {title}</h2>
+  <p>{NOTES.get(n, "")}</p>
+  <div class="row">
+    <figure><img class="ios" src="{uri}" alt="" width="120" height="120"><figcaption>iOS</figcaption></figure>
+    <figure><span class="android"><img src="{uri}" alt=""></span><figcaption>Android</figcaption></figure>
+    <figure class="small"><img src="{uri}" alt="" width="48" height="48"><img src="{uri}" alt="" width="32" height="32"><img src="{uri}" alt="" width="16" height="16"><figcaption>Windows 48 32 16</figcaption></figure>
+  </div>
+  <a class="file" href="svg/{n}.svg">svg/{n}.svg</a>
+</article>''')
+html = f'''<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conflu app icons: 20 candidates</title>
+<style>
+@font-face{{font-family:"Barlow Semi Condensed";font-weight:700;src:url({FONT("barlow-semi-condensed/files/barlow-semi-condensed-latin-700-normal.woff2")}) format("woff2")}}
+@font-face{{font-family:Quantico;src:url({FONT("quantico/files/quantico-latin-400-normal.woff2")}) format("woff2")}}
+@font-face{{font-family:"IBM Plex Mono";src:url({FONT("ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2")}) format("woff2")}}
+:root{{--paper:#E8E3D7;--ink:#34302C;--violet:#545684}}
+*{{box-sizing:border-box}}
+body{{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 Quantico,sans-serif}}
+main{{max-width:1160px;margin:0 auto;padding:40px 24px 96px}}
+h1{{font:700 clamp(28px,4vw,40px)/1.1 "Barlow Semi Condensed",sans-serif;margin:0 0 8px}}
+.lede{{max-width:62ch;margin:0 0 8px}}
+.mono,.num,.file,figcaption{{font-family:"IBM Plex Mono",monospace;font-size:15px}}
+.top{{border-bottom:1.5px solid var(--ink);padding-bottom:24px;margin-bottom:24px}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 40px}}
+article{{border-top:3px solid var(--ink);padding:16px 0 40px}}
+h2{{font:700 22px/1.2 "Barlow Semi Condensed",sans-serif;margin:0 0 4px}}
+.num{{font-weight:400;margin-right:6px}}
+article p{{font-size:15px;margin:0 0 16px;min-height:3em}}
+.row{{display:flex;gap:24px;align-items:flex-end;flex-wrap:wrap}}
+figure{{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px}}
+.ios{{clip-path:path("M60 0C99 0 120 0 120 60 120 120 99 120 60 120 21 120 0 120 0 60 0 0 21 0 60 0Z")}}
+.android{{width:120px;height:120px;border-radius:50%;overflow:hidden;display:block}}
+.android img{{width:180px;height:180px;margin:-30px;display:block}}
+.small{{flex-direction:row;align-items:flex-end;flex-wrap:wrap;width:160px;gap:12px}}
+.small figcaption{{width:100%;text-align:center}}
+.small img{{image-rendering:auto}}
+.file{{display:inline-block;margin-top:16px;color:var(--violet)}}
+@media (max-width:420px){{.grid{{grid-template-columns:1fr}}}}
+</style></head><body><main>
+<header class="top">
+<h1>Conflu app icons: 20 candidates</h1>
+<p class="lede">Each icon is one 1024 x 1024 master. iOS rounds the corners itself, Android crops to the centre two-thirds and masks it (a circle here), and Windows and Linux show the square as drawn. The small sizes are real: what you see at 16 is what a browser tab gets.</p>
+<p class="mono">bone #E8E3D7 · charcoal #34302C · violet #545684 · ochre #E2C38A / #96773D · verdigris #356B61 · umber #2B2420</p>
+</header>
+<div class="grid">
+{"".join(cards)}
+</div></main></body></html>
+'''
+open(os.path.join(ROOT, "sheet.html"), "w").write(html)
+print("sheet.html", len(html) // 1024, "KB")
