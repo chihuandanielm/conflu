@@ -118,3 +118,20 @@ test("a senior applying this cycle after their path's usual start still gets the
   const p = plan({ trackId: "physician-assistant", majorId: "biological-sciences", year: 4, semester: 1, today: "2026-10-01", gradApps: "this-cycle" });
   assert.ok(placed(p, "a-personal-statement").length, "the personal statement is still planned");
 });
+
+// Engine 0.20.0 (audit 2026-12-05, P04): two rounds of one yearly goal never share a term. A late round (year 1's
+// scholarships) and the current one were placed together, showing the same card twice in one semester.
+test("one yearly goal never shows twice in the same semester", () => {
+  const dup = (p: Plan) => p.terms.flatMap((t) => { const b = t.items.map((i) => i.goalId.split("@")[0]); return b.filter((x, k) => b.indexOf(x) !== k).map((x) => `${t.code} ${x}`); });
+  const cases: PlanInput[] = [
+    // The audit's repro: a Newark physics student on the HR path, year 1 spring, planning in June.
+    { status: "college-student", school: "rutgers-newark", majorId: "physics", year: 1, semester: 2, trackId: "human-resources", horizon: "graduation",
+      weeklyHours: 20, summer: "part", today: "2027-06-20", experience: ["resume", "research", "internship-any", "pack-competition"] } as PlanInput,
+    { status: "college-student", school: "rutgers-nb", majorId: "packaging-engineering", year: 1, semester: 2, trackId: "pharma-industry", horizon: "graduation",
+      weeklyHours: 10, summer: "full", today: "2027-03-15", experience: ["resume"] } as PlanInput,
+  ];
+  for (const t of data.tracks) for (const year of [1, 2, 3] as const) for (const today of ["2026-10-01", "2027-03-15", "2027-06-20"])
+    cases.push({ status: "college-student", school: "rutgers-nb", majorId: t.suggestedMajors[0] ?? "economics", year, trackId: t.id, horizon: "graduation",
+      weeklyHours: 20, summer: "part", today, experience: ["resume", "internship-any"] } as PlanInput);
+  for (const c of cases) assert.deepEqual(dup(buildPlan(c, data)), [], `${c.school} ${c.majorId} ${c.trackId} y${c.year} ${c.today}`);
+});

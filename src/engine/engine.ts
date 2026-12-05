@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.19.0";
+export const ENGINE_VERSION = "0.20.0";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -516,7 +516,9 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     for (const phase of [1, 2]) {
     const tried = new Set<string>();
     for (;;) {
-    const batch = [...nodes.values()].filter((n) => !n.extra && n.completeAt === null && !termItems.has(n.key) && !tried.has(n.key) && sameTermReady(n, t) && urgency(n, t) > 0
+    // Engine 0.20.0: one round of a yearly goal per term; another round waits (the same card twice read as a mistake).
+    const otherRoundHere = (n: Node) => (placements.get(t) ?? []).some((x) => x.goalId !== n.key && x.goalId.split("@")[0] === n.baseId);
+    const batch = [...nodes.values()].filter((n) => !n.extra && n.completeAt === null && !termItems.has(n.key) && !tried.has(n.key) && !otherRoundHere(n) && sameTermReady(n, t) && urgency(n, t) > 0
       && !(n.mode === "block" && n.placedAt.length > 0) && !(n.mode === "integrated" && n.placedAt.length > 0)
       && (phase === 2 || tier(n) < 3));
     if (!batch.length) break;
@@ -767,7 +769,9 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
       .filter((r) => r.years.includes(year) || yearOfIdx(t) > 4)
       .filter((r) => availableAt(r, input))
       .filter((r) => eligibleFor(r, identity, input))
-      .map((r) => ({ r, s: (r.scope === "rutgers" && (input.school ?? "rutgers-nb") === "rutgers-nb" ? 3 : 0) + (r.scope === "new_jersey" && input.location === "nj" ? 2 : 0)
+      // Engine 0.20.0: +3 for a Rutgers resource at every campus (it was New Brunswick only); availableAt above has
+      // already dropped other campuses' resources, so this always means the student's own campus.
+      .map((r) => ({ r, s: (r.scope === "rutgers" ? 3 : 0) + (r.scope === "new_jersey" && input.location === "nj" ? 2 : 0)
         + (r.scope === "national" ? 1 : 0) + (r.status === "active" ? 1 : 0) + (VERIFIED.has(r.verification.state) ? 0.5 : 0)
         + (r.identity.some((x) => identity.has(x)) ? 2 : 0) + (r.paths ? 2 : r.majors.includes("all") || r.majors.includes(input.majorId) ? 0 : -0.25) }))
       .sort((a, b) => b.s - a.s || a.r.id.localeCompare(b.r.id)).slice(0, 4)

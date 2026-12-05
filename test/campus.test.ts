@@ -197,3 +197,16 @@ test("Phase 2 majors: 52 new majors on the campuses whose catalogs list them, ea
   assert.ok(majors.find((x) => x.id === "social-work")!.offeredAt.newark, "social-work at newark");
   assert.ok(reqs.some((r) => r.majorId === "social-work" && r.campus === "newark"));
 });
+
+// Engine 0.20.0 (audit 2026-12-05, HE1): the +3 for a Rutgers resource applies at every campus, as ALGORITHM.md §5 and
+// docs/CAMPUS_EXPANSION.md say ("+3 ... now always means your campus"). It was New Brunswick only, so Newark and Camden
+// job-search and internship cards dropped the campus Handshake for national sites.
+test("Newark and Camden cards rank their own campus's Rutgers resources like New Brunswick's (Handshake on the job search)", () => {
+  const handshake = { nb: "rutgers-handshake", newark: "rutgers-newark-handshake", camden: "rutgers-camden-handshake" } as const;
+  for (const campus of ["nb", "newark", "camden"] as const) {
+    const p = buildPlan({ ...base, year: 4, school: SCHOOL[campus] }, data);
+    const job = p.terms.flatMap((t) => t.items).filter((i) => i.goalId.split("@")[0] === "ap-fulltime");
+    assert.ok(job.length, `${campus}: the job search is planned`);
+    for (const it of job) assert.ok(it.resources.some((r) => r.id === handshake[campus]), `${campus}: ${it.goalId} card lacks ${handshake[campus]}: ${it.resources.map((r) => r.id)}`);
+  }
+});
