@@ -28,3 +28,8 @@ None of these is wired into the site yet; `public/favicon.svg` is still the old 
 ## Mono water and the big leap
 
 - `sheet-18d.html`, `svg-18d/`: eleven mockups (d1 to d11) built on c5 (mono water) and c7 (big leap). Made with `make-icons-18d.py` and `make-sheet.py svg-18d sheet-18d.html "Mono water and the big leap: 11 mockups"`.
+
+## The splash and the daylight river
+
+- `sheet-18e.html`, `svg-18e/`: twelve mockups (e1 to e12) on the splash (18c's c4) and the daylight river (the ruled-line river first drawn in 18c, rebuilt here). Made with `make-icons-18e.py` and `make-sheet.py svg-18e sheet-18e.html "The splash and the daylight river: 12 mockups"`.
+- The d set (`svg-18d/`) came from a mix-up over which two icons were meant; it's kept for reference.

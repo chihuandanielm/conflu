@@ -69,6 +69,18 @@ NOTES = {
  "d9-mono-water-daylight": "c5 on bone paper: charcoal ~, violet tributaries, the ochre sun.",
  "d10-ascii-fish-leaps": "The progress bar's ><> leaps over the sun and the ~ water.",
  "d11-big-leap-one-colour": "The big leap in one colour, for Android's themed icons.",
+ "e1-splash-as-it-was": "The splash as it was, for comparison.",
+ "e2-splash-daylight": "The splash on bone paper, its water in ruled charcoal lines.",
+ "e3-splash-ruled-water": "The splash at night with ruled water, a cross with the daylight river.",
+ "e4-splash-big-fish": "A bigger fish carries the icon; the sun steps back.",
+ "e5-splash-with-drops": "Drops fall from the fish back to the pool.",
+ "e6-daylight-river": "The daylight river, rebuilt as you saw it.",
+ "e7-flatter-streams": "The side streams come in wide from the edges, so it reads as water, not branches.",
+ "e8-violet-water": "The ruled water in violet, the fish in charcoal.",
+ "e9-river-and-splash": "The two together: the fish leaps out of the river where the streams meet.",
+ "e10-river-at-night": "The daylight river on umber, in bone lines under the ochre sun.",
+ "e11-wider-lines": "Fewer, thicker rules so the water still shows at 32 px.",
+ "e12-one-colour": "One colour, for Android's themed icons.",
 }
 SQUIRCLE = "M512 0C846 0 1024 0 1024 512 1024 1024 846 1024 512 1024 178 1024 0 1024 0 512 0 0 178 0 512 0Z"
 cards = []
