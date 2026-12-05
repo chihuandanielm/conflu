@@ -29,12 +29,13 @@ main path, a broken link on a main step. **low** = style rules, docs, hygiene.
 - Anything a check already reports as passing, unless you show the check is wrong (and how).
 - Pre-existing behaviour the docs call intended (ALGORITHM.md "intended", the lead-time audit's allow lists).
 - Style preferences that no rule in `rules.md` states.
-- Proper names, course titles and quotes from official pages (e.g. a conference called "HR-X Live!", a Rutgers course
-  titled "Career Journey", the UX term "journey map").
+- Proper names, product names, course titles and quotes from official pages (e.g. a conference called "HR-X Live!",
+  a Rutgers course titled "Career Journey", the UX term "journey map", Qualtrics' "Platform Essentials journey").
+- The PDF's point sizes (the 15px floor is for the screen), and the window bars' lowercase mono labels (DESIGN.md §7).
 - Test files, scripts and fixtures, unless they make a check pass when it shouldn't.
 - Speculation. If you can't show it, it is `needs-verification`, with the one thing that would settle it.
 
-## Verifier prompt (one fresh agent per finding, or per small batch of the same kind)
+## Verifier prompt (fresh agents; findings of one kind batched, up to about 10 per agent)
 
 Give it only the finding objects, not your reasoning. Tools: Read, Grep, Glob, Bash (read-only commands).
 

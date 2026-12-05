@@ -28,7 +28,8 @@ Copy this checklist into your task list and tick it off.
 2. **Run the gates.** `bash .claude/skills/conflu-audit/scripts/gates.sh <audit>/gates fast`. Read `summary.tsv`.
    A non-zero exit is a finding (confidence confirmed, source `gates`); read the log tail for the cause. `timing` and
    `scan` exit 0: read their output. Start `full` mode in the background now if the scope includes the UI or a
-   release; it takes 40 minutes to 2 hours because of the lead-time audit.
+   release; it takes 40 minutes to 2 hours because of the lead-time audit, and its e2e step uses `dist/` and port
+   4321, so nothing else may use them while it runs.
 3. **Turn scan output into candidates.** Each `scan.mjs` hit (S1–S9) becomes a candidate with the rule quoted from
    references/rules.md. Drop the ones the "Do not report" list in references/verify.md covers, and say how many you
    dropped and why.
@@ -37,29 +38,32 @@ Copy this checklist into your task list and tick it off.
    - **engine and data**: invariants in docs/ALGORITHM.md that no test states; variants of the bug classes; data
      that validates but is wrong for students (a Rutgers resource listing a campus it isn't at, a year range that
      can't use it, a goal window that can't be met).
-   - **UI and accessibility**: drive the built site with Playwright (`npm run build`, then `npm run serve` or the
-     e2e server) at 360, 768 and 1280px, with reduced motion on and off: keyboard order, visible focus, target sizes,
-     labels, overflow, the story's frozen screens. Screenshots go in the audit folder.
+   - **UI and accessibility**: build into the audit folder and serve on port 4400 (commands in references/checks.md,
+     "Looking at the site yourself"), then drive it with Playwright at 360, 768 and 1280px, reduced motion on and off:
+     keyboard order, visible focus, 48px targets, labels, overflow, on-screen text under 15px (including inline
+     styles), what leaves the page on every tab. Screenshots go in the audit folder.
    - **privacy, text and docs**: what leaves the page on every tab and the PDF (not only the e2e pages); inputs asking
      for personal details; banned words and time words in new text; counts in README and ALGORITHM.md against the code.
    Small scope: do the hunt yourself instead of spawning.
-5. **Verify.** Hand every candidate to fresh verifier agents (prompt in references/verify.md); batch by kind, about
-   10 per agent. They see the findings, not your reasoning. Keep CONFIRMED; move UNSURE to "Needs verification";
+5. **Verify.** Hand every candidate to fresh verifier agents (prompt in references/verify.md); batch findings of
+   one kind, up to about 10 per agent. They see the findings, not your reasoning. Keep CONFIRMED; move UNSURE to "Needs verification";
    drop REJECTED and count them in the report. If more than half of one hunter's findings are rejected, re-read that
    hunter's area yourself: it may have missed real ones too.
 6. **Variants.** For each confirmed finding, grep the repo for the same root cause once. New hits go through step 5.
 7. **Fix** (audit-and-fix mode only). For each confirmed finding, most severe first:
    - write a test that fails for the stated reason (run it and see the failure),
    - make the smallest change that turns it green,
-   - engine change: update docs/ALGORITHM.md and bump `ENGINE_VERSION` (and the string in `test/draft.test.ts`);
-     data change: bump `data/version.json`; planning change: compare the stored plans, explain, re-record,
+   - engine-math or `data/` change (CLAUDE.md): update docs/ALGORITHM.md and bump `ENGINE_VERSION` (and the
+     string in `test/draft.test.ts`, then re-record the stored plans, which any version bump requires) or
+     `data/version.json`; if plans change, compare first and say how many and why (references/checks.md),
    - after 3 failed attempts on one finding, stop and list it under "Needs a decision".
    A finding needs a design decision (a rule conflicts with another, or the fix changes what students are told) →
    don't fix; ask in the report.
 8. **Check the fixes.** A fresh agent with the fix-checker prompt (references/verify.md). Then run the gates again
    (`fast`, plus `test:ui` and `e2e` if UI files changed). `npm run validate` and `npm test` must pass before each
    commit (CLAUDE.md). Merge any "Update link check results" commit the branch picks up; don't force-push.
-9. **Report** (template below). Put the full report in the PR body when there is a PR, and the summary in chat.
+9. **Report** (template below). Put the full report in the PR body when there is a PR (open it with `gh api`;
+   `gh pr` fails here, see references/checks.md), and the summary in chat.
 
 ## Report template
 
@@ -92,8 +96,11 @@ Copy this checklist into your task list and tick it off.
 
 - A summary of a past session called "no month names in step text" a CLAUDE.md rule; it isn't in CLAUDE.md. Quote
   rules from the files, not from memory or briefs.
-- A pushed commit that skipped `npm test` turned main red (the link-check bot had changed a link state). Re-run the
-  gates after merging anything into the branch.
+- A pushed commit that skipped `npm test` turned main red: a merged link-check commit had changed a link state.
+  Re-run the gates after merging anything into the branch.
+- The skill's own first draft cited a focus-ring rule that DESIGN.md contradicts, and its scanner missed JSX text on
+  its own line. A cross-check by a fresh agent found both. Treat this skill's tables the same way: if a source file
+  says otherwise, the source wins; fix the table.
 - A check that iterates over a list can pass because the list is empty. When a check is green, make sure it ran on
   something.
 - Agents reported "done" for work that wasn't done. The diff and the re-run output are the evidence.
