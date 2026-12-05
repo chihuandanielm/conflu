@@ -81,7 +81,7 @@ Saved state lives only in the browser: `cpm.intake.v1` (answers in progress), `c
 
 ## The data
 
-- **1,108 resources** (392 of them named for the career paths they serve, every one added in phase 5 checked by search; including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
+- **1,106 resources** (392 of them named for the career paths they serve, every one added in phase 5 checked by search; including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
 - **154 career goals** and **65 career paths** in 8 areas (including Packaging Engineering) that the engine turns into a semester-by-semester roadmap. Any major can pick any path: from outside a path's usual majors, the plan adds bridge steps.
 
 ## Why JSON files
@@ -110,7 +110,7 @@ data/
     rutgers-newark.json                       63  Newark career, research, honors, clubs, EOF, McNair, TRIO, writing, aid
     rutgers-camden.json                       42  Camden career, research, honors, EOF, TRIO, Bridging the Gap, media
     new-jersey.json                           19  EOF, TAG, Garden State Guarantee, NJ employers
-    national-access.json                      73  identity, income, first-gen, disability, undocumented, transfer
+    national-access.json                      72  identity, income, first-gen, disability, undocumented, transfer
     national-fellowships-research-federal.json 28  Goldwater, Truman, REUs, NIH, Pathways, service corps
     majors-tech-engineering.json              20
     majors-health-life.json                   26
@@ -119,7 +119,7 @@ data/
     national-gender.json                       8  women in medicine, law, cybersecurity, science, supply chain, federal law enforcement; men in nursing; LGBTQ+ in tech
     guides.json                               69  how-to guides, tagged by year (MIT CAPD, LinkedIn Help, StudentAid.gov, AAMC, ETS, Purdue OWL, others)
     majors-packaging.json                      9  Rutgers packaging program, co-op, certificate; IoPP, PMMI, competitions
-    skills-tools-basics.json                  12  free certs, FAFSA, O*NET, job boards
+    skills-tools-basics.json                  11  free certs, FAFSA, O*NET, job boards
     careers-tech-engineering.json             16  AI, cloud, games, hardware, civil, chemical, aerospace
     careers-health.json                       20  PA, dentistry, vet, dietetics, genetic counseling, lab science, health admin
     careers-science-business.json             29  clinical research, food, environment, agriculture, actuarial, banking, sales, sports

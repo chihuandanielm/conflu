@@ -1798,45 +1798,6 @@
       "tags": []
     },
     {
-      "id": "mcnair-national",
-      "name": "McNair Scholars Program (national directory)",
-      "type": "federal_program",
-      "scope": "national",
-      "majors": [
-        "all"
-      ],
-      "years": [
-        2,
-        3
-      ],
-      "identity": [
-        "first-generation",
-        "low-income"
-      ],
-      "interests": [
-        "grad-school",
-        "research"
-      ],
-      "pay": null,
-      "season": null,
-      "typicalDeadline": null,
-      "summary": "Federal TRIO program at ~150+ colleges preparing first-generation, low-income students for doctoral study. Rutgers has one (see rutgers-mcnair).",
-      "url": "https://mcnairscholars.com",
-      "applyUrl": null,
-      "contact": {
-        "how": "Use the contact or apply page on the home site."
-      },
-      "status": "active",
-      "statusNote": "Funded for FY2026 after a proposed elimination, but some campus grants were cut and race-based criteria were removed.",
-      "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-04",
-        "httpStatus": null,
-        "note": "Site refused the automated check (CERT_HAS_EXPIRED); open it by hand."
-      },
-      "tags": []
-    },
-    {
       "id": "forage-red-bull-on-premise-sales",
       "name": "Red Bull On-Premise Sales Job Simulation (Forage)",
       "type": "program",
