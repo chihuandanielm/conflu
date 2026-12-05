@@ -11,3 +11,8 @@ the shore and the How it works spine. Colours are the design tokens only (and th
 - `export.mjs`: `node design/app-icons/export.mjs <name>` renders one master to every size, plus `favicon.ico`.
 
 None of these is wired into the site yet; `public/favicon.svg` is still the old blue icon.
+
+## Variations on 18, "leap over the sun"
+
+- `sheet-18.html`, `svg-18/`: twelve variations (a to l), made with `make-icons-18.py` and `make-sheet.py svg-18 sheet-18.html "Leap over the sun: 12 variations"`.
+- `export.mjs` takes these too, with the folder in the name: `node design/app-icons/export.mjs ../svg-18/b-confluence-below` (or copy the chosen one into `svg/`).
