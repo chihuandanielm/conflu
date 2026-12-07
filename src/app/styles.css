@@ -22,7 +22,7 @@
      sage    paper: bone, the ground of every page
      ink     sentences: body text, labels, facts (10.2:1 on bone, 7.6:1 on the sage-green fill)
      blue    structure: headings, rules, borders, buttons, tabs; the same warm charcoal as ink
-     violet  yours, or a way out: the answers you picked, links, a must-do dot (5.4:1 on bone, both ways)
+     violet  yours, or a way out: the answers you picked, links (5.4:1 on bone, both ways)
      sand    look here first: this semester's panel, the "Do this now" title bar, a missing answer (a sage-green fill, ink on it)
      ochre   its line: the bar beside a missing answer or a notice, the hours meter (blue, 3.0:1, never words)
      green   done: ticks, progress, done dots and labels (verdigris; bone on it 4.8:1)
@@ -139,7 +139,10 @@ a { color: var(--violet); text-decoration-color: var(--violet); }
   .btn--solid:hover { background: var(--sage); color: var(--blue); }
   .btn--text { border-color: transparent; padding: 0 8px; text-decoration: underline; text-underline-offset: 4px; }
   .btn--text:hover { background: var(--sage); color: var(--blue); border-color: var(--blue); }
+  /* 42px: only the results header's secondary buttons and a resource box's links (design/DESIGN.md §9, §7.4b). */
   .btn--small { min-height: 42px; padding: 0 16px; }
+  /* Full 48px height with the small button's narrower sides, for rows of buttons anywhere else. */
+  .btn--tight { padding: 0 16px; }
   .btn[disabled] { border-style: dashed; background: var(--sage); color: var(--blue); font-weight: 400; cursor: not-allowed; }
   /* On a solid blue block the roles swap. */
   /* On a solid block (a picked answer) a button keeps the block's colour, in paper-coloured text. */
@@ -159,7 +162,7 @@ a { color: var(--violet); text-decoration-color: var(--violet); }
 
   /* The mark beside a goal: an open ring, a solid dot for a must-do, a green dot once done. */
   .dot { flex: none; display: inline-block; width: 11px; height: 11px; border: var(--line) solid var(--blue); border-radius: 50%; background: var(--sage); }
-  .dot--must { background: var(--violet); border-color: var(--violet); }
+  .dot--must { background: var(--blue); border-color: var(--blue); }
   .dot--done { background: var(--green); border-color: var(--green); }
 
   /* A step to tick: an open square; ticked, it is done, so it turns green with a sage tick. */

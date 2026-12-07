@@ -197,3 +197,81 @@ test("Phase 2 majors: 52 new majors on the campuses whose catalogs list them, ea
   assert.ok(majors.find((x) => x.id === "social-work")!.offeredAt.newark, "social-work at newark");
   assert.ok(reqs.some((r) => r.majorId === "social-work" && r.campus === "newark"));
 });
+
+// Engine 0.20.0 (audit 2026-12-05, HE1): the +3 for a Rutgers resource applies at every campus, as ALGORITHM.md §5 and
+// docs/CAMPUS_EXPANSION.md say ("+3 ... now always means your campus"). It was New Brunswick only, so Newark and Camden
+// job-search and internship cards dropped the campus Handshake for national sites.
+test("Newark and Camden cards rank their own campus's Rutgers resources like New Brunswick's (Handshake on the job search)", () => {
+  const handshake = { nb: "rutgers-handshake", newark: "rutgers-newark-handshake", camden: "rutgers-camden-handshake" } as const;
+  for (const campus of ["nb", "newark", "camden"] as const) {
+    const p = buildPlan({ ...base, year: 4, school: SCHOOL[campus] }, data);
+    const job = p.terms.flatMap((t) => t.items).filter((i) => i.goalId.split("@")[0] === "ap-fulltime");
+    assert.ok(job.length, `${campus}: the job search is planned`);
+    for (const it of job) assert.ok(it.resources.some((r) => r.id === handshake[campus]), `${campus}: ${it.goalId} card lacks ${handshake[campus]}: ${it.resources.map((r) => r.id)}`);
+  }
+});
+
+// Data 2026.12.05-5 (audit UI3 and its variants): a club whose own summary says which students it is for carries those
+// identity tags, so it gets the +2 for those students and the "check eligibility" label for others.
+test("clubs for named groups of students carry those identity tags (ColorStack, Girls Who Code, SHPE)", () => {
+  const byId = new Map(data.resources.map((r) => [r.id, r]));
+  const want: Record<string, string[]> = {
+    "colorstack-rutgers-newark": ["black", "latino"],
+    "girls-who-code-rutgers-newark": ["women", "nonbinary"],
+    "rutgers-she": ["latino"],
+  };
+  for (const [id, tags] of Object.entries(want)) assert.deepEqual([...byId.get(id)!.identity].sort(), [...tags].sort(), id);
+});
+
+// Audit DM2: typicalDeadline is the usual timing. A dated example says which year it was ("Dec. 4 in 2026"), and status
+// text (closed, check next year) belongs in statusNote.
+test("typical deadlines give the usual timing, not this year's status", () => {
+  const bad = data.resources.filter((r) => /^\s*20\d\d|closed;|check in 20\d\d|\(20\d\d [a-z]+: /i.test((r as { typicalDeadline?: string | null }).typicalDeadline ?? "")).map((r) => `${r.id}: ${(r as { typicalDeadline?: string | null }).typicalDeadline}`);
+  assert.deepEqual(bad, []);
+});
+
+test("a goal lists no resource whose years keep it off every card for that goal (audit HE4)", () => {
+  // rankResources keeps a resource only in the years it lists, so one whose years fall outside every year the goal can
+  // be planned in is never shown. A lateOk goal can also run past its window to the end of year 4 (city-year shows on
+  // e-classroom-experience in year 4 that way). The owner removed spaa-pi-alpha-alpha, rpif and socra-ccrp; a sweep of
+  // 133,120 plans across all three campuses had never shown them.
+  const yr = (c: string) => (c.startsWith("G") ? 5 : +c[0]);
+  const out: string[] = [];
+  for (const g of data.goals) {
+    const e = yr(g.window.earliest), l = g.lateOk ? 4 : Math.max(e, Math.min(4, yr(g.window.latest)));
+    for (const id of g.resources) if (!res.get(id)!.years.map(Number).some((y) => y >= e && y <= l)) out.push(`${g.id}:${id}`);
+  }
+  assert.deepEqual(out, []);
+  for (const id of ["spaa-pi-alpha-alpha", "rpif", "socra-ccrp"]) assert.equal(res.has(id), false, `${id} is removed`);
+});
+
+test("advanced-standing-msw points to a national page, not one school's (audit DM5)", () => {
+  const r = res.get("advanced-standing-msw")!;
+  assert.equal(r.scope, "national");
+  assert.doesNotMatch(r.url, /rutgers\.edu/);
+  assert.match(r.url, /^https:\/\/www\.cswe\.org\//);
+});
+
+test("on \"Join 1–2 organizations\" the campus's club directory leads its ties (audit UI3; engine 0.21.0)", () => {
+  // Before 0.21.0 all-major clubs tied with the directory sorted by id, so a Newark Public Administration student's
+  // "Go to" line led with ColorStack and the Chorus instead of RaiderLink, the list of every club.
+  const DIR = { nb: "rutgers-getinvolved", newark: "rutgers-newark-raiderlink", camden: "rutgers-camden-involvement" } as const;
+  let checked = 0;
+  for (const campus of ["nb", "newark", "camden"] as const) {
+    for (const m of majors.filter((x) => x.offeredAt[campus])) {
+      const p = buildPlan({ ...base, majorId: m.id, trackId: "exploring", year: 1, today: "2026-09-15", school: SCHOOL[campus] }, data);
+      const it = p.terms.flatMap((t) => t.items).find((i) => i.goalId.split("@")[0] === "e-join-orgs");
+      if (!it) continue;
+      const ids = it.resources.map((r) => r.id);
+      const lead = ids.findIndex((id) => res.get(id)!.type === "directory");
+      assert.ok(lead !== -1, `${campus} ${m.id}: a directory is on the card (${ids.join(", ")})`);
+      // Only a resource that ranks above a general card for a stronger reason (a path's own, or one for the student's
+      // group) may come before it; no identity is given here, so only path resources.
+      for (const id of ids.slice(0, lead)) assert.ok(res.get(id)!.paths, `${campus} ${m.id}: ${id} comes before the directory`);
+      if (campus === "newark" && m.id === "public-administration") assert.equal(ids[0], DIR.newark);
+      checked++;
+    }
+  }
+  assert.ok(checked > 50, `checked ${checked} plans`);
+  assert.equal(ENGINE_VERSION, "0.21.0");
+});

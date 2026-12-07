@@ -51,7 +51,7 @@ function SiteCard({ s, cta }: { s: Site; cta: string }) {
         <Labels items={[...siteLabels(s), forWhom(s)]} />
         {s.note && <p className="notice">{s.note}</p>}
         <p className="mt-auto pt-2">
-          <Out href={s.url} className="btn btn--small inline-flex w-full items-center justify-between gap-4 min-[520px]:w-auto">
+          <Out href={s.url} className="btn btn--tight inline-flex w-full items-center justify-between gap-4 min-[520px]:w-auto">
             {cta}<span aria-hidden="true" className="font-mono">-&gt;</span>
           </Out>
         </p>

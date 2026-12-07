@@ -31,7 +31,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (ERR_TLS_CERT_ALTNAME_INVALID).",
         "httpStatus": null
       },
@@ -67,7 +67,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -101,7 +101,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -135,7 +135,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -174,7 +174,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -216,7 +216,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -253,7 +253,7 @@
       "statusNote": "The 2026 application cycle was postponed pending State Department updates.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -290,7 +290,7 @@
       "statusNote": "The 2026 application cycle was postponed pending State Department updates.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -324,7 +324,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -361,7 +361,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -400,7 +400,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -435,7 +435,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -475,7 +475,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -509,7 +509,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -541,7 +541,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -575,7 +575,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -597,8 +597,8 @@
       "pay": null,
       "season": null,
       "typicalDeadline": null,
-      "summary": "BSW graduates can often finish an MSW in one year; plan field placements and GPA with this in mind.",
-      "url": "https://socialwork.rutgers.edu",
+      "summary": "A BSW from a CSWE-accredited program can qualify you for advanced standing, which lets many students finish an MSW in about a year; plan field placements and GPA with this in mind.",
+      "url": "https://www.cswe.org/prepare-your-education",
       "applyUrl": null,
       "contact": {
         "how": "Use the contact or apply page on the home site."
@@ -607,7 +607,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": [
@@ -650,7 +650,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []

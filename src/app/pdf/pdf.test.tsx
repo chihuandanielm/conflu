@@ -10,6 +10,8 @@ import type { PlanInput } from "../../engine/types.ts";
 import { dataset } from "../data/dataset.ts";
 import { tailoredResources } from "../resources/tailor.ts";
 import { pdfFileName } from "./download.ts";
+import { doNow } from "../results/order.ts";
+import { howTo, type StepProgress } from "../state/steps.ts";
 import { RoadmapPdf, registerFonts, urlBreaks } from "./RoadmapPdf.tsx";
 
 const input: PlanInput = { status: "college-student", majorId: "computer-science", year: 2, trackId: "software-engineering",
@@ -31,12 +33,12 @@ describe("PDF", () => {
 
   const fonts = { regular: "public/fonts/quantico-400.ttf", bold: "public/fonts/quantico-700.ttf", mono: "public/fonts/ibm-plex-mono-400.ttf",
     display: "public/fonts/barlow-semi-condensed-600.ttf", displayBold: "public/fonts/barlow-semi-condensed-700.ttf" };
-  const render = async (inp: PlanInput, campus = "Rutgers–Newark", brokenIds: string[] = []) => {
+  const render = async (inp: PlanInput, campus = "Rutgers–Newark", brokenIds: string[] = [], progress?: StepProgress) => {
     registerFonts(fonts);
     const plan = buildPlan(inp, dataset);
     const resources = tailoredResources(plan, inp).map((t) => brokenIds.includes(t.resource.id)
       ? { ...t, resource: { ...t.resource, verification: { ...t.resource.verification, state: "broken" as const } } } : t);
-    const buf = await renderToBuffer(<RoadmapPdf plan={plan} input={inp} date="2026-11-15" resources={resources}
+    const buf = await renderToBuffer(<RoadmapPdf plan={plan} input={inp} date="2026-11-15" resources={resources} progress={progress}
       summary={{ track: "Software engineering", trackId: inp.trackId, campus, major: "Computer Science", year: inp.year, horizon: "By graduation", hours: inp.weeklyHours ?? 5, have: ["I have a resume"] }} />);
     expect(buf.subarray(0, 5).toString()).toBe("%PDF-");
     return { plan, buf };
@@ -76,6 +78,22 @@ describe("PDF", () => {
     // Audit D3: the semesters' step lines name the same resource with a short mark, not as a working link.
     expect(plan.terms.slice(0, 2).some((t) => t.items.some((i) => i.resources.slice(0, 3).some((r) => r.id === "rutgers-ai-club"))), "a step line names the club").toBe(true);
     expect(all).toMatch(/Rutgers Artificial Intelligence Club \(RUAI\) \(link failed\)/);
+  }, 60_000);
+
+  it("puts the same step in \"Do this now\" as the results page: a must-do first, then the next step not yet checked", async () => {
+    // Audit UI2: the PDF printed step 1 of the first goal in work order, even when the page showed a must-do or step 1 was checked.
+    const plan = buildPlan(input, dataset);
+    const first = doNow(plan.terms[0], {}, plan.edges)!;
+    const progress: StepProgress = { [first.it.goalId]: [first.step.n - 1] };
+    const after = doNow(plan.terms[0], progress, plan.edges)!;
+    expect(after.step.text, "checking the step moves it on").not.toBe(first.step.text);
+    const { buf } = await render(input, "Rutgers–Newark", [], progress);
+    if (!hasPdftotext) return;
+    const one = text(buf).replace(/\s+/g, " ");
+    const box = one.slice(one.indexOf("Do this now"), one.indexOf("Do this now") + 400);
+    expect(box).toContain(after.step.text.replace(/\s+/g, " ").slice(0, 40));
+    expect(box).toContain(after.it.title.slice(0, 30));
+    expect(howTo(after.it).steps.length).toBeGreaterThan(0);
   }, 60_000);
 
   it("keeps the core (map, where you stand, the semesters, and the resources to start with) within 10 pages", async () => {

@@ -6,6 +6,7 @@ import { campusName, majorName, toPlanInput, trackName, yearTermLabel } from "..
 import { haves, planSummary } from "../results/summary.ts";
 import { tailoredResources } from "../resources/tailor.ts";
 import { todayISO } from "../today.ts";
+import { loadSteps } from "../state/steps.ts";
 
 export const pdfFileName = (trackId: string, date: string) => `career-roadmap-${trackId}-${date}.pdf`;
 
@@ -20,7 +21,7 @@ export async function downloadRoadmapPdf(saved: SavedPlan): Promise<void> {
   const a = saved.answers;
   const input = toPlanInput(a, date, { completedGoals: saved.completedGoals, previousPlan: saved.previousPlan });
   const doc = createElement(RoadmapPdf, {
-    plan: saved.plan, input, date, resources: tailoredResources(saved.plan, input), done: saved.completedGoals,
+    plan: saved.plan, input, date, resources: tailoredResources(saved.plan, input), done: saved.completedGoals, progress: loadSteps(),
     summary: { line: planSummary(a), track: trackName(a.trackId) ?? "", trackId: a.trackId, yearLabel: yearTermLabel(a), have: haves(a), campus: campusName(a.school), major: majorName(a.majorId) ?? "", year: a.year ?? 1,
       horizon: intake.horizons.find((h) => h.id === (a.horizon ?? "graduation"))?.label ?? "", hours: a.weeklyHours },
   });

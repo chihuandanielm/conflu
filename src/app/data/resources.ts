@@ -17,6 +17,17 @@ export function lastChecked(r: Resource): string | null {
 }
 
 /** A link the checker marked broken is never shown as if it works: the card and the PDF say so (data/resources, verification.state). */
+/** A broken applyUrl (audit DM4): the Apply link is dropped and this note shown instead. */
+export function brokenApplyNote(r: Resource): string | null {
+  return r.applyUrl && r.verification.applyBroken ? "The Apply link failed when last checked. Use Visit site to find the current application." : null;
+}
+
+/** The resource's status note, shown on its box whatever its status (audit DM1/DM3: an active program can still be
+ *  closed this cycle). A resource that is not active and has no note says its status. */
+export function statusNote(r: Resource): string | null {
+  return r.statusNote ?? (r.status !== "active" ? `Status: ${r.status}` : null);
+}
+
 export function brokenLinkNote(r: Resource): string | null {
   return r.verification.state === "broken" ? "This link failed when last checked. Search for the name to find the current page." : null;
 }

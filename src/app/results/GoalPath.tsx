@@ -31,7 +31,7 @@ export function GoalPath({ plan, trackId, done, onOpen, onFullMap }: {
             onOpen={(id) => { const hit = findItem(plan, id); if (hit) onOpen(hit.it, hit.t); }} />
         </div>
       )}
-      <button type="button" className="btn btn--small mt-[18px]" onClick={onFullMap}>See the full map</button>
+      <button type="button" className="btn btn--tight mt-[18px]" onClick={onFullMap}>See the full map</button>
     </section>
   );
 }

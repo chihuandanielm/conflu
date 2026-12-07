@@ -2,8 +2,8 @@ import { useId, useRef, useState, type FormEvent } from "react";
 import { Button } from "../ui/Button.tsx";
 import { DOMAINS, EMAIL_PATTERN, FEEDBACK_ACTION, FEEDBACK_SUBJECT, STARTERS, loadSent, nextAllowed, record, saveSent, waitText, withDomain } from "./feedback.ts";
 
-const field = "w-full border-[1.5px] border-blue bg-sage px-3 py-2 text-ink";
-const quick = "min-h-[44px] border-[1.5px] border-blue px-3 py-1.5 text-left text-small text-blue transition-colors duration-[140ms] hover:bg-blue hover:text-sage";
+const field = "min-h-12 w-full border-[1.5px] border-blue bg-sage px-3 py-2 text-ink";
+const quick = "min-h-12 border-[1.5px] border-blue px-3 py-1.5 text-left text-small text-blue transition-colors duration-[140ms] hover:bg-blue hover:text-sage";
 
 /**
  * "Is this plan right for you?" (Phase 7.3): a feedback form at the foot of the results page, folded until opened.
@@ -37,7 +37,7 @@ export function FeedbackForm({ dataVersion, engineVersion, now = () => Date.now(
 
   return (
     <details className="group mt-4">
-      <summary className="flex min-h-11 cursor-pointer list-none flex-wrap items-center gap-x-1 [&::-webkit-details-marker]:hidden">
+      <summary className="flex min-h-12 cursor-pointer list-none flex-wrap items-center gap-x-1 [&::-webkit-details-marker]:hidden">
         Is this plan right for you? <span className="underline underline-offset-4">Send feedback</span>
       </summary>
       <form action={FEEDBACK_ACTION} method="POST" target="_blank" onSubmit={onSubmit} className="mt-4 flex max-w-[36em] flex-col gap-3">

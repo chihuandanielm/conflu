@@ -12,7 +12,7 @@ const yearOf = (t: PlanTerm) => { const m = /year (\d)/i.exec(t.label); return m
 /** The same labelled band for every fold: "+" / "-", the label in bold, then a count. Solid blue while open. */
 function Band({ label, count }: { label: string; count: string }) {
   return (
-    <summary className="flex min-h-11 cursor-pointer list-none items-baseline gap-3 border-[1.5px] border-blue px-3 py-2 text-blue group-open:bg-blue group-open:text-sage [&::-webkit-details-marker]:hidden">
+    <summary className="flex min-h-12 cursor-pointer list-none items-baseline gap-3 border-[1.5px] border-blue px-3 py-2 text-blue group-open:bg-blue group-open:text-sage [&::-webkit-details-marker]:hidden">
       <span aria-hidden="true" className="w-3.5 font-mono group-open:hidden">+</span>
       <span aria-hidden="true" className="hidden w-3.5 font-mono group-open:inline">-</span>
       <span className="label flex-1 text-[1.1875rem]">{label}</span>

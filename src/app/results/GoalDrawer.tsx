@@ -108,7 +108,7 @@ export function GoalDrawer({ item, term, identity, onClose, onDone, onSkip, prog
           </div>
           {/* Progress: a green fill for what's done (design/DESIGN.md §2: green is done). */}
           <div aria-hidden="true" className="mt-2 h-2 border-[1.5px] border-blue">
-            <div aria-hidden="true" className="h-full bg-green transition-[width] duration-[260ms]" style={{ width: `${(doneCount / how.steps.length) * 100}%` }} />
+            <div aria-hidden="true" className="h-full origin-left bg-green transition-transform duration-[260ms] motion-reduce:transition-none" style={{ transform: `scaleX(${doneCount / how.steps.length})` }} />
           </div>
           <ol className="mt-2">
             {how.steps.map((step, i) => {
@@ -168,7 +168,7 @@ export function GoalDrawer({ item, term, identity, onClose, onDone, onSkip, prog
         initial={reduce ? false : hidden} animate={{ x: 0, y: 0 }} exit={reduce ? { opacity: 0 } : hidden} transition={t}
         className="absolute inset-x-0 top-[12dvh] bottom-0 overflow-y-auto border-t-[1.5px] border-blue bg-sage px-[clamp(16px,4vw,28px)] pt-[22px] pb-7
           min-[600px]:top-0 min-[600px]:right-0 min-[600px]:left-auto min-[600px]:w-[480px] min-[600px]:border-t-0 min-[600px]:border-l-[1.5px]">
-        <button ref={closeBtn} type="button" onClick={onClose} aria-label="Close details" className="btn btn--small sticky top-0 float-right ml-3">Close</button>
+        <button ref={closeBtn} type="button" onClick={onClose} aria-label="Close details" className="btn btn--tight sticky top-0 float-right ml-3">Close</button>
         <p className="fact">{term.label.toLowerCase()}</p>
         <h2 id="drawer-title" className="mt-1.5 text-[1.75rem] leading-[1.1]">{item.title}</h2>
         <p className="mt-2.5 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">

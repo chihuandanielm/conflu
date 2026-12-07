@@ -8,7 +8,7 @@ export const COPY: Record<Exclude<StepId, "intro" | "review">, StepCopy> = {
   status: { question: "Where are you right now?" },
   major: { question: "What's your major?", help: "Pick the closest one. You can change it later." },
   year: { question: "Where are you in school?", help: "Pick your year, then fall or spring. Part-time or transferred? Choose the year that matches your credits so far." },
-  gender: { question: "What's your gender?", help: "Optional. Only used to show programs for students of your gender, like women in science or men in nursing.",
+  gender: { question: "What's your gender?", help: "Optional. Used to show programs for students of your gender, like women in science or men in nursing. Goals with those programs may come a little sooner in your plan.",
     why: "It stays on this device and is never part of a share link." },
   enrollment: { question: "Are you a full-time or part-time student?", why: "The plan spaces goals at a full-time pace; part-time students get a note on what to adjust." },
   school: { question: uiIntake.school.question, help: uiIntake.school.help, why: "Each campus has its own career center, research office, and programs, and offers different majors." },
@@ -27,7 +27,7 @@ export const COPY: Record<Exclude<StepId, "intro" | "review">, StepCopy> = {
     why: "Only used to hide programs you legally can't apply to. If you skip, nothing is hidden." },
   identity: { question: "Anything else we should know?",
     help: "Optional. Pick any that apply.",
-    why: "These only add programs you may be eligible for. They never remove anything, and they never leave your browser." },
+    why: "These add programs you may be eligible for, and goals with those programs may come a little sooner. They never remove anything, and they never leave your browser." },
 };
 
 /** Titles for screens that ask more than one question; one-question screens use that question's wording. */

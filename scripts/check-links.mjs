@@ -9,6 +9,7 @@
 //   blocked       the site answered but refused an automated visitor (401/403/429/999, bot walls, timeouts).
 //                 Most of these work fine in a browser. A previous search-confirmed state is kept.
 //   broken        the page is gone (404/410), the host doesn't resolve, or it fails with a server error twice
+// A broken applyUrl is recorded as applyBroken: true, so the site and the PDF drop that Apply link.
 // It also records httpStatus and finalUrl (when a redirect changed the address), so moved pages are easy to spot.
 // finalUrl drops one-time tokens (stableUrl) so repeated runs don't commit changes when nothing moved.
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
@@ -55,12 +56,14 @@ export async function check(url) {
 }
 
 /** Merge a check result into the stored verification. A blocked check never erases a search confirmation. */
-export function merge(prev, result, day) {
+/** `apply` is the applyUrl's check, when there is one: a broken one is recorded as applyBroken (audit DM4). */
+export function merge(prev, result, day, apply = null) {
   const final = result.finalUrl ? stableUrl(result.finalUrl) : null;
   const moved = final && normalize(final) !== normalize(stableUrl(prev.url)) ? { finalUrl: final } : {};
-  const base = { checkedOn: day, httpStatus: result.httpStatus, ...moved };
+  const base = { checkedOn: day, httpStatus: result.httpStatus, ...moved, ...(apply?.state === "broken" ? { applyBroken: true } : {}) };
   if (result.state === "blocked" && prev.verification?.state === "search-confirmed") {
-    return { ...prev.verification, ...base, state: "search-confirmed", note: `Confirmed by search; automated check was refused (${result.why}).` };
+    const { applyBroken: _old, ...kept } = prev.verification; // the new apply result decides, not the old one
+    return { ...kept, ...base, state: "search-confirmed", note: `Confirmed by search; automated check was refused (${result.why}).` };
   }
   const note = result.state === "link-checked" ? undefined
     : result.state === "blocked" ? `Site refused the automated check (${result.why}); open it by hand.`
@@ -120,7 +123,7 @@ if (import.meta.url === `file://${process.argv[1]}` && process.argv.includes("--
     const results = await pool(data.resources, CONCURRENCY, async (r) => ({ main: await check(r.url), apply: r.applyUrl ? await check(r.applyUrl) : null }));
     data.resources.forEach((r, k) => {
       const { main, apply } = results[k];
-      r.verification = merge(r, main, today);
+      r.verification = merge(r, main, today, apply);
       const s = r.verification.state;
       if (s === "broken") report.broken.push(`${file} › ${r.id} › ${r.url} (${main.why})`);
       else report[s === "blocked" ? "blocked" : "link-checked"]++;

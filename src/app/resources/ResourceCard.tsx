@@ -1,4 +1,4 @@
-import { brokenLinkNote, lastChecked, needsEligibilityCheck } from "../data/resources.ts";
+import { brokenApplyNote, brokenLinkNote, lastChecked, needsEligibilityCheck, statusNote } from "../data/resources.ts";
 import { audience, contactParts, shortUrl } from "./format.ts";
 import { payLabel, seasonLabel, whereLabel, type Tailored } from "./tailor.ts";
 
@@ -21,7 +21,9 @@ export function ResourceCard({ t, identity, inDrawer = false }: { t: Tailored; i
   const contact = contactParts(r);
   const how = contact.find((c) => c.label === "How" && !FILLER.test(c.value.trim()));
   const reach = contact.filter((c) => c.label !== "How");
-  const links = [{ label: "Visit site", url: r.url }, ...(r.applyUrl ? [{ label: "Apply", url: r.applyUrl }] : [])];
+  const applyBroken = brokenApplyNote(r);
+  const note = statusNote(r);
+  const links = [{ label: "Visit site", url: r.url }, ...(r.applyUrl && !applyBroken ? [{ label: "Apply", url: r.applyUrl }] : [])];
   return (
     <article className="flex h-full flex-col gap-2.5 border-[1.5px] border-blue bg-sage p-5">
       {/* 1. Name, and "for students like you" (about the student, so it may be green; still said in words). */}
@@ -63,10 +65,11 @@ export function ResourceCard({ t, identity, inDrawer = false }: { t: Tailored; i
         </div>
         <p className="fact mt-2 break-all">{links.map((l) => shortUrl(l.url)).filter((u, i, a) => a.indexOf(u) === i).join("  ")}</p>
         {broken && <p className="notice mt-2 text-small">{broken}</p>}
+        {applyBroken && <p className="notice mt-2 text-small">{applyBroken}</p>}
       </div>
       {/* 9. Small print. */}
       {!inDrawer && checked && <p className="fact">Link last checked {checked}</p>}
-      {r.status !== "active" && <p className="notice text-small">{r.statusNote ?? `Status: ${r.status}`}</p>}
+      {note && <p className="notice text-small">{note}</p>}
     </article>
   );
 }

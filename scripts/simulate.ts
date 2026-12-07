@@ -79,7 +79,8 @@ function check(input: PlanInput, p: Plan, label: string) {
   // R9: structural sanity.
   for (const t of p.terms) {
     if (t.usedHours > t.capacityHours + 1) add("R9 term over capacity", `${t.code} ${t.usedHours}/${t.capacityHours}`);
-    const ids = t.items.map((i) => i.goalId); if (new Set(ids).size !== ids.length) add("R9 duplicate goal in a term", t.code);
+    // Base ids: two rounds of one yearly goal (ap-scholarships@Y1 and @Y3) in one term are the same card twice (audit P04).
+    const ids = t.items.map((i) => i.goalId.split("@")[0]); if (new Set(ids).size !== ids.length) add("R9 duplicate goal in a term", t.code);
   }
   if (p.terms[0] && p.terms[0].capacityHours > 3 && p.terms[0].items.length === 0) add("R10 nothing to do this term", `${p.terms[0].code} with ${p.terms[0].capacityHours} h free`);
   // R11: the track's must-do goals should be in the plan, queued as possible, or explained.

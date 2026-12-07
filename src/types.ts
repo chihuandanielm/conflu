@@ -67,6 +67,7 @@ export interface Resource {
     httpStatus?: number | null;   // last HTTP status the link checker saw
     finalUrl?: string;            // where the url redirected, when that differs
     note?: string;                // why a check failed or what to do
+    applyBroken?: true;           // the applyUrl failed the last check (scripts/check-links.mjs); the Apply link is not shown
   };
   tags: string[];
 }

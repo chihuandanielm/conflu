@@ -81,8 +81,8 @@ Saved state lives only in the browser: `cpm.intake.v1` (answers in progress), `c
 
 ## The data
 
-- **1,106 resources** (392 of them named for the career paths they serve, every one added in phase 5 checked by search; including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
-- **154 career goals** and **65 career paths** in 8 areas (including Packaging Engineering) that the engine turns into a semester-by-semester roadmap. Any major can pick any path: from outside a path's usual majors, the plan adds bridge steps.
+- **1,106 resources** (397 of them named for the career paths they serve, every one added in phase 5 checked by search; including how-to guides tagged by year and 8 gender-related programs) for 74 majors across three Rutgers campuses: each campus's offices, labs, and programs (tagged with the `campuses` that can use them); NJ state aid and employers; national fellowships, internships, scholarships, professional societies, certifications, access programs; and professional-presence tools.
+- **154 career goals** and **64 career paths** (including Packaging Engineering) in 8 areas, plus "still exploring", that the engine turns into a semester-by-semester roadmap. Any major can pick any path: from outside a path's usual majors, the plan adds bridge steps.
 
 ## Why JSON files
 

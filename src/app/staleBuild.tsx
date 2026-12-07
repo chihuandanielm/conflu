@@ -15,7 +15,7 @@ export function ReloadNotice({ id, children = STALE_MESSAGE }: { id?: string; ch
   return (
     <div id={id} role="alert" className="notice flex flex-wrap items-center gap-3 text-small">
       <span>{children}</span>
-      <button type="button" onClick={() => window.location.reload()} className="btn btn--small">Reload page</button>
+      <button type="button" onClick={() => window.location.reload()} className="btn btn--tight">Reload page</button>
     </div>
   );
 }

@@ -331,3 +331,7 @@ test("engine 0.19.0: programs matching the student's answers rank at least as hi
   assert.ok(checked > 0, "some steps list a women's program");
 });
 
+
+test("an unknown track fails with a clear error, not a TypeError (audit HE5)", () => {
+  assert.throws(() => buildPlan({ ...base, trackId: "no-such-track" }, data), /Unknown track no-such-track/);
+});

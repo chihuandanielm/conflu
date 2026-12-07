@@ -41,7 +41,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -84,7 +84,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -121,7 +121,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200,
         "finalUrl": "https://breakthroughcollaborative.org/apply-fellow/"
       },
@@ -156,7 +156,7 @@
       "statusNote": null,
       "verification": {
         "state": "broken",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 307,
         "note": "Link failed (HTTP 307); needs a new URL."
       },
@@ -197,7 +197,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -237,7 +237,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200,
         "finalUrl": "https://oucp.newark.rutgers.edu/partnerships/america-reads-counts/"
       },
@@ -276,7 +276,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200,
         "finalUrl": "https://exceptionalchildren.org/membership/student-membership/pre-service-student-membership"
       },
@@ -314,7 +314,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -355,7 +355,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -395,7 +395,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -435,7 +435,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -477,7 +477,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -519,7 +519,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -559,7 +559,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -601,7 +601,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -641,7 +641,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -683,7 +683,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 429).",
         "httpStatus": 429
       },
@@ -726,7 +726,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -768,7 +768,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -810,7 +810,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
