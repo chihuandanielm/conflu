@@ -1,0 +1,4142 @@
+{
+  "_about": "Data round 3 candidates (docs/RESOURCES_PLAN.md E), 2026-12-07. NOT in data/: each rests on search results only (the scouts could not open pages) and has had no second-agent check. Before merging: open each source page, confirm every field, run the link checker, drop the source field, and remove r3- ids that duplicate an existing program. 102 entries, 96 distinct ids: some programs (NIST SURF, AFPE, Ludwig, IFT, AFCEA, CRA, Psi Chi) were found by two scouts; merge their paths.",
+  "byArea": {
+    "arts-media": [
+      {
+        "id": "r3-prsa-foundation-betsy-plank-prssa-scholarship",
+        "name": "Betsy Plank/PRSSA Scholarship (PRSA Foundation)",
+        "type": "scholarship",
+        "scope": "national",
+        "campuses": [],
+        "paths": [
+          "pr-media"
+        ],
+        "majors": [
+          "communication",
+          "journalism",
+          "marketing"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "late April",
+        "summary": "PRSA Foundation scholarship for PRSSA members studying public relations, usually juniors and seniors. Three awards of $5,000, $1,500 and $1,000, paid to the school for educational costs.",
+        "url": "https://www.prsafoundation.org/?p=1800",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join PRSSA, then apply through the PRSA Foundation's scholarship page with a nomination and recommendation letter by late April."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "source": "https://www.prsafoundation.org/?p=1800",
+        "tags": []
+      },
+      {
+        "id": "r3-prsa-foundation-ofield-dukes-award",
+        "name": "Ofield Dukes Multicultural Student Award (PRSA Foundation)",
+        "type": "scholarship",
+        "scope": "national",
+        "campuses": [],
+        "paths": [
+          "pr-media",
+          "news-journalism"
+        ],
+        "majors": [
+          "communication",
+          "journalism"
+        ],
+        "years": [
+          2,
+          3
+        ],
+        "identity": [
+          "underrepresented"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "late April",
+        "summary": "PRSA Foundation award for a multicultural student in a journalism or public relations program who will be a junior in the fall, with at least a 3.0 GPA.",
+        "url": "https://www.prsafoundation.org/?p=1815",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the PRSA Foundation's award page by late April of your sophomore year."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "source": "https://www.prsafoundation.org/?p=1815",
+        "tags": []
+      },
+      {
+        "id": "r3-ipr-cision-insights-fellowship",
+        "name": "IPR Cision Insights Research Fellowship (Institute for Public Relations)",
+        "type": "research_program",
+        "scope": "national",
+        "campuses": [],
+        "paths": [
+          "pr-media"
+        ],
+        "majors": [
+          "communication",
+          "marketing",
+          "journalism"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "stipend",
+        "season": "fall",
+        "typicalDeadline": "early November",
+        "summary": "Institute for Public Relations fellowship where a student in public relations, communication or business writes and publishes a solo research brief using Cision media-monitoring tools. Gives a $1,200 stipend, software access and an analyst mentor; open to juniors, seniors and graduate students who have taken a research methods course.",
+        "url": "https://instituteforpr.org/awards/cision-fellowship",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the IPR fellowship page when the fall window opens in September."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "source": "https://instituteforpr.org/awards/cision-fellowship",
+        "tags": []
+      },
+      {
+        "id": "r3-opc-foundation-scholar-awards",
+        "name": "Overseas Press Club Foundation Scholar Awards",
+        "type": "scholarship",
+        "scope": "national",
+        "campuses": [],
+        "paths": [
+          "news-journalism"
+        ],
+        "majors": [
+          "journalism",
+          "communication",
+          "english",
+          "political-science"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "mid-November",
+        "summary": "About 18 awards a year of $3,000 to $4,000 for college juniors, seniors and graduate students who want to be international journalists. Apply with a one-page cover letter, a resume and a writing, photo, video or audio sample.",
+        "url": "https://www.overseaspressclubfoundation.org/scholar-awards-program",
+        "applyUrl": "https://www.overseaspressclubfoundation.org/apply",
+        "contact": {
+          "how": "Combine the cover letter, resume and work sample into one PDF or Word file and submit it on the foundation's apply page by mid-November."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "source": "https://www.overseaspressclubfoundation.org/scholar-awards-program",
+        "tags": []
+      },
+      {
+        "id": "r3-rtdna-foundation-scholarships",
+        "name": "RTDNA Foundation scholarships (broadcast and digital journalism)",
+        "type": "scholarship",
+        "scope": "national",
+        "campuses": [],
+        "paths": [
+          "news-journalism",
+          "film-tv-production"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "late October",
+        "summary": "The Radio Television Digital News Foundation gives about 12 scholarships a year, from $2,000 to $10,000, to full-time students (sophomore or above) heading into radio, TV or digital news. Any major can apply; winners get a paid trip to Washington, D.C.",
+        "url": "https://www.rtdna.org/content/scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply online in September or October with 3 to 5 published news clips, a cover letter, a resume and one recommendation letter."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "source": "https://www.rtdna.org/content/scholarships",
+        "tags": []
+      },
+      {
+        "id": "r3-nlgja-aarons-scholarship",
+        "name": "NLGJA Leroy F. Aarons Scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "campuses": [],
+        "paths": [
+          "news-journalism"
+        ],
+        "majors": [
+          "journalism",
+          "communication"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": null,
+        "summary": "Up to $5,000 toward tuition from NLGJA, the association of LGBTQ+ journalists, for undergraduates who plan journalism careers. Applicants must be NLGJA members; recipients complete a project that advances fair LGBTQ+ coverage.",
+        "url": "https://www.nlgja.org/resources/aarons/",
+        "applyUrl": "https://www.nlgja.org/scholarships/",
+        "contact": {
+          "how": "Join NLGJA, then apply on its scholarships page when applications open in the spring."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "source": "https://www.nlgja.org/resources/aarons/",
+        "tags": []
+      },
+      {
+        "id": "r3-pulitzer-center-reporting-fellowships",
+        "name": "Pulitzer Center Student Reporting Fellowships (Campus Consortium)",
+        "type": "fellowship",
+        "scope": "national",
+        "campuses": [],
+        "paths": [
+          "news-journalism"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "grant",
+        "season": "spring",
+        "typicalDeadline": null,
+        "summary": "Reporting grants with mentoring from the Pulitzer Center for students at its Campus Consortium partner schools. Each school runs its own selection, deadline and award amount, so it applies only if your school is a partner.",
+        "url": "https://pulitzercenter.org/grants-fellowships/opportunities-campus-consortium-members/reporting-fellowships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Check the Pulitzer Center's partner list, then ask your school's journalism program for its internal deadline."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "source": "https://pulitzercenter.org/grants-fellowships/opportunities-campus-consortium-members/reporting-fellowships",
+        "tags": []
+      },
+      {
+        "id": "r3-princess-grace-awards",
+        "name": "Princess Grace Awards (theater, dance, film, animation)",
+        "type": "scholarship",
+        "scope": "national",
+        "campuses": [],
+        "paths": [
+          "performing-arts",
+          "film-tv-production",
+          "animation-illustration"
+        ],
+        "majors": [
+          "theater",
+          "dance",
+          "filmmaking",
+          "art"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early February (school nomination)",
+        "summary": "Awards from the Princess Grace Foundation-USA for emerging U.S.-based artists in theater, dance, choreography, film and animation. Students cannot apply directly: each school may nominate one undergraduate per category.",
+        "url": "https://pgfusa.org/apply/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Ask your theater, dance or film department in the fall about its internal nomination; the foundation's nomination deadline is early February."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "source": "https://pgfusa.org/apply/",
+        "tags": []
+      },
+      {
+        "id": "r3-douglass-arts-mentoring-internships",
+        "name": "Center for Women in the Arts at Douglass: Arts Mentoring and Internships",
+        "type": "program",
+        "scope": "rutgers",
+        "campuses": [
+          "nb"
+        ],
+        "paths": [
+          "graphic-brand-design",
+          "animation-illustration",
+          "performing-arts",
+          "film-tv-production"
+        ],
+        "majors": [
+          "art",
+          "graphic-design",
+          "theater",
+          "dance",
+          "music",
+          "filmmaking"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "grant",
+        "season": "academic-year",
+        "typicalDeadline": null,
+        "summary": "Douglass Residential College students (and other Rutgers students with a feminist focus who request affiliation) can pitch exhibition ideas, arts projects or internships for mentoring and funding from the Center for Women in the Arts.",
+        "url": "https://douglass.rutgers.edu/douglass-discovery/arts-mentoring-internships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Ask the center for an alert, then apply when the next year's application opens in the fall."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "source": "https://douglass.rutgers.edu/douglass-discovery/arts-mentoring-internships",
+        "tags": []
+      }
+    ],
+    "business-finance": [
+      {
+        "id": "r3-actuarial-foundation-scholarships",
+        "name": "Actuarial Foundation undergraduate scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "actuarial"
+        ],
+        "majors": [
+          "mathematics",
+          "statistics",
+          "economics",
+          "finance"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": null,
+        "typicalDeadline": null,
+        "summary": "The Actuarial Foundation lists undergraduate awards for students headed into actuarial work, including the Robert D. Shapiro Memorial Scholarship for rising third- and fourth-year students who have chosen an actuarial career, plus partner scholarships and exam support.",
+        "url": "https://actuarialfoundation.org/scholarships/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Check the Foundation's scholarships page for each award's window and apply through its online portal."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://actuarialfoundation.org/scholarships/"
+      },
+      {
+        "id": "r3-cas-trust-scholarship",
+        "name": "CAS Trust Scholarship (Casualty Actuarial Society)",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "actuarial"
+        ],
+        "majors": [
+          "mathematics",
+          "statistics",
+          "economics",
+          "finance"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "late January",
+        "summary": "Merit award of $5,000 or $2,500 for full-time undergraduates aiming at property-casualty actuarial work. Applicants must have taken at least one actuarial exam and belong to the free CAS Student Central.",
+        "url": "https://www.casact.org/trustscholarship",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join CAS Student Central, then submit the online form with an essay, two recommendation letters and transcripts by late January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.casact.org/trustscholarship"
+      },
+      {
+        "id": "r3-shrm-foundation-scholarships",
+        "name": "SHRM Foundation undergraduate scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "human-resources"
+        ],
+        "majors": [
+          "human-resource-management",
+          "labor-employment-relations",
+          "psychology",
+          "leadership-management"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early March",
+        "summary": "SHRM Foundation awards for SHRM student members in degree programs with at least one semester left and a 3.0 GPA: general scholarships of $2,500 and HR Exploration scholarships of $1,200 plus a year of SHRM membership.",
+        "url": "https://www.shrm.org/foundation/scholarships-grants-awards/scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join SHRM as a student, then apply on the SHRM Foundation scholarships page with a resume, transcript and one reference letter."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.shrm.org/foundation/scholarships-grants-awards/scholarships"
+      },
+      {
+        "id": "r3-gsc-shrm-student-scholarship",
+        "name": "Garden State Council SHRM Student Scholarship",
+        "type": "scholarship",
+        "scope": "new_jersey",
+        "paths": [
+          "human-resources"
+        ],
+        "majors": [
+          "human-resource-management",
+          "labor-employment-relations",
+          "psychology"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": null,
+        "typicalDeadline": null,
+        "summary": "Scholarship from New Jersey's state council of SHRM chapters for NJ residents or students at NJ colleges studying HR management, I/O psychology or labor relations. Undergraduates need 60 credits and a 3.0 GPA.",
+        "url": "https://hrasnj.shrm.org/gsc-student-scholarship",
+        "applyUrl": null,
+        "contact": {
+          "how": "Read the eligibility on the scholarship page and send the application with proof of enrollment in an HR program."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://hrasnj.shrm.org/gsc-student-scholarship"
+      },
+      {
+        "id": "r3-njcpa-college-scholarships",
+        "name": "NJCPA Scholarship Fund: college scholarships",
+        "type": "scholarship",
+        "scope": "new_jersey",
+        "paths": [
+          "public-accounting"
+        ],
+        "majors": [
+          "accounting"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "early January",
+        "summary": "One-year scholarships for accounting students at New Jersey colleges: $2,000 for sophomores (NJ residents, 3.2 GPA) and larger awards for juniors and seniors with accounting credits. Finalists have a short virtual interview.",
+        "url": "https://www.njcpa.org/build-career/become-a-cpa/scholarships/college",
+        "applyUrl": null,
+        "contact": {
+          "how": "Submit the online form with a 450-500 word essay, transcript and resume by early January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.njcpa.org/build-career/become-a-cpa/scholarships/college"
+      },
+      {
+        "id": "r3-aicpa-future-cpas-scholarship",
+        "name": "AICPA Foundation Scholarship for Future CPAs",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "public-accounting"
+        ],
+        "majors": [
+          "accounting"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-March",
+        "summary": "AICPA Foundation awards of $5,000 to $10,000 for accounting students with at least 30 semester hours, a 3.0 GPA and some financial need who plan to become CPAs.",
+        "url": "https://www.thiswaytocpa.com/education/aicpa-legacy-scholarships/future-cpas-scholarship/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Create a free AICPA student affiliate login and apply on ThisWayToCPA between December 1 and mid-March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.thiswaytocpa.com/education/aicpa-legacy-scholarships/future-cpas-scholarship/"
+      },
+      {
+        "id": "r3-aicpa-george-willie-scholarship",
+        "name": "AICPA/PCPS George Willie Student Scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "public-accounting"
+        ],
+        "majors": [
+          "accounting"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "first-generation"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-March",
+        "summary": "AICPA Foundation scholarship for first-generation college students with financial need who plan to work in public accounting.",
+        "url": "https://www.thiswaytocpa.com/education/aicpa-legacy-scholarships/georgewillie-scholarship/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on ThisWayToCPA with an AICPA student affiliate login between December 1 and mid-March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.thiswaytocpa.com/education/aicpa-legacy-scholarships/georgewillie-scholarship/"
+      },
+      {
+        "id": "r3-afwa-foundation-undergrad-scholarship",
+        "name": "Foundation of AFWA undergraduate scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "public-accounting",
+          "corporate-finance"
+        ],
+        "majors": [
+          "accounting",
+          "finance"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "spring (opens after January 1)",
+        "summary": "The Accounting & Financial Women's Alliance foundation funds students in the third, fourth or fifth year of an accounting or finance degree; local AFWA chapters also run their own awards.",
+        "url": "https://www.afwa.org/scholarships/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Watch the AFWA scholarships page for the spring window and apply online; ask a local chapter about its own award."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.afwa.org/scholarships/"
+      },
+      {
+        "id": "r3-ima-student-scholarships",
+        "name": "IMA student scholarships (Memorial Education Fund and SCMS)",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "corporate-finance",
+          "public-accounting"
+        ],
+        "majors": [
+          "accounting",
+          "finance",
+          "information-systems"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-March",
+        "summary": "Institute of Management Accountants scholarships for IMA student members with a 3.0 GPA who plan careers in management accounting, financial management or IT; the SCMS award adds registration to IMA's Student Leadership Conference.",
+        "url": "https://www.imanet.org/membership/students/scholarships-competitions",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join IMA as a student member, then apply on the IMA scholarships page by mid-March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.imanet.org/membership/students/scholarships-competitions"
+      },
+      {
+        "id": "r3-ism-richter-scholarship",
+        "name": "R. Gene Richter Scholarship (Institute for Supply Management)",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "supply-chain-ops"
+        ],
+        "majors": [
+          "supply-chain",
+          "business-analytics-it",
+          "industrial-engineering"
+        ],
+        "years": [
+          3
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": null,
+        "summary": "For full-time supply chain students entering their senior year; awards of $7,500 or $15,000 plus an executive mentor. Open to U.S. or Canadian citizens and green card holders.",
+        "url": "https://www.ismworld.org/for-individuals/scholarships-and-awards/richter-scholarship-award/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply through the ISM Richter page in your junior year; campus ISM or supply chain club involvement and an internship help."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.ismworld.org/for-individuals/scholarships-and-awards/richter-scholarship-award/"
+      },
+      {
+        "id": "r3-mhefi-scholarships",
+        "name": "Material Handling Education Foundation (MHEFI) scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "supply-chain-ops"
+        ],
+        "majors": [
+          "supply-chain",
+          "industrial-engineering",
+          "mechanical-engineering",
+          "business-analytics-it",
+          "information-systems"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "late January",
+        "summary": "Awards of $1,500 to $6,000 for full-time undergraduates with a B average heading into material handling, logistics or supply chain work. A professor or employer must nominate you first.",
+        "url": "https://www.mhi.org/mhefi/scholarship",
+        "applyUrl": null,
+        "contact": {
+          "how": "Ask a professor to nominate you on the MHEFI application site, then finish the application and have your school send an official transcript."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.mhi.org/mhefi/scholarship"
+      },
+      {
+        "id": "r3-ascm-princeton-south-jersey-scholarship",
+        "name": "ASCM Princeton South Jersey chapter scholarship",
+        "type": "scholarship",
+        "scope": "new_jersey",
+        "paths": [
+          "supply-chain-ops"
+        ],
+        "majors": [
+          "supply-chain",
+          "business-analytics-it",
+          "industrial-engineering"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "late May",
+        "summary": "Local ASCM chapter award (the Fred Cristaudo Scholarship) of $2,500 split between two supply chain students with a 3.0 GPA.",
+        "url": "https://prsj.ascm.org/Scholarship",
+        "applyUrl": null,
+        "contact": {
+          "how": "Check the chapter's scholarship page in spring for the current form and deadline."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://prsj.ascm.org/Scholarship"
+      },
+      {
+        "id": "r3-ama-foundation-collegiate-scholarships",
+        "name": "AMA Foundation Collegiate Scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "marketing-brand",
+          "sales-business-development",
+          "market-social-research"
+        ],
+        "majors": [
+          "marketing",
+          "communication",
+          "business-analytics-it"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "late January",
+        "summary": "American Marketing Association Foundation awards for undergraduate marketing students, honored at the AMA International Collegiate Conference. The Lee Epstein Scholarship is for New York, New Jersey or Connecticut residents and does not need AMA membership.",
+        "url": "https://www.ama.org/ama-foundation-collegiate-scholarships/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the AMA Foundation page between late October and late January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.ama.org/ama-foundation-collegiate-scholarships/"
+      },
+      {
+        "id": "r3-asa-honors-program",
+        "name": "American Sociological Association Honors Program",
+        "type": "program",
+        "scope": "national",
+        "paths": [
+          "market-social-research"
+        ],
+        "majors": [
+          "sociology"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "free",
+        "season": "spring",
+        "typicalDeadline": "early February",
+        "summary": "For sociology juniors and seniors planning graduate study: a faculty-nominated program with free registration at the ASA Annual Meeting, a year of student membership, virtual programming and an honors preconference. Travel is not covered.",
+        "url": "https://www.asanet.org/honors-program/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Ask a faculty advisor for a nomination letter and apply through the ASA portal by early February."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.asanet.org/honors-program/"
+      }
+    ],
+    "engineering": [
+      {
+        "id": "r3-asme-foundation-scholarships",
+        "name": "ASME Foundation undergraduate scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "mechanical-design",
+          "aerospace-defense-engineering"
+        ],
+        "majors": [
+          "mechanical-engineering",
+          "aerospace-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-February",
+        "summary": "One online application puts ASME student members in the running for all of the ASME Foundation's undergraduate scholarships for the next academic year. Student membership is free in the first year of college and $25 after.",
+        "url": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/asme-scholarships-how-to-apply",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join ASME as a student member, then submit the online application and ask a recommender to submit by mid-February."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/asme-scholarships-how-to-apply"
+      },
+      {
+        "id": "r3-sme-education-foundation-scholarships",
+        "name": "SME Education Foundation undergraduate scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "mechanical-design",
+          "aerospace-defense-engineering"
+        ],
+        "majors": [
+          "mechanical-engineering",
+          "industrial-engineering",
+          "aerospace-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early February",
+        "summary": "One application covers every SME Education Foundation scholarship a student qualifies for. The awards are for full-time undergraduates studying manufacturing engineering, manufacturing technology or a related field, and some named awards require U.S. citizenship.",
+        "url": "https://smeef.org/sme-education-foundation-scholarships/scholarship-opportunities/undergraduate-students1",
+        "applyUrl": null,
+        "contact": {
+          "how": "Submit the single SME Education Foundation application between November and early February."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://smeef.org/sme-education-foundation-scholarships/scholarship-opportunities/undergraduate-students1"
+      },
+      {
+        "id": "r3-ashrae-undergraduate-engineering-scholarships",
+        "name": "ASHRAE undergraduate engineering scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "mechanical-design"
+        ],
+        "majors": [
+          "mechanical-engineering",
+          "civil-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "early December",
+        "summary": "ASHRAE awards $3,000 to $10,000 to full-time undergraduate engineering students with an interest in heating, ventilation, air conditioning and refrigeration. The awards are used the following academic year.",
+        "url": "https://www.ashrae.org/communities/student-zone/scholarships-and-grants/undergraduate-engineering-scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply through ASHRAE's scholarship page by early December; some ASHRAE awards list an April date, so check which one you are applying for."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.ashrae.org/communities/student-zone/scholarships-and-grants/undergraduate-engineering-scholarships"
+      },
+      {
+        "id": "r3-tau-beta-pi-scholarship",
+        "name": "Tau Beta Pi undergraduate scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "mechanical-design",
+          "medical-devices-biotech",
+          "packaging-cpg",
+          "electrical-hardware-semiconductors",
+          "civil-infrastructure-engineering",
+          "chemical-process-engineering",
+          "aerospace-defense-engineering"
+        ],
+        "majors": [
+          "mechanical-engineering",
+          "aerospace-engineering",
+          "biomedical-engineering",
+          "chemical-engineering",
+          "civil-engineering",
+          "electrical-computer-engineering",
+          "industrial-engineering",
+          "packaging-engineering"
+        ],
+        "years": [
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early April",
+        "summary": "The engineering honor society awards $2,000 for a full year (or $1,000 for one semester) to members who will be full-time engineering seniors the next year. Students must be initiated by June 1.",
+        "url": "https://www.tbp.org/scholarships.cfm",
+        "applyUrl": null,
+        "contact": {
+          "how": "Get initiated through the Rutgers NJ Beta chapter or your school's chapter, then apply on tbp.org by early April with one recommendation letter."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.tbp.org/scholarships.cfm"
+      },
+      {
+        "id": "r3-aiaa-foundation-scholarships",
+        "name": "AIAA Foundation undergraduate scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "aerospace-defense-engineering"
+        ],
+        "majors": [
+          "aerospace-engineering",
+          "mechanical-engineering",
+          "electrical-computer-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "late January",
+        "summary": "Scholarships for AIAA student members who have finished at least one semester of full-time college; awards can be renewed each year until graduation. Open to any nationality, though some named awards add their own rules.",
+        "url": "https://www.aiaa.org/get-involved/university-students/undergraduate-scholarships-graduate-awards/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join AIAA as a student member and apply online between mid-October and late January; letters follow about two weeks later."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.aiaa.org/get-involved/university-students/undergraduate-scholarships-graduate-awards/"
+      },
+      {
+        "id": "r3-vertical-flight-foundation-scholarships",
+        "name": "Vertical Flight Foundation scholarships",
+        "type": "scholarship",
+        "scope": "international",
+        "paths": [
+          "aerospace-defense-engineering"
+        ],
+        "majors": [
+          "aerospace-engineering",
+          "mechanical-engineering",
+          "electrical-computer-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early February",
+        "summary": "The Vertical Flight Society's foundation gives merit awards of about $1,000 to $6,000 to engineering students interested in helicopters, tiltrotors and other vertical-flight aircraft. Membership is not required and students of any nationality can apply after one term of college.",
+        "url": "https://vtol.org/vfs-works-for-you/education-and-student-activities/vertical-flight-foundation-scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply online on the Vertical Flight Foundation page by early February."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://vtol.org/vfs-works-for-you/education-and-student-activities/vertical-flight-foundation-scholarships"
+      },
+      {
+        "id": "r3-afcea-stem-majors-scholarships",
+        "name": "AFCEA STEM Majors Scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "electrical-hardware-semiconductors",
+          "aerospace-defense-engineering"
+        ],
+        "majors": [
+          "electrical-computer-engineering"
+        ],
+        "years": [
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "spring (check the AFCEA page)",
+        "summary": "The AFCEA Educational Foundation funds full-time sophomores and juniors with a 3.0 GPA or higher in STEM majors that include electrical, electronics and computer engineering. The most recent cycle closed in spring 2026.",
+        "url": "https://www.afcea.org/stem-majors-scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Watch the AFCEA STEM Majors page for the spring application window and send transcripts by the stated date."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.afcea.org/stem-majors-scholarships"
+      },
+      {
+        "id": "r3-ieee-mtts-undergraduate-scholarship",
+        "name": "IEEE MTT-S Undergraduate/Pre-Graduate Scholarship",
+        "type": "scholarship",
+        "scope": "international",
+        "paths": [
+          "electrical-hardware-semiconductors"
+        ],
+        "majors": [
+          "electrical-computer-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "year-round",
+        "typicalDeadline": "mid-April and mid-October",
+        "summary": "The IEEE Microwave Theory and Technology Society runs two rounds a year of scholarships for undergraduates in electrical engineering or related fields who want to work on microwave and RF projects.",
+        "url": "https://mtt.org/students/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Download the form from the MTT-S students page; the submission system opens about a month before each April and October deadline."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://mtt.org/students/"
+      },
+      {
+        "id": "r3-spie-optics-photonics-scholarships",
+        "name": "SPIE Optics and Photonics Education Scholarships",
+        "type": "scholarship",
+        "scope": "international",
+        "paths": [
+          "electrical-hardware-semiconductors"
+        ],
+        "majors": [
+          "electrical-computer-engineering",
+          "physics"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-February",
+        "summary": "SPIE awards $3,000 to $11,000 to student members enrolled in programs related to optics and photonics, including undergraduates.",
+        "url": "https://spie.org/membership/student-services/scholarships/application-requirements-and-criteria",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join SPIE as a student member and submit all materials through SPIE's scholarship portal by mid-February."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://spie.org/membership/student-services/scholarships/application-requirements-and-criteria"
+      },
+      {
+        "id": "r3-asce-scholarships",
+        "name": "ASCE undergraduate scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "civil-infrastructure-engineering"
+        ],
+        "majors": [
+          "civil-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-January",
+        "summary": "The American Society of Civil Engineers offers several named scholarships to undergraduate ASCE student members who still have at least one term of study left the next year.",
+        "url": "https://www.asce.org/career-growth/awards-and-honors/scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Keep your ASCE student membership current and apply on asce.org by mid-January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.asce.org/career-growth/awards-and-honors/scholarships"
+      },
+      {
+        "id": "r3-aci-foundation-scholarships",
+        "name": "ACI Foundation scholarships",
+        "type": "scholarship",
+        "scope": "international",
+        "paths": [
+          "civil-infrastructure-engineering"
+        ],
+        "majors": [
+          "civil-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "fall (check the ACI Foundation page)",
+        "summary": "The American Concrete Institute's foundation gives about 48 awards a year, each a $5,000 stipend, to full-time undergraduate and graduate students in concrete-related studies. Applicants need two endorsements, one from an ACI member.",
+        "url": "https://www.concrete.org/newsandevents/news/newsdetail.aspx?f=51749012",
+        "applyUrl": null,
+        "contact": {
+          "how": "Line up two endorsements (one from an ACI member, such as a civil engineering professor) and apply on the ACI Foundation scholarship page in the fall."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.concrete.org/newsandevents/news/newsdetail.aspx?f=51749012"
+      },
+      {
+        "id": "r3-agc-foundation-undergraduate-scholarship",
+        "name": "AGC Education and Research Foundation undergraduate scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "civil-infrastructure-engineering"
+        ],
+        "majors": [
+          "civil-engineering"
+        ],
+        "years": [
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "early November",
+        "summary": "The Associated General Contractors foundation gives up to $2,500 a year, renewable for up to three years, to students in accredited construction management or construction-related engineering programs. Finalists are interviewed.",
+        "url": "https://agc.org/learn/education-and-research-foundation/scholarship-program",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the AGC foundation scholarship page by early November."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://agc.org/learn/education-and-research-foundation/scholarship-program"
+      },
+      {
+        "id": "r3-aiche-undergraduate-scholarships",
+        "name": "AIChE undergraduate scholarships (Othmer and McKetta)",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "chemical-process-engineering"
+        ],
+        "majors": [
+          "chemical-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-June",
+        "summary": "AIChE's Othmer awards give $1,000 to chemical engineering student members for grades and chapter work, with one nominee per chapter. The McKetta scholarship gives $5,000 to a rising third- or fourth-year student planning a process-industry career.",
+        "url": "https://www.aiche.org/community/awards/student-awards-%26-competitions?title=scholarship",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join AIChE, ask the Rutgers AIChE chapter adviser about the Othmer nomination, and apply online by mid-June."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.aiche.org/community/awards/student-awards-%26-competitions?title=scholarship"
+      },
+      {
+        "id": "r3-acs-catalyst-scholarship",
+        "name": "ACS Catalyst Scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "chemical-process-engineering",
+          "medical-devices-biotech"
+        ],
+        "majors": [
+          "chemical-engineering",
+          "chemistry",
+          "biochemistry"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [
+          "low-income"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early March",
+        "summary": "The American Chemical Society's renewable $10,000 scholarship for undergraduates with financial need who major in a chemical science, chemical engineering included, and plan a career in the field. Pre-med, pharmacy and nursing students are not eligible.",
+        "url": "https://www.acs.org/funding/scholarships-fellowships/catalyst-scholarship.html",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the ACS Catalyst Scholarship page by early March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.acs.org/funding/scholarships-fellowships/catalyst-scholarship.html"
+      },
+      {
+        "id": "r3-ampp-foundation-scholarships",
+        "name": "AMPP Foundation corrosion and coatings scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "chemical-process-engineering",
+          "civil-infrastructure-engineering"
+        ],
+        "majors": [
+          "chemical-engineering",
+          "civil-engineering",
+          "mechanical-engineering",
+          "chemistry"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "early December",
+        "summary": "The Association for Materials Protection and Performance lists several undergraduate awards ($1,000 to $5,000) on one portal, for science and engineering students interested in corrosion control and protective coatings.",
+        "url": "https://ampp.academicworks.com/opportunities/1243",
+        "applyUrl": null,
+        "contact": {
+          "how": "Create an account on AMPP's scholarship portal and apply to the awards you fit by early December."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://ampp.academicworks.com/opportunities/1243"
+      },
+      {
+        "id": "r3-spe-foundation-scholarships",
+        "name": "SPE Foundation scholarships (plastics)",
+        "type": "scholarship",
+        "scope": "international",
+        "paths": [
+          "chemical-process-engineering",
+          "packaging-cpg",
+          "mechanical-design"
+        ],
+        "majors": [
+          "chemical-engineering",
+          "packaging-engineering",
+          "mechanical-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early April",
+        "summary": "The Society of Plastics Engineers foundation gives about $1,000 to $6,000 to full-time students interested in the plastics industry, including division awards for flexible packaging, injection molding and thermoforming. Free SPE student membership is required.",
+        "url": "https://www.4spe.org/scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join SPE (free for students) and send the application, resume, transcript, essay and three letters by early April."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.4spe.org/scholarships"
+      },
+      {
+        "id": "r3-tappi-scholarships",
+        "name": "TAPPI scholarships (packaging and paper)",
+        "type": "scholarship",
+        "scope": "international",
+        "paths": [
+          "packaging-cpg",
+          "chemical-process-engineering"
+        ],
+        "majors": [
+          "packaging-engineering",
+          "chemical-engineering",
+          "mechanical-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-February",
+        "summary": "TAPPI's divisions give scholarships for students headed into the paper, corrugated and flexible packaging industries, including Corrugated Packaging Division awards and an engineering award for the corrugated industry.",
+        "url": "https://tappi.org/scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply for TAPPI division scholarships by mid-February; email scholarships@tappi.org with questions."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://tappi.org/scholarships"
+      },
+      {
+        "id": "r3-ift-feeding-tomorrow-scholarships",
+        "name": "IFT Feeding Tomorrow Fund scholarships",
+        "type": "scholarship",
+        "scope": "international",
+        "paths": [
+          "packaging-cpg"
+        ],
+        "majors": [
+          "food-science"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "late February",
+        "summary": "The Institute of Food Technologists' fund gives undergraduate food science scholarships, including need-based awards and Gateway awards for students outside IFT-approved programs. Most require a 3.0 GPA.",
+        "url": "https://www.ift.org/scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply through IFT's scholarships page by late February."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.ift.org/scholarships"
+      },
+      {
+        "id": "r3-aami-miller-scholarship",
+        "name": "AAMI Foundation Michael J. Miller Scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "medical-devices-biotech"
+        ],
+        "majors": [
+          "biomedical-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-January",
+        "summary": "The medical device standards group's foundation gives $3,000 to students preparing to become clinical engineers, biomedical equipment technicians or health systems engineers.",
+        "url": "https://www.aami.org/scholarship",
+        "applyUrl": null,
+        "contact": {
+          "how": "Send a 500 to 700 word essay, a transcript and two professional recommendations through AAMI's scholarship page by mid-January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.aami.org/scholarship"
+      },
+      {
+        "id": "r3-nist-surf",
+        "name": "NIST Summer Undergraduate Research Fellowship (SURF)",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "mechanical-design",
+          "electrical-hardware-semiconductors",
+          "chemical-process-engineering",
+          "civil-infrastructure-engineering",
+          "medical-devices-biotech",
+          "aerospace-defense-engineering"
+        ],
+        "majors": [
+          "mechanical-engineering",
+          "electrical-computer-engineering",
+          "chemical-engineering",
+          "civil-engineering",
+          "biomedical-engineering",
+          "aerospace-engineering",
+          "physics",
+          "chemistry"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "late January",
+        "summary": "Paid summer research at the National Institute of Standards and Technology labs in Gaithersburg, Maryland, or Boulder, Colorado, for 9 to 11 weeks, with a stipend and travel and housing help for students from outside the area.",
+        "url": "https://www.nist.gov/surf",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply separately to the Gaithersburg and Boulder openings by late January, following the steps on the NIST SURF page."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.nist.gov/surf"
+      },
+      {
+        "id": "r3-afrl-scholars",
+        "name": "AFRL Scholars Program",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "aerospace-defense-engineering",
+          "electrical-hardware-semiconductors",
+          "mechanical-design"
+        ],
+        "majors": [
+          "aerospace-engineering",
+          "electrical-computer-engineering",
+          "mechanical-engineering",
+          "physics",
+          "computer-science"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen"
+        ],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "mid-January (varies by site)",
+        "summary": "Paid summer research internships at Air Force Research Laboratory sites for STEM undergraduates, run with USRA. Interns work full time and must pass a background check.",
+        "url": "https://afresearchlab.com/scholarship/afrl-scholars",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the AFRL Scholars page between late October and mid-January; deadlines vary by lab location."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://afresearchlab.com/scholarship/afrl-scholars"
+      },
+      {
+        "id": "r3-nnci-reu",
+        "name": "NNCI Research Experience for Undergraduates sites (nanotechnology)",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "electrical-hardware-semiconductors",
+          "chemical-process-engineering",
+          "medical-devices-biotech"
+        ],
+        "majors": [
+          "electrical-computer-engineering",
+          "chemical-engineering",
+          "biomedical-engineering",
+          "physics",
+          "chemistry"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "winter to early spring",
+        "summary": "Many sites in the NSF National Nanotechnology Coordinated Infrastructure run their own 10-week summer research programs in cleanroom fabrication and nanoscale devices, paying about $5,000 to $7,000. Students apply to each site separately.",
+        "url": "https://nnci.net/research-experience-undergraduates",
+        "applyUrl": null,
+        "contact": {
+          "how": "Use the NNCI REU page to find site programs and apply to each one's form, usually in winter or early spring."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://nnci.net/research-experience-undergraduates"
+      }
+    ],
+    "health-care": [
+      {
+        "source": "https://afpepharm.org/index.php/gateway-to-research-awards/",
+        "id": "r3-afpe-gateway-to-research",
+        "name": "AFPE Gateway to Research Award",
+        "type": "grant",
+        "scope": "national",
+        "paths": [
+          "pharmacist"
+        ],
+        "majors": [
+          "pharmacy"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "grant",
+        "season": "spring",
+        "typicalDeadline": "late January",
+        "summary": "Research award from the American Foundation for Pharmaceutical Education for pharmacy students, including baccalaureate students who have finished at least one year at an ACPE-accredited school, to do a project with a faculty mentor in the pharmaceutical sciences. Past awards were $5,000 for research expenses; each school may nominate at most two students.",
+        "url": "https://afpepharm.org/index.php/gateway-to-research-awards/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Find a faculty mentor doing pharmaceutical-sciences research, then apply together through AFPE's online application (it opens in November) by late January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://www.ihs.gov/scholarship/apply/",
+        "id": "r3-ihs-scholarship-program",
+        "name": "Indian Health Service Preparatory and Pre-Graduate Scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "medicine",
+          "dentistry",
+          "pharmacist",
+          "nursing-clinical",
+          "allied-health"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "native-american",
+          "us-citizen"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "late February",
+        "summary": "Federal scholarships for members or descendants of federally recognized, state-recognized or terminated Tribes and Alaska Native villages. The Preparatory scholarship covers prerequisite coursework for a health profession program (up to two years) and the Pre-Graduate scholarship covers a pre-professional bachelor's degree (up to four years); minimum GPA 2.0, and later awards in the program carry a service commitment.",
+        "url": "https://www.ihs.gov/scholarship/apply/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the IHS Scholarship Program site once the application opens in mid-December; it closes at the end of February with no extensions."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://www.psichi.org/page/summerresinfo",
+        "id": "r3-psi-chi-undergraduate-research-grants",
+        "name": "Psi Chi Undergraduate Research Grants",
+        "type": "grant",
+        "scope": "national",
+        "paths": [
+          "clinical-mental-health"
+        ],
+        "majors": [
+          "psychology",
+          "neuroscience-behavior",
+          "cognitive-science"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "grant",
+        "season": "year-round",
+        "typicalDeadline": "October 15, January 15 and May 1 (summer)",
+        "summary": "Grants from Psi Chi, the psychology honor society, for undergraduate members to run their own research with a faculty sponsor, including summer research grants of up to $5,000 split between student and sponsor. Applicants must still be undergraduates the term after the project.",
+        "url": "https://www.psichi.org/page/1_undergrad_main",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join the Psi Chi chapter at your school, line up a faculty sponsor, and apply in the Psi Chi portal, which opens about 30 days before each deadline."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://www.jax.org/ssp",
+        "id": "r3-jax-summer-student-program",
+        "name": "Jackson Laboratory Summer Student Program",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "genetic-counseling",
+          "medicine",
+          "clinical-lab-science"
+        ],
+        "majors": [
+          "genetics",
+          "biological-sciences",
+          "molecular-biology-biochemistry",
+          "biochemistry",
+          "cell-biology-neuroscience",
+          "biotechnology"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "late January",
+        "summary": "Ten-week residential genetics and genomics research program for undergraduates at The Jackson Laboratory in Bar Harbor, Maine, or Farmington, Connecticut. It pays a $7,500 stipend plus room, board and travel.",
+        "url": "https://www.jax.org/ssp",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the JAX Summer Student Program page; applications open in November and are due in late January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://www.stjude.org/education-training/predoctoral-training/internships/pediatric-oncology-education-poe-program.html",
+        "id": "r3-st-jude-poe",
+        "name": "St. Jude Pediatric Oncology Education (POE) Program",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "medicine",
+          "clinical-lab-science"
+        ],
+        "majors": [
+          "biological-sciences",
+          "biochemistry",
+          "chemistry",
+          "genetics",
+          "molecular-biology-biochemistry",
+          "cell-biology-neuroscience",
+          "biomedical-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "February 1",
+        "summary": "Summer laboratory or clinical research internship at St. Jude Children's Research Hospital in Memphis, funded by the National Cancer Institute. Interns must start on one of the set May or June dates and pay their own travel.",
+        "url": "https://www.stjude.org/education-training/predoctoral-training/internships/pediatric-oncology-education-poe-program.html",
+        "applyUrl": null,
+        "contact": {
+          "how": "Submit the application and all credentials on the St. Jude POE page by February 1; check the eligibility rules there first."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://njms.rutgers.edu/sgs/prospective_students/info/summer_undergrad_research.php",
+        "id": "r3-njms-undergraduate-summer-research",
+        "name": "Rutgers NJMS Undergraduate Summer Research Program",
+        "type": "research_program",
+        "scope": "rutgers",
+        "campuses": [
+          "newark"
+        ],
+        "paths": [
+          "medicine",
+          "clinical-lab-science"
+        ],
+        "majors": [
+          "biological-sciences",
+          "biochemistry",
+          "chemistry",
+          "molecular-biology-biochemistry",
+          "cell-biology-neuroscience",
+          "genetics",
+          "neuroscience-behavior"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "early March",
+        "summary": "Ten-week supervised biomedical research program at Rutgers New Jersey Medical School in Newark for undergraduates thinking about a Ph.D. and a research career. It takes up to 10 students and pays $4,000 ($3,000 if housing is provided).",
+        "url": "https://njms.rutgers.edu/sgs/prospective_students/info/summer_undergrad_research.php",
+        "applyUrl": null,
+        "contact": {
+          "how": "Send a complete application through the NJMS School of Graduate Studies page by early March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://rwjms.rutgers.edu/departments/neuroscience-and-cell-biology/education/summer-undergraduate-research-program-in-neuroscience-(neurosurp)",
+        "id": "r3-rwjms-neurosurp",
+        "name": "RWJMS Summer Undergraduate Research Program in Neuroscience (NeuroSURP)",
+        "type": "research_program",
+        "scope": "rutgers",
+        "campuses": [
+          "nb"
+        ],
+        "paths": [
+          "clinical-mental-health",
+          "medicine"
+        ],
+        "majors": [
+          "neuroscience-behavior",
+          "cell-biology-neuroscience",
+          "psychology",
+          "biological-sciences",
+          "cognitive-science"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "mid-February",
+        "summary": "Summer neuroscience lab research in the Department of Neuroscience and Cell Biology at Robert Wood Johnson Medical School. Open to students who have finished at least one year of college and have not yet graduated; the 2026 stipend was $4,000.",
+        "url": "https://rwjms.rutgers.edu/departments/neuroscience-and-cell-biology/education/summer-undergraduate-research-program-in-neuroscience-(neurosurp)",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the NeuroSURP page during the January to mid-February window."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://cinj.org/education/rutgers-youth-enjoy-science-ruyes",
+        "id": "r3-rutgers-cancer-institute-ruyes",
+        "name": "Rutgers Youth Enjoy Science (RUYES) Cancer Research Program",
+        "type": "research_program",
+        "scope": "rutgers",
+        "campuses": [
+          "nb"
+        ],
+        "paths": [
+          "medicine",
+          "clinical-lab-science"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          1,
+          2
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "paid",
+        "season": "summer",
+        "typicalDeadline": "late February",
+        "summary": "NCI-funded cancer research program at Rutgers Cancer Institute in New Brunswick for rising first- and second-year undergraduates. Students work about 35 hours a week in a mentor's lab for 10 weeks in each of two summers, are paid for their time, and present at the annual research day.",
+        "url": "https://cinj.org/education/rutgers-youth-enjoy-science-ruyes",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply through the RUYES page by late February, or email RUYES@cinj.rutgers.edu with questions."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://cinj.org/education/joint-ludwig-princeton-and-rutgers-cancer-institute-summer-internship-program",
+        "id": "r3-ludwig-princeton-rci-summer-internship",
+        "name": "Joint Ludwig Princeton and Rutgers Cancer Institute Summer Internship",
+        "type": "research_program",
+        "scope": "new_jersey",
+        "paths": [
+          "medicine",
+          "clinical-lab-science"
+        ],
+        "majors": [
+          "biological-sciences",
+          "biochemistry",
+          "molecular-biology-biochemistry",
+          "cell-biology-neuroscience",
+          "genetics",
+          "chemistry"
+        ],
+        "years": [
+          1,
+          2
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": null,
+        "summary": "Nine-week summer cancer research internship run by the Ludwig Princeton Branch and Rutgers Cancer Institute for rising sophomores and juniors. It pays a weekly stipend and reimburses travel.",
+        "url": "https://cinj.org/education/joint-ludwig-princeton-and-rutgers-cancer-institute-summer-internship-program",
+        "applyUrl": null,
+        "contact": {
+          "how": "Check the program page in winter for the application and deadline."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process/",
+        "id": "r3-mayo-surf",
+        "name": "Mayo Clinic Summer Undergraduate Research Fellowship (SURF)",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "medicine",
+          "clinical-lab-science"
+        ],
+        "majors": [
+          "biological-sciences",
+          "biochemistry",
+          "chemistry",
+          "biomedical-engineering",
+          "genetics",
+          "molecular-biology-biochemistry",
+          "cell-biology-neuroscience",
+          "neuroscience-behavior"
+        ],
+        "years": [
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "early February",
+        "summary": "Ten-week lab research fellowship at Mayo Clinic for students who have finished sophomore year, have at least a 3.0 GPA and are considering a Ph.D. or M.D.-Ph.D. The current stipend is $7,000; Mayo does not sponsor visas for it.",
+        "url": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply online between November 1 and early February with transcripts and two research or science letters; offers go out mid-February to mid-March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://www.himss.org/news-center/2027-himss-scholarship-applications-now-open-through-nov-17/",
+        "id": "r3-himss-foundation-student-scholarship",
+        "name": "HIMSS Foundation Student Scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "healthcare-administration"
+        ],
+        "majors": [
+          "health-administration",
+          "public-health",
+          "information-systems",
+          "information-technology"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "mid-November",
+        "summary": "$5,000 scholarship from the HIMSS Foundation, given each year to one undergraduate and one graduate student member studying health information and technology. Undergraduates must be at least first-term juniors when it is awarded.",
+        "url": "https://www.himss.org/initiatives/himss-foundation/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Become a HIMSS student member, then apply on the HIMSS site when the application opens in late summer; it closes in mid-November."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://www.nsca.com/about-us/nsca-foundation/scholarships/",
+        "id": "r3-nsca-foundation-scholarships",
+        "name": "NSCA Foundation Scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "allied-health"
+        ],
+        "majors": [
+          "exercise-science"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "mid-October",
+        "summary": "Scholarships from the National Strength and Conditioning Association Foundation for members studying strength and conditioning or related fields, from associate through doctoral level. Some awards add criteria such as first-generation status.",
+        "url": "https://www.nsca.com/about-us/nsca-foundation/scholarships/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join the NSCA, then apply on the foundation's scholarship page between August 1 and October 15."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      },
+      {
+        "source": "https://ascls.org/alpha-mu-tau-scholarships/",
+        "id": "r3-ascls-alpha-mu-tau-scholarships",
+        "name": "Alpha Mu Tau Fraternity and ASCLS E&R Fund Scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "clinical-lab-science"
+        ],
+        "majors": [
+          "biological-sciences",
+          "biochemistry",
+          "molecular-biology-biochemistry",
+          "biotechnology",
+          "chemistry"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early March",
+        "summary": "Scholarships of $1,000 to $4,000 for ASCLS members accepted into or enrolled in a NAACLS-accredited clinical or medical laboratory science program, in or entering their final year. One application covers both the Alpha Mu Tau Fraternity and ASCLS Education and Research Fund awards.",
+        "url": "https://ascls.org/alpha-mu-tau-scholarships/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join ASCLS as a student and submit the shared application on the ASCLS scholarships page, usually open January to early March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": []
+      }
+    ],
+    "law-gov-education": [
+      {
+        "id": "r3-teach-grant",
+        "name": "Federal TEACH Grant",
+        "type": "grant",
+        "scope": "national",
+        "paths": [
+          "k12-teaching"
+        ],
+        "majors": [
+          "english",
+          "history",
+          "spanish",
+          "french",
+          "art",
+          "mathematics",
+          "special-education"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "grant",
+        "season": "year-round",
+        "typicalDeadline": null,
+        "summary": "Federal grant of up to $4,000 a year (up to $16,000 for a bachelor's) for students in a teaching program at a participating school. You must later teach four years in a high-need field at a low-income school within eight years, or the grants turn into loans with interest.",
+        "url": "https://studentaid.gov/understand-aid/types/grants/teach",
+        "applyUrl": null,
+        "contact": {
+          "how": "File the FAFSA, then ask your school's financial aid office whether your teacher program takes part; you sign an Agreement to Serve each year."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://studentaid.gov/understand-aid/types/grants/teach"
+      },
+      {
+        "id": "r3-dkgnj-margaret-abel",
+        "name": "Margaret Abel Scholarship (Delta Kappa Gamma New Jersey)",
+        "type": "scholarship",
+        "scope": "new_jersey",
+        "paths": [
+          "k12-teaching"
+        ],
+        "majors": [
+          "english",
+          "history",
+          "spanish",
+          "french",
+          "art",
+          "mathematics",
+          "special-education"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [
+          "women",
+          "us-citizen",
+          "nj-resident"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "mid-December",
+        "summary": "A $1,500 grant-in-aid from the New Jersey state organization of Delta Kappa Gamma, a society of women educators, for a woman in a teacher education program at a four-year New Jersey college working toward initial certification.",
+        "url": "https://dkgnj.org/the-margaret-abel-scholarship-award.html",
+        "applyUrl": null,
+        "contact": {
+          "how": "Send the application form and two letters from educators on school or university letterhead by mid-December."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://dkgnj.org/the-margaret-abel-scholarship-award.html"
+      },
+      {
+        "id": "r3-nctm-prospective-secondary-scholarship",
+        "name": "NCTM Prospective 7-12 Secondary Teacher Course Work Scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "k12-teaching"
+        ],
+        "majors": [
+          "mathematics"
+        ],
+        "years": [
+          2
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early May",
+        "summary": "Up to $10,000 from NCTM's Mathematics Education Trust for a full-time sophomore who is an NCTM student member and plans to become a certified grades 7-12 math teacher. The application lays out the remaining coursework and a budget.",
+        "url": "https://www.nctm.org/Grants-and-Awards/Grants/Prospective-7-12-Secondary-Teacher-Course-Work-Scholarships/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join NCTM as a student member, then apply through the NCTM grants page by early May of sophomore year."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.nctm.org/Grants-and-Awards/Grants/Prospective-7-12-Secondary-Teacher-Course-Work-Scholarships/"
+      },
+      {
+        "id": "r3-aera-undergrad-research-workshop",
+        "name": "AERA Undergraduate Student Education Research Training Workshop",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "k12-teaching"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "free",
+        "season": "spring",
+        "typicalDeadline": "early November",
+        "summary": "A multi-day workshop held during the American Educational Research Association's annual meeting in April that trains undergraduates interested in education research. Applicants send a resume, transcript, and a short proposal, ideally developed with a faculty advisor.",
+        "url": "https://www.aera.net/Professional-Opportunities-Funding/AERA-Funding-Opportunities/Undergraduate-Student-Education-Research-Training",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply through the AERA Apply portal by early November; questions go to fellowships@aera.net."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.aera.net/Professional-Opportunities-Funding/AERA-Funding-Opportunities/Undergraduate-Student-Education-Research-Training"
+      },
+      {
+        "id": "r3-rit-castle-reu",
+        "name": "RIT CASTLE REU in STEM Education Research",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "k12-teaching"
+        ],
+        "majors": [
+          "mathematics"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "late January",
+        "summary": "NSF-funded summer research at Rochester Institute of Technology's Center for Advancing STEM Teaching, Learning and Evaluation, where undergraduates study how people learn STEM subjects. It pays a $7,000 stipend plus housing and travel.",
+        "url": "https://www.rit.edu/castle/research-experience-undergraduates",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the program site between October and late January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.rit.edu/castle/research-experience-undergraduates"
+      },
+      {
+        "id": "r3-apsa-ralph-bunche-summer-institute",
+        "name": "APSA Ralph Bunche Summer Institute",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "government-policy"
+        ],
+        "majors": [
+          "political-science",
+          "public-policy"
+        ],
+        "years": [
+          3
+        ],
+        "identity": [
+          "underrepresented"
+        ],
+        "interests": [],
+        "pay": "free",
+        "season": "summer",
+        "typicalDeadline": "late January",
+        "summary": "A five-week summer program at Duke run by the American Political Science Association that introduces juniors from groups underrepresented in political science to doctoral study and research. Open to U.S. citizens, nationals, permanent residents, and DACA recipients.",
+        "url": "https://www.apsanet.org/rbsi",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply with a resume, personal statement, transcript, and three recommendation letters by late January of junior year."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.apsanet.org/DIVERSITY/Ralph-Bunche-Summer-Institute/How-to-Apply"
+      },
+      {
+        "id": "r3-chci-congressional-internship",
+        "name": "CHCI Congressional Internship Program",
+        "type": "internship",
+        "scope": "national",
+        "paths": [
+          "government-policy"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "paid",
+        "season": "year-round",
+        "typicalDeadline": "early December for summer; early March for fall",
+        "summary": "Paid internships in congressional offices in Washington, D.C., run by the Congressional Hispanic Caucus Institute, with travel and health insurance covered. Open to undergraduates of any major; F-1 and M-1 visa holders are not eligible.",
+        "url": "https://chci.org/programs/congressional-internship-program/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the CHCI site by early December for summer or early March for fall."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://chci.org/programs/congressional-internship-program/"
+      },
+      {
+        "id": "r3-abf-summer-undergraduate-research",
+        "name": "American Bar Foundation Summer Undergraduate Research Fellowship",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "law-school"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "mid-January",
+        "summary": "Eight weeks of full-time work on empirical law and social science research at the American Bar Foundation in Chicago, for four or five undergraduates a year who have finished two years of college and will not yet have a bachelor's degree.",
+        "url": "https://www.americanbarfoundation.org/program/abf-summer-undergraduate-research-fellowship-program/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the ABF program page by mid-January; questions go to fellowships@abfn.org."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.americanbarfoundation.org/program/abf-summer-undergraduate-research-fellowship-program/"
+      },
+      {
+        "id": "r3-accesslex-lexprelaw",
+        "name": "LexPreLaw (AccessLex)",
+        "type": "pipeline_program",
+        "scope": "national",
+        "paths": [
+          "law-school"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "free",
+        "season": null,
+        "typicalDeadline": null,
+        "summary": "A free pre-law pathway program from the nonprofit AccessLex for about 150 people a year who will have a bachelor's degree before their planned law school start. It gives LSAT prep and financial help with the application process.",
+        "url": "https://www.accesslex.org/lexprelaw-program-design-and-eligibility",
+        "applyUrl": null,
+        "contact": {
+          "how": "Read the eligibility page and apply on the AccessLex site in the year before you plan to start law school."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.accesslex.org/lexprelaw-program-design-and-eligibility"
+      },
+      {
+        "id": "r3-rutgers-newark-preplaw-academy",
+        "name": "PREPLaw Academy (Rutgers-Newark and Rutgers Law School)",
+        "type": "program",
+        "scope": "rutgers",
+        "campuses": [
+          "newark"
+        ],
+        "paths": [
+          "law-school"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "free",
+        "season": null,
+        "typicalDeadline": null,
+        "summary": "A one-week intensive run by the Newark College of Arts and Sciences' Office of Academic Services with Rutgers Law School to help Rutgers students become competitive law school applicants.",
+        "url": "https://law.rutgers.edu/news/preplaw-academy",
+        "applyUrl": null,
+        "contact": {
+          "how": "Ask the Rutgers-Newark Assistant Dean of Pre-Professional Services in the Office of Academic Services about the next cohort."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://law.rutgers.edu/news/preplaw-academy"
+      },
+      {
+        "id": "r3-apa-foundation-scholarships",
+        "name": "APA Foundation Scholarships (American Planning Association)",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "urban-planning"
+        ],
+        "majors": [
+          "urban-planning-design",
+          "public-policy",
+          "environmental-studies"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-May",
+        "summary": "Need-based scholarships from the American Planning Association Foundation for undergraduate and graduate students in planning-related programs. The Judith McManus Price Scholarship ($5,000) within it is for women and minority U.S. citizens in accredited planning programs who plan public-sector careers.",
+        "url": "https://www.planning.org/foundation/scholarships/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the APA Foundation scholarships page by mid-May."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.planning.org/foundation/scholarships/"
+      },
+      {
+        "id": "r3-wts-sharon-banks-scholarship",
+        "name": "WTS Sharon D. Banks Memorial Undergraduate Scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "urban-planning"
+        ],
+        "majors": [
+          "urban-planning-design",
+          "civil-engineering",
+          "public-policy"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "women"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "winter; set by each chapter",
+        "summary": "Scholarship from WTS, the organization for women in transportation, for undergraduates in a transportation-related program with at least a 3.0 GPA: $3,500 at the chapter level and $5,000 for the national winner.",
+        "url": "https://www.wtsinternational.org/wts-foundation/scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply through your local WTS chapter (New Jersey students can use the Greater New York or nearest chapter); check its deadline in the fall."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.wtsinternational.org/wts-foundation/scholarships"
+      },
+      {
+        "id": "r3-eisenhower-transportation-fellowship",
+        "name": "Dwight David Eisenhower Transportation Fellowship Program",
+        "type": "fellowship",
+        "scope": "national",
+        "paths": [
+          "urban-planning"
+        ],
+        "majors": [
+          "urban-planning-design",
+          "civil-engineering",
+          "public-policy",
+          "economics"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "grant",
+        "season": "spring",
+        "typicalDeadline": null,
+        "summary": "Federal Highway Administration fellowship for juniors and seniors in full-time transportation-related degrees who are doing transportation research, have at least a year left, and plan transportation careers.",
+        "url": "https://highways.dot.gov/careers/dwight-david-eisenhower-transportation-fellowship-program",
+        "applyUrl": null,
+        "contact": {
+          "how": "Watch Grants.gov for the yearly funding notice and ask your fellowships office; questions go to the FHWA Eisenhower program coordinator."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://highways.dot.gov/careers/dwight-david-eisenhower-transportation-fellowship-program"
+      },
+      {
+        "id": "r3-rutgers-voorhees-transportation-center",
+        "name": "Alan M. Voorhees Transportation Center (Bloustein School)",
+        "type": "lab_or_center",
+        "scope": "rutgers",
+        "campuses": [
+          "nb"
+        ],
+        "paths": [
+          "urban-planning"
+        ],
+        "majors": [
+          "urban-planning-design",
+          "public-policy",
+          "civil-engineering"
+        ],
+        "years": [
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "paid",
+        "season": "year-round",
+        "typicalDeadline": null,
+        "summary": "Transportation policy research center at Rutgers' Bloustein School that hires undergraduate research assistants (part-time in the year, full-time in summer) and runs transportation planning studios and the Honors College's Placemaking, Outreach, and Engagement Team.",
+        "url": "https://vtc.rutgers.edu/about/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Look for Voorhees research assistant postings on ejbjobs.rutgers.edu and apply to the contact named in each."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://vtc.rutgers.edu/about/"
+      }
+    ],
+    "science-environment": [
+      {
+        "id": "r3-afpe-gateway-to-research",
+        "name": "AFPE Gateway to Research Award",
+        "type": "grant",
+        "scope": "national",
+        "paths": [
+          "pharma-industry",
+          "research-phd"
+        ],
+        "majors": [
+          "pharmacy",
+          "chemistry",
+          "biochemistry",
+          "biotechnology"
+        ],
+        "years": [
+          2,
+          3
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "grant",
+        "season": "academic-year",
+        "typicalDeadline": "January",
+        "summary": "A $5,000 award from the American Foundation for Pharmaceutical Education for an undergraduate or Pharm.D. student doing pharmaceutical sciences research with a faculty mentor. The student must have finished at least one year of study and be nominated by the mentor; each school can send at most two applications.",
+        "url": "https://afpepharm.org/index.php/gateway-to-research-award/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Ask a faculty research mentor to nominate you, then apply together on AFPE's SmarterSelect form; the cycle opens in November and closes in January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://afpepharm.org/index.php/gateway-to-research-award/"
+      },
+      {
+        "id": "r3-aspet-surf-individual",
+        "name": "ASPET Summer Undergraduate Research Fellowship (individual awards)",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "pharma-industry",
+          "research-phd"
+        ],
+        "majors": [
+          "pharmacy",
+          "chemistry",
+          "biological-sciences",
+          "biochemistry",
+          "molecular-biology-biochemistry",
+          "biotechnology",
+          "genetics",
+          "cell-biology-neuroscience",
+          "neuroscience-behavior"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "early February",
+        "summary": "A summer pharmacology research fellowship from the American Society for Pharmacology and Experimental Therapeutics: a $4,600 stipend for at least ten weeks in the lab of an ASPET member. Individual awards are for full-time undergraduates whose school does not already run an ASPET-funded SURF program.",
+        "url": "https://www.aspet.org/aspet/education-careers/aspet-programs/summer-undergraduate-research-fellow-surf-awards/summer-undergraduate-research-fellow-surf-individual-awards",
+        "applyUrl": null,
+        "contact": {
+          "how": "Find a pharmacology or toxicology faculty mentor who is an ASPET member and apply with them on ASPET's site by early February."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.aspet.org/aspet/education-careers/aspet-programs/summer-undergraduate-research-fellow-surf-awards/summer-undergraduate-research-fellow-surf-individual-awards"
+      },
+      {
+        "id": "r3-acs-undergraduate-scholarship",
+        "name": "ACS Scholarship for Undergraduates in Chemistry (Catalyst and Covalent)",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "pharma-industry",
+          "research-phd"
+        ],
+        "majors": [
+          "chemistry",
+          "biochemistry",
+          "molecular-biology-biochemistry",
+          "chemical-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early February (Catalyst) or early March (Covalent)",
+        "summary": "The American Chemical Society's undergraduate scholarships of up to $10,000, renewable, for full-time students in a chemistry-related major with at least a 3.0 GPA. Catalyst is need-based (FAFSA required); Covalent is merit-based for second- to fourth-year students. Pre-med, pharmacy and nursing majors are not eligible.",
+        "url": "https://www.acs.org/education/acs-undergraduate-scholarship.html",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the ACS scholarships page; Catalyst closes in early February and Covalent in early March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.acs.org/education/acs-undergraduate-scholarship.html"
+      },
+      {
+        "id": "r3-aiche-mcketta-scholarship",
+        "name": "AIChE John J. McKetta Undergraduate Scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "pharma-industry"
+        ],
+        "majors": [
+          "chemical-engineering"
+        ],
+        "years": [
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-June",
+        "summary": "A $5,000 scholarship from the American Institute of Chemical Engineers for a chemical engineering student entering the third or final year who plans a career in the chemical process industries. Applicants must be AIChE student members with at least a 3.0 GPA.",
+        "url": "https://www.aiche.org/community/awards/john-j-mcketta-undergraduate-scholarship",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join AIChE as a student member, then submit the nomination on AIChE's student awards page by mid-June."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.aiche.org/community/awards/john-j-mcketta-undergraduate-scholarship"
+      },
+      {
+        "id": "r3-sigma-xi-grants-in-aid",
+        "name": "Sigma Xi Grants in Aid of Research",
+        "type": "grant",
+        "scope": "national",
+        "paths": [
+          "research-phd"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "grant",
+        "season": "year-round",
+        "typicalDeadline": "March 15 and October 1",
+        "summary": "Small research grants from Sigma Xi, the scientific research honor society, for students running their own science or engineering project. Undergraduates can get $500 to $2,000 if they or their advisor are members, or up to $1,000 otherwise, for research travel or non-standard equipment.",
+        "url": "https://www.sigmaxi.org/programs/grants-in-aid-of-research",
+        "applyUrl": null,
+        "contact": {
+          "how": "Write a short proposal with your faculty advisor and submit it on Sigma Xi's site by March 15 or October 1."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.sigmaxi.org/programs/grants-in-aid-of-research"
+      },
+      {
+        "id": "r3-asbmb-undergraduate-research-award",
+        "name": "ASBMB Undergraduate Research Award",
+        "type": "grant",
+        "scope": "national",
+        "paths": [
+          "research-phd",
+          "pharma-industry"
+        ],
+        "majors": [
+          "biochemistry",
+          "molecular-biology-biochemistry",
+          "chemistry",
+          "biological-sciences",
+          "biotechnology",
+          "genetics"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "grant",
+        "season": "summer",
+        "typicalDeadline": "late March",
+        "summary": "A $1,200 summer research award from the American Society for Biochemistry and Molecular Biology. Applicants must be members of an ASBMB Student Chapter and do the research in the lab of an ASBMB member.",
+        "url": "https://www.asbmb.org/education/student-chapters/awards/undergraduate-research",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join or start an ASBMB Student Chapter, line up a summer lab with an ASBMB-member mentor, and apply on ASBMB's site by late March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.asbmb.org/education/student-chapters/awards/undergraduate-research"
+      },
+      {
+        "id": "r3-nist-surf",
+        "name": "NIST Summer Undergraduate Research Fellowship (SURF)",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "research-phd"
+        ],
+        "majors": [
+          "physics",
+          "chemistry",
+          "mathematics",
+          "computer-science",
+          "electrical-computer-engineering",
+          "chemical-engineering",
+          "biological-sciences",
+          "biochemistry",
+          "statistics",
+          "data-science"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "late January",
+        "summary": "An 11-week paid summer research program in the labs of the National Institute of Standards and Technology in Gaithersburg, Maryland, or Boulder, Colorado. It is open to full-time undergraduates, including first-year students and graduating seniors.",
+        "url": "https://www.nist.gov/surf",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply through USAJobs (separately for Gaithersburg and Boulder) by late January, with two recommendation letters, a resume and a transcript."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.nist.gov/surf"
+      },
+      {
+        "id": "r3-nih-ugsp",
+        "name": "NIH Undergraduate Scholarship Program (UGSP)",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "research-phd",
+          "clinical-research"
+        ],
+        "majors": [
+          "biological-sciences",
+          "biochemistry",
+          "molecular-biology-biochemistry",
+          "biotechnology",
+          "genetics",
+          "cell-biology-neuroscience",
+          "neuroscience-behavior",
+          "psychology",
+          "public-health",
+          "chemistry"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [
+          "us-citizen-or-pr",
+          "low-income"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "late March",
+        "summary": "A National Institutes of Health scholarship of up to $20,000 a year, renewable, for full-time students with exceptional financial need and at least a 3.3 GPA who plan careers in biomedical, behavioral or social science research. Recipients owe paid research service at the NIH: a summer research placement for each year of support and full-time employment there after graduation.",
+        "url": "https://www.training.nih.gov/research-training/pb/ugsp/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the NIH Application Center between early January and late March; your financial aid office must certify exceptional financial need."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.training.nih.gov/research-training/pb/ugsp/"
+      },
+      {
+        "id": "r3-rutgers-sgs-undergraduate-summer-research",
+        "name": "Rutgers Undergraduate Summer Research Program in Biomedical Sciences (Newark)",
+        "type": "research_program",
+        "scope": "rutgers",
+        "campuses": [
+          "newark"
+        ],
+        "paths": [
+          "research-phd",
+          "pharma-industry"
+        ],
+        "majors": [
+          "biological-sciences",
+          "biochemistry",
+          "molecular-biology-biochemistry",
+          "biotechnology",
+          "genetics",
+          "cell-biology-neuroscience",
+          "neuroscience-behavior",
+          "chemistry",
+          "pharmacy"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "early March",
+        "summary": "A ten-week summer lab program at the Rutgers School of Graduate Studies on the Newark health sciences campus for undergraduates aiming at PhD programs; it takes up to 10 students from any college. Research areas include cell biology, microbiology, cancer, pharmacology, neuroscience and immunology; the stipend is $4,000, or $3,000 with housing.",
+        "url": "https://njms.rutgers.edu/sgs/prospective_students/info/summer_undergrad_research.php",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the program page by early March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://njms.rutgers.edu/sgs/prospective_students/info/summer_undergrad_research.php"
+      },
+      {
+        "id": "r3-cinj-summer-clinical-research-internship",
+        "name": "Rutgers Cancer Institute Summer Clinical Research Internship",
+        "type": "research_program",
+        "scope": "rutgers",
+        "campuses": [
+          "nb"
+        ],
+        "paths": [
+          "clinical-research"
+        ],
+        "majors": [
+          "biological-sciences",
+          "biochemistry",
+          "molecular-biology-biochemistry",
+          "biotechnology",
+          "genetics",
+          "cell-biology-neuroscience",
+          "neuroscience-behavior",
+          "public-health",
+          "nutritional-sciences",
+          "psychology"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": null,
+        "season": "summer",
+        "typicalDeadline": "late January",
+        "summary": "A ten-week, onsite summer internship in clinical cancer research at Rutgers Cancer Institute in New Brunswick, at least 24 hours a week. It is open to associate, undergraduate and graduate students with a GPA of 3.5 or higher; prior research and advanced science courses are preferred.",
+        "url": "https://cinj.org/education/summer-clinical-research-internship-program",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply during the two-week window in mid-to-late January with a resume, unofficial transcript, cover letter and two references."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://cinj.org/education/summer-clinical-research-internship-program"
+      },
+      {
+        "id": "r3-ludwig-princeton-rutgers-cancer-internship",
+        "name": "Joint Ludwig Princeton and Rutgers Cancer Institute Summer Internship",
+        "type": "research_program",
+        "scope": "rutgers",
+        "campuses": [
+          "nb"
+        ],
+        "paths": [
+          "research-phd",
+          "clinical-research"
+        ],
+        "majors": [
+          "biological-sciences",
+          "biochemistry",
+          "molecular-biology-biochemistry",
+          "biotechnology",
+          "genetics",
+          "cell-biology-neuroscience",
+          "neuroscience-behavior",
+          "chemistry"
+        ],
+        "years": [
+          1,
+          2
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "mid-January",
+        "summary": "A nine-week summer cancer research internship at Princeton University or Rutgers Cancer Institute for rising sophomores and juniors enrolled at Rutgers or Princeton. It pays a weekly stipend, provides dormitory housing, and reimburses travel up to $600.",
+        "url": "https://cinj.org/education/joint-ludwig-princeton-and-rutgers-cancer-institute-summer-internship-program",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the program page between early November and mid-January with a resume, short essay, transcript and two recommendation letters."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://cinj.org/education/joint-ludwig-princeton-and-rutgers-cancer-institute-summer-internship-program"
+      },
+      {
+        "id": "r3-acrp-ascrt-scholarship",
+        "name": "ACRP Access for Students to Clinical Research Training (ASCRT) Scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "clinical-research"
+        ],
+        "majors": [
+          "all"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "early December",
+        "summary": "A $5,000 scholarship from the Association of Clinical Research Professionals for students enrolled in an associate or undergraduate clinical research program, members or not. Three awards are made each cycle, and applicants can apply for only one ACRP scholarship or grant a year.",
+        "url": "https://acrpnet.org/scholarships-and-grants",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on ACRP's scholarships page by early December with a faculty or professional recommendation letter."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://acrpnet.org/scholarships-and-grants"
+      },
+      {
+        "id": "r3-psi-chi-undergraduate-research-grants",
+        "name": "Psi Chi Undergraduate Research Grants",
+        "type": "grant",
+        "scope": "national",
+        "paths": [
+          "clinical-research",
+          "research-phd"
+        ],
+        "majors": [
+          "psychology",
+          "neuroscience-behavior",
+          "cognitive-science"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "grant",
+        "season": "year-round",
+        "typicalDeadline": "May 1 for the summer round",
+        "summary": "Grants from Psi Chi, the psychology honor society, that pay the direct costs of an original empirical study an undergraduate member designs and leads as first author. Psi Chi also runs related grants, including Mamie Phipps Clark grants for research on diverse populations.",
+        "url": "https://www.psichi.org/page/undergradresinfo",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join Psi Chi through your campus chapter, then apply on Psi Chi's grants page; the summer round closes May 1."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.psichi.org/page/undergradresinfo"
+      },
+      {
+        "id": "r3-ift-feeding-tomorrow-scholarships",
+        "name": "IFT Feeding Tomorrow Fund scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "food-science-industry"
+        ],
+        "majors": [
+          "food-science"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "early March",
+        "summary": "Undergraduate scholarships from the Institute of Food Technologists' Feeding Tomorrow Fund for food science majors with at least a 3.0 GPA. Most require enrollment in an IFT-approved food science degree program; one application covers many awards, and a new application is needed each year.",
+        "url": "https://www.ift.org/advance-your-career/students/scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on IFT's scholarships page between January and early March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.ift.org/advance-your-career/students/scholarships"
+      },
+      {
+        "id": "r3-iafp-student-travel-scholarship",
+        "name": "IAFP Student Travel Scholarship",
+        "type": "grant",
+        "scope": "national",
+        "paths": [
+          "food-science-industry"
+        ],
+        "majors": [
+          "food-science",
+          "nutritional-sciences",
+          "biological-sciences",
+          "public-health"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "grant",
+        "season": "summer",
+        "typicalDeadline": "late January",
+        "summary": "Travel funding from the International Association for Food Protection Foundation for full-time students in food safety-related degree programs, undergraduates included, to attend the IAFP Annual Meeting. Applicants must be IAFP student members.",
+        "url": "https://www.foodprotection.org/get-involved/awards/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Join IAFP as a student member, then apply through the awards page by late January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.foodprotection.org/get-involved/awards/"
+      }
+    ],
+    "tech-data": [
+      {
+        "id": "r3-isc2-center-cyber-scholarships",
+        "name": "ISC2 Center for Cyber Safety and Education undergraduate scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "cybersecurity",
+          "it-infrastructure-cloud"
+        ],
+        "majors": [
+          "computer-science",
+          "information-technology",
+          "information-systems",
+          "business-analytics-it",
+          "electrical-computer-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "mid-March",
+        "summary": "Annual scholarships from ISC2's charitable foundation for undergraduates studying cybersecurity or a related field with at least a 2.5 GPA, any citizenship. One application covers the undergraduate awards (up to $5,000) and the $5,000 Jennings-Jones award for women.",
+        "url": "https://www.iamcybersafe.org/s/academic-scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Sign up on the Center's scholarship page; the application usually opens in January and closes in mid-March."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.iamcybersafe.org/s/academic-scholarships"
+      },
+      {
+        "id": "r3-afcea-stem-majors-scholarships",
+        "name": "AFCEA Educational Foundation STEM Majors Scholarships",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "cybersecurity",
+          "software-engineering",
+          "it-infrastructure-cloud"
+        ],
+        "majors": [
+          "computer-science",
+          "information-technology",
+          "information-systems",
+          "business-analytics-it",
+          "electrical-computer-engineering",
+          "mathematics"
+        ],
+        "years": [
+          2,
+          3
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": null,
+        "summary": "One application for AFCEA's $2,500 STEM Major, $5,000 Cyber Security and $2,500 Student Member scholarships. For full-time sophomores and juniors at four-year U.S. schools in computing, cyber, IT, engineering or math with a 3.0 GPA; an AFCEA student membership is required.",
+        "url": "https://www.afcea.org/stem-majors-scholarships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Get an AFCEA student membership, then apply on the foundation's STEM Majors page during the spring cycle."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.afcea.org/stem-majors-scholarships"
+      },
+      {
+        "id": "r3-dow-cyber-service-academy",
+        "name": "Department of War Cyber Service Academy scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "cybersecurity"
+        ],
+        "majors": [
+          "computer-science",
+          "information-technology",
+          "information-systems",
+          "business-analytics-it",
+          "electrical-computer-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "academic-year",
+        "typicalDeadline": "late January",
+        "summary": "Federal scholarship for cyber students at designated NCAE-C schools: full tuition and fees, books, a computer and a $29,000 undergraduate stipend, in exchange for civilian service at the department after graduation. Requires U.S. citizenship, a 3.2 GPA and eligibility for a security clearance; partner schools may set class-year rules.",
+        "url": "https://www.cyberworkforce.mil/Academic-Programs/DoW-Cyber-Service-Academy/Cyber-Service-Academy-For-Students/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Ask your school's cyber program whether it is a partner and how it nominates, then apply on cyberworkforce.mil (the window opens in October)."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.cyberworkforce.mil/Academic-Programs/DoW-Cyber-Service-Academy/Cyber-Service-Academy-For-Students/"
+      },
+      {
+        "id": "r3-isaca-nj-chapter-scholarship",
+        "name": "ISACA New Jersey Chapter Scholarship (Rutgers students)",
+        "type": "scholarship",
+        "scope": "rutgers",
+        "campuses": [
+          "all"
+        ],
+        "paths": [
+          "cybersecurity",
+          "it-infrastructure-cloud"
+        ],
+        "majors": [
+          "accounting",
+          "information-technology",
+          "information-systems",
+          "business-analytics-it",
+          "computer-science"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "fall",
+        "typicalDeadline": "late November",
+        "summary": "Three $2,500 awards from the ISACA New Jersey Chapter for Rutgers students pursuing a degree in accounting, cybersecurity, risk or IT audit. Recipients attend two chapter events the following year; a recommendation letter is required.",
+        "url": "https://isaca.secure-platform.com/a/page/ISACAfoundation/usscholarships/newjersey",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply through the ISACA Foundation scholarship portal with a recommendation letter by late November."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://isaca.secure-platform.com/a/page/ISACAfoundation/usscholarships/newjersey"
+      },
+      {
+        "id": "r3-esa-foundation-game-scholarship",
+        "name": "ESA Foundation Computer and Video Game Arts and Sciences Scholarship",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "game-interactive-media"
+        ],
+        "majors": [
+          "computer-science",
+          "digital-studies",
+          "graphic-design",
+          "art"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [
+          "women",
+          "underrepresented",
+          "low-income",
+          "us-citizen"
+        ],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": null,
+        "summary": "Need-based scholarship from the video game industry's trade association foundation for women and under-represented students in a degree leading to a career in game arts and sciences. For full-time U.S. citizens at four-year schools; recent awards ranged from $5,000 to $10,000, with mentoring and event access.",
+        "url": "https://www.theesa.com/foundation/computer-and-video-game-arts-and-sciences-scholarship/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the ESA Foundation site; the 2027-28 application opens March 1."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.theesa.com/foundation/computer-and-video-game-arts-and-sciences-scholarship/"
+      },
+      {
+        "id": "r3-aias-foundation-scholarship",
+        "name": "AIAS Foundation Scholarship for game makers",
+        "type": "scholarship",
+        "scope": "national",
+        "paths": [
+          "game-interactive-media"
+        ],
+        "majors": [
+          "computer-science",
+          "digital-studies",
+          "graphic-design",
+          "art"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "scholarship",
+        "season": "spring",
+        "typicalDeadline": "late May",
+        "summary": "Annual scholarship from the Academy of Interactive Arts and Sciences Foundation for undergraduate and graduate students aiming at any part of game development. Recent student awards included $2,500 in tuition, a trip to the D.I.C.E. Summit and an industry mentor.",
+        "url": "https://www.aiasfoundation.org/programs/scholarships.asp",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply on the AIAS Foundation scholarships page when submissions open; the deadline has been late May."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.aiasfoundation.org/programs/scholarships.asp"
+      },
+      {
+        "id": "r3-cra-outstanding-undergraduate-researcher",
+        "name": "CRA Outstanding Undergraduate Researcher Award",
+        "type": "grant",
+        "scope": "national",
+        "paths": [
+          "software-engineering",
+          "ai-ml-engineering",
+          "data-analytics",
+          "cybersecurity"
+        ],
+        "majors": [
+          "computer-science",
+          "data-science",
+          "electrical-computer-engineering",
+          "mathematics"
+        ],
+        "years": [
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "prize",
+        "season": "fall",
+        "typicalDeadline": "mid-October",
+        "summary": "National award from the Computing Research Association for undergraduates who have done strong computing research. Students are nominated by their department; awardees get up to $1,500 to attend a research conference.",
+        "url": "https://cra.org/crae/awards/cra-outstanding-undergraduate-researchers/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Ask your research mentor or computer science department to nominate you in early fall."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://cra.org/crae/awards/cra-outstanding-undergraduate-researchers/"
+      },
+      {
+        "id": "r3-nist-surf",
+        "name": "NIST Summer Undergraduate Research Fellowship (SURF)",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "cybersecurity",
+          "ai-ml-engineering",
+          "data-analytics",
+          "software-engineering"
+        ],
+        "majors": [
+          "computer-science",
+          "data-science",
+          "electrical-computer-engineering",
+          "mathematics",
+          "statistics",
+          "physics"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen-or-pr"
+        ],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "late January",
+        "summary": "Eleven-week paid summer research at NIST labs in Gaithersburg, Maryland, or Boulder, Colorado, including computing, cybersecurity and data projects. For full-time U.S. undergraduates who are citizens or permanent residents; the 2026 stipend was $7,810.",
+        "url": "https://www.nist.gov/surf",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply through the SURF vacancy on USAJobs with a resume, transcript and personal statement by late January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.nist.gov/surf"
+      },
+      {
+        "id": "r3-cra-dreu",
+        "name": "CRA-WP Distributed Research Experiences for Undergraduates (DREU)",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "software-engineering",
+          "ai-ml-engineering",
+          "data-analytics",
+          "cybersecurity",
+          "ux-design"
+        ],
+        "majors": [
+          "computer-science",
+          "data-science",
+          "electrical-computer-engineering",
+          "information-technology",
+          "cognitive-science"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "underrepresented"
+        ],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "late January",
+        "summary": "Matches undergraduates from groups underrepresented in computing with a faculty mentor at another university for about ten weeks of summer research. Run by the Computing Research Association with NSF funding.",
+        "url": "https://cra.org/cra-wp/dreu/students/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Fill in the interest form on the DREU students page; applications open in late fall or winter."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://cra.org/cra-wp/dreu/students/"
+      },
+      {
+        "id": "r3-llnl-data-science-summer-institute",
+        "name": "Lawrence Livermore Data Science Summer Institute (DSSI)",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "data-analytics",
+          "ai-ml-engineering"
+        ],
+        "majors": [
+          "computer-science",
+          "data-science",
+          "mathematics",
+          "statistics",
+          "physics"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "paid",
+        "season": "summer",
+        "typicalDeadline": "mid-January",
+        "summary": "Paid 12-week summer internship at Lawrence Livermore National Laboratory that pairs a mentored machine learning or data science project with a team challenge problem. For students in computer science, statistics, applied math or similar fields with programming skills; U.S. citizens and foreign nationals can apply.",
+        "url": "https://data-science.llnl.gov/dssi",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply to the undergraduate DSSI posting linked from the DSSI apply page by mid-January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://data-science.llnl.gov/dssi/apply"
+      },
+      {
+        "id": "r3-cmu-hcii-summer-research",
+        "name": "Carnegie Mellon HCII Summer Undergraduate Research Program",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "ux-design",
+          "ai-ml-engineering"
+        ],
+        "majors": [
+          "computer-science",
+          "cognitive-science",
+          "psychology",
+          "information-technology",
+          "digital-studies"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "stipend",
+        "season": "summer",
+        "typicalDeadline": "late January",
+        "summary": "Paid ten-week summer research in human-computer interaction at Carnegie Mellon's Human-Computer Interaction Institute, with a stipend, travel support and food allowance. Most funding is NSF, which requires U.S. citizenship or permanent residence, but other funding exists.",
+        "url": "https://hcii.cmu.edu/summer-research-program",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply through the program page (NSF ETAP) by late January."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.hcii.cmu.edu/news/hcii-seeks-applicants-2027-summer-research-program"
+      },
+      {
+        "id": "r3-lanl-supercomputer-institute",
+        "name": "Los Alamos Supercomputer Institute",
+        "type": "research_program",
+        "scope": "national",
+        "paths": [
+          "it-infrastructure-cloud",
+          "software-engineering",
+          "cybersecurity"
+        ],
+        "majors": [
+          "computer-science",
+          "information-technology",
+          "electrical-computer-engineering",
+          "information-systems"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "paid",
+        "season": "summer",
+        "typicalDeadline": null,
+        "summary": "Paid eleven-week summer program at Los Alamos National Laboratory where students build and run compute clusters, high-speed networks and containers. Open to undergraduates, graduate students and recent graduates with computer science, computer engineering or IT experience.",
+        "url": "https://lanl.gov/projects/national-security-education-center/information-science-technology/summer-schools/cscnsi",
+        "applyUrl": null,
+        "contact": {
+          "how": "Read the how-to-apply page and apply in winter for the summer program."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://lanl.gov/projects/national-security-education-center/information-science-technology/summer-schools/cscnsi/how-to-apply.php"
+      },
+      {
+        "id": "r3-sandia-titans-cyber",
+        "name": "Sandia TITANS Cyber (Center for Cyber Defenders) internship",
+        "type": "internship",
+        "scope": "national",
+        "paths": [
+          "cybersecurity"
+        ],
+        "majors": [
+          "computer-science",
+          "electrical-computer-engineering",
+          "information-technology"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [
+          "us-citizen"
+        ],
+        "interests": [],
+        "pay": "paid",
+        "season": "summer",
+        "typicalDeadline": null,
+        "summary": "Sandia National Laboratories' cybersecurity research internship for undergraduate and graduate students in cyber, computer science and computer engineering, in New Mexico, California or virtually. Positions need a security clearance, which requires U.S. citizenship.",
+        "url": "https://www.sandia.gov/careers/career-possibilities/students-and-postdocs/internships-co-ops/institute-programs/titans-technical-internships-to-advance-national-security/titans-cyber/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Create an account on Sandia's careers site, search \"TITANS\" and apply to the undergraduate opening."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.sandia.gov/careers/career-possibilities/students-and-postdocs/internships-co-ops/institute-programs/titans-technical-internships-to-advance-national-security/titans-cyber/"
+      },
+      {
+        "id": "r3-nersc-summer-internships",
+        "name": "NERSC summer internships (Berkeley Lab)",
+        "type": "internship",
+        "scope": "national",
+        "paths": [
+          "it-infrastructure-cloud",
+          "software-engineering",
+          "ai-ml-engineering"
+        ],
+        "majors": [
+          "computer-science",
+          "data-science",
+          "information-technology",
+          "electrical-computer-engineering",
+          "physics"
+        ],
+        "years": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "paid",
+        "season": "summer",
+        "typicalDeadline": null,
+        "summary": "Paid summer projects at the National Energy Research Scientific Computing Center, the DOE supercomputing center at Berkeley Lab, for U.S.-based undergraduate and graduate students. Undergraduates earn up to $23.42 an hour; housing and travel are not covered.",
+        "url": "https://www.nersc.gov/about/work-at-nersc/internships",
+        "applyUrl": null,
+        "contact": {
+          "how": "Apply to the Berkeley Lab Computing Sciences summer postings, which usually open in November."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://www.nersc.gov/about/work-at-nersc/internships"
+      },
+      {
+        "id": "r3-ai4all-ignite",
+        "name": "AI4ALL Ignite",
+        "type": "pipeline_program",
+        "scope": "national",
+        "paths": [
+          "ai-ml-engineering",
+          "data-analytics"
+        ],
+        "majors": [
+          "computer-science",
+          "data-science",
+          "mathematics",
+          "statistics",
+          "electrical-computer-engineering"
+        ],
+        "years": [
+          1,
+          2,
+          3
+        ],
+        "identity": [],
+        "interests": [],
+        "pay": "free",
+        "season": "year-round",
+        "typicalDeadline": null,
+        "summary": "Free online AI career accelerator for U.S. undergraduates in computing and data majors, with live weekly sessions and project work. Applicants need basic Python, probability and statistics, and linear algebra.",
+        "url": "https://ai-4-all.org/ai4all-ignite/",
+        "applyUrl": null,
+        "contact": {
+          "how": "Fill in AI4ALL's student interest form and apply on the Ignite page when the next cohort opens."
+        },
+        "status": "active",
+        "statusNote": null,
+        "verification": {
+          "state": "search-confirmed",
+          "checkedOn": "2026-12-07"
+        },
+        "tags": [],
+        "source": "https://ai-4-all.org/ai4all-ignite/"
+      }
+    ]
+  }
+}
