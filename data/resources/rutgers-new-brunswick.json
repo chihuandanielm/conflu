@@ -308,7 +308,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-summer-research-list",
@@ -346,7 +348,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "lsamp-nb",
@@ -2724,7 +2728,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-soe-cares",
@@ -3108,7 +3114,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-learning-centers-tutor",
@@ -3328,7 +3336,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-english-honors",
@@ -3544,7 +3554,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-economics-honors-research",
@@ -3656,7 +3668,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-physics-undergraduate-research",
@@ -3693,7 +3707,9 @@
         "httpStatus": 200,
         "finalUrl": "https://success.rutgers.edu/resources"
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-chemistry-honors",
@@ -3769,7 +3785,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-ces-healthcare-life-sciences-community",
@@ -4787,7 +4805,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-iti-council",
@@ -5391,7 +5411,9 @@
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     }
   ]
 }

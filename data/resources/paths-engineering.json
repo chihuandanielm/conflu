@@ -116,10 +116,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-07",
-        "httpStatus": 200,
-        "finalUrl": "https://www.solidworks.com/certifications/academic-certification"
+        "httpStatus": null,
+        "note": "Site refused the automated check (timed out); open it by hand."
       },
       "tags": []
     },
@@ -406,10 +406,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-07",
-        "httpStatus": 200,
-        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle",
+        "note": "Site refused the automated check (HTTP 429); open it by hand."
       },
       "tags": []
     },
@@ -447,10 +448,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-07",
-        "httpStatus": 200,
-        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle",
+        "note": "Site refused the automated check (HTTP 429); open it by hand."
       },
       "tags": []
     },
@@ -531,10 +533,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-07",
-        "httpStatus": 200,
-        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle",
+        "note": "Site refused the automated check (HTTP 429); open it by hand."
       },
       "tags": []
     },
@@ -604,10 +607,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-07",
-        "httpStatus": 200,
-        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle",
+        "note": "Site refused the automated check (HTTP 429); open it by hand."
       },
       "tags": []
     },
@@ -812,10 +816,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-07",
-        "httpStatus": 200,
-        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle",
+        "note": "Site refused the automated check (HTTP 429); open it by hand."
       },
       "tags": []
     },
@@ -853,10 +858,11 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-07",
-        "httpStatus": 200,
-        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle"
+        "httpStatus": 429,
+        "finalUrl": "https://www.instagram.com/accounts/login/?is_from_rle",
+        "note": "Site refused the automated check (HTTP 429); open it by hand."
       },
       "tags": []
     },

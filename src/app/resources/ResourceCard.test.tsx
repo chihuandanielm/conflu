@@ -7,7 +7,7 @@ import { groupOf, type Tailored } from "./tailor.ts";
 const card = (id: string, identity: string[] = [], forYou = false, state?: "broken") => {
   const found = resourceById.get(id)!;
   const r = state ? { ...found, verification: { ...found.verification, state } } : found;
-  const t: Tailored = { resource: r, group: groupOf(r), forYou, goalIds: [], goals: [], score: 0 };
+  const t: Tailored = { resource: r, group: groupOf(r), forYou, goalIds: [], goals: [], fit: "plan", now: true, score: 0 };
   return render(<ResourceCard t={t} identity={identity} />);
 };
 const BROKEN = "This link failed when last checked. Search for the name to find the current page.";
@@ -39,7 +39,7 @@ describe("a broken Apply link (audit DM4)", () => {
   it("is not shown as a working button; the card says so and keeps Visit site", () => {
     const found = [...resourceById.values()].find((r) => r.applyUrl && r.applyUrl !== r.url)!;
     const r = { ...found, verification: { ...found.verification, state: "link-checked" as const, applyBroken: true as const } };
-    render(<ResourceCard t={{ resource: r, group: groupOf(r), forYou: false, goalIds: [], goals: [], score: 0 }} identity={[]} />);
+    render(<ResourceCard t={{ resource: r, group: groupOf(r), forYou: false, goalIds: [], goals: [], fit: "plan", now: true, score: 0 }} identity={[]} />);
     expect(screen.queryByRole("link", { name: /^Apply/ })).toBeNull();
     expect(screen.getByRole("link", { name: /^Visit site/ })).toBeInTheDocument();
     expect(screen.getByText(/The Apply link failed when last checked/)).toBeInTheDocument();

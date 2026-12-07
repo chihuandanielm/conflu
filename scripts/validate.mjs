@@ -123,6 +123,7 @@ for (const g of goals) {
   // Application rounds and grad-school timing (engine 0.11.0).
   if (g.cycle !== undefined) for (const k of ["opens", "closes"]) if (!(Number.isInteger(g.cycle[k]) && g.cycle[k] >= 1 && g.cycle[k] <= 12)) errors.push(`goals › ${g.id}: cycle.${k} must be a month 1–12`);
   if (g.gradStep !== undefined && !["prep", "apply"].includes(g.gradStep)) errors.push(`goals › ${g.id}: gradStep must be prep or apply`);
+  for (const t of g.paths ?? []) if (!tracks.some((x) => x.id === t)) errors.push(`goals › ${g.id}: unknown path ${t} in paths`);
   for (const id of g.guides ?? []) {
     const r = resById.get(id);
     if (!r) errors.push(`goals › ${g.id}: unknown guide ${id}`);

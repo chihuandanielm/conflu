@@ -166,7 +166,7 @@ export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStart
     const single = parts.length === 1;
     const copy: StepCopy = single ? COPY[parts[0] as keyof typeof COPY] : SCREEN_COPY[step]!;
     // Number keys only where one list of options owns the screen (with two lists, "2" would be ambiguous).
-    const numbered = parts.filter((p) => !isMulti(p) && p !== "major").length === 1;
+    const numbered = parts.filter((p) => !isMulti(p) && p !== "major" && p !== "track").length === 1;
     const anyAbout = !!(answers.location || answers.citizenship || answers.gender || answers.identity.length);
     screen = (
       <QuestionShell focusHeading copy={copy} headingId={headingId}

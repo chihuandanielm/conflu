@@ -158,13 +158,27 @@ describe("results page", () => {
     expect(screen.getByRole("heading", { name: "Resources for this semester" })).toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "This semester" })).toBeNull();
     // Phase 4.3: it opens on this semester's resources, with the whole plan one tap away.
-    expect(screen.getByRole("button", { name: "This semester" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByRole("button", { name: /^This semester \d+$/ })).toHaveAttribute("aria-pressed", "true");
     const now = Number(/^Showing (\d+) of \d+ resources/.exec(screen.getByText(/^Showing \d+ of \d+ resources/).textContent!)![1]);
-    fireEvent.click(screen.getByRole("button", { name: "Whole plan" }));
+    fireEvent.click(screen.getByRole("button", { name: /^Whole plan \d+$/ }));
     expect(screen.getByRole("heading", { name: "All resources for your plan" })).toBeInTheDocument();
     const all = Number(/^Showing (\d+) of \d+ resources/.exec(screen.getByText(/^Showing \d+ of \d+ resources/).textContent!)![1]);
     expect(now).toBeGreaterThan(0);
     expect(now).toBeLessThan(all);
+    // Audit 2026-12-07: every filter button shows its count, and one that would show nothing can't be pressed.
+    fireEvent.click(screen.getByRole("button", { name: /^This semester \d+$/ }));
+    const type = screen.getByRole("group", { name: "Type" });
+    for (const b of within(type).getAllByRole("button")) {
+      const n = Number(/(\d+)$/.exec(b.textContent!)![1]);
+      if (n === 0) expect(b, b.textContent!).toBeDisabled();
+      else expect(b, b.textContent!).toBeEnabled();
+    }
+    // Picking filters until nothing is left gives buttons that bring results back, with their counts.
+    const firstType = within(type).getAllByRole("button").find((b) => !b.hasAttribute("disabled") && !/^All types/.test(b.textContent!))!;
+    fireEvent.click(firstType);
+    const paid = within(screen.getByRole("group", { name: "Pay" })).getByRole("button", { name: /^Paid or funded/ });
+    if (!paid.hasAttribute("disabled")) fireEvent.click(paid);
+    expect(screen.queryByText(/^Nothing matches/)).toBeNull();
     expect(screen.getByLabelText("For students like me")).toBeDisabled();
     fireEvent.click(screen.getByRole("tab", { name: "Plan" }));
     await act(async () => {});

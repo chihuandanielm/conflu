@@ -59,6 +59,15 @@ describe("IntakeFlow", () => {
     expect(heading()).toBe("What do you study?");
   });
 
+  it("the path list has no number keys: the list is longer than nine, so numbers stopped at 9", () => {
+    render(<IntakeFlow onBuild={() => {}} startAt="track" initialAnswers={nb} />);
+    fireEvent.click(screen.getByRole("button", { name: /See all paths/ }));
+    expect(document.querySelectorAll("[role=radiogroup] kbd, [role=radio] kbd")).toHaveLength(0);
+    expect(screen.queryByText(/Number keys pick an option/)).not.toBeInTheDocument();
+    fireEvent.keyDown(window, { key: "1" });
+    expect(screen.getAllByRole("radio").some((r) => r.getAttribute("aria-checked") === "true")).toBe(false);
+  });
+
   it("lists every path by area behind See all, and finds one by search", async () => {
     render(<IntakeFlow onBuild={() => {}} startAt="track" initialAnswers={nb} />);
     expect(screen.queryByText("Health care")).not.toBeInTheDocument();

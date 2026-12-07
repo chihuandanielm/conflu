@@ -1,5 +1,5 @@
 {
-  "_about": "UI-only: how resource types (data/vocab.json) are grouped on the Your resources tab and in the PDF, and how pay values are filtered. scripts/validate.mjs checks that every type and pay value is mapped.",
+  "_about": "UI-only: how resource types (data/vocab.json) are grouped on the Your resources tab and in the PDF, and how pay values are filtered. scripts/validate.mjs checks that every type and pay value is mapped. A resource tagged \"research\" (a campus research office's guide, a research grant or showcase) is filed under Research whatever its type (docs/RESOURCES_PLAN.md C).",
   "groups": [
     {
       "id": "programs",

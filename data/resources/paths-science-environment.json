@@ -167,7 +167,9 @@
         "httpStatus": 200,
         "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/undergraduate-research-competition"
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "ift-first",

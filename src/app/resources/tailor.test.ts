@@ -4,7 +4,7 @@ import type { PlanInput } from "../../engine/types.ts";
 import { dataset, goals } from "../data/dataset.ts";
 import { needsEligibilityCheck } from "../data/resources.ts";
 import { audience } from "./format.ts";
-import { applyFilters, emptyHint, noFilters, tailoredResources, whereLabel } from "./tailor.ts";
+import { applyFilters, emptyActions, filterOptions, noFilters, tailoredResources, thisSemester, whereLabel } from "./tailor.ts";
 
 const base: PlanInput = { status: "college-student", majorId: "computer-science", year: 2, trackId: "software-engineering",
   horizon: "graduation", today: "2026-11-15", weeklyHours: 10, location: "nj", school: "rutgers-nb" };
@@ -27,8 +27,9 @@ describe("tailored resources", () => {
     }
   });
 
-  it("lists Rutgers first for Rutgers students and not for others", () => {
-    expect(run()[0].resource.scope).toBe("rutgers");
+  it("puts Rutgers near the top for Rutgers students and lists none for others (ranked by value: docs/RESOURCES_PLAN.md D)", () => {
+    expect(run().slice(0, 5).some((t) => t.resource.scope === "rutgers")).toBe(true);
+    expect(run({ school: "other", location: "us-other" }).some((t) => t.resource.scope === "rutgers")).toBe(false);
     expect(run({ school: "other", location: "us-other" })[0].resource.scope).not.toBe("rutgers");
   });
 
@@ -78,7 +79,13 @@ describe("tailored resources", () => {
       for (const t of list.filter((x) => x.resource.scope === "rutgers")) {
         expect(t.resource.campuses!.some((c) => c === "all" || c === campus), `${school}: ${t.resource.id}`).toBe(true);
       }
-      expect(list[0].resource.scope).toBe("rutgers");
+      // Ranked by value now (docs/RESOURCES_PLAN.md D): the campus's own resource still outranks an otherwise equal national one.
+      const same = (a: (typeof list)[number], b: (typeof list)[number]) => a.group === b.group && a.fit === b.fit && a.forYou === b.forYou
+        && a.goalIds.join() === b.goalIds.join() && a.resource.status === b.resource.status && a.resource.verification.state === b.resource.verification.state
+        && a.resource.season === b.resource.season && a.resource.pay === b.resource.pay && a.resource.majors.join() === b.resource.majors.join();
+      list.forEach((a, i) => list.slice(i + 1).forEach((b) => {
+        if (same(a, b) && a.resource.scope === "national" && b.resource.scope === "rutgers") throw new Error(`${school}: ${a.resource.id} above ${b.resource.id}`);
+      }));
     }
     expect(run({ school: "rutgers-newark" }).some((t) => t.resource.id === "rutgers-newark-career")).toBe(true);
     expect(run({ school: "other" }).some((t) => t.resource.scope === "rutgers")).toBe(false);
@@ -107,12 +114,64 @@ describe("tailored resources", () => {
   });
 });
 
-describe("the empty-list hint (audit UI4)", () => {
-  it("names only the filters that are on", () => {
-    expect(emptyHint({ ...noFilters, forYou: true })).toBe("Nothing matches these filters. Try turning off “For students like me”.");
-    expect(emptyHint({ ...noFilters, group: "jobs" as never, goals: ["x"] })).toBe("Nothing matches these filters. Try “All types” or “Whole plan”.");
-    expect(emptyHint({ ...noFilters, scope: "nj", pay: "free", forYou: true }))
-      .toBe("Nothing matches these filters. Try “Everywhere”, “Any” pay, or turning off “For students like me”.");
-    expect(emptyHint(noFilters)).toBe("Nothing matches these filters.");
+describe("the empty-list note (audit UI4)", () => {
+  it("offers to undo only the filters that are on", () => {
+    const plan = buildPlan(base, dataset); const all = tailoredResources(plan, base);
+    const labels = (f: Parameters<typeof emptyActions>[1]) => emptyActions(all, f).map((w) => w.label);
+    expect(labels({ ...noFilters, scope: "nowhere" })).toEqual(["Everywhere"]);
+    expect(labels({ ...noFilters, group: "research", scope: "nowhere" })).toEqual(["Everywhere"]);
+    // No identity answers: undoing one filter still shows nothing, so it offers to clear them all.
+    expect(labels({ ...noFilters, scope: "nowhere", forYou: true })).toEqual(["Clear the filters"]);
+  });
+});
+
+// Audit 2026-12-07 (owner report: "This semester" plus most types said "Nothing matches"). 27 of 30 sampled students
+// had filter buttons that led to an empty list, and the empty note named filters but offered no buttons.
+describe("This semester, filter counts, and a way out of an empty list", () => {
+  const students: PlanInput[] = [
+    base,
+    { ...base, majorId: "supply-chain", trackId: "news-journalism", today: "2027-02-01" },
+    { ...base, majorId: "psychology", year: 1, trackId: "exploring", school: "rutgers-newark", today: "2027-02-01" },
+    { ...base, majorId: "english", year: 1, trackId: "exploring", today: "2027-02-01" },
+    { ...base, majorId: "psychology", year: 4, trackId: "dentistry", school: "rutgers-newark", today: "2027-04-20" },
+    { ...base, majorId: "human-resource-management", year: 3, trackId: "aerospace-defense-engineering", school: "other", location: "us-other", today: "2027-04-20" },
+    { ...base, majorId: "graphic-design", year: 3, trackId: "ux-design", school: "rutgers-camden", today: "2026-09-10" },
+    { ...base, majorId: "plant-science", year: 3, trackId: "exploring", school: "other", today: "2027-06-20" },
+  ];
+
+  it("counts what each filter button would show, and never offers a button that shows nothing", () => {
+    for (const input of students) {
+      const plan = buildPlan(input, dataset);
+      const all = tailoredResources(plan, input);
+      const now = thisSemester(plan);
+      for (const f of [{ ...noFilters, now }, { ...noFilters, now: null }, { ...noFilters, now, pay: "paid" as const }]) {
+        for (const row of filterOptions(all, f)) for (const o of row.options) {
+          expect(o.count, `${input.majorId}/${input.trackId} ${row.id}:${o.id}`).toBe(applyFilters(all, { ...f, ...o.patch }).length);
+          if (o.count === 0 && !o.on) expect(o.disabled, `${input.majorId} ${row.id}:${o.id} leads nowhere but can be pressed`).toBe(true);
+        }
+      }
+    }
+  });
+
+  it("an empty list offers buttons that each bring results back", () => {
+    for (const input of students) {
+      const plan = buildPlan(input, dataset);
+      const all = tailoredResources(plan, input);
+      const f = { ...noFilters, now: thisSemester(plan), group: "research" as const, scope: "international", pay: "paid" as const };
+      if (applyFilters(all, f).length) continue;
+      const ways = emptyActions(all, f);
+      expect(ways.length, input.majorId).toBeGreaterThan(0);
+      for (const w of ways) {
+        expect(w.count).toBeGreaterThan(0);
+        expect(applyFilters(all, { ...f, ...w.patch }).length).toBe(w.count);
+      }
+    }
+  });
+
+  it("this semester is this term's goals plus what the student can use now (docs/RESOURCES_PLAN.md C)", () => {
+    const plan = buildPlan(base, dataset);
+    const now = thisSemester(plan);
+    for (const t of applyFilters(tailoredResources(plan, base), { ...noFilters, now }))
+      expect(t.goalIds.some((g) => now.goals.includes(g)) || plan.ongoing.some((o) => t.goalIds.includes(o.goalId)) || (t.resource.type !== "guide" && t.resource.years.includes(base.year)), t.resource.id).toBe(true);
   });
 });

@@ -70,7 +70,6 @@
         "state": "blocked",
         "checkedOn": "2026-12-07",
         "httpStatus": 999,
-        "finalUrl": "https://www.linkedin.com/school/rutgersu/",
         "note": "Site refused the automated check (HTTP 999); open it by hand."
       },
       "tags": [],
@@ -825,10 +824,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-07",
-        "httpStatus": null,
-        "note": "Site refused the automated check (timed out); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
