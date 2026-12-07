@@ -61,7 +61,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
         <p className="mt-2 max-w-[44em]">
           {thisTerm ? "What you can use or apply to this semester: what this semester's steps need, and the programs, scholarships, clubs, and research open to your year, path, and major."
             : "Everything for your plan, including what later semesters' steps will need."}
-          {" "}Best for you first: what your steps need now, then your path and major, your campus, what is open now, and what pays.
+          {" "}Best for you first: what your steps need {thisTerm ? "now" : "soonest"}, then your path and major{input.school !== "other" ? ", your Rutgers campus" : ""}, what is open now, and what pays.
         </p>
       </div>
 
@@ -90,7 +90,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
         <section aria-labelledby="res-start" className="flex flex-col gap-4 border-[1.5px] border-ochre bg-sand p-4 text-ink min-[720px]:p-5">
           <div>
             <h2 id="res-start" className="text-h2">Start here</h2>
-            <p className="mt-1 text-small">The best match of each kind for you right now. Each one is also listed under its type below.</p>
+            <p className="mt-1 text-small">{thisTerm ? "The best match of each kind for you this semester." : "The best match of each kind across your plan."} Each one is also listed under its type below.</p>
           </div>
           <ul className="grid grid-cols-1 gap-4 min-[720px]:grid-cols-[repeat(auto-fill,minmax(340px,1fr))]">
             {startHere(shown).map((t) => <li key={t.resource.id}><ResourceCard t={t} identity={input.identity ?? []} why={whyListed(t, input)} /></li>)}

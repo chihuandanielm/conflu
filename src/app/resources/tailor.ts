@@ -48,11 +48,13 @@ for (const g of goals) for (const rid of [...g.resources, ...(g.guides ?? [])]) 
 const FUNDED = new Set(["paid", "stipend", "scholarship", "salary", "grant", "prize", "tuition"]);
 /** Class year of a term code ("2F" → 2); after graduation ("G1") any year's resource fits. */
 const yearOfCode = (code: string) => (/^\d/.test(code) ? Number(code[0]) : 5);
-/** Open now, or applied for now: summer programs are applied to in fall and spring. */
-function inSeason(season: string | null, term: "F" | "S" | "U"): boolean {
+/** Open now, or applied for now: summer programs are applied to in fall and spring, not in summer itself; an office,
+ *  club or tool with no season is always open. */
+function inSeason(season: string | null, term: "F" | "S" | "U", group: GroupId): boolean {
+  if (season === null) return group === "offices" || group === "orgs" || group === "tools";
   if (season === "year-round") return true;
   if (season === "academic-year") return term !== "U";
-  if (season === "summer") return true;
+  if (season === "summer") return term !== "U";
   return season === (term === "F" ? "fall" : term === "S" ? "spring" : "summer");
 }
 
@@ -72,20 +74,23 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
   const pathGoal = (gid: string) => gid in track.boosts || track.gates.includes(gid);
   // A step this student could be given (the engine's candidate rules, engine 0.22.0): not another path's step, not a
   // grad-school step on a job path, not another major's step unless the path asks for it, not suppressed.
+  // Only steps for other careers count against a resource (review 2026-12-07): a general resource tied to another
+  // major's step (the NJ Career Accelerator grant) is still for every student it names.
   const stepOpen = (g: (typeof goals)[number]) => !track.suppress.includes(g.id) && (pathGoal(g.id)
-    || (!(g.paths && !g.paths.includes(track.id)) && !(g.gradStep && track.outcome !== "grad-school") && (!g.majors || g.majors.includes(input.majorId as never))));
+    || (!(g.paths && !g.paths.includes(track.id)) && !(g.gradStep && track.outcome !== "grad-school" && track.id !== "exploring")));
   const term = ((plan.terms[0]?.code ?? "1F").slice(-1) as "F" | "S" | "U");
 
   // What each resource is attached to: goals, the years they are planned in, and how close to now (3 must-do this
   // term, 2 this term, 1.5 ongoing, 0.5 a later term).
-  interface Att { ids: Set<string>; titles: Set<string>; years: Set<number>; onPath: boolean; rank: number; now: boolean }
+  interface Att { ids: Set<string>; titles: Set<string>; years: Set<number>; nowYears: Set<number>; onPath: boolean; rank: number }
   const att = new Map<string, Att>();
   const attach = (gid: string, year: number, rank: number, now: boolean) => {
     const g = goalById.get(gid);
     if (!g) return;
     for (const rid of [...g.resources, ...(g.guides ?? [])]) {
-      const a = att.get(rid) ?? { ids: new Set(), titles: new Set(), years: new Set(), onPath: false, rank: 0, now: false };
-      a.ids.add(gid); a.titles.add(g.title); a.years.add(year); a.onPath ||= pathGoal(gid); a.rank = Math.max(a.rank, rank); a.now ||= now;
+      const a = att.get(rid) ?? { ids: new Set(), titles: new Set(), years: new Set(), nowYears: new Set(), onPath: false, rank: 0 };
+      a.ids.add(gid); a.titles.add(g.title); a.years.add(year); a.onPath ||= pathGoal(gid); a.rank = Math.max(a.rank, rank);
+      if (now) a.nowYears.add(year);
       att.set(rid, a);
     }
   };
@@ -99,7 +104,11 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
     const lite = r as unknown as ResourceLite;
     if (r.status === "ended" || !availableAt(lite, input) || !eligibleFor(lite, identity, input)) continue;
     const a = att.get(r.id);
-    const viaPlan = !!a && fitsStudent(lite, input, track, a.onPath) && [...a.years].some((y) => y > 4 || r.years.includes(y as never) || r.type === "guide");
+    const yearFits = (y: number) => y > 4 || r.years.includes(y as never) || r.type === "guide";
+    const viaPlan = !!a && fitsStudent(lite, input, track, a.onPath) && [...a.years].some(yearFits);
+    // For this semester, only what this term's (or an ongoing) step points to in a year it is open to (review
+    // 2026-12-07: a later term's sophomore program had shown to a first-year).
+    const viaPlanNow = viaPlan && [...a!.nowYears].some(yearFits);
     // How-to guides only show when a goal on the plan uses them; otherwise every student would see all of them.
     // A resource that belongs to steps (the Praxis pages, CASPA, interview prep) shows on its own only when one of those
     // steps is open to this student; one that belongs to none (an office, a scholarship, a club) by path and major.
@@ -111,11 +120,11 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
     const group = groupOf(r);
     const fit: Tailored["fit"] = viaPlan ? "plan" : r.paths ? "path" : r.majors.includes("all") ? "all" : "major";
     const score = (r.scope === "rutgers" ? 3 : 0) + (r.scope === "new_jersey" && input.location === "nj" ? 2 : 0)
-      + (r.scope === "national" ? 1 : 0) + (r.status === "active" ? 1 : -1) + (forYou ? 2 : 0)
+      + (r.scope === "national" ? 1 : 0) + (r.status === "active" ? 1 : r.status === "paused" ? -1 : 0) + (forYou ? 2 : 0)
       + (VERIFIED.has(r.verification.state) ? 0.5 : r.verification.state === "broken" ? -2 : r.verification.state === "blocked" ? -0.5 : 0)
       + (viaPlan ? a!.rank : 0) + (r.paths ? 2 : 0) + (!r.majors.includes("all") && r.majors.includes(input.majorId as never) ? 1 : 0)
-      + (inSeason(r.season, term) ? 1 : 0) + (group !== "orgs" && group !== "tools" && r.pay && FUNDED.has(r.pay) ? 1 : 0);
-    out.push({ resource: r, group, forYou, fit, now: (viaPlan && a!.now) || direct, score,
+      + (inSeason(r.season, term, group) ? 1 : 0) + (group !== "orgs" && group !== "tools" && r.pay && FUNDED.has(r.pay) ? 1 : 0);
+    out.push({ resource: r, group, forYou, fit, now: viaPlanNow || direct, score,
       goalIds: viaPlan ? [...a!.ids].sort() : [], goals: viaPlan ? [...a!.titles].sort() : [] });
   }
   const statusRank = { active: 0, changed: 1, paused: 2, ended: 3 } as const;
@@ -128,7 +137,8 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
  * organization, a research opening), then the best of the rest, at most six, in value order. `list` is already sorted.
  */
 export const START_KINDS: GroupId[] = ["programs", "aid", "orgs", "research"];
-export function startHere(list: Tailored[], size = 6): Tailored[] {
+export function startHere(all: Tailored[], size = 6): Tailored[] {
+  const list = all.filter((t) => t.resource.verification.state !== "broken"); // never lead with a link that fails
   const picks = new Set<Tailored>();
   for (const g of START_KINDS) { const best = list.find((t) => t.group === g); if (best) picks.add(best); }
   for (const t of list) { if (picks.size >= size) break; picks.add(t); }

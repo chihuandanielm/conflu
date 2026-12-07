@@ -26,7 +26,7 @@ const students: PlanInput[] = Array.from({ length: 120 }, () => {
 const views = students.map((input) => {
   const plan = buildPlan(input, dataset);
   const all = tailoredResources(plan, input);
-  return { input, all, now: applyFilters(all, { ...noFilters, now: thisSemester(plan) }) };
+  return { input, plan, all, now: applyFilters(all, { ...noFilters, now: thisSemester(plan) }) };
 });
 const label = (i: PlanInput) => `${i.majorId} on ${i.trackId}, year ${i.year}, ${i.school}, ${i.today}`;
 const KEY = ["programs", "aid", "orgs", "research"] as const;
@@ -123,3 +123,24 @@ describe("ranked by value, nothing capped (docs/RESOURCES_PLAN.md D)", () => {
     }
   });
 });
+
+// Review 2026-12-07 (independent checker): three cases the first version got wrong.
+describe("review follow-ups", () => {
+  it("a general resource tied to another major's step still shows to every student it is for (NJ Career Accelerator grant)", () => {
+    const input = { ...students[0], majorId: "computer-science", trackId: "software-engineering", year: 2, school: "rutgers-nb", location: "nj", today: "2026-11-16", citizenship: "skip", draft: false } as PlanInput;
+    expect(tailoredResources(buildPlan(input, dataset), input).map((t) => t.resource.id)).toContain("nj-caigp");
+  });
+
+  it("This semester never holds a resource for a year the student isn't in yet", () => {
+    for (const v of views) for (const t of v.now) {
+      const termYear = /^\d/.test(v.plan.terms[0].code) ? Number(v.plan.terms[0].code[0]) : 5;
+      if (t.resource.type === "guide" || termYear > 4) continue;
+      expect(t.resource.years.includes(termYear as never) || t.resource.years.includes(v.input.year), `${t.resource.id} for ${label(v.input)}`).toBe(true);
+    }
+  });
+
+  it("Start here never leads with a broken link", () => {
+    for (const v of [...views, ...views.map((x) => ({ ...x, now: x.all }))]) for (const t of startHere(v.now)) expect(t.resource.verification.state, t.resource.id).not.toBe("broken");
+  });
+});
+

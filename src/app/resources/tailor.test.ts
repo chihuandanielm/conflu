@@ -27,8 +27,9 @@ describe("tailored resources", () => {
     }
   });
 
-  it("lists Rutgers first for Rutgers students and not for others", () => {
-    expect(run()[0].resource.scope).toBe("rutgers");
+  it("puts Rutgers near the top for Rutgers students and lists none for others (ranked by value: docs/RESOURCES_PLAN.md D)", () => {
+    expect(run().slice(0, 5).some((t) => t.resource.scope === "rutgers")).toBe(true);
+    expect(run({ school: "other", location: "us-other" }).some((t) => t.resource.scope === "rutgers")).toBe(false);
     expect(run({ school: "other", location: "us-other" })[0].resource.scope).not.toBe("rutgers");
   });
 

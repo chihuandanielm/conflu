@@ -279,7 +279,10 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     // Engine 0.22.0: a step for named paths (the Praxis test) stays on them, and a grad-school step (letters, CASPA)
     // needs a path that leads to grad school, unless the student's own path asks for it. Without this, the draft
     // map's options and "when you have more time" offered other careers' steps to every student.
-    if (!boosted && !gates.has(g.id) && ((g.paths && !g.paths.includes(pathTrack.id)) || (g.gradStep && pathTrack.outcome !== "grad-school"))) continue;
+    // A student still exploring may be headed to grad school, so keeps the general grad steps; a path's own application
+    // (CASPA, VMCAS, the dietetic internship match) names its path and stays on it.
+    if (!boosted && !gates.has(g.id) && ((g.paths && !g.paths.includes(pathTrack.id))
+      || (g.gradStep && pathTrack.outcome !== "grad-school" && pathTrack.id !== "exploring"))) continue;
     if (g.bridgeOnly) { if (!offPath) continue; bridged.add(g.id); }
     // Engine 0.15.0: a specific program (a Rutgers certificate) is planned only for students who can enroll in it.
     if (g.needsProgram && !usable(g, resources, input).some((r) => r.status !== "ended" && (r.majors.includes("all") || r.majors.includes(input.majorId)))) continue;

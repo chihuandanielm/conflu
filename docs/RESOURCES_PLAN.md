@@ -50,9 +50,11 @@ sweep of every path × 3 majors × 4 years × 2 dates × draft on and off (2,992
   path that doesn't ask for it.
 
 ### B. One eligibility rule for plan and tab
-- The engine exports `resourceFits(r, input)`: not ended, at the student's campus, legally open to them, and for
-  their path when the resource names paths (otherwise for their major, or the path's usual majors on the path's own
-  steps, as today). `rankResources` and the tab both use it.
+- The engine exports `studentTrack(input, data)` (the student's path, with bridge steps) and
+  `fitsStudent(r, input, track, onPathStep)`: for their path when the resource names paths, otherwise for all majors,
+  their major, or the path's usual majors on the path's own steps. Campus, legal status and end dates stay in
+  `availableAt` and `eligibleFor`. `buildPlan` and the tab both call these, so they can't disagree.
+- The tab keeps its own value ranking (section D); the plan's per-goal `rankResources` is unchanged.
 - Test: the tab never shows a resource tagged for another path.
 
 ### C. "This semester" means "what you can use or apply to now"
@@ -85,14 +87,14 @@ sweep of every path × 3 majors × 4 years × 2 dates × draft on and off (2,992
 
 | Measure | Before | After |
 |---|---|---|
-| Median resources under This semester | 49 | 110 |
+| Median resources under This semester | 49 | 128 (lowest 65) |
 | Students with any of Programs, Aid, Orgs or Research empty | 248 | 27 |
 | Programs empty under This semester | 77 | 0 |
 | Scholarships and aid empty | 141 | 0 (median 19) |
 | Organizations and clubs empty | 56 | 0 |
 | Research empty | 205 | 27, all at schools other than Rutgers (no Rutgers student; median 4) |
 | Resources for other paths shown | 54,618 (about 180 per student) | 0 |
-| Whole plan, median | 461 | 146 |
+| Whole plan, median | 461 | 164 |
 | Praxis and other paths' steps on plans for other paths | on most plans | none (`test/goal-paths.test.ts`) |
 
 Also found and fixed on the way:
@@ -102,6 +104,18 @@ Also found and fixed on the way:
 - Campus research offices, research grants and showcases were typed directory, grant or event, so they sat under
   Tools, Aid or Programs and the Research group looked empty (41 of 63 sampled Camden students). They are tagged
   `research` and filed under Research.
+
+An independent review of the first version found seven problems, all fixed with a test first:
+1. The step rule was too broad: it hid resources whose steps were closed only by timing, so the NJ Governor's
+   internship program disappeared for 196 of 300 students. Now only a step closed to the student's path hides it.
+2. A resource for a later year could count as "now" through a later term's step. "Now" needs the student's own year.
+3. Start here could pick a resource whose link is broken. It skips them.
+4. Students still exploring lost the general grad-school steps. `exploring` keeps them; each path's own application
+   step (CASPA, DAT, VMCAS and the rest) now names its path, so it reaches no other path's plan or queue.
+5. Season and status scores rewarded resources with no dates over open ones. Only offices, clubs and tools count as
+   always open; a paused program scores below an active one.
+6. The tab told students at other schools about "your campus", and Start here said "right now" under Whole plan.
+7. This document and ALGORITHM.md described the rule loosely; both now match the code.
 
 **E is staged, not merged.** Seven scouts found 102 candidate scholarships and research programs. This environment's
 network blocks most outside sites and the shared web-search budget ran out, so every candidate rests on search

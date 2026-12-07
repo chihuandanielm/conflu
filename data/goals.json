@@ -7696,7 +7696,10 @@
         "opens": 4,
         "closes": 12
       },
-      "gradStep": "apply"
+      "gradStep": "apply",
+      "paths": [
+        "physician-assistant"
+      ]
     },
     {
       "id": "a-dat",
@@ -7760,7 +7763,10 @@
           3
         ]
       },
-      "gradStep": "prep"
+      "gradStep": "prep",
+      "paths": [
+        "dentistry"
+      ]
     },
     {
       "id": "e-vet-hours",
@@ -7900,7 +7906,10 @@
           4
         ]
       },
-      "gradStep": "apply"
+      "gradStep": "apply",
+      "paths": [
+        "veterinary-medicine"
+      ]
     },
     {
       "id": "a-dietetics-apps",
@@ -7963,7 +7972,10 @@
         "opens": 9,
         "closes": 2
       },
-      "gradStep": "apply"
+      "gradStep": "apply",
+      "paths": [
+        "registered-dietitian"
+      ]
     },
     {
       "id": "e-gc-experience",
@@ -8093,7 +8105,10 @@
         "opens": 9,
         "closes": 1
       },
-      "gradStep": "apply"
+      "gradStep": "apply",
+      "paths": [
+        "genetic-counseling"
+      ]
     },
     {
       "id": "a-mls-program",
@@ -9332,7 +9347,10 @@
       "guides": [
         "mit-grad-school"
       ],
-      "gradStep": "prep"
+      "gradStep": "prep",
+      "paths": [
+        "libraries-archives-museums"
+      ]
     },
     {
       "id": "p-design-portfolio",

@@ -43,9 +43,19 @@ test("no plan shows a step for other paths, or a grad-school step on a job path 
       for (const gid of shown(p)) {
         const g = goal.get(gid)!;
         if (g.paths) assert.ok(g.paths.includes(t.id), `${gid} on ${t.id}`);
-        if (g.gradStep && t.outcome !== "grad-school") assert.ok(asks.has(gid), `grad step ${gid} on job path ${t.id} (${majorId}, year ${year})`);
+        // "Still exploring" may be headed to grad school, so it keeps the general grad steps (review 2026-12-07); never
+        // another path's own application (CASPA, VMCAS), which name their paths.
+        if (g.gradStep && t.outcome !== "grad-school" && t.id !== "exploring") assert.ok(asks.has(gid), `grad step ${gid} on job path ${t.id} (${majorId}, year ${year})`);
       }
     }
   }
   assert.ok(plans > 700);
+});
+
+test("a student still exploring keeps the general grad-school steps as options, never another path's own application", () => {
+  const seen = new Set<string>();
+  for (const year of [2, 3] as const) for (const today of ["2026-09-10", "2027-02-01"])
+    for (const gid of shown(buildPlan(base({ trackId: "exploring", majorId: "psychology", year, today, draft: true, weeklyHours: 15 }), d))) seen.add(gid);
+  assert.ok(["a-letters", "a-grad-list", "a-personal-statement", "a-test-prep"].some((g) => seen.has(g)), [...seen].join(","));
+  for (const g of ["a-caspa", "a-vmcas", "a-gc-apps", "a-dat", "a-dietetics-apps", "a-mlis-apps", "a-praxis-subject"]) assert.ok(!seen.has(g), g);
 });
