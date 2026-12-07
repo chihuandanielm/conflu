@@ -4,7 +4,7 @@ import type { PlanInput } from "../../engine/types.ts";
 import { dataset, goals } from "../data/dataset.ts";
 import { needsEligibilityCheck } from "../data/resources.ts";
 import { audience } from "./format.ts";
-import { applyFilters, emptyHint, noFilters, tailoredResources, whereLabel } from "./tailor.ts";
+import { applyFilters, emptyActions, emptyHint, filterOptions, noFilters, tailoredResources, thisSemester, whereLabel } from "./tailor.ts";
 
 const base: PlanInput = { status: "college-student", majorId: "computer-science", year: 2, trackId: "software-engineering",
   horizon: "graduation", today: "2026-11-15", weeklyHours: 10, location: "nj", school: "rutgers-nb" };
@@ -110,9 +110,61 @@ describe("tailored resources", () => {
 describe("the empty-list hint (audit UI4)", () => {
   it("names only the filters that are on", () => {
     expect(emptyHint({ ...noFilters, forYou: true })).toBe("Nothing matches these filters. Try turning off “For students like me”.");
-    expect(emptyHint({ ...noFilters, group: "jobs" as never, goals: ["x"] })).toBe("Nothing matches these filters. Try “All types” or “Whole plan”.");
+    expect(emptyHint({ ...noFilters, group: "jobs" as never, now: { goals: ["x"] } })).toBe("Nothing matches these filters. Try “All types” or “Whole plan”.");
     expect(emptyHint({ ...noFilters, scope: "nj", pay: "free", forYou: true }))
       .toBe("Nothing matches these filters. Try “Everywhere”, “Any” pay, or turning off “For students like me”.");
     expect(emptyHint(noFilters)).toBe("Nothing matches these filters.");
+  });
+});
+
+// Audit 2026-12-07 (owner report: "This semester" plus most types said "Nothing matches"). 30 sampled students all had
+// filter buttons that led to an empty list; the empty state offered no way out; ongoing goals and this season's
+// programs for the student's major and year were missing from "This semester".
+describe("This semester, filter counts, and a way out of an empty list", () => {
+  const students: PlanInput[] = [
+    base,
+    { ...base, majorId: "supply-chain", trackId: "news-journalism", today: "2027-02-01" },
+    { ...base, majorId: "psychology", year: 1, trackId: "exploring", school: "rutgers-newark", today: "2027-02-01" },
+    { ...base, majorId: "english", year: 1, trackId: "exploring", today: "2027-02-01" },
+    { ...base, majorId: "psychology", year: 4, trackId: "dentistry", school: "rutgers-newark", today: "2027-04-20" },
+    { ...base, majorId: "human-resource-management", year: 3, trackId: "aerospace-defense-engineering", school: "other", location: "us-other", today: "2027-04-20" },
+    { ...base, majorId: "graphic-design", year: 3, trackId: "ux-design", school: "rutgers-camden", today: "2026-09-10" },
+    { ...base, majorId: "plant-science", year: 3, trackId: "exploring", school: "other", today: "2027-06-20" },
+  ];
+
+  it("counts what each filter button would show, and never offers a button that shows nothing", () => {
+    for (const input of students) {
+      const plan = buildPlan(input, dataset);
+      const all = tailoredResources(plan, input);
+      const now = thisSemester(plan);
+      for (const f of [{ ...noFilters, now }, { ...noFilters, now: null }, { ...noFilters, now, pay: "paid" as const }]) {
+        for (const row of filterOptions(all, f)) for (const o of row.options) {
+          expect(o.count, `${input.majorId}/${input.trackId} ${row.id}:${o.id}`).toBe(applyFilters(all, { ...f, ...o.patch }).length);
+          if (o.count === 0 && !o.on) expect(o.disabled, `${input.majorId} ${row.id}:${o.id} leads nowhere but can be pressed`).toBe(true);
+        }
+      }
+    }
+  });
+
+  it("an empty list offers buttons that each bring results back", () => {
+    for (const input of students) {
+      const plan = buildPlan(input, dataset);
+      const all = tailoredResources(plan, input);
+      const f = { ...noFilters, now: thisSemester(plan), group: "research" as const, scope: "international", pay: "paid" as const };
+      if (applyFilters(all, f).length) continue;
+      const ways = emptyActions(all, f);
+      expect(ways.length, input.majorId).toBeGreaterThan(0);
+      for (const w of ways) {
+        expect(w.count).toBeGreaterThan(0);
+        expect(applyFilters(all, { ...f, ...w.patch }).length).toBe(w.count);
+      }
+    }
+  });
+
+  it("this semester is still only this term's goals (design/DESIGN.md §7.4b)", () => {
+    const plan = buildPlan(base, dataset);
+    const now = thisSemester(plan);
+    expect(now.goals).toEqual(plan.terms[0].items.filter((i) => !i.option).map((i) => i.goalId.split("@")[0]));
+    for (const t of applyFilters(tailoredResources(plan, base), { ...noFilters, now })) expect(t.goalIds.some((g) => now.goals.includes(g))).toBe(true);
   });
 });
