@@ -4,7 +4,7 @@ import type { PlanInput } from "../../engine/types.ts";
 import { dataset, goals } from "../data/dataset.ts";
 import { needsEligibilityCheck } from "../data/resources.ts";
 import { audience } from "./format.ts";
-import { applyFilters, emptyActions, emptyHint, filterOptions, noFilters, tailoredResources, thisSemester, whereLabel } from "./tailor.ts";
+import { applyFilters, emptyActions, filterOptions, noFilters, tailoredResources, thisSemester, whereLabel } from "./tailor.ts";
 
 const base: PlanInput = { status: "college-student", majorId: "computer-science", year: 2, trackId: "software-engineering",
   horizon: "graduation", today: "2026-11-15", weeklyHours: 10, location: "nj", school: "rutgers-nb" };
@@ -107,19 +107,19 @@ describe("tailored resources", () => {
   });
 });
 
-describe("the empty-list hint (audit UI4)", () => {
-  it("names only the filters that are on", () => {
-    expect(emptyHint({ ...noFilters, forYou: true })).toBe("Nothing matches these filters. Try turning off “For students like me”.");
-    expect(emptyHint({ ...noFilters, group: "jobs" as never, now: { goals: ["x"] } })).toBe("Nothing matches these filters. Try “All types” or “Whole plan”.");
-    expect(emptyHint({ ...noFilters, scope: "nj", pay: "free", forYou: true }))
-      .toBe("Nothing matches these filters. Try “Everywhere”, “Any” pay, or turning off “For students like me”.");
-    expect(emptyHint(noFilters)).toBe("Nothing matches these filters.");
+describe("the empty-list note (audit UI4)", () => {
+  it("offers to undo only the filters that are on", () => {
+    const plan = buildPlan(base, dataset); const all = tailoredResources(plan, base);
+    const labels = (f: Parameters<typeof emptyActions>[1]) => emptyActions(all, f).map((w) => w.label);
+    expect(labels({ ...noFilters, scope: "nowhere" })).toEqual(["Everywhere"]);
+    expect(labels({ ...noFilters, group: "research", scope: "nowhere" })).toEqual(["Everywhere"]);
+    // No identity answers: undoing one filter still shows nothing, so it offers to clear them all.
+    expect(labels({ ...noFilters, scope: "nowhere", forYou: true })).toEqual(["Clear the filters"]);
   });
 });
 
-// Audit 2026-12-07 (owner report: "This semester" plus most types said "Nothing matches"). 30 sampled students all had
-// filter buttons that led to an empty list; the empty state offered no way out; ongoing goals and this season's
-// programs for the student's major and year were missing from "This semester".
+// Audit 2026-12-07 (owner report: "This semester" plus most types said "Nothing matches"). 27 of 30 sampled students
+// had filter buttons that led to an empty list, and the empty note named filters but offered no buttons.
 describe("This semester, filter counts, and a way out of an empty list", () => {
   const students: PlanInput[] = [
     base,

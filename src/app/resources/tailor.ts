@@ -86,14 +86,6 @@ export const isNow = (t: Tailored, now: NowScope) => t.goalIds.some((g) => now.g
 export interface ResourceFilters { group: GroupId | "all"; scope: string | "all"; pay: "all" | "paid" | "free"; forYou: boolean; now?: NowScope | null }
 export const noFilters: ResourceFilters = { group: "all", scope: "all", pay: "all", forYou: false };
 
-/** The note when nothing is left: it names only the filters that are on, as the buttons that undo them read. */
-export function emptyHint(f: ResourceFilters): string {
-  const tries = [f.group !== "all" && "“All types”", f.scope !== "all" && "“Everywhere”", f.pay !== "all" && "“Any” pay",
-    f.now && "“Whole plan”", f.forYou && "turning off “For students like me”"].filter((x): x is string => !!x);
-  const list = tries.length < 2 ? tries.join("") : tries.length === 2 ? tries.join(" or ") : `${tries.slice(0, -1).join(", ")}, or ${tries.at(-1)}`;
-  return `Nothing matches these filters.${list ? ` Try ${list}.` : ""}`;
-}
-
 export function applyFilters(list: Tailored[], f: ResourceFilters): Tailored[] {
   return list.filter((t) => (f.group === "all" || t.group === f.group)
     && (f.scope === "all" || t.resource.scope === f.scope)

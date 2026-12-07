@@ -3,7 +3,7 @@ import type { Plan, PlanInput } from "../../engine/types.ts";
 import { campuses } from "../data/dataset.ts";
 import { SectionHead } from "../results/SectionHead.tsx";
 import { ResourceCard } from "./ResourceCard.tsx";
-import { applyFilters, byGroup, emptyActions, emptyHint, filterOptions, isNow, noFilters, tailoredResources, thisSemester, type ResourceFilters } from "./tailor.ts";
+import { applyFilters, byGroup, emptyActions, filterOptions, isNow, noFilters, tailoredResources, thisSemester, type ResourceFilters } from "./tailor.ts";
 
 const PER_GROUP = 6;
 
@@ -40,6 +40,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
   const hasIdentity = (input.identity ?? []).length > 0;
   const filtered = f.group !== "all" || f.scope !== "all" || f.pay !== "all" || f.forYou;
   const thisTerm = !!f.now;
+  const forYouCount = applyFilters(all, { ...f, forYou: true }).length;
   // A button that is on turns its row back to "all" when pressed again, as before.
   const press = (rowId: string, o: { id: string; on: boolean; patch: Partial<ResourceFilters> }) =>
     setF({ ...f, ...(o.on && rowId !== "when" && o.id !== "all" ? (rowId === "type" ? { group: "all" } : rowId === "where" ? { scope: "all" } : { pay: "all" }) : o.patch) });
@@ -75,7 +76,8 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
       <div id={filtersId} className={`flex-col gap-2 min-[720px]:flex ${showFilters ? "flex" : "hidden"}`}>
         {rows.filter((r) => r.id !== "when").map((r) => <div key={r.id}>{rowView(r.label, toggles(r))}</div>)}
         {rowView("You", <>
-          <Toggle on={f.forYou} disabled={!hasIdentity} label="For students like me" onClick={() => setF({ ...f, forYou: !f.forYou })}>For students like me</Toggle>
+          <Toggle on={f.forYou} disabled={!hasIdentity || (forYouCount === 0 && !f.forYou)} count={hasIdentity ? forYouCount : undefined}
+            label={hasIdentity ? `For students like me ${forYouCount}` : "For students like me"} onClick={() => setF({ ...f, forYou: !f.forYou })}>For students like me</Toggle>
           {filtered && <button type="button" className="btn btn--text ml-2" onClick={() => setF({ ...noFilters, now: f.now })}>Clear</button>}
         </>)}
         {!hasIdentity && <p className="text-small">“For students like me” uses the optional questions about you, which you skipped. Edit your answers to use it.</p>}
@@ -85,7 +87,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
 
       {groups.length === 0 ? (
         <div className="notice flex flex-col gap-2">
-          <p>{emptyHint(f)}</p>
+          <p>Nothing matches these filters. These would show some:</p>
           <div className="flex flex-wrap gap-2">
             {emptyActions(all, f).map((w) => (
               <button key={w.label} type="button" className="btn btn--text" onClick={() => setF({ ...f, ...w.patch })}>
@@ -94,7 +96,8 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
             ))}
           </div>
         </div>
-      ) : groups.map((g) => {        const expanded = open.has(g.id);
+      ) : groups.map((g) => {
+        const expanded = open.has(g.id);
         const items = expanded ? g.items : g.items.slice(0, PER_GROUP);
         return (
           <section key={g.id} aria-labelledby={`rg-${g.id}`} className="flex flex-col gap-4">
