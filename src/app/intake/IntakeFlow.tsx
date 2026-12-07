@@ -87,8 +87,8 @@ function resumeStep(): ScreenId {
   return screenOf(missing && saved.step === "review" ? missing : saved.step, a);
 }
 
-export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStartOver, initialAnswers }: {
-  onBuild: (a: Answers) => void; startAt?: StepId | ScreenId; onContinuePlan?: () => void; onStartOver?: () => void; initialAnswers?: Answers;
+export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStartOver, initialAnswers, onExplore }: {
+  onBuild: (a: Answers) => void; onExplore?: () => void; startAt?: StepId | ScreenId; onContinuePlan?: () => void; onStartOver?: () => void; initialAnswers?: Answers;
   /** A saved plan whose map is finalized: the landing offers "See my map". */
   mapReady?: boolean;
 }) {
@@ -156,7 +156,7 @@ export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStart
   let screen: ReactNode;
   if (step === "intro") {
     screen = <Landing hasProgress={hasProgress} onStart={() => dispatch({ type: "start" })}
-      onResume={() => dispatch({ type: "go", step: resumeStep() })} onContinuePlan={onContinuePlan} mapReady={mapReady}
+      onResume={() => dispatch({ type: "go", step: resumeStep() })} onContinuePlan={onContinuePlan} mapReady={mapReady} onExplore={onExplore}
       onStartOver={() => { onStartOver?.(); dispatch({ type: "reset" }); dispatch({ type: "start" }); }} />;
   } else if (step === "review") {
     screen = <Review answers={answers} onBack={back}
