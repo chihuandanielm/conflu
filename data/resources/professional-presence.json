@@ -31,10 +31,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-05",
-        "httpStatus": 200,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-07",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -69,8 +68,9 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 999,
+        "finalUrl": "https://www.linkedin.com/school/rutgersu/",
         "note": "Site refused the automated check (HTTP 999); open it by hand."
       },
       "tags": [],
@@ -107,7 +107,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -148,7 +148,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -186,7 +186,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -223,7 +223,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -260,7 +260,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -298,7 +298,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -335,7 +335,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -372,7 +372,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -410,7 +410,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -451,7 +451,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -488,7 +488,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -544,7 +544,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -591,7 +591,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -639,7 +639,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -676,7 +676,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -713,7 +713,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -752,7 +752,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -789,7 +789,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -825,9 +825,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-07",
+        "httpStatus": null,
+        "note": "Site refused the automated check (timed out); open it by hand."
       },
       "tags": []
     },
@@ -860,7 +861,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -895,7 +896,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -937,7 +938,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -977,7 +978,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1015,7 +1016,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1054,7 +1055,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1123,7 +1124,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1165,9 +1166,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-05",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-07",
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -1205,7 +1207,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1249,7 +1251,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1286,7 +1288,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1324,7 +1326,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -1362,7 +1364,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1398,7 +1400,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403,
         "finalUrl": "https://usajobshelp.opm.gov/hc/en-us"

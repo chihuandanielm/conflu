@@ -37,7 +37,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -74,7 +74,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -111,7 +111,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -157,7 +157,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200,
         "finalUrl": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/"
       },
@@ -206,7 +206,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -243,7 +243,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -279,7 +279,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -315,7 +315,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -359,7 +359,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -403,7 +403,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -446,7 +446,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -490,7 +490,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200,
         "finalUrl": "https://www.amstat.org/membership/become-a-member"
       },
@@ -537,7 +537,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -582,7 +582,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -623,7 +623,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -670,7 +670,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -716,7 +716,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -761,7 +761,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200,
         "finalUrl": "https://www.rusec.club/about"
       },
@@ -807,7 +807,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 406,
         "note": "Site refused the automated check (HTTP 406); open it by hand."
       },
@@ -854,7 +854,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -891,7 +891,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -936,7 +936,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -981,7 +981,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1027,7 +1027,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1063,7 +1063,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1099,7 +1099,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1135,7 +1135,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1178,7 +1178,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200,
         "finalUrl": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/design-dev-summer"
       },
@@ -1222,7 +1222,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1266,7 +1266,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1311,7 +1311,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200,
         "finalUrl": "https://docs.aws.amazon.com/aws-certification/latest/examguides/"
       },
@@ -1355,7 +1355,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200,
         "finalUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"
       },
@@ -1399,7 +1399,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1437,7 +1437,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1478,7 +1478,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1519,7 +1519,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1562,7 +1562,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -1604,7 +1604,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -1645,7 +1645,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1687,7 +1687,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1728,7 +1728,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1765,7 +1765,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1807,7 +1807,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1850,7 +1850,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1892,7 +1892,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1933,7 +1933,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -1974,7 +1974,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
       "tags": []
@@ -2018,7 +2018,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-07",
         "httpStatus": 200,
         "finalUrl": "https://www.breakthroughtech.org/programs/"
       },
