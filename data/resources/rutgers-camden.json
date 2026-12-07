@@ -121,7 +121,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-camden-research-grants",
@@ -159,7 +161,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-camden-u-rise",
@@ -1188,7 +1192,9 @@
         "httpStatus": 200,
         "finalUrl": "https://research.camden.rutgers.edu/spark/celebration-of-undergraduate-research-and-creative-activity-curca/"
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "robeson-library-undergraduate-research-award",
@@ -1226,7 +1232,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-camden-biology-day",
@@ -1526,7 +1534,9 @@
         "checkedOn": "2026-12-07",
         "httpStatus": 200
       },
-      "tags": []
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "rutgers-camden-psi-chi",

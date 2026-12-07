@@ -33,3 +33,27 @@ describe("Resources tab filters", () => {
     }
   });
 });
+
+// docs/RESOURCES_PLAN.md D: ranked by value, "Start here" on top, every box says why it is there, nothing capped.
+describe("Resources tab: Start here and why each box is there", () => {
+  it("opens on This semester with Start here: one of each key kind, each also listed under its type", () => {
+    const input = { ...base, majorId: "psychology", trackId: "human-resources" };
+    render(<ResourcesTab plan={buildPlan(input, dataset)} input={input} />);
+    const start = screen.getByRole("region", { name: "Start here" });
+    const names = within(start).getAllByRole("heading", { level: 3 }).map((h) => h.textContent);
+    expect(names.length).toBeGreaterThanOrEqual(4);
+    expect(names.length).toBeLessThanOrEqual(6);
+    for (const g of ["Programs and internships", "Scholarships and aid", "Organizations and clubs"])
+      expect(screen.getByRole("region", { name: new RegExp(`^${g}`) })).toBeInTheDocument();
+    expect(within(start).getAllByText(/^(Helps with: |For your path: |For .+ majors)/).length).toBeGreaterThan(0);
+    expect(screen.queryByText(/Teaching|Praxis/)).toBeNull();
+    document.body.innerHTML = "";
+  });
+
+  it("says plainly what This semester holds, and shows every resource's count", () => {
+    render(<ResourcesTab plan={buildPlan(base, dataset)} input={base} />);
+    expect(screen.getByText(/what you can use or apply to this semester/i)).toBeInTheDocument();
+    expect(screen.getByText(/^Showing \d+ of \d+ resources\.$/)).toBeInTheDocument();
+    document.body.innerHTML = "";
+  });
+});

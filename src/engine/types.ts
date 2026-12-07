@@ -59,6 +59,8 @@ export interface Goal {
   /** Engine 0.11.0: part of applying to grad or professional school, timed by `PlanInput.gradApps`: "apply" is the
    *  applications, "prep" is what they need (program list, statement, letters, test prep). */
   gradStep?: "prep" | "apply";
+  /** Engine 0.22.0: the paths (track ids) this step is for; on any other path it is never planned, offered or listed. */
+  paths?: string[];
   /** Engine 0.15.0: what to look for at the student's own school when no listed resource helps (another school, or
    *  nothing at their campus): "your school's fellowships office". */
   findOnCampus?: string;

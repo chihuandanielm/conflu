@@ -78,7 +78,13 @@ describe("tailored resources", () => {
       for (const t of list.filter((x) => x.resource.scope === "rutgers")) {
         expect(t.resource.campuses!.some((c) => c === "all" || c === campus), `${school}: ${t.resource.id}`).toBe(true);
       }
-      expect(list[0].resource.scope).toBe("rutgers");
+      // Ranked by value now (docs/RESOURCES_PLAN.md D): the campus's own resource still outranks an otherwise equal national one.
+      const same = (a: (typeof list)[number], b: (typeof list)[number]) => a.group === b.group && a.fit === b.fit && a.forYou === b.forYou
+        && a.goalIds.join() === b.goalIds.join() && a.resource.status === b.resource.status && a.resource.verification.state === b.resource.verification.state
+        && a.resource.season === b.resource.season && a.resource.pay === b.resource.pay && a.resource.majors.join() === b.resource.majors.join();
+      list.forEach((a, i) => list.slice(i + 1).forEach((b) => {
+        if (same(a, b) && a.resource.scope === "national" && b.resource.scope === "rutgers") throw new Error(`${school}: ${a.resource.id} above ${b.resource.id}`);
+      }));
     }
     expect(run({ school: "rutgers-newark" }).some((t) => t.resource.id === "rutgers-newark-career")).toBe(true);
     expect(run({ school: "other" }).some((t) => t.resource.scope === "rutgers")).toBe(false);
@@ -161,10 +167,10 @@ describe("This semester, filter counts, and a way out of an empty list", () => {
     }
   });
 
-  it("this semester is still only this term's goals (design/DESIGN.md §7.4b)", () => {
+  it("this semester is this term's goals plus what the student can use now (docs/RESOURCES_PLAN.md C)", () => {
     const plan = buildPlan(base, dataset);
     const now = thisSemester(plan);
-    expect(now.goals).toEqual(plan.terms[0].items.filter((i) => !i.option).map((i) => i.goalId.split("@")[0]));
-    for (const t of applyFilters(tailoredResources(plan, base), { ...noFilters, now })) expect(t.goalIds.some((g) => now.goals.includes(g))).toBe(true);
+    for (const t of applyFilters(tailoredResources(plan, base), { ...noFilters, now }))
+      expect(t.goalIds.some((g) => now.goals.includes(g)) || plan.ongoing.some((o) => t.goalIds.includes(o.goalId)) || (t.resource.type !== "guide" && t.resource.years.includes(base.year)), t.resource.id).toBe(true);
   });
 });

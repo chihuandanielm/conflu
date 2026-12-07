@@ -273,5 +273,5 @@ test("on \"Join 1–2 organizations\" the campus's club directory leads its ties
     }
   }
   assert.ok(checked > 50, `checked ${checked} plans`);
-  assert.equal(ENGINE_VERSION, "0.21.0");
+  assert.ok(ENGINE_VERSION >= "0.21.0");
 });

@@ -1229,7 +1229,29 @@
         "Link it from your LinkedIn or personal site and use it whenever you submit work."
       ],
       "doneWhen": "You have an ORCID iD listing your research work.",
-      "guides": []
+      "guides": [],
+      "paths": [
+        "medical-devices-biotech",
+        "pharma-industry",
+        "research-phd",
+        "medicine",
+        "clinical-mental-health",
+        "ai-ml-engineering",
+        "electrical-hardware-semiconductors",
+        "chemical-process-engineering",
+        "aerospace-defense-engineering",
+        "dentistry",
+        "veterinary-medicine",
+        "genetic-counseling",
+        "clinical-lab-science",
+        "clinical-research",
+        "food-science-industry",
+        "environmental-consulting",
+        "conservation-natural-resources",
+        "agriculture-agribusiness",
+        "market-social-research",
+        "libraries-archives-museums"
+      ]
     },
     {
       "id": "s-excel-core",
@@ -9120,7 +9142,10 @@
         "If you aren't in a prep program, read NJDOE's alternate route (Certificate of Eligibility) rules, since a passing subject score is part of them."
       ],
       "doneWhen": "You've passed the Praxis subject test for your certificate area, or confirmed your area has none.",
-      "guides": []
+      "guides": [],
+      "paths": [
+        "k12-teaching"
+      ]
     },
     {
       "id": "a-teacher-prep-apply",

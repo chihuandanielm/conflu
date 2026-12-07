@@ -8,7 +8,7 @@ import { factLine, mapModel } from "../map/facts.ts";
 import { layoutConfluence, type MapLayout } from "../map/confluence-map.js";
 import { PALETTE } from "../palette.ts";
 import { audience, contactParts, shortUrl } from "../resources/format.ts";
-import { byGroup, payLabel, seasonLabel, whereLabel, type Tailored } from "../resources/tailor.ts";
+import { byGroup, payLabel, seasonLabel, whereLabel, whyListed, type Tailored } from "../resources/tailor.ts";
 import { brokenApplyNote, brokenLinkNote, lastChecked, statusNote } from "../data/resources.ts";
 import { howTo, type StepProgress } from "../state/steps.ts";
 import { doNow, inWorkOrder } from "../results/order.ts";
@@ -219,7 +219,7 @@ function LaterRow({ it, again, term }: { it: PlanItem; again: boolean; term: str
 }
 
 /** A resource box (design/DESIGN.md §7.4b), for print: the address is written out in full under the name, and is still a live link. */
-function ResourceBox({ t }: { t: Tailored }) {
+function ResourceBox({ t, why = null }: { t: Tailored; why?: string | null }) {
   const r = t.resource;
   const facts = [payLabel(r.pay), seasonLabel(r.season), r.typicalDeadline ? `Typical deadline: ${r.typicalDeadline}` : null].filter(Boolean).join("  ");
   const contact = contactParts(r);
@@ -236,7 +236,7 @@ function ResourceBox({ t }: { t: Tailored }) {
       {r.summary && <Text style={s.small}>{r.summary}</Text>}
       <Text style={s.small}>{audience(r)}</Text>
       {facts && <Text style={s.fact}>{facts}</Text>}
-      {t.goals.length > 0 && <Text style={s.small}>Helps with: {t.goals.join("; ")}</Text>}
+      {t.goals.length > 0 ? <Text style={s.small}>Helps with: {t.goals.join("; ")}</Text> : why && <Text style={s.small}>{why}</Text>}
       {contact.length > 0 && <Text style={s.small}>{contact.map((c) => (c.label === "How" ? c.value : `${c.label}: ${c.value}`)).join("  ")}</Text>}
       {checked && <Text style={s.fact}>Link last checked {checked}</Text>}
       {statusNote(r) && <Text style={[s.notice, { fontSize: 8.5 }]}>{statusNote(r)}</Text>}
@@ -415,7 +415,7 @@ export function RoadmapPdf({ plan, input, summary, resources, date, done = [], p
           <View break>
             <Text style={[s.h2, { fontSize: 18 }]}>All resources</Text>
             <Text style={[s.body, { marginTop: 3 }]}>
-              The rest of the resources tied to your plan, plus everything for year {input.year} students in your major. Check each program's site for current dates and eligibility.
+              The rest of the resources tied to your plan, plus everything for year {input.year} students on your path and in your major, best for you first. Check each program's site for current dates and eligibility.
             </Text>
             {byGroup(rest).map((g) => (
               <View key={g.id}>
@@ -424,7 +424,7 @@ export function RoadmapPdf({ plan, input, summary, resources, date, done = [], p
                   <Text style={s.fact}>{g.items.length}</Text>
                 </View>
                 <View style={{ flexDirection: "row", flexWrap: "wrap", columnGap: 9 }}>
-                  {g.items.map((t) => <ResourceBox key={t.resource.id} t={t} />)}
+                  {g.items.map((t) => <ResourceBox key={t.resource.id} t={t} why={whyListed(t, input)} />)}
                 </View>
               </View>
             ))}

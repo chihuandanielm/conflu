@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.21.0";
+export const ENGINE_VERSION = "0.22.0";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -126,28 +126,9 @@ interface Node {
 export function buildPlan(input: PlanInput, data: Dataset): Plan {
   const T = data.terms, idx = (c: TermCode) => T.indexOf(c);
   const goals = byId(data.goals);
-  const pathTrack = data.tracks.find((t) => t.id === input.trackId);
-  if (!pathTrack) throw new Error(`Unknown track ${input.trackId}`);
-  // Engine 0.17.0: any major can take any path. From a major outside the path's usual ones, the bridge raises the weight
-  // of the skills that major doesn't usually give (never lowers one), and they cross major restrictions like boosts.
-  const offPath = !!pathTrack.bridge && !pathTrack.suggestedMajors.includes(input.majorId);
-  const bridged = new Set<string>();
-  const track: Track = offPath ? (() => {
-    const boosts = { ...pathTrack.boosts };
-    const mine = pathTrack.bridge!.majors?.[input.majorId]?.goals ?? {};
-    for (const [gid, w] of [...Object.entries(pathTrack.bridge!.goals), ...Object.entries(mine)]) {
-      const was = boosts[gid] ?? data.goals.find((x) => x.id === gid)?.baseWeight ?? 0;
-      if (w > was) { boosts[gid] = w; if (!(gid in pathTrack.boosts) || w > pathTrack.boosts[gid]!) bridged.add(gid); }
-    }
-    // Mapping the courses the path needs is a must-do from another major: everything else on the path builds on it.
-    return { ...pathTrack, boosts, gates: [...pathTrack.gates, ...data.goals.filter((x) => x.bridgeOnly).map((x) => x.id)] };
-  })() : pathTrack;
+  const { pathTrack, offPath, track, bridged } = studentTrack(input, data);
   const pathGoal = (gid: string) => gid in track.boosts || track.gates.includes(gid);
-  // Engine 0.17.0: on the path's own steps, a resource for the path's usual majors counts too (CS50 for an English
-  // major learning Python), ranked just below one for the student's own major.
-  // Engine 0.18.0: a resource for named paths shows only on them, to any major on them.
-  const forStudent = (r: ResourceLite, g: Goal) => (r.paths ? r.paths.includes(track.id)
-    : r.majors.includes("all") || r.majors.includes(input.majorId) || (pathGoal(g.id) && r.majors.some((m) => track.suggestedMajors.includes(m))));
+  const forStudent = (r: ResourceLite, g: Goal) => fitsStudent(r, input, track, pathGoal(g.id));
   const resources = byId(data.resources);
   const warnings: string[] = [];
   const identity = identitySet(input);
@@ -295,6 +276,10 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     const boosted = g.id in track.boosts;
     const weight = gates.has(g.id) ? Math.max(K.gateWeight, track.boosts[g.id] ?? g.baseWeight) : (track.boosts[g.id] ?? g.baseWeight);
     if (suppressed.has(g.id) || skippedIds.has(g.id) || g.onlyAsAlternative) continue;
+    // Engine 0.22.0: a step for named paths (the Praxis test) stays on them, and a grad-school step (letters, CASPA)
+    // needs a path that leads to grad school, unless the student's own path asks for it. Without this, the draft
+    // map's options and "when you have more time" offered other careers' steps to every student.
+    if (!boosted && !gates.has(g.id) && ((g.paths && !g.paths.includes(pathTrack.id)) || (g.gradStep && pathTrack.outcome !== "grad-school"))) continue;
     if (g.bridgeOnly) { if (!offPath) continue; bridged.add(g.id); }
     // Engine 0.15.0: a specific program (a Rutgers certificate) is planned only for students who can enroll in it.
     if (g.needsProgram && !usable(g, resources, input).some((r) => r.status !== "ended" && (r.majors.includes("all") || r.majors.includes(input.majorId)))) continue;
@@ -782,6 +767,39 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
       .sort((a, b) => b.s - a.s || a.r.id.localeCompare(b.r.id)).slice(0, 4)
       .map(({ r }) => ({ id: r.id, name: r.name, url: r.url, ...(r.status !== "active" ? { note: r.statusNote ?? r.status } : {}) }));
   }
+}
+
+/**
+ * The student's path as the engine plans it (engine 0.17.0): any major can take any path. From a major outside the
+ * path's usual ones, the bridge raises the weight of the skills that major doesn't usually give (never lowers one), and
+ * they cross major restrictions like boosts. Exported so the Resources tab reads the same path as the plan.
+ */
+export function studentTrack(input: Pick<PlanInput, "trackId" | "majorId">, data: Pick<Dataset, "tracks" | "goals">) {
+  const pathTrack = data.tracks.find((t) => t.id === input.trackId);
+  if (!pathTrack) throw new Error(`Unknown track ${input.trackId}`);
+  const offPath = !!pathTrack.bridge && !pathTrack.suggestedMajors.includes(input.majorId);
+  const bridged = new Set<string>();
+  const track: Track = offPath ? (() => {
+    const boosts = { ...pathTrack.boosts };
+    const mine = pathTrack.bridge!.majors?.[input.majorId]?.goals ?? {};
+    for (const [gid, w] of [...Object.entries(pathTrack.bridge!.goals), ...Object.entries(mine)]) {
+      const was = boosts[gid] ?? data.goals.find((x) => x.id === gid)?.baseWeight ?? 0;
+      if (w > was) { boosts[gid] = w; if (!(gid in pathTrack.boosts) || w > pathTrack.boosts[gid]!) bridged.add(gid); }
+    }
+    // Mapping the courses the path needs is a must-do from another major: everything else on the path builds on it.
+    return { ...pathTrack, boosts, gates: [...pathTrack.gates, ...data.goals.filter((x) => x.bridgeOnly).map((x) => x.id)] };
+  })() : pathTrack;
+  return { pathTrack, offPath, track, bridged };
+}
+
+/**
+ * Whether a resource is for this student's path and major: one for named paths only on them, to any major (0.18.0);
+ * otherwise one for every major or theirs, and on the path's own steps (`onPathStep`) one for the path's usual majors
+ * too (0.17.0: CS50 for an English major learning Python). Campus, citizenship and status are checked separately.
+ */
+export function fitsStudent(r: Pick<ResourceLite, "paths" | "majors">, input: Pick<PlanInput, "majorId">, track: Pick<Track, "id" | "suggestedMajors">, onPathStep: boolean): boolean {
+  return r.paths ? r.paths.includes(track.id)
+    : r.majors.includes("all") || r.majors.includes(input.majorId) || (onPathStep && r.majors.some((m) => track.suggestedMajors.includes(m)));
 }
 
 function pushItem(map: Map<number, PlanItem[]>, t: number, it: PlanItem) { map.set(t, [...(map.get(t) ?? []), it]); }

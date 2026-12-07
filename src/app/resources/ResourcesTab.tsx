@@ -1,9 +1,8 @@
 import { useId, useMemo, useState, type ReactNode } from "react";
 import type { Plan, PlanInput } from "../../engine/types.ts";
-import { campuses } from "../data/dataset.ts";
 import { SectionHead } from "../results/SectionHead.tsx";
 import { ResourceCard } from "./ResourceCard.tsx";
-import { applyFilters, byGroup, emptyActions, filterOptions, isNow, noFilters, tailoredResources, thisSemester, type ResourceFilters } from "./tailor.ts";
+import { applyFilters, byGroup, emptyActions, filterOptions, isNow, noFilters, startHere, tailoredResources, thisSemester, whyListed, type ResourceFilters } from "./tailor.ts";
 
 const PER_GROUP = 6;
 
@@ -24,7 +23,7 @@ function Toggle({ on, onClick, children, label, disabled, count }: { on: boolean
 /**
  * All resources (design/DESIGN.md §7.4b): filters as rows of text toggles, each with its count, and "Clear"; then the
  * boxes in a grid, grouped by data/ui/resources.json, each group under a heading with its count and a shore above. The
- * filter logic is in tailor.ts. It opens on this semester (thisSemester).
+ * filter logic is in tailor.ts. It opens on this semester (thisSemester), with Start here on top (docs/RESOURCES_PLAN.md).
  */
 export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) {
   const all = useMemo(() => tailoredResources(plan, input), [plan, input]);
@@ -60,9 +59,9 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
       <div>
         <h2 id="res-h" className="text-h2">{thisTerm ? "Resources for this semester" : "All resources for your plan"}</h2>
         <p className="mt-2 max-w-[44em]">
-          {thisTerm ? "The programs, offices, and guides for this semester's goals." : `Programs, organizations, and offices tied to your plan, plus everything for ${input.year ? `year ${input.year} ` : ""}students in your major.`}
-          {input.school === "other" ? " National and New Jersey options are listed first."
-            : ` ${campuses.find((c) => c.school === (input.school ?? "rutgers-nb"))?.name ?? "Rutgers"} options are listed first.`}
+          {thisTerm ? "What you can use or apply to this semester: what this semester's steps need, and the programs, scholarships, clubs, and research open to your year, path, and major."
+            : "Everything for your plan, including what later semesters' steps will need."}
+          {" "}Best for you first: what your steps need now, then your path and major, your campus, what is open now, and what pays.
         </p>
       </div>
 
@@ -85,6 +84,20 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
 
       <p className="fact" aria-live="polite">Showing {shown.length} of {all.length} resources.</p>
 
+      {/* Start here (docs/RESOURCES_PLAN.md D): the best of each key kind, on the "look here first" panel. Shown while the
+          list is long enough to need it and no single type is picked; each one is also listed under its type below. */}
+      {f.group === "all" && shown.length > 6 && (
+        <section aria-labelledby="res-start" className="flex flex-col gap-4 border-[1.5px] border-ochre bg-sand p-4 text-ink min-[720px]:p-5">
+          <div>
+            <h2 id="res-start" className="text-h2">Start here</h2>
+            <p className="mt-1 text-small">The best match of each kind for you right now. Each one is also listed under its type below.</p>
+          </div>
+          <ul className="grid grid-cols-1 gap-4 min-[720px]:grid-cols-[repeat(auto-fill,minmax(340px,1fr))]">
+            {startHere(shown).map((t) => <li key={t.resource.id}><ResourceCard t={t} identity={input.identity ?? []} why={whyListed(t, input)} /></li>)}
+          </ul>
+        </section>
+      )}
+
       {groups.length === 0 ? (
         <div className="notice flex flex-col gap-2">
           <p>Nothing matches these filters. These would show some:</p>
@@ -103,7 +116,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
           <section key={g.id} aria-labelledby={`rg-${g.id}`} className="flex flex-col gap-4">
             <SectionHead id={`rg-${g.id}`} title={g.label} count={`${g.items.length}`} />
             <ul className="grid grid-cols-1 gap-4 min-[720px]:grid-cols-[repeat(auto-fill,minmax(340px,1fr))]">
-              {items.map((t) => <li key={t.resource.id}><ResourceCard t={t} identity={input.identity ?? []} /></li>)}
+              {items.map((t) => <li key={t.resource.id}><ResourceCard t={t} identity={input.identity ?? []} why={whyListed(t, input)} /></li>)}
             </ul>
             {g.items.length > PER_GROUP && !expanded && (
               <button type="button" aria-expanded={false} onClick={() => setOpen(new Set(open).add(g.id))} className="btn btn--text self-start">

@@ -13,7 +13,7 @@ const FILLER = /^use the contact or apply page on the home site\.?$/i;
  * is empty, or that only repeats the Visit site button, is left out.
  * `inDrawer` leaves out "Helps with" and the small print (lines 6 and 9), as the goal drawer may.
  */
-export function ResourceCard({ t, identity, inDrawer = false }: { t: Tailored; identity: string[]; inDrawer?: boolean }) {
+export function ResourceCard({ t, identity, inDrawer = false, why = null }: { t: Tailored; identity: string[]; inDrawer?: boolean; why?: string | null }) {
   const r = t.resource;
   const checked = lastChecked(r);
   const broken = brokenLinkNote(r);
@@ -40,8 +40,8 @@ export function ResourceCard({ t, identity, inDrawer = false }: { t: Tailored; i
       {how && <p className="notice text-small">{how.value}</p>}
       {/* 5. Who it is for. */}
       <p className="text-small">{audience(r)}{needsEligibilityCheck(r, identity) ? " Check eligibility." : ""}</p>
-      {/* 6. Helps with: the plan's goals that point to it. */}
-      {!inDrawer && t.goals.length > 0 && <p className="text-small">Helps with: {t.goals.join("; ")}</p>}
+      {/* 6. Helps with: the plan's goals that point to it; else why it is listed (the student's path or major). */}
+      {!inDrawer && (t.goals.length > 0 ? <p className="text-small">Helps with: {t.goals.join("; ")}</p> : why && <p className="text-small">{why}</p>)}
       {/* 7. How to reach them (the action is already above). */}
       {reach.length > 0 && (
         <div className="flex flex-col gap-1.5 text-small">
