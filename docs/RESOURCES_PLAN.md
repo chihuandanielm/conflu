@@ -86,10 +86,11 @@ sweep of every path × 3 majors × 4 years × 2 dates × draft on and off (2,992
 | Measure | Before | After |
 |---|---|---|
 | Median resources under This semester | 49 | 110 |
+| Students with any of Programs, Aid, Orgs or Research empty | 248 | 27 |
 | Programs empty under This semester | 77 | 0 |
 | Scholarships and aid empty | 141 | 0 (median 19) |
 | Organizations and clubs empty | 56 | 0 |
-| Research empty | 205 | 91 before the research tags; 0 at every Rutgers campus in the tests after |
+| Research empty | 205 | 27, all at schools other than Rutgers (no Rutgers student; median 4) |
 | Resources for other paths shown | 54,618 (about 180 per student) | 0 |
 | Whole plan, median | 461 | 146 |
 | Praxis and other paths' steps on plans for other paths | on most plans | none (`test/goal-paths.test.ts`) |
