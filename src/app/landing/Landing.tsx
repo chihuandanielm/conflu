@@ -59,10 +59,11 @@ export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinu
   const primary = onContinuePlan ? { label: mapReady ? "See my map" : "Continue your plan", go: onContinuePlan }
     : hasProgress ? { label: "Continue where you left off", go: onResume } : { label: "Build my plan", go: onStart };
   /** The buttons: square, stacked, full width on a phone, with the arrow at the far end. */
-  const cta = (label: string, go: () => void, kind: "solid" | "outline" = "solid") => (
+  const cta = (label: string, go: () => void, kind: "solid" | "outline" | "tint" = "solid") => (
     <button type="button" onClick={leave(go)}
       className={`flex min-h-[54px] w-full min-w-[260px] items-center justify-between gap-6 border-[1.5px] border-blue px-5 text-[1.125rem] transition-colors duration-[140ms] min-[520px]:w-auto
-        ${kind === "solid" ? "bg-blue font-display font-bold text-sage hover:bg-sage hover:text-ink" : "bg-sage text-ink hover:bg-blue hover:text-sage"}`}>
+        ${kind === "solid" ? "bg-blue font-display font-bold text-sage hover:bg-sage hover:text-ink"
+          : kind === "tint" ? "bg-sand text-ink hover:bg-blue hover:text-sage" : "bg-sage text-ink hover:bg-blue hover:text-sage"}`}>
       {label}<span aria-hidden="true" className="font-mono text-fact">-&gt;</span>
     </button>
   );
@@ -97,11 +98,8 @@ export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinu
                 {(onContinuePlan || hasProgress) && (
                   <button type="button" onClick={leave(onStartOver)} className="btn btn--text -ml-2 mt-1 self-start">Start over</button>
                 )}
-                {onExplore && !onContinuePlan && (
-                  <button type="button" onClick={leave(onExplore)} className="btn btn--text -ml-2 mt-1 self-start text-left">
-                    Not sure what you want to do yet? Find a direction<span aria-hidden="true" className="ml-2 font-mono">-&gt;</span>
-                  </button>
-                )}
+                {/* Its own button in the sage "look here first" fill (the colour behind "get there."), so the arrow stays at the far end instead of wrapping under the words. */}
+                {onExplore && !onContinuePlan && cta("Not sure yet? Find a direction", onExplore, "tint")}
               </div>
             </div>
             <figure className="relative m-0">
