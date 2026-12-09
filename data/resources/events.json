@@ -33,7 +33,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -68,7 +68,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -105,7 +105,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -141,7 +141,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -180,7 +180,7 @@
       "statusNote": null,
       "verification": {
         "state": "broken",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 404,
         "finalUrl": "https://www.eatrightpro.org/api/sso/PassiveAuthentication/TryLogin",
         "note": "Link failed (HTTP 404); needs a new URL."
@@ -219,7 +219,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -267,7 +267,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200,
         "finalUrl": "https://www.ncemsf.org/conference/conference"
       },
@@ -314,7 +314,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -360,7 +360,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -398,7 +398,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200,
         "finalUrl": "https://sph.emory.edu/departments/global-health/impact-lab"
       },
@@ -438,7 +438,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -483,7 +483,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -522,7 +522,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -561,7 +561,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -598,7 +598,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
