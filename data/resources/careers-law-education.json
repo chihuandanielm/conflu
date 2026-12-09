@@ -540,7 +540,9 @@
     },
     {
       "id": "ala-accredited-programs",
-      "paths": ["libraries-archives-museums"],
+      "paths": [
+        "libraries-archives-museums"
+      ],
       "name": "ALA directory of accredited library and information studies programs",
       "type": "directory",
       "scope": "national",

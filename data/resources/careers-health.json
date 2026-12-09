@@ -183,7 +183,9 @@
     },
     {
       "id": "ada-dat",
-      "paths": ["dentistry"],
+      "paths": [
+        "dentistry"
+      ],
       "name": "ADA: Dental Admission Test (DAT)",
       "type": "requirement",
       "scope": "national",
@@ -226,7 +228,9 @@
     },
     {
       "id": "adea-aadsas",
-      "paths": ["dentistry"],
+      "paths": [
+        "dentistry"
+      ],
       "name": "ADEA AADSAS (dental school application)",
       "type": "tool",
       "scope": "national",
@@ -855,9 +859,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": null,
+        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
       },
       "tags": [],
       "campuses": [
