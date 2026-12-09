@@ -10,9 +10,18 @@ describe("the Not sure yet? page", () => {
   beforeEach(() => { localStorage.clear(); sessionStorage.clear(); history.replaceState(null, "", "/"); vi.useFakeTimers(); });
   afterEach(() => { vi.useRealTimers(); history.replaceState(null, "", "/"); });
 
+  it("the hero's \"Not sure yet?\" is its own sage-green button with the arrow at the far end, like the other buttons", () => {
+    render(<App />);
+    const b = screen.getByRole("button", { name: /^Not sure yet\? Find a direction/ });
+    expect(b.className).toMatch(/\bbg-sand\b/); // the sage "look here first" fill (tokens: sand = #B5CBB6)
+    expect(b.className).toMatch(/\bjustify-between\b/);
+    expect(b.className).not.toMatch(/btn--text/);
+    expect(b.lastElementChild?.textContent).toBe("->");
+  });
+
   it("opens from the landing's hero link and its own section, and gets the #explore address", async () => {
     render(<App />);
-    fireEvent.click(screen.getByRole("button", { name: /Not sure what you want to do yet\? Find a direction/ }));
+    fireEvent.click(screen.getByRole("button", { name: /^Not sure yet\? Find a direction/ }));
     await settle();
     expect(heading()).toBeInTheDocument();
     expect(window.location.hash).toBe("#explore");

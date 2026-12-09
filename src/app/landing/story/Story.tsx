@@ -156,10 +156,10 @@ function Legend({ accent, label, at }: { accent: Accent; label: string; at: numb
 }
 
 /** Drafting corners that snap in around their child at `at` ms. */
-function Corners({ at, children, className = "", style }: { at: number; children: ReactNode; className?: string; style?: CSSProperties }) {
+function Corners({ at, children, className = "", style, ...rest }: { at: number; children: ReactNode; className?: string; style?: CSSProperties; "data-goal-corners"?: boolean }) {
   const c = "absolute h-3.5 w-3.5 border-blue";
   return (
-    <div className={`relative ${className}`} style={style}>
+    <div className={`relative ${className}`} style={style} {...rest}>
       {children}
       <div aria-hidden="true" className="sa sa-snap pointer-events-none absolute -inset-2.5" style={d(at)}>
         <span className={`${c} top-0 left-0 border-t-[1.5px] border-l-[1.5px]`} /><span className={`${c} top-0 right-0 border-t-[1.5px] border-r-[1.5px]`} />
@@ -167,6 +167,27 @@ function Corners({ at, children, className = "", style }: { at: number; children
       </div>
     </div>
   );
+}
+
+/**
+ * How far right the map's strokes reach between heights `top` and `bottom`, left of `x` (map units). Paths are sampled
+ * along their length, since a stream's box also covers where it bends away above or below.
+ */
+function streamsEdge(svg: SVGSVGElement, x: number, top: number, bottom: number) {
+  let edge = -Infinity;
+  for (const e of svg.querySelectorAll<SVGGraphicsElement>(":scope > path, :scope > line, :scope > circle")) {
+    if (e instanceof SVGPathElement && typeof e.getTotalLength === "function") {
+      const n = e.getTotalLength();
+      for (let i = 0; i <= 80; i++) {
+        const p = e.getPointAtLength((n * i) / 80);
+        if (p.y >= top && p.y <= bottom && p.x < x) edge = Math.max(edge, p.x + 3); // + half the widest stroke
+      }
+    } else if (typeof e.getBBox === "function") {
+      const q = e.getBBox();
+      if (q.y < bottom && q.y + q.height > top && q.x < x) edge = Math.max(edge, q.x + q.width);
+    }
+  }
+  return edge;
 }
 
 /** Gives each matching element in `root` a staggered --d, in document order. Runs once the scene is laid out. */
@@ -267,21 +288,32 @@ function MapScene({ plan }: Scene & { plan: Plan }) {
       const lines = [...svg.querySelectorAll<SVGTextElement>(':scope > text[font-weight="700"]')].filter((t) => typeof t.getBBox === "function").map((t) => t.getBBox());
       const host = svg.parentElement as HTMLElement | null;
       if (lines.length && host) {
+        // getBBox is in the map's own units; scale to the page in case the map is drawn wider or narrower than its viewBox.
+        const vb = svg.viewBox?.baseVal, k = vb && vb.width ? svg.getBoundingClientRect().width / vb.width : 1;
         const l = Math.min(...lines.map((r) => r.x)), r = Math.max(...lines.map((r) => r.x + r.width));
         const t = Math.min(...lines.map((r) => r.y)), b = Math.max(...lines.map((r) => r.y + r.height));
-        const pad = 12;
-        setGoal({ left: host.offsetLeft + l - pad, top: host.offsetTop + t - pad, width: r - l + pad * 2, height: b - t + pad * 2 });
+        // The corners sit 10px outside this box (Corners' -inset-2.5). On a phone the name sits right beside where the
+        // streams meet, so the side padding shrinks (the same on both sides, so the name stays centred) until the left
+        // corner clears the streams by 10px.
+        const edge = streamsEdge(svg, l, t - 22 / k, b + 22 / k);
+        // 12px round the name where there is room; squeezed beside the streams, an even 8px on every side (down to -2px
+        // of padding inside the corners' own 10px), so the frame stays square to the name.
+        const padX = Math.max(-2, Math.min(12, (l - edge) * k - 20)), padY = padX;
+        setGoal({ left: host.offsetLeft + l * k - padX, top: host.offsetTop + t * k - padY, width: (r - l) * k + padX * 2, height: (b - t) * k + padY * 2 });
       }
     };
     time();
     const ro = typeof ResizeObserver === "function" ? new ResizeObserver(time) : null;
     ro?.observe(box);
-    return () => ro?.disconnect();
+    // Measure again once the web fonts are in: measured with the fallback font, the frame lands off-centre on a phone.
+    let live = true;
+    document.fonts?.ready.then(() => { if (live) time(); });
+    return () => { live = false; ro?.disconnect(); };
   }, [model]);
   return (
     <div ref={root} className="story-map relative px-[clamp(8px,3vw,32px)] pt-6 pb-8">
       <ConfluenceMap model={model} label="The sample plan as a confluence" />
-      {goal && <Corners at={CALLOUT[2]} className="pointer-events-none !absolute" style={goal}><span /></Corners>}
+      {goal && <Corners data-goal-corners at={CALLOUT[2]} className="pointer-events-none !absolute" style={goal}><span /></Corners>}
     </div>
   );
 }
