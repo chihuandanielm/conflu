@@ -374,7 +374,24 @@ test("engine 0.23.0: programs for groups the student didn't tick never lead a st
       steps++;
       const fit = (id: string) => { const g = groupsOf(id); return !g.length ? "none" : groupFit(g, new Set(identity)); };
       if (fit(x.resources[0].id) === "unmatched")
-        assert.ok(x.resources.every((r) => fit(r.id) === "unmatched"), `${track.id} y${year} [${identity}] ${x.goalId}: ${x.resources[0].id} leads, ahead of ${x.resources.map((r) => r.id)}`);
+        // A paused program, which nobody can apply to this year, may sit behind it (fix check, 2026-12-09).
+        assert.ok(x.resources.every((r) => fit(r.id) === "unmatched" || data.resources.find((y) => y.id === r.id)!.status === "paused"), `${track.id} y${year} [${identity}] ${x.goalId}: ${x.resources[0].id} leads, ahead of ${x.resources.map((r) => r.id)}`);
+    }
+  }
+  assert.ok(steps > 1000);
+});
+
+test("engine 0.23.0: a paused program never leads a step while an open one is listed (fix check H1-06)", () => {
+  // Pushing group programs down let the postponed Rangel program lead "early programs" for some students.
+  let steps = 0;
+  for (const track of data.tracks) for (const year of [1, 2, 3] as const) for (const school of ["rutgers-nb", "other"] as const) {
+    const p = buildPlan({ ...base, school, majorId: track.suggestedMajors[0] ?? "economics", trackId: track.id, year }, data);
+    for (const x of placed(p)) {
+      if (!x.resources.length) continue;
+      steps++;
+      const paused = (id: string) => data.resources.find((r) => r.id === id)!.status === "paused";
+      if (paused(x.resources[0].id))
+        assert.ok(x.resources.every((r) => paused(r.id)), `${track.id} y${year} ${school} ${x.goalId}: ${x.resources[0].id} leads, ahead of ${x.resources.map((r) => r.id)}`);
     }
   }
   assert.ok(steps > 1000);

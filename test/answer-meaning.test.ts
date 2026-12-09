@@ -86,6 +86,9 @@ const PROFESSION_RES: Record<string, string[]> = { // resource -> paths it must 
   "aamc-msar": ["clinical-mental-health", "registered-dietitian", "veterinary-medicine"], "aamc-premed": ["research-phd", "veterinary-medicine"],
   "aba-required-disclosures": ["clinical-mental-health", "social-work-practice"], "lawhub": ["research-phd", "medicine"],
   "rutgers-shp-pa": ["registered-dietitian", "veterinary-medicine", "clinical-mental-health"], "rutgers-ba-ms-pa": ["veterinary-medicine", "registered-dietitian"],
+  // Fix check, 2026-12-09: the same class on other apply steps.
+  "ada-dat": ["allied-health", "medicine"], "adea-aadsas": ["allied-health", "medicine"],
+  "rutgers-pre-law": ["allied-health", "clinical-mental-health"], "ala-accredited-programs": ["clinical-mental-health", "allied-health"],
 };
 test("admissions resources for one profession show only on its path (audit H3-01, H3-02)", () => {
   let plans = 0;
@@ -112,4 +115,10 @@ test("a resource whose own text names its audience carries the tag (audit varian
 test("a program whose application closed before the student's year isn't offered in it (audit H2-02)", () => {
   // "apply by August 1 before senior year"
   assert.ok(!res.get("rutgers-economics-honors-research")!.years.includes(4));
+});
+
+test("a New Jersey employer card doesn't tell a student at another school it recruits Rutgers students (fix check H2-07)", () => {
+  // scope new_jersey reaches every school; "recruits Rutgers students" is a claim about one.
+  const bad = d.resources.filter((r) => r.scope !== "rutgers" && /recruits Rutgers students/.test(r.summary)).map((r) => r.id);
+  assert.deepEqual(bad, []);
 });

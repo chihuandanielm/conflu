@@ -183,6 +183,7 @@
     },
     {
       "id": "ada-dat",
+      "paths": ["dentistry"],
       "name": "ADA: Dental Admission Test (DAT)",
       "type": "requirement",
       "scope": "national",
@@ -225,6 +226,7 @@
     },
     {
       "id": "adea-aadsas",
+      "paths": ["dentistry"],
       "name": "ADEA AADSAS (dental school application)",
       "type": "tool",
       "scope": "national",

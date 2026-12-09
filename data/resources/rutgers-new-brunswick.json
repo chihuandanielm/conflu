@@ -2129,6 +2129,7 @@
     },
     {
       "id": "rutgers-pre-law",
+      "paths": ["law-school"],
       "name": "Pre-Law Advising",
       "type": "campus_office",
       "scope": "rutgers",

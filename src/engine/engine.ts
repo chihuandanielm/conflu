@@ -750,6 +750,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     return why;
   }
 
+  function later(r: ResourceLite) { return Number(groupFit(groupsOf(r), identity) === "unmatched") + 2 * Number(r.status === "paused"); }
   function rankResources(g: Goal, t: number) {
     const year = Math.min(4, yearOfIdx(t));
     // Engine 0.21.0: on a goal that is mostly single clubs ("Join 1–2 organizations", "Lead an organization"), the
@@ -770,8 +771,8 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
         + (clubGoal && r.type === "directory" ? K.directoryBonus : 0) }))
       // Engine 0.23.0: a program for a group the student didn't tick goes after everything open to them, so it never
       // leads a step while anything else is listed (unticked is not "no": it stays, labelled "check eligibility").
-      .sort((a, b) => Number(groupFit(groupsOf(a.r), identity) === "unmatched") - Number(groupFit(groupsOf(b.r), identity) === "unmatched")
-        || b.s - a.s || a.r.id.localeCompare(b.r.id)).slice(0, 4)
+      // A paused program (its round postponed, so nobody can apply this year) goes after those too, last of all.
+      .sort((a, b) => later(a.r) - later(b.r) || b.s - a.s || a.r.id.localeCompare(b.r.id)).slice(0, 4)
       .map(({ r }) => ({ id: r.id, name: r.name, url: r.url, ...(r.status !== "active" ? { note: r.statusNote ?? r.status } : {}) }));
   }
 }
