@@ -51,6 +51,10 @@ Copy this checklist into your task list and tick it off.
      the code breaks is a finding even when every check is green; scans and tests can't see it.
    - **what the data says about itself**: fields the app ignores, such as a resource with `verification.state`
      `broken` still shown as a normal card, or a dated fact that has passed.
+   - **what each answer means** (always): the expectation audit in references/expectations.md. Grade what the
+     student sees against what their answers mean, not against the docs: a man shown a women-only program, an
+     out-of-state student shown New Jersey aid, a nurse shown the MCAT. Sweep the answer space with its catalog
+     (`test/answer-meaning.test.ts`) and add a row for every new answer or tag.
    Small scope: do the hunt yourself instead of spawning.
 5. **Verify.** If you can't spawn agents (you are a subagent yourself), do the verifier's steps yourself in a separate
    pass, label every finding "checked by one agent", and say so in the summary. Otherwise hand every candidate to fresh verifier agents (prompt in references/verify.md); batch findings of
@@ -114,4 +118,8 @@ Copy this checklist into your task list and tick it off.
 - In this skill's first eval, a run without the skill found a broken promise the skill's run missed: answering any
   identity question hides every non-matching group program, while the intake text and ALGORITHM.md principle 5 say
   identity answers only add. The scan had nothing to say about it. Hunt for meaning, not only for patterns.
+- A student who said "man" was shown the Association for Women in Science in Start here. Every check was green and
+  the docs called it intended (principle 5, "identity only adds"), and this skill said not to report what the docs
+  call intended. Behaviour can follow the docs and still be wrong for the student: ask the question in
+  references/expectations.md of every surface, and send a rule that fails it to "Needs a decision".
 - Agents reported "done" for work that wasn't done. The diff and the re-run output are the evidence.

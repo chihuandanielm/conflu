@@ -21,7 +21,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [],
@@ -62,7 +62,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [],
@@ -72,9 +72,7 @@
       "majors": [
         "nursing"
       ],
-      "identity": [
-        "men"
-      ],
+      "identity": [],
       "summary": "Professional association that supports men in nursing, with student chapters, scholarships for student members, and an annual conference. Membership is open to nursing students of any gender.",
       "url": "https://www.aamn.org",
       "contact": {
@@ -101,7 +99,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [],
@@ -144,7 +142,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [],
@@ -182,7 +180,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [],
@@ -226,7 +224,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [],
@@ -265,7 +263,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -306,7 +304,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200,
         "finalUrl": "https://lwtsquad.com/lwtsummit-2027/"
       },

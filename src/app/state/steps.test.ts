@@ -39,3 +39,17 @@ describe("goal steps", () => {
     expect(nextStep({ goalId: "f-fafsa@Y3" }, { "f-fafsa@Y2": [0] })!.n).toBe(1);
   });
 });
+
+describe("a goal's how-to guides follow the student's path (expectation audit H3-03)", () => {
+  it("a law-school student's entrance-exam step doesn't send them to MCAT planning; a future doctor's does", () => {
+    const ids = (t?: string) => howTo("a-test-prep", t).guides.map((g) => g.id);
+    expect(ids("law-school")).not.toContain("aamc-mcat-free");
+    expect(ids("research-phd")).not.toContain("aamc-mcat-free");
+    expect(ids("law-school")).toContain("ets-gre-prepare");
+    expect(ids("medicine")).toContain("aamc-mcat-free");
+  });
+  it("shadowing a doctor is for the paths into medicine; a dentistry student gets the dentist guide", () => {
+    expect(howTo("e-shadowing", "dentistry").guides.map((g) => g.id)).toEqual(["adea-godental-shadowing-request"]);
+    expect(howTo("e-shadowing", "medicine").guides.map((g) => g.id)).toContain("aamc-shadowing");
+  });
+});

@@ -36,7 +36,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -71,7 +71,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -113,7 +113,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -153,7 +153,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -192,7 +192,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -227,7 +227,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -250,7 +250,9 @@
         3,
         4
       ],
-      "identity": [],
+      "identity": [
+        "nj-resident"
+      ],
       "interests": [
         "film",
         "production"
@@ -268,7 +270,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -309,7 +311,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -348,7 +350,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -389,7 +391,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -425,7 +427,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -466,7 +468,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -506,7 +508,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -548,7 +550,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -590,7 +592,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -631,7 +633,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -672,7 +674,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -711,7 +713,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -745,7 +747,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -766,7 +768,9 @@
         2,
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "journalism"
       ],
@@ -783,7 +787,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -822,7 +826,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -856,7 +860,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []

@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.22.0";
+export const ENGINE_VERSION = "0.23.0";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -750,6 +750,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     return why;
   }
 
+  function later(r: ResourceLite) { return Number(groupFit(groupsOf(r), identity) === "unmatched") + 2 * Number(r.status === "paused"); }
   function rankResources(g: Goal, t: number) {
     const year = Math.min(4, yearOfIdx(t));
     // Engine 0.21.0: on a goal that is mostly single clubs ("Join 1–2 organizations", "Lead an organization"), the
@@ -765,9 +766,13 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
       // already dropped other campuses' resources, so this always means the student's own campus.
       .map((r) => ({ r, s: (r.scope === "rutgers" ? 3 : 0) + (r.scope === "new_jersey" && input.location === "nj" ? 2 : 0)
         + (r.scope === "national" ? 1 : 0) + (r.status === "active" ? 1 : 0) + (VERIFIED.has(r.verification.state) ? 0.5 : 0)
-        + (r.identity.some((x) => identity.has(x)) ? 2 : 0) + (r.paths ? 2 : r.majors.includes("all") || r.majors.includes(input.majorId) ? 0 : -0.25)
+        // +2 for a program for students like them or a legal match (NJ aid for an NJ resident).
+        + (r.identity.some((x) => LEGAL.has(x) && identity.has(x)) || groupFit(groupsOf(r), identity) === "match" ? 2 : 0) + (r.paths ? 2 : r.majors.includes("all") || r.majors.includes(input.majorId) ? 0 : -0.25)
         + (clubGoal && r.type === "directory" ? K.directoryBonus : 0) }))
-      .sort((a, b) => b.s - a.s || a.r.id.localeCompare(b.r.id)).slice(0, 4)
+      // Engine 0.23.0: a program for a group the student didn't tick goes after everything open to them, so it never
+      // leads a step while anything else is listed (unticked is not "no": it stays, labelled "check eligibility").
+      // A paused program (its round postponed, so nobody can apply this year) goes after those too, last of all.
+      .sort((a, b) => later(a.r) - later(b.r) || b.s - a.s || a.r.id.localeCompare(b.r.id)).slice(0, 4)
       .map(({ r }) => ({ id: r.id, name: r.name, url: r.url, ...(r.status !== "active" ? { note: r.statusNote ?? r.status } : {}) }));
   }
 }
@@ -818,14 +823,39 @@ export function citizenshipTags(c: PlanInput["citizenship"]): string[] {
 /** Link states that count as verified for ranking. Blocked and broken links get no bonus. */
 export const VERIFIED = new Set(["link-checked", "search-confirmed"]);
 export const LEGAL = new Set(["us-citizen", "us-citizen-or-pr", "nj-resident"]);
+/** The citizenship answer's statuses as resource tags (engine 0.23.0). */
+const CITIZENSHIP = new Set(["us-citizen", "us-citizen-or-pr", "international", "undocumented"]);
 
-/** Identity tags only ever add programs (ALGORITHM.md principle 5): a group program stays whether or not the student
- *  answered, ranked up when it matches and labelled "check eligibility" on the card when it doesn't (engine 0.19.0).
- *  Only legal requirements (stated citizenship) can hide one. */
+/** Answers that count as "underrepresented" (no intake answer says it): the race and ethnicity boxes (engine 0.23.0). */
+const UNDERREPRESENTED = ["black", "latino", "native-american", "pacific-islander"];
+/** How a program's groups (its identity tags, legal ones aside) meet the student's answers: "none" (open to everyone),
+ *  "match" (for students like them), or "unmatched" (kept, labelled "check eligibility", never ranked first). */
+export function groupFit(groups: string[], identity: Set<string>): "none" | "match" | "unmatched" {
+  if (!groups.length) return "none";
+  return groups.some((x) => identity.has(x) || (x.startsWith("underrepresented") && UNDERREPRESENTED.some((u) => identity.has(u))))
+    ? "match" : "unmatched";
+}
+const groupsOf = (r: Pick<ResourceLite, "identity">) => r.identity.filter((x) => !LEGAL.has(x));
+
+/** The gender answer's tags (data/intake.json `gender`). Gender is one answer, so a stated one is definitive. */
+export const GENDERS = new Set(["women", "men", "nonbinary"]);
+
+/** Whether a student may use a program (ALGORITHM.md principle 5). Two things hide one: a legal requirement their
+ *  stated citizenship rules out, and (engine 0.23.0) a stated gender when every group the program serves is another
+ *  gender (the Association for Women in Science for a student who answered "Man"). A program that also serves
+ *  another group (women or first-generation students) stays. The multi-select identity boxes never hide anything:
+ *  unticked is not "no", so those programs stay, labelled "check eligibility" on the card. */
 export function eligibleFor(r: ResourceLite, identity: Set<string>, input: PlanInput): boolean {
-  const legal = r.identity.filter((x) => LEGAL.has(x));
+  // Citizenship is one answer, so a stated one is definitive: a program only for other statuses is out (engine 0.23.0:
+  // "international" and "undocumented" count as statuses, so a U.S. citizen isn't sent to TheDream.US).
+  const status = r.identity.filter((x) => CITIZENSHIP.has(x));
   const knownCitizenship = input.citizenship && input.citizenship !== "skip";
-  return !(knownCitizenship && legal.some((x) => x !== "nj-resident") && !legal.some((x) => identity.has(x)));
+  if (knownCitizenship && status.length && !status.some((x) => identity.has(x))) return false;
+  // Engine 0.23.0: a student who said they live outside New Jersey isn't an NJ resident for state aid.
+  if (r.identity.includes("nj-resident") && (input.location === "us-other" || input.location === "outside-us")) return false;
+  const groups = r.identity.filter((x) => !LEGAL.has(x));
+  const stated = [...identity].some((x) => GENDERS.has(x));
+  return !(stated && groups.length > 0 && groups.every((x) => GENDERS.has(x)) && !groups.some((x) => identity.has(x)));
 }
 /** Rutgers campus for a PlanInput.school value. Missing or unrecognized values keep the pre-0.4 default, New Brunswick. */
 export function campusOf(school: PlanInput["school"]): "nb" | "newark" | "camden" | null {

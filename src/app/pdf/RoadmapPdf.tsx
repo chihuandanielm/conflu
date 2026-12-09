@@ -47,6 +47,20 @@ const MAP_FONT = 7.5; // goal names on the map (10px in the prototype)
 /** The core of the PDF (the map, where you stand, this semester and next in full, later semesters in brief, and the
  *  resources to start with) fits in 10 pages; everything else follows as an appendix. */
 const FULL_TERMS = 2, KEY_RESOURCES = 12;
+
+/** "Where to start" on the PDF: the resources this semester's and next semester's goals point to, in the plan's order,
+ *  at most KEY_RESOURCES. Expectation audit H2-03: not a paused program (its round was postponed) or one for a group
+ *  the student didn't tick; both stay in the appendix with their notes. */
+export function keyResources(plan: Plan, resources: Tailored[]): Tailored[] {
+  const byId = new Map(resources.map((t) => [t.resource.id, t]));
+  const key: Tailored[] = [];
+  for (const t of plan.terms.slice(0, FULL_TERMS)) for (const it of inWorkOrder(t.items.filter((i) => !i.option), plan.edges))
+    for (const r of it.resources) {
+      const hit = byId.get(r.id);
+      if (hit && !key.includes(hit) && key.length < KEY_RESOURCES && hit.resource.status !== "paused" && !hit.check) key.push(hit);
+    }
+  return key;
+}
 const HALF = (W - 16) / 2;
 
 const s = StyleSheet.create({
@@ -160,8 +174,8 @@ function PdfMap({ L, k }: { L: MapLayout; k: number }) {
 
 /** One goal, as a piece of its stream: a line down the left (heavier for a must-do), a dot on it, and what to do. */
 /** `broken`: resource ids whose link the checker marked broken; the step line says so instead of showing a working link (audit D3). */
-function GoalBlock({ it, again, term, broken }: { it: PlanItem; again: boolean; term: string; broken: Set<string> }) {
-  const how = howTo(it);
+function GoalBlock({ it, again, term, broken, trackId }: { it: PlanItem; again: boolean; term: string; broken: Set<string>; trackId?: string }) {
+  const how = howTo(it, trackId);
   return (
     <View style={{ position: "relative", paddingLeft: 19.5, paddingVertical: 6.75 }} wrap={false}>
       <View style={{ position: "absolute", left: it.gate ? 2.4 : 3, top: 0, bottom: 0, borderLeftWidth: it.gate ? 3 : 1.5, borderLeftColor: C.blue }} />
@@ -270,9 +284,7 @@ export function RoadmapPdf({ plan, input, summary, resources, date, done = [], p
   // KEY_RESOURCES; then every other resource in the appendix after the core pages.
   const byId = new Map(resources.map((t) => [t.resource.id, t]));
   const broken = new Set(resources.filter((t) => brokenLinkNote(t.resource)).map((t) => t.resource.id));
-  const key: Tailored[] = [];
-  for (const t of plan.terms.slice(0, FULL_TERMS)) for (const it of mine(t))
-    for (const r of it.resources) { const hit = byId.get(r.id); if (hit && !key.includes(hit) && key.length < KEY_RESOURCES) key.push(hit); }
+  const key = keyResources(plan, resources);
   const rest = resources.filter((t) => !key.includes(t));
 
   // Page 1: the banner, the title, then the confluence map in whatever height is left. The fullest semesters give up
@@ -341,7 +353,7 @@ export function RoadmapPdf({ plan, input, summary, resources, date, done = [], p
             {mine(t).map((it) => {
               const again = told.has(it.goalId);
               told.add(it.goalId);
-              return <GoalBlock key={it.goalId} it={it} again={again} term={t.code} broken={broken} />;
+              return <GoalBlock key={it.goalId} it={it} again={again} term={t.code} broken={broken} trackId={summary.trackId} />;
             })}
             {extras(t).length > 0 && (
               <View style={{ marginTop: 6 }} wrap={false}>

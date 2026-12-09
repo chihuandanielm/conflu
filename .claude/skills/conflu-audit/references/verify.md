@@ -27,7 +27,9 @@ main path, a broken link on a main step. **low** = style rules, docs, hygiene.
 ## Do not report
 
 - Anything a check already reports as passing, unless you show the check is wrong (and how).
-- Pre-existing behaviour the docs call intended (ALGORITHM.md "intended", the lead-time audit's allow lists).
+- Pre-existing behaviour the docs call intended (ALGORITHM.md "intended", the lead-time audit's allow lists),
+  unless it fails the student question in references/expectations.md (a student would look at it and think the site
+  got them wrong). Then it is not dropped: it goes under "Needs a decision", quoting the rule that allows it.
 - Style preferences that no rule in `rules.md` states.
 - Proper names, product names, course titles and quotes from official pages (e.g. a conference called "HR-X Live!",
   a Rutgers course titled "Career Journey", the UX term "journey map", Qualtrics' "Platform Essentials journey").
@@ -44,7 +46,8 @@ Give it only the finding objects, not your reasoning. Tools: Read, Grep, Glob, B
 > For each finding: (1) restate the claim in one sentence: what is wrong, where, and what a student would see;
 > (2) open the file at the line and quote what is really there; (3) open the cited rule's source file and quote it,
 > or say it isn't there; (4) run the repro yourself and quote the output; (5) look for the reason it might be fine:
-> a guard upstream, a filter that removes it, a doc that says it is intended, a proper name.
+> a guard upstream, a filter that removes it, a doc that says it is intended (that only moves it to "Needs a decision" if a student would still
+> think the site got them wrong), a proper name.
 > Verdict: CONFIRMED (you reproduced it and the rule says so), REJECTED (say which step failed), or UNSURE (say
 > what would settle it). Never upgrade a finding's severity. Write {id, verdict, quote, rule_quote, repro_output,
 > reason} for each to <path>/verdicts.json. Do not edit anything else.

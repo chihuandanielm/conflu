@@ -34,7 +34,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -71,7 +71,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -106,7 +106,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -141,7 +141,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -181,7 +181,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -219,7 +219,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -256,7 +256,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -292,7 +292,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": []
@@ -324,7 +324,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
       "url": "https://www.careers.jnj.com",
       "applyUrl": null,
       "contact": {
@@ -334,7 +334,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -367,7 +367,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
       "url": "https://jobs.merck.com/us/en",
       "applyUrl": null,
       "contact": {
@@ -377,7 +377,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [
@@ -408,7 +408,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
       "url": "https://careers.bms.com",
       "applyUrl": null,
       "contact": {
@@ -418,7 +418,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [
@@ -449,7 +449,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
       "url": "https://jobs.kenvue.com/students-and-graduates",
       "applyUrl": null,
       "contact": {
@@ -459,7 +459,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [
@@ -490,7 +490,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
       "url": "https://www.novonordisk-us.com/careers/find-a-job.html",
       "applyUrl": null,
       "contact": {
@@ -500,7 +500,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [
@@ -532,7 +532,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
       "url": "https://jobs.prudential.com/us-en/early-talent/programs/internships",
       "applyUrl": null,
       "contact": {
@@ -543,7 +543,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -575,7 +575,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
       "url": "https://mycareer.verizon.com",
       "applyUrl": null,
       "contact": {
@@ -585,7 +585,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -617,7 +617,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
       "url": "https://jobs.adp.com",
       "applyUrl": null,
       "contact": {
@@ -627,7 +627,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -660,7 +660,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section. Its global technology center is in Piscataway, and it has posted paid packaging co-ops for packaging engineering students (3.0+ GPA).",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section. Its global technology center is in Piscataway, and it has posted paid packaging co-ops for packaging engineering students (3.0+ GPA).",
       "url": "https://jobs.colgate.com",
       "applyUrl": null,
       "contact": {
@@ -670,7 +670,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [
@@ -704,7 +704,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
       "url": "https://www.rwjbh.org/NursingExtern",
       "applyUrl": null,
       "contact": {
@@ -715,7 +715,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -749,7 +749,7 @@
       "pay": "paid",
       "season": "summer",
       "typicalDeadline": null,
-      "summary": "NJ-based or NJ-heavy employer that recruits Rutgers students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
+      "summary": "NJ-based or NJ-heavy employer that hires college students for internships, co-ops, or entry-level roles. Programs and names change yearly; check the student or early-career section.",
       "url": "https://www.hackensackmeridianhealth.org/en",
       "applyUrl": null,
       "contact": {
@@ -759,7 +759,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-07",
+        "checkedOn": "2026-12-09",
         "httpStatus": 200
       },
       "tags": [

@@ -191,18 +191,18 @@ export function Explore({ onBack, onBuild }: { onBack: () => void; onBuild: () =
           <p className="mt-2 max-w-[40em]">Each asks what you enjoy and suggests careers. Take one; a second makes the overlap easier to see. None of them is a verdict.</p>
         </Reveal>
         <div className="mt-8 grid gap-6 min-[900px]:grid-cols-3">
-          {sitesIn("quiz").map((s, i) => <Reveal key={s.id} delay={reduce ? 0 : i * 0.06}><SiteCard s={s} cta="Take the quiz" /></Reveal>)}
+          {sitesIn("quiz").filter((s) => fits(s, stage)).map((s, i) => <Reveal key={s.id} delay={reduce ? 0 : i * 0.06}><SiteCard s={s} cta="Take the quiz" /></Reveal>)}
         </div>
       </section>
 
-      {/* See the workday: five featured, then the longer list. */}
+      {/* See the workday: the featured ones, then the longer list; both only what fits the stage picked (audit H3-08). */}
       <section id="workday" aria-labelledby="work-h" className="scroll-mt-6 border-t-[1.5px] border-blue py-10">
         <Reveal>
           <h2 id="work-h" className="text-h1">See the workday</h2>
           <p className="mt-2 max-w-[40em]">A quiz says what might fit. These show what the job is like on a Tuesday: videos, the duties, a simulation, and a small paid project.</p>
         </Reveal>
         <div className="mt-8 grid gap-6 min-[760px]:grid-cols-2 min-[1100px]:grid-cols-3">
-          {sitesIn("workday").map((s, i) => <Reveal key={s.id} delay={reduce ? 0 : (i % 3) * 0.06}><SiteCard s={s} cta="Open it" /></Reveal>)}
+          {sitesIn("workday").filter((s) => fits(s, stage)).map((s, i) => <Reveal key={s.id} delay={reduce ? 0 : (i % 3) * 0.06}><SiteCard s={s} cta="Open it" /></Reveal>)}
         </div>
 
         <Reveal className="mt-12">

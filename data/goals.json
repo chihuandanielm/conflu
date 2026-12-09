@@ -3453,7 +3453,8 @@
         "rutgers-camden-handshake",
         "rbs-newark-career-management",
         "rsbc-seed-internships",
-        "attra-farm-internships"
+        "attra-farm-internships",
+        "nj-caigp"
       ],
       "splittable": false,
       "lateOk": true,
@@ -3723,6 +3724,16 @@
         "animal-science",
         "nutritional-sciences"
       ],
+      "paths": [
+        "medicine",
+        "allied-health",
+        "physician-assistant",
+        "dentistry",
+        "registered-dietitian",
+        "genetic-counseling",
+        "nursing-clinical",
+        "pharmacist"
+      ],
       "resources": [
         "rutgers-health-professions-office",
         "rutgers-newark-preprofessional",
@@ -3809,6 +3820,15 @@
         "cell-biology-neuroscience",
         "genetics",
         "nutritional-sciences"
+      ],
+      "paths": [
+        "medicine",
+        "allied-health",
+        "registered-dietitian",
+        "clinical-research",
+        "physician-assistant",
+        "dentistry",
+        "nursing-clinical"
       ],
       "resources": [
         "scribe-jobs",
@@ -5144,6 +5164,15 @@
         "cell-biology-neuroscience",
         "nutritional-sciences"
       ],
+      "paths": [
+        "medicine",
+        "allied-health",
+        "nursing-clinical",
+        "pharmacist",
+        "physician-assistant",
+        "dentistry",
+        "clinical-research"
+      ],
       "resources": [
         "bls",
         "red-cross-bls"
@@ -5196,6 +5225,11 @@
         "cell-biology-neuroscience",
         "nutritional-sciences"
       ],
+      "paths": [
+        "medicine",
+        "physician-assistant",
+        "allied-health"
+      ],
       "resources": [
         "emt",
         "nj-oems-emt-education",
@@ -5243,6 +5277,10 @@
         "psychology",
         "social-work"
       ],
+      "paths": [
+        "clinical-mental-health",
+        "social-work-practice"
+      ],
       "resources": [
         "rbt",
         "apf-free-rbt-training"
@@ -5288,6 +5326,10 @@
       "majors": [
         "pharmacy",
         "biological-sciences"
+      ],
+      "paths": [
+        "pharmacist",
+        "pharma-industry"
       ],
       "resources": [
         "pharmacy-tech",
@@ -5335,6 +5377,9 @@
         "human-resource-management",
         "psychology"
       ],
+      "paths": [
+        "human-resources"
+      ],
       "resources": [
         "aphr",
         "shrm"
@@ -5380,6 +5425,9 @@
         "public-health",
         "exercise-science"
       ],
+      "paths": [
+        "public-health-practice"
+      ],
       "resources": [
         "ches",
         "sophe-student-membership"
@@ -5424,6 +5472,9 @@
       "repeat": null,
       "majors": [
         "exercise-science"
+      ],
+      "paths": [
+        "allied-health"
       ],
       "resources": [
         "acsm",
@@ -5883,6 +5934,9 @@
         "industrial-engineering",
         "mechanical-engineering"
       ],
+      "paths": [
+        "civil-infrastructure-engineering"
+      ],
       "resources": [
         "osha-outreach"
       ],
@@ -6030,6 +6084,9 @@
       "repeat": null,
       "majors": [
         "accounting"
+      ],
+      "paths": [
+        "public-accounting"
       ],
       "resources": [
         "cpa-150",
@@ -7069,7 +7126,9 @@
       "lateOk": true,
       "integrated": false,
       "satisfies": [],
-      "requires": [],
+      "requires": [
+        "us-citizen-or-pr"
+      ],
       "why": "Federal hiring uses its own resume rules and timelines.",
       "steps": [
         "Create a USAJOBS profile and save searches for internships and Pathways roles.",
@@ -7604,6 +7663,9 @@
         "nutritional-sciences",
         "biochemistry"
       ],
+      "paths": [
+        "physician-assistant"
+      ],
       "resources": [
         "emt",
         "scribe-jobs",
@@ -7800,6 +7862,9 @@
         "biotechnology",
         "agriculture-food-systems",
         "marine-sciences"
+      ],
+      "paths": [
+        "veterinary-medicine"
       ],
       "resources": [
         "rutgers-prevet",
@@ -8012,6 +8077,9 @@
         "public-health",
         "social-work"
       ],
+      "paths": [
+        "genetic-counseling"
+      ],
       "resources": [
         "uab-gc-virtual-shadowing",
         "rutgers-gc-certificate",
@@ -8143,6 +8211,9 @@
         "public-health",
         "cell-biology-neuroscience"
       ],
+      "paths": [
+        "clinical-lab-science"
+      ],
       "resources": [
         "rutgers-shp-mls",
         "ascp-boc-mls",
@@ -8203,6 +8274,9 @@
         "public-health",
         "cell-biology-neuroscience"
       ],
+      "paths": [
+        "clinical-lab-science"
+      ],
       "resources": [
         "ascp-boc-mls"
       ],
@@ -8251,6 +8325,9 @@
         "nursing",
         "public-administration",
         "leadership-management"
+      ],
+      "paths": [
+        "healthcare-administration"
       ],
       "resources": [
         "ache-student-membership",
@@ -8304,6 +8381,9 @@
         "biotechnology",
         "chemistry"
       ],
+      "paths": [
+        "food-science-industry"
+      ],
       "resources": [
         "fspca-pcqi-nsf",
         "fspca-pcqi-unl"
@@ -8356,6 +8436,9 @@
         "biochemistry",
         "biotechnology",
         "chemistry"
+      ],
+      "paths": [
+        "food-science-industry"
       ],
       "resources": [
         "iftsa-product-development",
@@ -8473,6 +8556,9 @@
         "chemical-engineering",
         "public-health"
       ],
+      "paths": [
+        "environmental-consulting"
+      ],
       "resources": [
         "rutgers-sph-hazwoper"
       ],
@@ -8583,6 +8669,9 @@
         "animal-science",
         "environmental-sciences"
       ],
+      "paths": [
+        "agriculture-agribusiness"
+      ],
       "resources": [
         "rutgers-gardens-internship",
         "nj-pesticide-pacer",
@@ -8635,6 +8724,9 @@
         "economics",
         "finance",
         "data-science"
+      ],
+      "paths": [
+        "actuarial"
       ],
       "resources": [
         "soa-exams",
@@ -8690,6 +8782,9 @@
         "finance",
         "data-science"
       ],
+      "paths": [
+        "actuarial"
+      ],
       "resources": [
         "soa-exams",
         "rutgers-actuarial-club"
@@ -8742,6 +8837,9 @@
         "economics",
         "finance",
         "data-science"
+      ],
+      "paths": [
+        "actuarial"
       ],
       "resources": [
         "soa-vee-rutgers"
@@ -8848,6 +8946,9 @@
         "marketing",
         "communication",
         "exercise-science"
+      ],
+      "paths": [
+        "sports-business"
       ],
       "resources": [
         "rutgers-athletics-employment",
@@ -8957,6 +9058,9 @@
         "economics",
         "civil-engineering"
       ],
+      "paths": [
+        "urban-planning"
+      ],
       "resources": [
         "nj-dca-government-internship",
         "nj-caigp",
@@ -9016,6 +9120,9 @@
         "psychology",
         "sociology",
         "social-work"
+      ],
+      "paths": [
+        "corrections-probation"
       ],
       "resources": [
         "nj-judiciary-probation-officer",
@@ -9084,6 +9191,9 @@
         "biological-sciences",
         "physics",
         "chemistry"
+      ],
+      "paths": [
+        "k12-teaching"
       ],
       "resources": [
         "rutgers-volunteer-engagement",
@@ -9204,6 +9314,9 @@
         "agriculture-food-systems",
         "special-education"
       ],
+      "paths": [
+        "k12-teaching"
+      ],
       "resources": [
         "rutgers-gse-five-year"
       ],
@@ -9261,6 +9374,9 @@
         "religion",
         "spanish",
         "french"
+      ],
+      "paths": [
+        "libraries-archives-museums"
       ],
       "resources": [
         "zimmerli-internships",
@@ -9521,6 +9637,9 @@
         "communication",
         "digital-studies"
       ],
+      "paths": [
+        "film-tv-production"
+      ],
       "resources": [
         "nj-film-commission-internship",
         "nj-film-opportunities"
@@ -9570,6 +9689,9 @@
         "theater",
         "music",
         "dance"
+      ],
+      "paths": [
+        "performing-arts"
       ],
       "resources": [
         "setc-auditions",
@@ -9629,6 +9751,9 @@
         "nursing",
         "public-health",
         "biological-sciences"
+      ],
+      "paths": [
+        "translation-interpreting"
       ],
       "resources": [
         "cchi",

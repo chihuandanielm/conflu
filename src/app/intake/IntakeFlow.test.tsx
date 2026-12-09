@@ -187,6 +187,9 @@ describe("IntakeFlow", () => {
     expect(screen.getByText(/Only used to hide programs you legally can't apply to/)).toBeInTheDocument();
     expect(screen.getByText(/never part of a share link/)).toBeInTheDocument();
     expect(screen.getByText(/never remove anything, and they never leave your browser/)).toBeInTheDocument();
+    // Engine 0.23.0: the answers that can rule a program out say so.
+    expect(screen.getByText(/programs only for New Jersey residents are left out/)).toBeInTheDocument();
+    expect(screen.getByText(/leave out programs only for another gender/)).toBeInTheDocument();
     // Skipping replaces "Prefer not to say" for citizenship (gender keeps it as a real answer).
     expect(within(screen.getByRole("radiogroup", { name: "What's your citizenship status?" })).queryByRole("radio", { name: "Prefer not to say" })).toBeNull();
     fireEvent.click(screen.getByRole("radio", { name: "New Jersey" })); advance(); await act(async () => {});

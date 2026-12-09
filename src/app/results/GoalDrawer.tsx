@@ -52,8 +52,8 @@ const andList = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, 
  * go (resource boxes) right under it, Done when, Why it's here, and "Mark as done". It slides in over 260ms. Traps
  * focus; Escape closes.
  */
-export function GoalDrawer({ item, term, identity, onClose, onDone, onSkip, progress = {}, onToggleStep = () => {}, weeks }: {
-  item: PlanItem; term: PlanTerm; identity: string[]; onClose: () => void; onDone: (goalId: string) => void;
+export function GoalDrawer({ item, term, identity, trackId, onClose, onDone, onSkip, progress = {}, onToggleStep = () => {}, weeks }: {
+  item: PlanItem; term: PlanTerm; identity: string[]; /** The student's path, for the guides (audit H3-03). */ trackId?: string; onClose: () => void; onDone: (goalId: string) => void;
   /** "Not for me" (engine 0.9.0): cross the goal out and re-plan without it. */
   onSkip?: (goalId: string) => void;
   progress?: StepProgress; onToggleStep?: (item: PlanItem, i: number) => void;
@@ -87,7 +87,7 @@ export function GoalDrawer({ item, term, identity, onClose, onDone, onSkip, prog
     };
   }, [onClose]);
 
-  const how = howTo(item);
+  const how = howTo(item, trackId);
   const checked = checkedSteps(item, progress);
   const doneCount = how.steps.filter((_, i) => checked.includes(i)).length;
   const allChecked = how.steps.length > 0 && doneCount === how.steps.length;
