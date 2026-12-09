@@ -249,7 +249,7 @@ function ResultsScene({ plan, term }: Scene & { plan: Plan; term: PlanTerm }) {
           <StatusStrip term={term} doneCount={0} weeklyHours={SAMPLE_ANSWERS.weeklyHours} onHours={noop} />
         </div>
         <div className="sa sa-open min-w-0" style={d(1000)}>
-          <Corners at={CALLOUT[1]}><StartHere term={term} progress={{}} onOpen={noop} edges={plan.edges} /></Corners>
+          <Corners at={CALLOUT[1]}><StartHere term={term} progress={{}} onOpen={noop} edges={plan.edges} trackId={SAMPLE_ANSWERS.trackId} /></Corners>
         </div>
       </div>
     </div>
@@ -322,7 +322,7 @@ function MapScene({ plan }: Scene & { plan: Plan }) {
 function NextScene({ play, reduced, plan, term }: Scene & { plan: Plan; term: PlanTerm }) {
   const ready = inWorkOrder(term.items.filter((i) => !i.option), plan.edges);
   const item = ready.find((i) => i.importance === "must") ?? ready[0];
-  const how = howTo(item);
+  const how = howTo(item, SAMPLE_ANSWERS.trackId);
   const n = how.steps.length;
   const beat = useBeats(play, reduced, how.steps.map((_, i) => ms(750 + i * (1350 / Math.max(1, n - 1)))));
   return (

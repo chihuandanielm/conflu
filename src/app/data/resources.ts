@@ -1,14 +1,15 @@
-import { LEGAL } from "../../engine/engine.ts";
+import { groupFit, LEGAL } from "../../engine/engine.ts";
 import type { Resource } from "../../types.ts";
 import { resources } from "./dataset.ts";
 
 export const resourceById = new Map<string, Resource>(resources.map((r) => [r.id, r]));
 
 /** A group-specific program none of the student's answers match (all of them, when they skipped) gets a
- *  "check eligibility" label (ALGORITHM.md §5, engine 0.19.0). `studentIdentity` is the plan input's identity, gender tags included. */
+ *  "check eligibility" label (ALGORITHM.md §5). Engine 0.23.0: the same rule as the plan's ranking (`groupFit`), so
+ *  "underrepresented" programs match the race and ethnicity answers and carry the label otherwise.
+ *  `studentIdentity` is the plan input's identity, gender tags included. */
 export function needsEligibilityCheck(r: Resource, studentIdentity: string[]): boolean {
-  const groups = r.identity.filter((x) => !LEGAL.has(x) && x !== "underrepresented" && x !== "underrepresented-stem");
-  return groups.length > 0 && !groups.some((x) => studentIdentity.includes(x));
+  return groupFit(r.identity.filter((x) => !LEGAL.has(x)), new Set(studentIdentity)) === "unmatched";
 }
 
 /** "link last checked {date}" only when the link checker actually loaded it. */

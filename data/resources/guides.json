@@ -858,6 +858,11 @@
       },
       "tags": [
         "guide"
+      ],
+      "paths": [
+        "medicine",
+        "physician-assistant",
+        "allied-health"
       ]
     },
     {
@@ -894,6 +899,9 @@
       },
       "tags": [
         "guide"
+      ],
+      "paths": [
+        "medicine"
       ]
     },
     {

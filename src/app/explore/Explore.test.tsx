@@ -52,6 +52,17 @@ describe("the Not sure yet? page", () => {
     }
   });
 
+  it("a high-school student's featured \"See the workday\" cards are only ones open to them (expectation audit H3-08)", () => {
+    history.replaceState(null, "", "/#explore");
+    render(<App />);
+    const workday = () => screen.getByRole("region", { name: "See the workday" });
+    expect(within(workday()).getAllByText(/Forage/).length).toBeGreaterThan(0); // no stage picked: everything
+    fireEvent.click(screen.getByRole("button", { name: "In high school" }));
+    // Forage and Parker Dewey are for college students (data/explore.json stages: early, later).
+    expect(within(workday()).queryByText(/Forage/)).toBeNull();
+    expect(within(workday()).queryByText(/Parker Dewey/)).toBeNull();
+  });
+
   it("picking a stage shows where to start and only the links for that stage; nothing is saved", () => {
     history.replaceState(null, "", "/#explore");
     render(<App />);

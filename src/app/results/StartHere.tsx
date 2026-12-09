@@ -8,13 +8,14 @@ import { placesOf } from "./Places.tsx";
  * beside this semester's panel. This term's first goal in work order (a must-do first when one is ready): what it's
  * part of and which step, the step itself in bold, the place to go for it as a framed violet link, and "Open the full goal".
  */
-export function StartHere({ term, progress, onOpen, edges = [] }: {
+export function StartHere({ term, progress, onOpen, edges = [], trackId }: {
   term: PlanTerm | undefined; progress: StepProgress; onOpen: (it: PlanItem, t: PlanTerm) => void; edges?: Plan["edges"];
+  /** The student's path, for the guides (audit H3-03). */ trackId?: string;
 }) {
   const pick = doNow(term, progress, edges);
   if (!term || !pick) return null;
   const { it, step } = pick;
-  const place = placesOf(it, 1)[0] ?? howTo(it).guides.map((g) => ({ id: g.id, name: g.name, url: g.url }))[0];
+  const place = placesOf(it, 1)[0] ?? howTo(it, trackId).guides.map((g) => ({ id: g.id, name: g.name, url: g.url }))[0];
   return (
     <section aria-labelledby="now-h" className="win">
       <div className="win-bar win-bar--now"><h2 id="now-h">Do this now</h2></div>

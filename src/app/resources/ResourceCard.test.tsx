@@ -26,10 +26,11 @@ describe("resource card", () => {
   });
 
   it("labels another group's program 'check eligibility' for a student who answered, and not her own (engine 0.19.0)", () => {
-    const { unmount } = card("aamn", ["women"]);
+    // AWIS for a first-generation student who didn't answer gender (a stated "Man" hides it: engine 0.23.0).
+    const { unmount } = card("awis", ["first-generation"]);
     expect(screen.getByText(/Check eligibility\./)).toBeInTheDocument();
     unmount();
-    card("aamn", ["men"], true);
+    card("awis", ["women"], true);
     expect(screen.queryByText(/Check eligibility\./)).toBeNull();
     expect(screen.getByText("For students like you")).toBeInTheDocument();
   });

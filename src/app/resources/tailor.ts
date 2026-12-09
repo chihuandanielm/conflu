@@ -1,7 +1,7 @@
 // The "Your resources" list: everything attached to the student's planned goals, plus every resource
 // for their path, major and year. Eligibility uses the engine's own rule (eligibleFor), so the tab and the plan
-// never disagree: identity only adds, and citizenship hides only when the student stated it.
-import { availableAt, eligibleFor, fitsStudent, identitySet, LEGAL, studentTrack, VERIFIED } from "../../engine/engine.ts";
+// never disagree: a stated citizenship or gender can rule a program out; unticked boxes never do (engine 0.23.0).
+import { availableAt, eligibleFor, fitsStudent, groupFit, identitySet, LEGAL, studentTrack, VERIFIED } from "../../engine/engine.ts";
 import type { Plan, PlanInput, ResourceLite } from "../../engine/types.ts";
 import type { Resource } from "../../types.ts";
 import { campuses, dataset, goals, majors, resources, tracks } from "../data/dataset.ts";
@@ -29,6 +29,9 @@ export interface Tailored {
   group: GroupId;
   /** Matches one of the student's identity answers (a program "for students like me"). */
   forYou: boolean;
+  /** For a group the student didn't tick (engine 0.23.0 `groupFit` "unmatched"): kept, labelled "check eligibility",
+   *  listed after everything open to them and never in Start here. */
+  check?: boolean;
   /** Plan goals this resource is attached to, by id. */
   goalIds: string[];
   /** Plan goals this resource is attached to, by title. */
@@ -69,7 +72,6 @@ function inSeason(season: string | null, term: "F" | "S" | "U", group: GroupId):
  */
 export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
   const identity = identitySet(input);
-  const stated = new Set(input.identity ?? []);
   const { track } = studentTrack(input, dataset);
   const pathGoal = (gid: string) => gid in track.boosts || track.gates.includes(gid);
   // A step this student could be given (the engine's candidate rules, engine 0.22.0): not another path's step, not a
@@ -116,7 +118,8 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
     const direct = r.type !== "guide" && r.years.includes(input.year as never) && fitsStudent(lite, input, track, false)
       && (!steps.length || steps.some(stepOpen));
     if (!viaPlan && !direct) continue;
-    const forYou = r.identity.some((x) => !LEGAL.has(x) && stated.has(x));
+    const fitGroups = groupFit(r.identity.filter((x) => !LEGAL.has(x)), identity);
+    const forYou = fitGroups === "match", check = fitGroups === "unmatched";
     const group = groupOf(r);
     const fit: Tailored["fit"] = viaPlan ? "plan" : r.paths ? "path" : r.majors.includes("all") ? "all" : "major";
     const score = (r.scope === "rutgers" ? 3 : 0) + (r.scope === "new_jersey" && input.location === "nj" ? 2 : 0)
@@ -124,11 +127,11 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
       + (VERIFIED.has(r.verification.state) ? 0.5 : r.verification.state === "broken" ? -2 : r.verification.state === "blocked" ? -0.5 : 0)
       + (viaPlan ? a!.rank : 0) + (r.paths ? 2 : 0) + (!r.majors.includes("all") && r.majors.includes(input.majorId as never) ? 1 : 0)
       + (inSeason(r.season, term, group) ? 1 : 0) + (group !== "orgs" && group !== "tools" && r.pay && FUNDED.has(r.pay) ? 1 : 0);
-    out.push({ resource: r, group, forYou, fit, now: viaPlanNow || direct, score,
+    out.push({ resource: r, group, forYou, ...(check ? { check } : {}), fit, now: (viaPlanNow || direct) && r.status !== "paused", score,
       goalIds: viaPlan ? [...a!.ids].sort() : [], goals: viaPlan ? [...a!.titles].sort() : [] });
   }
   const statusRank = { active: 0, changed: 1, paused: 2, ended: 3 } as const;
-  return out.sort((a, b) => b.score - a.score || statusRank[a.resource.status] - statusRank[b.resource.status]
+  return out.sort((a, b) => Number(!!a.check) - Number(!!b.check) || b.score - a.score || statusRank[a.resource.status] - statusRank[b.resource.status]
     || a.resource.name.localeCompare(b.resource.name));
 }
 
@@ -138,7 +141,8 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
  */
 export const START_KINDS: GroupId[] = ["programs", "aid", "orgs", "research"];
 export function startHere(all: Tailored[], size = 6): Tailored[] {
-  const list = all.filter((t) => t.resource.verification.state !== "broken"); // never lead with a link that fails
+  // Never lead with a link that fails, or with a program for a group the student didn't tick (engine 0.23.0).
+  const list = all.filter((t) => t.resource.verification.state !== "broken" && !t.check);
   const picks = new Set<Tailored>();
   for (const g of START_KINDS) { const best = list.find((t) => t.group === g); if (best) picks.add(best); }
   for (const t of list) { if (picks.size >= size) break; picks.add(t); }

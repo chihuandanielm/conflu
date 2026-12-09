@@ -250,7 +250,9 @@
         3,
         4
       ],
-      "identity": [],
+      "identity": [
+        "nj-resident"
+      ],
       "interests": [
         "film",
         "production"
@@ -766,7 +768,9 @@
         2,
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "journalism"
       ],

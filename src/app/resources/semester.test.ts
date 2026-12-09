@@ -3,7 +3,7 @@
 // Before: 248 of 300 seeded students had Programs, Research, Aid or Orgs empty under This semester, and the tab showed
 // about 180 resources per student that were tagged for other career paths.
 import { describe, expect, it } from "vitest";
-import { buildPlan } from "../../engine/engine.ts";
+import { buildPlan, groupFit, identitySet } from "../../engine/engine.ts";
 import type { PlanInput } from "../../engine/types.ts";
 import { dataset, majors, tracks } from "../data/dataset.ts";
 import { applyFilters, GROUPS, noFilters, startHere, tailoredResources, thisSemester, type Tailored } from "./tailor.ts";
@@ -144,3 +144,44 @@ describe("review follow-ups", () => {
   });
 });
 
+
+describe("what the student's answers mean (expectation audit 2026-12-09)", () => {
+  const LEGALT = new Set(["us-citizen", "us-citizen-or-pr", "nj-resident"]);
+  const groups = (t: Tailored) => t.resource.identity.filter((x) => !LEGALT.has(x));
+  const unmatched = (t: Tailored, i: PlanInput) => { const g = groups(t); return g.length > 0 && groupFit(g, identitySet(i)) === "unmatched"; };
+  const men = students.slice(0, 40).map((s) => ({ ...s, identity: ["men"] }));
+  const menViews = men.map((input) => { const plan = buildPlan(input, dataset); return { input, all: tailoredResources(plan, input) }; });
+
+  it("a student who answered \"Man\" never sees a women-only program, anywhere on the tab", () => {
+    for (const v of menViews) for (const t of v.all) {
+      const g = groups(t);
+      expect(g.length > 0 && g.every((x) => x === "women" || x === "nonbinary"), `${label(v.input)}: ${t.resource.id}`).toBe(false);
+    }
+  });
+  it("Start here never holds a program for a group the student didn't tick (check eligibility)", () => {
+    let n = 0;
+    for (const v of [...views, ...menViews.map((m) => ({ ...m, now: m.all }))]) for (const t of startHere(v.now)) { n++; expect(unmatched(t, v.input), `${label(v.input)}: ${t.resource.id}`).toBe(false); }
+    expect(n).toBeGreaterThan(500);
+  });
+  it("the first card of each type is open to the student whenever the type has one that is", () => {
+    for (const v of views) for (const g of GROUPS) {
+      const list = v.all.filter((t) => t.group === g.id);
+      if (list.length && list.some((t) => !unmatched(t, v.input))) expect(unmatched(list[0], v.input), `${label(v.input)} ${g.id}: ${list[0].resource.id}`).toBe(false);
+    }
+  });
+});
+
+describe("paused programs (expectation audit H2-03)", () => {
+  it("a program whose round is postponed never counts as This semester, and never leads the PDF", async () => {
+    const { keyResources } = await import("../pdf/RoadmapPdf.tsx");
+    let paused = 0;
+    for (const v of views) {
+      for (const t of v.all.filter((x) => x.resource.status === "paused")) { paused++; expect(t.now, `${label(v.input)}: ${t.resource.id}`).toBe(false); }
+      for (const t of keyResources(v.plan, v.all)) {
+        expect(t.resource.status, `${label(v.input)}: ${t.resource.id} on the PDF's first page`).not.toBe("paused");
+        expect(!!t.check, `${label(v.input)}: ${t.resource.id} on the PDF's first page`).toBe(false);
+      }
+    }
+    expect(paused).toBeGreaterThan(0);
+  });
+});

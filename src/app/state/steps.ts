@@ -19,9 +19,12 @@ export interface HowTo { steps: string[]; doneWhen: string | null; guides: Resou
  */
 export type ItemRef = string | { goalId: string; late?: boolean; text?: { steps: string[]; doneWhen: string | null }; phaseSteps?: number[]; started?: number };
 const keyOf = (item: ItemRef) => (typeof item === "string" ? item : item.goalId);
-export function howTo(item: ItemRef): HowTo {
+/** `trackId`: the student's path. A guide that names paths shows only on those (expectation audit H3-03: a law-school
+ *  student's entrance-exam step linked to MCAT planning). Without it, every guide shows, as before. */
+export function howTo(item: ItemRef, trackId?: string): HowTo {
   const g = goalById.get(keyOf(item).split("@")[0]);
-  const guides = (g?.guides ?? []).map((id) => resourceById.get(id)).filter((r): r is Resource => !!r);
+  const guides = (g?.guides ?? []).map((id) => resourceById.get(id))
+    .filter((r): r is Resource => !!r && (!trackId || !r.paths || r.paths.includes(trackId)));
   if (typeof item !== "string" && item.text) return { steps: item.text.steps, doneWhen: item.text.doneWhen, guides };
   const late = typeof item !== "string" && item.late ? (g?.variants?.find((v) => v.when === "late") ?? g?.variants?.[0]) : undefined;
   return { steps: late?.steps ?? g?.steps ?? [], doneWhen: late?.doneWhen ?? g?.doneWhen ?? null, guides };

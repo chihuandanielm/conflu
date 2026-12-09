@@ -255,7 +255,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
                         onHours={(h) => replan(setHours(saved, h, todayISO()), (n) => `Re-planned for ${h} free hours a week${n ? `; ${n} goals moved` : ""}.`)} />
                     </aside>
                     <div className="min-w-0 min-[900px]:col-start-2 min-[900px]:row-start-1">
-                      <StartHere term={core.terms[0]} progress={progress} onOpen={openItem} edges={plan.edges} />
+                      <StartHere term={core.terms[0]} progress={progress} onOpen={openItem} edges={plan.edges} trackId={input.trackId} />
                     </div>
                     <div className="min-w-0 min-[900px]:col-start-2 min-[900px]:row-start-2">
                       {/* Right after the one action, so "Do this now" stays on the first screen of a phone. */}
@@ -366,7 +366,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
       </div>
 
       <AnimatePresence>
-        {open && <GoalDrawer key={open.item.goalId} item={open.item} term={open.term} identity={input.identity ?? []} onClose={close} onDone={done} onSkip={skip}
+        {open && <GoalDrawer key={open.item.goalId} item={open.item} term={open.term} identity={input.identity ?? []} trackId={input.trackId} onClose={close} onDone={done} onSkip={skip}
           progress={progress} onToggleStep={onToggleStep} weeks={open.term.code === plan.terms[0]?.code ? termWeeks(open.term, hours) : undefined} />}
       </AnimatePresence>
     </div>

@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildPlan, currentTerm, eligibleFor, identitySet } from "../src/engine/engine.ts";
+import { buildPlan, currentTerm, eligibleFor, groupFit, identitySet } from "../src/engine/engine.ts";
 import { loadDataset } from "../src/engine/load.ts";
 import type { Plan, PlanInput } from "../src/engine/types.ts";
 
@@ -230,14 +230,38 @@ test("engine 0.8.0: notices are true for this student", () => {
   }
 });
 
-test("engine 0.8.0: gender answers only add programs for that gender", () => {
-  const aamn = data.resources.find((r) => r.id === "aamn")!;
+test("engine 0.23.0: a stated gender rules out programs only for other genders (owner's decision, 2026-12-09)", () => {
+  // A student who answered "Man" was shown the Association for Women in Science under Start here. Gender is one
+  // answer, so it is definitive: a program whose only groups are other genders is not for them.
+  const r = (id: string) => data.resources.find((x) => x.id === id)!;
   const asInput = (identity: string[]) => ({ ...base, identity });
-  assert.equal(eligibleFor(aamn, identitySet(asInput(["men"])), asInput(["men"])), true);
-  // Engine 0.19.0: identity only adds (ALGORITHM.md principle 5): another gender's program stays, labelled on the card.
-  assert.equal(eligibleFor(aamn, identitySet(asInput(["women"])), asInput(["women"])), true);
-  const ghc = data.resources.find((r) => r.id === "anitab-ghc")!;
-  assert.equal(eligibleFor(ghc, identitySet(asInput(["nonbinary"])), asInput(["nonbinary"])), true);
+  const ok = (id: string, identity: string[]) => eligibleFor(r(id), identitySet(asInput(identity)), asInput(identity));
+  assert.equal(ok("awis", ["men"]), false, "a man sees the Association for Women in Science");
+  assert.equal(ok("swe", ["men", "first-generation"]), false);
+  assert.equal(ok("swe", ["men"]), false);
+  assert.equal(ok("awis", ["women"]), true);
+  // Programs for women and non-binary students stay for non-binary students; women-only ones don't.
+  assert.equal(ok("anitab-ghc", ["nonbinary"]), true);
+  assert.equal(ok("awis", ["nonbinary"]), false);
+  // Tags follow the resources' own summaries: AAMN "Membership is open to nursing students of any gender"; Girls Who
+  // Invest is "for women and gender-diverse students"; the NCWIT award "Recognizes technical work by women and nonbinary undergrads".
+  assert.equal(ok("aamn", ["women"]), true, "AAMN is open to any gender");
+  assert.equal(ok("girls-who-invest", ["nonbinary"]), true);
+  assert.equal(ok("ncwit-aic", ["nonbinary"]), true);
+  // No gender answer ("another way", "prefer not to say", skipped): nothing is ruled out, the card says check eligibility.
+  assert.equal(ok("awis", []), true);
+  assert.equal(ok("aamn", ["first-generation"]), true);
+  // A program for women or first-generation students stays open to a first-generation man.
+  assert.equal(ok("rbs-ufirst-group-mentoring", ["men", "first-generation"]), true);
+  assert.equal(ok("rbs-ufirst-group-mentoring", ["men"]), true, "unticked first-gen is not 'no': kept, check eligibility");
+  // The plan follows the same rule: no man's plan, on any step, lists a women-only program.
+  for (const track of data.tracks) for (const year of [1, 3] as const) {
+    const p = buildPlan({ ...base, identity: ["men"], majorId: track.suggestedMajors[0] ?? "economics", trackId: track.id, year }, data);
+    for (const x of placed(p)) for (const c of x.resources) {
+      const tags = r(c.id).identity.filter((t) => !["us-citizen", "us-citizen-or-pr", "nj-resident"].includes(t));
+      assert.ok(!(tags.length && tags.every((t) => t === "women" || t === "nonbinary")), `${track.id} y${year} ${x.goalId}: ${c.id} on a man's plan`);
+    }
+  }
 });
 
 // ---------- engine 0.8.1 ----------
@@ -278,14 +302,16 @@ test("identity boost counts only programs the student's major or path would see 
   assert.ok(econ.length && econ.every((x) => x.score.eligibility > 1));
 });
 
-test("engine 0.19.0: an identity answer never hides a group program a student who skipped would see", () => {
+test("engine 0.19.0: an identity answer never hides a group program a student who skipped would see (other genders' programs aside, 0.23.0)", () => {
   const groupIds = (p: Plan) => new Set(placed(p).flatMap((x) => x.resources.map((r) => r.id))
     .filter((id) => data.resources.find((r) => r.id === id)!.identity.some((t) => !["us-citizen", "us-citizen-or-pr", "nj-resident"].includes(t))));
   const groupProgs = data.resources.filter((r) => r.identity.some((t) => !["us-citizen", "us-citizen-or-pr", "nj-resident"].includes(t)));
   assert.ok(groupProgs.length > 0, "the data has group programs");
-  // Rule level: every group program eligible for a student who skipped stays eligible for a student who answered only gender "Woman".
+  // Rule level: every group program eligible for a student who skipped stays eligible for a student who answered only
+  // gender "Woman", except programs only for other genders (engine 0.23.0).
   const skipped = { ...base, identity: [] as string[] }, woman = { ...base, identity: ["women"] };
-  for (const r of groupProgs) if (eligibleFor(r, identitySet(skipped), skipped))
+  const otherGenderOnly = (r: (typeof groupProgs)[number]) => { const t = r.identity.filter((x) => !["us-citizen", "us-citizen-or-pr", "nj-resident"].includes(x)); return t.every((x) => x === "men"); };
+  for (const r of groupProgs) if (eligibleFor(r, identitySet(skipped), skipped) && !otherGenderOnly(r))
     assert.ok(eligibleFor(r, identitySet(woman), woman), `${r.id} hidden from a student who answered gender "Woman"`);
   // Plan level: across tracks, the cards a skipping student sees are all still there for her, or pushed out only by her own matches.
   let seen = 0;
@@ -297,7 +323,7 @@ test("engine 0.19.0: an identity answer never hides a group program a student wh
     for (const x of placed(a)) {
       const after = cardsB.get(x.goalId + x.term);
       if (!after) continue;
-      for (const r of x.resources) if (groupIds(a).has(r.id)) {
+      for (const r of x.resources) if (groupIds(a).has(r.id) && !otherGenderOnly(data.resources.find((q) => q.id === r.id)!)) {
         seen++;
         const kept = after.includes(r.id);
         const pushedByMatch: boolean = after.length === 4 && after.some((id) => data.resources.find((q) => q.id === id)!.identity.includes("women"));
@@ -334,4 +360,31 @@ test("engine 0.19.0: programs matching the student's answers rank at least as hi
 
 test("an unknown track fails with a clear error, not a TypeError (audit HE5)", () => {
   assert.throws(() => buildPlan({ ...base, trackId: "no-such-track" }, data), /Unknown track no-such-track/);
+});
+
+test("engine 0.23.0: programs for groups the student didn't tick never lead a step's resources (expectation audit H1-06)", () => {
+  // Unticked is not "no", so they stay, labelled "check eligibility"; but the first resource on a step is the one the
+  // student reads first, and it went to the Patti Grace Smith Fellowship (Black undergraduates) for students who ticked nothing.
+  const groupsOf = (id: string) => data.resources.find((r) => r.id === id)!.identity.filter((t) => !["us-citizen", "us-citizen-or-pr", "nj-resident"].includes(t));
+  let steps = 0;
+  for (const track of data.tracks) for (const year of [1, 2, 3] as const) for (const identity of [[], ["men"], ["women"], ["first-generation"]]) {
+    const p = buildPlan({ ...base, identity, majorId: track.suggestedMajors[0] ?? "economics", trackId: track.id, year }, data);
+    for (const x of placed(p)) {
+      if (!x.resources.length) continue;
+      steps++;
+      const fit = (id: string) => { const g = groupsOf(id); return !g.length ? "none" : groupFit(g, new Set(identity)); };
+      if (fit(x.resources[0].id) === "unmatched")
+        assert.ok(x.resources.every((r) => fit(r.id) === "unmatched"), `${track.id} y${year} [${identity}] ${x.goalId}: ${x.resources[0].id} leads, ahead of ${x.resources.map((r) => r.id)}`);
+    }
+  }
+  assert.ok(steps > 1000);
+});
+
+test("engine 0.23.0: 'underrepresented' programs match the race and ethnicity answers (expectation audit H1-05)", () => {
+  // No intake answer says "underrepresented", so before, these never matched anyone and never carried a label.
+  assert.equal(groupFit(["underrepresented"], new Set(["black"])), "match");
+  assert.equal(groupFit(["underrepresented-stem"], new Set(["latino"])), "match");
+  assert.equal(groupFit(["underrepresented"], new Set(["first-generation"])), "unmatched");
+  assert.equal(groupFit(["underrepresented"], new Set()), "unmatched");
+  assert.equal(groupFit([], new Set(["black"])), "none");
 });
