@@ -824,7 +824,7 @@
         "state": "search-confirmed",
         "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (bot wall).",
-        "httpStatus": 200,
+        "httpStatus": 202,
         "finalUrl": "https://my.ache.org/login?ec=302&startURL=%2Fmembership"
       },
       "tags": []
@@ -859,10 +859,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": null,
-        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
