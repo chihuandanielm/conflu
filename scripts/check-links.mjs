@@ -61,7 +61,9 @@ export function merge(prev, result, day, apply = null) {
   const final = result.finalUrl ? stableUrl(result.finalUrl) : null;
   const moved = final && normalize(final) !== normalize(stableUrl(prev.url)) ? { finalUrl: final } : {};
   // The eligibility source is a person's reading of the program's rules, not a link result: every check keeps it.
-  const eligibility = prev.verification?.eligibility ? { eligibility: prev.verification.eligibility } : {};
+  // So is the field citation behind `areas` (engine 0.25.1).
+  const eligibility = { ...(prev.verification?.eligibility ? { eligibility: prev.verification.eligibility } : {}),
+    ...(prev.verification?.areas ? { areas: prev.verification.areas } : {}) };
   const base = { checkedOn: day, httpStatus: result.httpStatus, ...moved, ...(apply?.state === "broken" ? { applyBroken: true } : {}), ...eligibility };
   if (result.state === "blocked" && prev.verification?.state === "search-confirmed") {
     const { applyBroken: _old, ...kept } = prev.verification; // the new apply result decides, not the old one

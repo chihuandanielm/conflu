@@ -642,6 +642,12 @@
       "status": "active",
       "statusNote": null,
       "verification": {
+        "areas": {
+          "source": "https://www.outforundergrad.org",
+          "checkedOn": "2026-12-10",
+          "quote": "career conferences for LGBTQ+ undergrads in business, tech, engineering, and marketing",
+          "via": "the description recorded from the official page when its link was checked on 2026-12-09"
+        },
         "state": "link-checked",
         "checkedOn": "2026-12-10",
         "httpStatus": 200

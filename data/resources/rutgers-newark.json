@@ -1993,6 +1993,12 @@
       "status": "active",
       "statusNote": null,
       "verification": {
+        "areas": {
+          "source": "https://raiderlink.newark.rutgers.edu/CSDC/",
+          "checkedOn": "2026-12-10",
+          "quote": "supports Black and Latinx students in computing",
+          "via": "the description recorded from the official page when its link was checked on 2026-12-09"
+        },
         "state": "link-checked",
         "checkedOn": "2026-12-10",
         "httpStatus": 200,
