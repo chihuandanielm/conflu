@@ -37,7 +37,11 @@ function parseCsv(text: string): Record<string, string>[] {
 }
 const csv = (name: string) => parseCsv(readFileSync(join(dir, `${name}.csv`), "utf8"));
 
-type Measure = { kind: "rated" | "software"; file?: string; element?: string; examples?: string[]; categories?: string[] };
+type Measure = {
+  kind: "rated" | "software"; file?: string; element?: string; examples?: string[]; categories?: string[];
+  /** A stand-in (no exact O*NET measure): on a path it needs `minImportance`, and only on these `areas` or `paths`. */
+  standIn?: boolean; minImportance?: number; areas?: string[]; paths?: string[];
+};
 const data = JSON.parse(readFileSync(file, "utf8"));
 const measures = data.measures as Record<string, Measure>;
 const order = Object.keys(measures);
@@ -78,11 +82,22 @@ function evidence(opt: string, code: string): Ev {
 /** Shown first: a rated skill at Important or above, or software employers demand for the occupation. */
 const isFirst = (opt: string, e: Ev) => !!e && (measures[opt].kind === "rated" || e.tier === 1);
 
-for (const p of Object.values(data.paths) as any[]) {
+const areaOf = new Map<string, string | undefined>(
+  JSON.parse(readFileSync(join(root, "data/tracks.json"), "utf8")).tracks.map((t: { id: string; area?: string }) => [t.id, t.area]));
+/** Whether a stand-in may show on this path at all, and at what importance (M04 review). */
+function standInAllows(opt: string, pathId: string, e: Ev): boolean {
+  const m = measures[opt];
+  if (!m.standIn) return true;
+  if (m.areas && !m.areas.includes(areaOf.get(pathId) ?? "")) return false;
+  if (m.paths && !m.paths.includes(pathId)) return false;
+  return (e?.importance ?? 0) >= (m.minImportance ?? rule.important);
+}
+
+for (const [pathId, p] of Object.entries(data.paths) as [string, any][]) {
   const codes: string[] = p.occupations.map((o: { code: string }) => o.code);
   const ranked: { opt: string; tier: number; im: number; nd: number; first: boolean; ev: Record<string, unknown> }[] = [];
   for (const opt of order) {
-    const evs = codes.map((c) => [c, evidence(opt, c)] as const).filter(([, e]) => e);
+    const evs = codes.map((c) => [c, evidence(opt, c)] as const).filter(([, e]) => e && standInAllows(opt, pathId, e));
     if (!evs.length) continue;
     const tier = Math.min(...evs.map(([, e]) => e!.tier));
     const best = evs.filter(([, e]) => e!.tier === tier);

@@ -31,6 +31,20 @@ describe("skillChoices", () => {
     expect(ids(skillChoices(skills, "nursing", "research-phd")!.first)).not.toContain("python");
   });
 
+  // M04 review: the three stand-in skills (O*NET has no exact measure for them) show first only at importance 3.5 or
+  // more, Financial modeling only on business and finance paths, algorithms practice only on coding paths.
+  it("stand-ins stay off paths they don't belong to", () => {
+    expect(ids(skillChoices(skills, "biological-sciences", "medicine")!.first)).not.toContain("modeling");
+    expect(ids(skillChoices(skills, "psychology", "ux-design")!.first)).not.toContain("dsa");
+    expect(ids(skillChoices(skills, "computer-science", "ai-ml-engineering")!.first)).not.toContain("lab");
+  });
+
+  it("stand-ins stay where they belong", () => {
+    expect(ids(skillChoices(skills, "finance", "investment-banking")!.first)).toContain("modeling");
+    expect(ids(skillChoices(skills, "computer-science", "software-engineering")!.first)).toContain("dsa");
+    expect(ids(skillChoices(skills, "biological-sciences", "clinical-lab-science")!.first)).toContain("lab");
+  });
+
   it("with no path and no major there is nothing to rank by", () => {
     expect(skillChoices(skills, undefined, undefined)).toBeNull();
   });

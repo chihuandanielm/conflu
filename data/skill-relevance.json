@@ -19,7 +19,8 @@
     "tier1": 4,
     "tier2": 3.5,
     "maxFirst": 10,
-    "text": "A rated skill (importance on O*NET's 1-5 scale) shows first at 3.0 (Important) or above; tier 1 at 4.0 (Very important), tier 2 at 3.5. Software shows first when O*NET flags it In Demand for one of the path's occupations (tier 1); software O*NET lists for the occupation without that flag leads the '+ more' list (tier 3). For a major, a skill shows first when it meets the same test in at least half of the major's crosswalked occupations (postsecondary teaching left out unless it is all the crosswalk has)."
+    "text": "A rated skill (importance on O*NET's 1-5 scale) shows first at 3.0 (Important) or above; tier 1 at 4.0 (Very important), tier 2 at 3.5. Software shows first when O*NET flags it In Demand for one of the path's occupations (tier 1); software O*NET lists for the occupation without that flag leads the '+ more' list (tier 3). For a major, a skill shows first when it meets the same test in at least half of the major's crosswalked occupations (postsecondary teaching left out unless it is all the crosswalk has). Three skills have no exact O*NET measure and use a stand-in (Financial modeling: Economics and Accounting knowledge; Data structures and algorithms practice: Programming; Lab techniques: Science). On a path a stand-in shows first only at 3.5 or above, Financial modeling only on business and finance paths (area business-finance), and algorithms practice only on software engineering, data analytics, AI and machine learning engineering, and game development (M04 review).",
+    "standIn": 3.5
   },
   "measures": {
     "excel": {
@@ -33,7 +34,12 @@
       "onet": "Knowledge: Economics and Accounting (2.C.1.c), importance",
       "kind": "rated",
       "file": "knowledge",
-      "element": "2.C.1.c"
+      "element": "2.C.1.c",
+      "standIn": true,
+      "minImportance": 3.5,
+      "areas": [
+        "business-finance"
+      ]
     },
     "python": {
       "onet": "Software: Python",
@@ -70,7 +76,15 @@
       "onet": "Skill: Programming (2.B.3.e), importance",
       "kind": "rated",
       "file": "transferable_skills",
-      "element": "2.B.3.e"
+      "element": "2.B.3.e",
+      "standIn": true,
+      "minImportance": 3.5,
+      "paths": [
+        "software-engineering",
+        "data-analytics",
+        "ai-ml-engineering",
+        "game-interactive-media"
+      ]
     },
     "git": {
       "onet": "Software: Git, GitHub, GitLab",
@@ -133,7 +147,9 @@
       "onet": "Skill: Science (2.A.1.f), importance",
       "kind": "rated",
       "file": "essential_skills",
-      "element": "2.A.1.f"
+      "element": "2.A.1.f",
+      "standIn": true,
+      "minImportance": 3.5
     },
     "security": {
       "onet": "Software categories: Network security and virtual private network VPN equipment software; Network security or virtual private network VPN management software",
@@ -326,8 +342,7 @@
         "matlab",
         "speaking",
         "dsa",
-        "writing",
-        "modeling"
+        "writing"
       ],
       "more": [
         "cad",
@@ -418,13 +433,6 @@
             "15-2051.01"
           ],
           "importance": 3.75
-        },
-        "modeling": {
-          "tier": 3,
-          "occupations": [
-            "15-2051.01"
-          ],
-          "importance": 3
         },
         "cad": {
           "tier": 3,
@@ -599,7 +607,6 @@
       ],
       "first": [
         "figma",
-        "dsa",
         "speaking",
         "writing"
       ],
@@ -621,13 +628,6 @@
           ],
           "inDemand": true,
           "hotTechnology": true
-        },
-        "dsa": {
-          "tier": 3,
-          "occupations": [
-            "15-1255.00"
-          ],
-          "importance": 3.25
         },
         "speaking": {
           "tier": 3,
@@ -860,8 +860,7 @@
         "excel",
         "python",
         "r",
-        "lab",
-        "dsa"
+        "lab"
       ],
       "more": [
         "sql",
@@ -915,13 +914,6 @@
             "19-4021.00"
           ],
           "importance": 3.88
-        },
-        "dsa": {
-          "tier": 3,
-          "occupations": [
-            "17-2031.00"
-          ],
-          "importance": 3.12
         },
         "sql": {
           "tier": 3,
@@ -1107,8 +1099,7 @@
       "first": [
         "speaking",
         "writing",
-        "lab",
-        "modeling"
+        "lab"
       ],
       "more": [
         "excel"
@@ -1136,13 +1127,6 @@
             "29-1216.00"
           ],
           "importance": 4
-        },
-        "modeling": {
-          "tier": 3,
-          "occupations": [
-            "29-1216.00"
-          ],
-          "importance": 3.05
         },
         "excel": {
           "tier": 3,
@@ -1326,8 +1310,7 @@
       ],
       "first": [
         "speaking",
-        "writing",
-        "lab"
+        "writing"
       ],
       "more": [
         "excel"
@@ -1346,13 +1329,6 @@
             "29-1051.00"
           ],
           "importance": 3.88
-        },
-        "lab": {
-          "tier": 3,
-          "occupations": [
-            "29-1051.00"
-          ],
-          "importance": 3.12
         },
         "excel": {
           "tier": 3,
@@ -2277,8 +2253,7 @@
         "excel",
         "python",
         "sql",
-        "viz",
-        "modeling"
+        "viz"
       ],
       "more": [
         "r",
@@ -2333,13 +2308,6 @@
           ],
           "inDemand": true,
           "hotTechnology": true
-        },
-        "modeling": {
-          "tier": 3,
-          "occupations": [
-            "13-1111.00"
-          ],
-          "importance": 3.48
         },
         "r": {
           "tier": 3,
@@ -2420,8 +2388,7 @@
       "first": [
         "speaking",
         "excel",
-        "writing",
-        "modeling"
+        "writing"
       ],
       "more": [
         "sql",
@@ -2453,13 +2420,6 @@
             "13-1071.00"
           ],
           "importance": 3.88
-        },
-        "modeling": {
-          "tier": 3,
-          "occupations": [
-            "13-1141.00"
-          ],
-          "importance": 3.25
         },
         "sql": {
           "tier": 3,
@@ -3037,8 +2997,7 @@
         "viz",
         "matlab",
         "speaking",
-        "writing",
-        "lab"
+        "writing"
       ],
       "more": [
         "cad",
@@ -3132,13 +3091,6 @@
           ],
           "importance": 3.5
         },
-        "lab": {
-          "tier": 3,
-          "occupations": [
-            "15-1221.00"
-          ],
-          "importance": 3.12
-        },
         "cad": {
           "tier": 3,
           "occupations": [
@@ -3220,7 +3172,6 @@
         "security",
         "sql",
         "python",
-        "dsa",
         "writing"
       ],
       "more": [
@@ -3273,13 +3224,6 @@
           ],
           "inDemand": true,
           "hotTechnology": true
-        },
-        "dsa": {
-          "tier": 2,
-          "occupations": [
-            "15-1244.00"
-          ],
-          "importance": 3.5
         },
         "writing": {
           "tier": 2,
@@ -3548,8 +3492,7 @@
         "matlab",
         "excel",
         "cad",
-        "speaking",
-        "lab"
+        "speaking"
       ],
       "more": [
         "sql",
@@ -3608,14 +3551,6 @@
             "17-2061.00"
           ],
           "importance": 3.88
-        },
-        "lab": {
-          "tier": 3,
-          "occupations": [
-            "17-2071.00",
-            "17-2072.00"
-          ],
-          "importance": 3
         },
         "sql": {
           "tier": 3,
@@ -4167,8 +4102,7 @@
       ],
       "first": [
         "speaking",
-        "writing",
-        "lab"
+        "writing"
       ],
       "more": [
         "excel"
@@ -4187,13 +4121,6 @@
             "29-1031.00"
           ],
           "importance": 3.88
-        },
-        "lab": {
-          "tier": 3,
-          "occupations": [
-            "29-1031.00"
-          ],
-          "importance": 3.25
         },
         "excel": {
           "tier": 3,
@@ -4236,8 +4163,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "lab"
+        "excel"
       ],
       "more": [],
       "evidence": {
@@ -4262,13 +4188,6 @@
           ],
           "inDemand": true,
           "hotTechnology": true
-        },
-        "lab": {
-          "tier": 3,
-          "occupations": [
-            "29-9092.00"
-          ],
-          "importance": 3
         }
       },
       "verification": {
@@ -4371,8 +4290,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "modeling"
+        "excel"
       ],
       "more": [
         "sql",
@@ -4403,13 +4321,6 @@
           ],
           "inDemand": true,
           "hotTechnology": true
-        },
-        "modeling": {
-          "tier": 3,
-          "occupations": [
-            "11-9111.00"
-          ],
-          "importance": 3.3
         },
         "sql": {
           "tier": 3,
@@ -4483,8 +4394,7 @@
       "first": [
         "writing",
         "excel",
-        "speaking",
-        "lab"
+        "speaking"
       ],
       "more": [
         "python",
@@ -4513,13 +4423,6 @@
             "11-9121.01"
           ],
           "importance": 3.88
-        },
-        "lab": {
-          "tier": 3,
-          "occupations": [
-            "11-9121.01"
-          ],
-          "importance": 3
         },
         "python": {
           "tier": 3,
@@ -5480,8 +5383,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "modeling"
+        "excel"
       ],
       "more": [
         "sql"
@@ -5508,13 +5410,6 @@
           ],
           "inDemand": true,
           "hotTechnology": true
-        },
-        "modeling": {
-          "tier": 3,
-          "occupations": [
-            "13-1131.00"
-          ],
-          "importance": 3.37
         },
         "sql": {
           "tier": 3,

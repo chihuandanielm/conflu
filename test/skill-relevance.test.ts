@@ -75,3 +75,19 @@ test("what the research found: nursing is not shown code, data analytics is, wri
   assert.ok(first("marketing-brand").includes("digital-mktg"));
   for (const s of ["python", "sql", "viz"]) assert.ok(!rel.majors.nursing.first.includes(s), s);
 });
+
+test("stand-in skills: 3.5 or more, Financial modeling only on business and finance paths, algorithms practice only on coding paths", () => {
+  const areaOf = new Map(read("tracks.json").tracks.map((t: { id: string; area?: string }) => [t.id, t.area]));
+  const coding = ["software-engineering", "data-analytics", "ai-ml-engineering", "game-interactive-media"];
+  for (const [id, p] of Object.entries(rel.paths) as [string, any][]) {
+    for (const s of ["modeling", "dsa", "lab"]) if (p.first.includes(s)) assert.ok(p.evidence[s].importance >= 3.5, `${id}: ${s} at ${p.evidence[s].importance}`);
+    if (p.first.includes("modeling")) assert.equal(areaOf.get(id), "business-finance", `${id}: Financial modeling`);
+    if (p.first.includes("dsa")) assert.ok(coding.includes(id), `${id}: algorithms practice`);
+  }
+  for (const p of ["medicine", "human-resources", "nonprofit-public-management", "data-analytics"]) assert.ok(!rel.paths[p].first.includes("modeling"), p);
+  for (const p of ["ux-design", "medical-devices-biotech", "it-infrastructure-cloud"]) assert.ok(!rel.paths[p].first.includes("dsa"), p);
+  assert.ok(!rel.paths["ai-ml-engineering"].first.includes("lab"));
+  assert.ok(rel.paths["investment-banking"].first.includes("modeling"));
+  assert.ok(rel.paths["software-engineering"].first.includes("dsa"));
+  assert.ok(rel.paths["clinical-lab-science"].first.includes("lab"));
+});
