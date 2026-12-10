@@ -4,8 +4,8 @@ import { IntakeFlow, INTAKE_KEY } from "./intake/IntakeFlow.tsx";
 import type { Answers } from "./intake/model.ts";
 import { ResultsPage } from "./results/ResultsPage.tsx";
 import { Explore } from "./explore/Explore.tsx";
-import { clearSaved, createSaved, isOutdated, loadSaved, persist, refresh, type SavedPlan } from "./state/plan.ts";
-import { remove } from "./state/storage.ts";
+import { clearSaved, createSaved, isOutdated, loadSaved, persist, PLAN_KEY, refresh, type SavedPlan } from "./state/plan.ts";
+import { remove, useOtherTabChanges } from "./state/storage.ts";
 import { STEPS_KEY } from "./state/steps.ts";
 import { COURSES_KEY } from "./requirements/requirements.ts";
 import { parseShareHash } from "./state/share.ts";
@@ -33,6 +33,8 @@ export function App() {
   const reduce = useReducedMotion();
 
   const update = useCallback((s: SavedPlan) => { setSaved(s); persist(s); }, []);
+  // Another tab saved (a goal marked done, a new plan, Start over): take its copy before this tab writes again.
+  useOtherTabChanges(PLAN_KEY, () => setSaved(loadSaved()));
   const startOver = useCallback(() => {
     // Ticked steps and courses go too, so the next student on a shared computer starts clean.
     remove(INTAKE_KEY); remove(STEPS_KEY); remove(COURSES_KEY); clearSaved(); setSaved(null);

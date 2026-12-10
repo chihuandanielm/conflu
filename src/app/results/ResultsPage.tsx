@@ -15,7 +15,8 @@ import { ResourcesTab } from "../resources/ResourcesTab.tsx";
 import { tailoredResources } from "../resources/tailor.ts";
 import { diff, finalize, isOutdated, markDone, markDoneMany, refresh, reopenDraft, setHours, skipGoal, undoDone, undoSkip, type SavedPlan } from "../state/plan.ts";
 import { shareHash } from "../state/share.ts";
-import { loadSteps, toggleStep } from "../state/steps.ts";
+import { loadSteps, STEPS_KEY, toggleStep } from "../state/steps.ts";
+import { useOtherTabChanges } from "../state/storage.ts";
 import { isStaleBuildError, ReloadNotice } from "../staleBuild.tsx";
 import { todayISO } from "../today.ts";
 import { toTop } from "../ui/scroll.ts";
@@ -73,6 +74,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
   const [open, setOpen] = useState<{ item: PlanItem; term: PlanTerm } | null>(null);
   // The sample plan starts with no ticks and keeps them in memory, so it never mixes with the student's own.
   const [progress, setProgress] = useState(() => (sample ? {} : loadSteps()));
+  useOtherTabChanges(STEPS_KEY, () => { if (!sample) setProgress(loadSteps()); });
   const onToggleStep = useCallback((item: PlanItem, i: number) => setProgress((p) => toggleStep(p, item, i, !sample)), [sample]);
   const [announcement, setAnnouncement] = useState("");
   const h1 = useRef<HTMLHeadingElement>(null);

@@ -1,7 +1,8 @@
 import { useId, useMemo, useState } from "react";
 import type { Answers } from "../intake/model.ts";
 import { SectionHead } from "../results/SectionHead.tsx";
-import { dueStatus, isTicked, loadTicks, progressFor, requirementsFor, toggleTick, type Due, type RequirementItem } from "./requirements.ts";
+import { COURSES_KEY, dueStatus, isTicked, loadTicks, progressFor, requirementsFor, toggleTick, type Due, type RequirementItem } from "./requirements.ts";
+import { useOtherTabChanges } from "../state/storage.ts";
 
 const DUE_LABEL: Record<Due, string> = {
   "done-by-now": "should be done by now", "this-year": "this year", later: "later", "any-time": "any time",
@@ -24,6 +25,7 @@ const optionText = (o: { code: string; title: string; credits?: string }) =>
 export function OnTrack({ answers, ephemeral = false }: { answers: Answers; /** The landing's sample plan: ticks stay in memory. */ ephemeral?: boolean }) {
   const r = requirementsFor(answers.majorId, answers.school);
   const [ticks, setTicks] = useState(() => (ephemeral ? {} : loadTicks()));
+  useOtherTabChanges(COURSES_KEY, () => { if (!ephemeral) setTicks(loadTicks()); });
   const year = studentYearOf(answers);
   const groups = useMemo(() => {
     if (!r) return [];
