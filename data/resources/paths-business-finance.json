@@ -115,8 +115,7 @@
         "statistics"
       ],
       "years": [
-        1,
-        2
+        1
       ],
       "identity": [],
       "interests": [],
@@ -134,7 +133,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.business.rutgers.edu/road-to-success/wall-street",
+          "checkedOn": "2026-12-10",
+          "quote": "Designed for sophomores; applications to join are open to current freshmen. Students apply in their first year (around early December) to enter as sophomores, not as new applicants once already sophomores.",
+          "via": "read on the official page by the site owner (paraphrased)"
+        }
       },
       "tags": []
     },

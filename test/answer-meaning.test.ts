@@ -127,7 +127,7 @@ test("federal and citizens-only programs carry their citizenship rule, with its 
   // Each rule was read on the program's official site (verification.eligibility.source). Until then an international
   // student was offered NSF REUs in Start here and an undocumented student the Rutgers–Newark McNair program.
   const citizenOrPr = ["nsf-reu", "dimacs-reu", "nih-sip", "doe-suli", "nsf-grfp", "rutgers-newark-mcnair", "goldwater", "udall"];
-  const citizenOnly = ["noaa-hollings", "truman", "boren", "fulbright", "wrp", "cdc-phap", "rangel-sep", "loc-junior-fellows", "nj-space-grant"];
+  const citizenOnly = ["noaa-hollings", "truman", "boren", "fulbright", "wrp", "cdc-phap", "rangel-sep", "loc-junior-fellows", "nj-space-grant", "marshall"];
   const citizen = base({ citizenship: "us-citizen" }), pr = base({ citizenship: "us-pr" }), unsaid = base({ citizenship: "skip" });
   const intl = base({ citizenship: "international" }), undoc = base({ citizenship: "undocumented" });
   for (const id of [...citizenOrPr, ...citizenOnly]) {
@@ -142,6 +142,19 @@ test("federal and citizens-only programs carry their citizenship rule, with its 
     assert.match(src?.source ?? "", /^https:\/\//, `${id} cites the page its rule comes from`);
     assert.match(src?.checkedOn ?? "", /^\d{4}-\d{2}-\d{2}$/, `${id} says when the rule was read`);
   }
+});
+
+test("the Marshall Scholarship is offered on both national-fellowship steps (owner check, 2026-12-10)", () => {
+  // Open only to U.S. citizens (dual citizens included), so the citizenship test above covers who sees it.
+  for (const id of ["a-fellowship-advising", "a-fellowship-apps"]) assert.ok(goal.get(id)!.resources.includes("marshall"), id);
+  assert.deepEqual(res.get("marshall")!.years, [4, "alumni"]);
+});
+
+test("Road to Wall Street is for first-years only: they apply to join as sophomores (owner check, 2026-12-10)", () => {
+  const r = res.get("rbs-road-to-wall-street")!;
+  assert.deepEqual(r.years, [1]);
+  const src = (r.verification as { eligibility?: { source?: string; checkedOn?: string } }).eligibility;
+  assert.match(src?.source ?? "", /^https:\/\/[a-z.]*business\.rutgers\.edu\//);
 });
 
 test("the FAFSA card says eligible noncitizens can file too, with its source (audit AE12, checked by the owner)", () => {

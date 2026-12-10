@@ -233,16 +233,19 @@
         "all"
       ],
       "years": [
-        4
+        4,
+        "alumni"
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "grad-school"
       ],
       "pay": "scholarship",
       "season": null,
       "typicalDeadline": null,
-      "summary": "Graduate study in the UK.",
+      "summary": "Graduate study in the UK. Open only to U.S. citizens (dual citizens included) with at least a 3.7 GPA from a U.S. four-year college; apply in senior year or soon after graduating.",
       "url": "https://www.marshallscholarship.org/apply",
       "applyUrl": null,
       "contact": {
@@ -254,7 +257,13 @@
         "state": "search-confirmed",
         "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (timed out).",
-        "httpStatus": null
+        "httpStatus": null,
+        "eligibility": {
+          "source": "https://www.marshallscholarship.org/apply/eligibility/",
+          "checkedOn": "2026-12-10",
+          "quote": "Open only to United States citizens, including dual U.S./other citizens who meet all requirements; not open to U.S. permanent residents, visa holders or non-U.S. citizens.",
+          "via": "read on the official page by the site owner (paraphrased); GPA, U.S. degree and recent-graduate rules from the same page via a search limited to marshallscholarship.org"
+        }
       },
       "tags": []
     },
