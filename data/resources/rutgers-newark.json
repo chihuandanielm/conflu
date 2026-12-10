@@ -292,8 +292,8 @@
         "eligibility": {
           "source": "https://afc.newark.rutgers.edu/mcnair/",
           "checkedOn": "2026-12-10",
-          "quote": "Applicants must be a U.S. citizen or permanent resident.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "Be a U.S. citizen or permanent resident",
+          "via": "read on the official page by the site owner (quoted)"
         }
       },
       "tags": []

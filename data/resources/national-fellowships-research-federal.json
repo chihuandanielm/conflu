@@ -41,10 +41,10 @@
         "checkedOn": "2026-12-09",
         "httpStatus": 200,
         "eligibility": {
-          "source": "https://goldwaterscholarship.gov/eligibility/",
+          "source": "https://goldwaterscholarship.gov/students/overview/",
           "checkedOn": "2026-12-10",
-          "quote": "U.S. citizens, U.S. nationals, and permanent residents (who must submit a photocopy of their Permanent Resident Card).",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "You are a U.S. citizen or U.S. national from the 50 states, the District of Columbia, Puerto Rico, Guam, the U.S. Virgin Islands, American Samoa, [...] (or any other U.S. territory or possession) — or you are a permanent resident of the United States.",
+          "via": "read on the official page by the site owner (quoted)"
         }
       },
       "tags": []
@@ -82,10 +82,10 @@
         "checkedOn": "2026-12-09",
         "httpStatus": 200,
         "eligibility": {
-          "source": "https://www.truman.gov/apply/applying/eligibility",
+          "source": "https://www.truman.gov/apply/applying/bulletin-information",
           "checkedOn": "2026-12-10",
-          "quote": "US Citizens, US National residents of American Samoa, or expecting their citizenship by the date of the award. Resident aliens (green card holders) are not eligible.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "Open only to U.S. citizens and U.S. nationals from American Samoa; permanent residents and international students are not eligible.",
+          "via": "read on the official page by the site owner (paraphrased)"
         }
       },
       "tags": []
@@ -130,8 +130,8 @@
         "eligibility": {
           "source": "https://www.udall.gov/OurPrograms/Scholarship/FAQs",
           "checkedOn": "2026-12-10",
-          "quote": "U.S. citizens, U.S. nationals, or U.S. permanent residents.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "Are a U.S. citizen, U.S. national, or U.S. permanent resident.",
+          "via": "read on the official page by the site owner (quoted)"
         }
       },
       "tags": []
@@ -175,8 +175,8 @@
         "eligibility": {
           "source": "https://www.borenawards.org/application-instructions-boren-scholarships",
           "checkedOn": "2026-12-10",
-          "quote": "Only U.S. citizens are eligible.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "Open only to U.S. citizens; permanent residents and other noncitizens are not eligible.",
+          "via": "read on the official page by the site owner (paraphrased)"
         }
       },
       "tags": []
@@ -218,8 +218,8 @@
         "eligibility": {
           "source": "https://us.fulbrightonline.org/about/eligibility",
           "checkedOn": "2026-12-10",
-          "quote": "U.S. citizenship or nationality at the time of the application deadline; permanent residents are not eligible.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "Applicants must be citizens or nationals of the United States of America at the time of the application deadline. Permanent residents are not eligible.",
+          "via": "read on the official page by the site owner (quoted)"
         }
       },
       "tags": []
@@ -342,8 +342,8 @@
         "eligibility": {
           "source": "https://www.nsf.gov/funding/initiatives/grfp/eligibility",
           "checkedOn": "2026-12-10",
-          "quote": "U.S. citizens, nationals, or permanent residents at the time of submission.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "Must, at the time of submission, be a U.S. citizen, national, or a permanent resident (\"green-card\" holder).",
+          "via": "read on the official page by the site owner (quoted)"
         }
       },
       "tags": []
@@ -396,8 +396,8 @@
         "eligibility": {
           "source": "https://www.nsf.gov/funding/initiatives/reu/students",
           "checkedOn": "2026-12-10",
-          "quote": "Student participants must be U.S. citizens, U.S. nationals, or U.S. permanent residents.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "Participants in REU Sites or REU Supplements must be U.S. citizens, U.S. nationals, or U.S. permanent residents.",
+          "via": "read on the official page by the site owner (quoted)"
         }
       },
       "tags": []
@@ -538,8 +538,8 @@
         "eligibility": {
           "source": "https://www.training.nih.gov/research-training/pb/sip/",
           "checkedOn": "2026-12-10",
-          "quote": "Applicants must be a U.S. citizen or permanent resident.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "To apply for the NIH SIP and SIP subprograms in Summer 2027, you must be a U.S. citizen or permanent resident.",
+          "via": "read on the official page by the site owner (quoted)"
         }
       },
       "tags": []
@@ -624,8 +624,8 @@
         "eligibility": {
           "source": "https://science.osti.gov/wdts/suli/Eligibility",
           "checkedOn": "2026-12-10",
-          "quote": "U.S. citizen or lawful permanent resident at the time of application.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "Citizenship: Must be a United States Citizen or Lawful Permanent Resident at the time of application.",
+          "via": "read on the official page by the site owner (quoted)"
         }
       },
       "tags": []
@@ -667,10 +667,10 @@
         "checkedOn": "2026-12-09",
         "httpStatus": 200,
         "eligibility": {
-          "source": "https://www.noaa.gov/office-education/hollings-scholarship/prospective/faq",
+          "source": "https://www.noaa.gov/office-education/hollings-scholarship/prospective",
           "checkedOn": "2026-12-10",
-          "quote": "Only U.S. citizens may apply.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "Open only to U.S. citizens; not open to permanent residents, international students or DACA recipients.",
+          "via": "read on the official page by the site owner (paraphrased)"
         }
       },
       "tags": []

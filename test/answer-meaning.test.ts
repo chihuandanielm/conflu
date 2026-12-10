@@ -127,7 +127,7 @@ test("federal and citizens-only programs carry their citizenship rule, with its 
   // Each rule was read on the program's official site (verification.eligibility.source). Until then an international
   // student was offered NSF REUs in Start here and an undocumented student the Rutgers–Newark McNair program.
   const citizenOrPr = ["nsf-reu", "dimacs-reu", "nih-sip", "doe-suli", "nsf-grfp", "rutgers-newark-mcnair", "goldwater", "udall"];
-  const citizenOnly = ["noaa-hollings", "truman", "boren", "fulbright", "wrp"];
+  const citizenOnly = ["noaa-hollings", "truman", "boren", "fulbright", "wrp", "cdc-phap", "rangel-sep", "loc-junior-fellows", "nj-space-grant"];
   const citizen = base({ citizenship: "us-citizen" }), pr = base({ citizenship: "us-pr" }), unsaid = base({ citizenship: "skip" });
   const intl = base({ citizenship: "international" }), undoc = base({ citizenship: "undocumented" });
   for (const id of [...citizenOrPr, ...citizenOnly]) {
@@ -142,6 +142,13 @@ test("federal and citizens-only programs carry their citizenship rule, with its 
     assert.match(src?.source ?? "", /^https:\/\//, `${id} cites the page its rule comes from`);
     assert.match(src?.checkedOn ?? "", /^\d{4}-\d{2}-\d{2}$/, `${id} says when the rule was read`);
   }
+});
+
+test("the FAFSA card says eligible noncitizens can file too, with its source (audit AE12, checked by the owner)", () => {
+  const r = res.get("fafsa")!;
+  assert.match(r.summary, /eligible noncitizens/i);
+  assert.match(r.summary, /refugees/);
+  assert.match((r.verification as { eligibility?: { source?: string } }).eligibility?.source ?? "", /^https:\/\/studentaid\.gov\//);
 });
 
 test("the aid check names TAG, which undocumented New Jersey students reach through the state's own form (audit AE06)", () => {

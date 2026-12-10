@@ -802,10 +802,10 @@
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403,
         "eligibility": {
-          "source": "https://www.dol.gov/agencies/odep/wrp/resources/FAQs-for-WRP-Participants",
+          "source": "https://www.dol.gov/agencies/odep/wrp/resources/WRP-Applicant-Eligibility",
           "checkedOn": "2026-12-10",
-          "quote": "Candidates must be U.S. citizens.",
-          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+          "quote": "To participate in the WRP, applicants must be U.S. citizens or U.S. nationals.",
+          "via": "read on the official page by the site owner (paraphrased)"
         }
       },
       "tags": []
@@ -1009,7 +1009,9 @@
         2,
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "foreign-service"
       ],
@@ -1028,7 +1030,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://rangelprogram.org/summer-enrichment-program/overview-eligibility/",
+          "checkedOn": "2026-12-10",
+          "quote": "Open only to U.S. citizens; not open to permanent residents or other noncitizens.",
+          "via": "read on the official page by the site owner (paraphrased)"
+        }
       },
       "tags": []
     },

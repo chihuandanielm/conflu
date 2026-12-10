@@ -666,7 +666,9 @@
         4,
         "alumni"
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [],
       "pay": "salary",
       "season": null,
@@ -684,7 +686,13 @@
         "state": "search-confirmed",
         "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
-        "httpStatus": 403
+        "httpStatus": 403,
+        "eligibility": {
+          "source": "https://www.cdc.gov/phap/php/participants/eligibility.html",
+          "checkedOn": "2026-12-10",
+          "quote": "Applicants to PHAP must be U.S. citizens.",
+          "via": "read on the official page by the site owner (quoted)"
+        }
       },
       "tags": []
     },

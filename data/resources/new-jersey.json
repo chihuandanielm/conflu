@@ -163,7 +163,9 @@
         3,
         4
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "aerospace",
         "research"
@@ -182,7 +184,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://spacegrant.org",
+          "checkedOn": "2026-12-10",
+          "quote": "Space Grant internships and fellowships are open only to U.S. citizens, as NASA requires.",
+          "via": "read on the official page by the site owner (paraphrased)"
+        }
       },
       "tags": []
     },
