@@ -123,12 +123,15 @@ test("CS sophomore on the software track: intake to plan, mark done, PDF", async
   await onTrack.getByRole("checkbox").first().check();
   await expect(onTrack.getByText(/1 of \d+ requirements from earlier years ticked/)).toBeVisible();
   // Every row is its tick's label and at least 48px tall; the box keeps its 18px look (audit jkno-04).
-  for (const row of await onTrack.locator("label.tick-row").all()) expect((await row.boundingBox())!.height).toBeGreaterThanOrEqual(47.5);
+  // Only rows on screen: years further out sit in collapsed sections and measure 0 (CI caught that on 7745ce9).
+  const shownRows = await onTrack.locator("label.tick-row").filter({ visible: true }).all();
+  expect(shownRows.length).toBeGreaterThan(1);
+  for (const row of shownRows) expect((await row.boundingBox())!.height).toBeGreaterThanOrEqual(47.5);
   expect((await onTrack.getByRole("checkbox").first().boundingBox())!.width).toBeLessThan(24);
   // A click on the row's words ticks it too.
-  await onTrack.locator("label.tick-row").nth(1).click({ position: { x: 120, y: 12 } });
+  await onTrack.locator("label.tick-row").filter({ visible: true }).nth(1).click({ position: { x: 120, y: 12 } });
   await expect(onTrack.getByText(/2 of \d+ requirements from earlier years ticked/)).toBeVisible();
-  await onTrack.locator("label.tick-row").nth(1).click({ position: { x: 120, y: 12 } });
+  await onTrack.locator("label.tick-row").filter({ visible: true }).nth(1).click({ position: { x: 120, y: 12 } });
   await page.getByRole("tab", { name: "Plan" }).click();
 
   // The draft map (engine 0.9.0): one line on the Plan tab leads to the Map tab, where the banner says it can be
