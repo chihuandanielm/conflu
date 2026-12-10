@@ -87,10 +87,12 @@ function resumeStep(): ScreenId {
   return screenOf(missing && saved.step === "review" ? missing : saved.step, a);
 }
 
-export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStartOver, initialAnswers, onExplore }: {
+export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStartOver, initialAnswers, onExplore, brokenLink }: {
   onBuild: (a: Answers) => void; onExplore?: () => void; startAt?: StepId | ScreenId; onContinuePlan?: () => void; onStartOver?: () => void; initialAnswers?: Answers;
   /** A saved plan whose map is finalized: the landing offers "See my map". */
   mapReady?: boolean;
+  /** The page was opened from a plan link that couldn't be read: the landing says so. */
+  brokenLink?: boolean;
 }) {
   const [state, dispatch] = useReducer(reducer, undefined, (): IntakeState => {
     const s = initialIntake();
@@ -156,7 +158,7 @@ export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStart
   let screen: ReactNode;
   if (step === "intro") {
     screen = <Landing hasProgress={hasProgress} onStart={() => dispatch({ type: "start" })}
-      onResume={() => dispatch({ type: "go", step: resumeStep() })} onContinuePlan={onContinuePlan} mapReady={mapReady} onExplore={onExplore}
+      onResume={() => dispatch({ type: "go", step: resumeStep() })} onContinuePlan={onContinuePlan} mapReady={mapReady} onExplore={onExplore} brokenLink={brokenLink}
       onStartOver={() => { onStartOver?.(); dispatch({ type: "reset" }); dispatch({ type: "start" }); }} />;
   } else if (step === "review") {
     screen = <Review answers={answers} onBack={back}

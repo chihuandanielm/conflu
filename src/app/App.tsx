@@ -11,17 +11,22 @@ import { COURSES_KEY } from "./requirements/requirements.ts";
 import { parseShareHash } from "./state/share.ts";
 import { todayISO } from "./today.ts";
 
-type View = { name: "intake"; startAt?: "review" | "study"; key: number; shared?: Answers } | { name: "results"; tab?: "map" } | { name: "explore" };
+type View = { name: "intake"; startAt?: "review" | "study"; key: number; shared?: Answers; brokenLink?: true } | { name: "results"; tab?: "map" } | { name: "explore" };
 
 /** The "Not sure yet?" page has its own address, so a counselor can share it. It is the only hash that stays. */
 const EXPLORE_HASH = "#explore";
 
-/** A shared link opens the review screen pre-filled. The hash is cleared at once so answers don't linger in the address bar. */
+/**
+ * A shared link opens the review screen pre-filled. The hash is cleared at once so answers don't linger in the address bar.
+ * A plan link that can't be read (cut off in a message, mistyped) opens the landing with a word that it didn't work.
+ */
 function initialView(): View {
   if (typeof window !== "undefined" && window.location.hash === EXPLORE_HASH) return { name: "explore" };
   const shared = typeof window !== "undefined" ? parseShareHash(window.location.hash) : null;
+  const planLink = window.location.hash.startsWith("#plan=");
   if (window.location.hash) history.replaceState(null, "", window.location.pathname + window.location.search);
-  return shared ? { name: "intake", startAt: "review", key: 0, shared } : { name: "intake", key: 0 };
+  if (shared) return { name: "intake", startAt: "review", key: 0, shared };
+  return planLink ? { name: "intake", key: 0, brokenLink: true } : { name: "intake", key: 0 };
 }
 /**
  * The app: the landing and the questions (IntakeFlow), then the results. Screens change by fading (design/DESIGN.md §8).
@@ -66,7 +71,7 @@ export function App() {
           // A finalized map: "See my map" opens the Map tab. Otherwise the plan opens where it always does.
           setView({ name: "results", ...(saved.finalized ? { tab: "map" as const } : {}) });
         } : undefined}
-        mapReady={!!saved?.finalized}
+        mapReady={!!saved?.finalized} brokenLink={view.brokenLink}
         onExplore={() => setView({ name: "explore" })}
         onStartOver={startOver} />
     );

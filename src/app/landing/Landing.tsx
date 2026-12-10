@@ -25,10 +25,12 @@ const hasPainted = () => { try { return sessionStorage.getItem(PAINTED_KEY) === 
  * button; the logo large; and the privacy and data note. Every way out runs the same exit: the words fade, the page
  * returns to the top while nothing shows, and the next screen fades in.
  */
-export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinuePlan, mapReady = false, onExplore }: {
+export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinuePlan, mapReady = false, onExplore, brokenLink = false }: {
   onStart: () => void; onExplore?: () => void; hasProgress: boolean; onResume: () => void; onStartOver: () => void; onContinuePlan?: () => void;
   /** The student has a saved plan and has finalized its map: the way back in is "See my map" (it opens the Map tab). */
   mapReady?: boolean;
+  /** Opened from a plan link that couldn't be read. */
+  brokenLink?: boolean;
 }) {
   const reduce = !!useReducedMotion();
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -88,6 +90,9 @@ export function Landing({ onStart, hasProgress, onResume, onStartOver, onContinu
           {/* The hero: words on the left, the painting in its window on the right; on a phone the words come first. */}
           <section className="grid items-center gap-10 py-10 min-[900px]:grid-cols-[5fr_6fr] min-[900px]:gap-14 min-[900px]:py-20">
             <div className={`relative z-[1] ${paints ? "landing-words" : ""}`}>
+              {brokenLink && (
+                <p role="status" className="notice mb-6 bg-sage">This plan link didn't open. It may have been cut off when it was copied. Ask for the whole link again, or build a plan here.</p>
+              )}
               <p className="kicker">for college students</p>
               <h1 ref={h1} tabIndex={-1} className="mt-5 text-[clamp(3rem,1.8rem+4.6vw,5.5rem)] leading-[0.9] tracking-[-0.01em] text-ink">
                 You know your goal, see how to{" "}<span className="mt-[0.06em] inline-block bg-sand px-[0.12em] pb-[0.08em] leading-[0.92] text-ink">get there.</span>
