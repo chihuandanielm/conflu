@@ -41,7 +41,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -79,7 +79,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -115,7 +115,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -151,7 +151,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -187,7 +187,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -223,7 +223,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -261,7 +261,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -297,7 +297,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -345,7 +345,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -385,9 +385,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -426,10 +427,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "state": "link-checked",
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -469,7 +469,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -517,7 +517,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -568,7 +568,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -604,7 +604,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -614,7 +614,11 @@
       "name": "Out for Undergrad (O4U)",
       "type": "conference",
       "scope": "national",
-      "areas": ["business-finance", "tech-data", "engineering"],
+      "areas": [
+        "business-finance",
+        "tech-data",
+        "engineering"
+      ],
       "majors": [
         "all"
       ],
@@ -639,14 +643,8 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200,
-        "areas": {
-          "source": "https://www.outforundergrad.org",
-          "checkedOn": "2026-12-10",
-          "quote": "career conferences for LGBTQ+ undergrads in business, tech, engineering, and marketing",
-          "via": "the description recorded from the official page when its link was checked on 2026-12-09"
-        }
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -688,7 +686,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -732,7 +730,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -767,9 +765,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-10",
+        "httpStatus": 202,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -805,7 +804,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403,
         "eligibility": {
@@ -847,9 +846,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-10",
+        "httpStatus": 202,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -882,7 +882,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -921,7 +921,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -956,7 +956,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -996,7 +996,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1036,7 +1036,7 @@
       "statusNote": "The 2026 cycle was postponed pending State Department updates.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "eligibility": {
           "source": "https://rangelprogram.org/summer-enrichment-program/overview-eligibility/",
@@ -1079,7 +1079,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1120,7 +1120,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1159,7 +1159,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1199,7 +1199,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1238,9 +1238,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-10",
+        "httpStatus": 202,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -1275,7 +1276,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1311,7 +1312,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1348,7 +1349,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1389,7 +1390,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1430,7 +1431,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1467,7 +1468,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1504,7 +1505,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1542,7 +1543,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1580,7 +1581,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1618,7 +1619,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1656,7 +1657,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1694,7 +1695,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1738,7 +1739,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1779,7 +1780,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1822,9 +1823,10 @@
       "status": "ended",
       "statusNote": "Ran its final cohort in summer 2026 after RWJF ended funding; there is no 2027 cohort (shpep.org and AAMC both say so). Kept so the site can suggest alternatives.",
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-10",
+        "httpStatus": null,
+        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
       },
       "tags": []
     },
@@ -1859,7 +1861,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1898,7 +1900,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1937,7 +1939,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1972,7 +1974,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2009,7 +2011,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2051,7 +2053,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2088,7 +2090,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2129,7 +2131,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2169,7 +2171,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 202,
         "note": "Site refused the automated check (bot wall); open it by hand."
       },
@@ -2210,7 +2212,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2253,7 +2255,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -2295,7 +2297,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2355,9 +2357,8 @@
       "status": "active",
       "statusNote": "Applications for this cycle are closed; Científico Latino says the next round opens early next year.",
       "verification": {
-        "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
-        "note": "Confirmed by search; automated check was refused (bot wall).",
+        "state": "link-checked",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2398,7 +2399,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2445,7 +2446,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2494,7 +2495,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "finalUrl": "https://www.ppiaprogram.org/pathways"
       },
@@ -2529,7 +2530,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "finalUrl": "https://apsanet.org/diversity/apsa-mentoring-program/"
       },
@@ -2567,7 +2568,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2604,7 +2605,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2644,7 +2645,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2680,7 +2681,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2717,7 +2718,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2754,7 +2755,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2794,7 +2795,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2833,7 +2834,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -2870,7 +2871,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []

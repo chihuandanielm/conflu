@@ -190,8 +190,7 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200,
-        "finalUrl": "https://www.njfuture.org/get-involved/internships/"
+        "httpStatus": 200
       },
       "tags": []
     },
