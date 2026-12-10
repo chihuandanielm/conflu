@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.23.0";
+export const ENGINE_VERSION = "0.24.0";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -456,7 +456,8 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     for (const k of n.addedAsPrereq) {
       const d = nodes.get(k);
       const next = Math.min(t + 1, T.length - 1); // never look past the last term
-      if (d && d.completeAt === null && d.win.a <= t + 1 && urgency(d, next) > 0) r = Math.max(r, 0.99 * rankAt(d, t, depth + 1));
+      // Engine 0.24.0 (audit C1): a goal in its last term (closed next term) still lends its rank to the quick steps it needs now.
+      if (d && d.completeAt === null && d.win.a <= t + 1 && (urgency(d, t) > 0 || urgency(d, next) > 0)) r = Math.max(r, 0.99 * rankAt(d, t, depth + 1));
     }
     return r;
   };
@@ -497,7 +498,12 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     // A goal's last chance is its latest term, or (engine 0.10.0) the last term it can still start with enough semesters
     // left: senior fall for a thesis, so it competes with the other last-chance goals instead of losing to all of them.
     const lastChance = (n: Node) => !n.placedAt.length && ((!n.goal.lateOk && t === n.win.l) || (!!n.goal.minTermsLeft && !tooLateToStart(n.goal, t) && tooLateToStart(n.goal, t + 1)));
-    const tier = (n: Node) => (outcomeChain(n, t) ? 0 : protectedAt(n, t) ? 1 : lastChance(n) ? 2 : 3);
+    // Engine 0.24.0 (audit 2026-12-09 C1): a quick step (a few hours, like the mock interview) that a last-chance goal
+    // still needs shares its tier, so it takes a slot before the term's cap fills and the goal can follow it this term.
+    // Before, a junior's target-internship application never fit: its 2-hour prerequisite waited behind the cap.
+    const lastChanceChain = (n: Node, depth = 0): boolean => lastChance(n) || (n.goal.hours <= K.sameTermPrereqHours && depth < 5
+      && n.addedAsPrereq.some((k) => { const d = nodes.get(k); return !!d && d.completeAt === null && urgency(d, t) > 0 && lastChanceChain(d, depth + 1); }));
+    const tier = (n: Node) => (outcomeChain(n, t) ? 0 : protectedAt(n, t) ? 1 : lastChanceChain(n) ? 2 : 3);
     // Sweep until nothing new becomes ready: a small prerequisite finished early in the term can unlock its dependent.
     // Phase 1 places only last-chance and quick-win goals (repeating so quick chains resolve); phase 2 places the rest.
     // Engine 0.7.0: one goal at a time, rechecking readiness after each, so a goal that finishes can be followed by
