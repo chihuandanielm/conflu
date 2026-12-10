@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { intake } from "../../data/dataset.ts";
 import type { Answers } from "../model.ts";
 import { SingleChoice } from "./SingleChoice.tsx";
+import { midSentence } from "../../resources/format.ts";
 
 type YearTerm = (typeof intake.yearTerms)[number];
 const FIFTH = "5+";
@@ -44,7 +45,7 @@ export function YearTermPicker({ a, onPick, invalid, describedBy }: {
     return (
       <div className="flex flex-col gap-2">
         <p id={yearsId} className="text-small">Which year are you in?</p>
-        <SingleChoice labelledBy={yearsId} numberKeys={false} value={yearValue} onSelect={pickYear}
+        <SingleChoice labelledBy={yearsId} value={yearValue} onSelect={pickYear}
           choices={YEARS} invalid={invalid && !yearValue} describedBy={!yearValue ? describedBy : undefined} />
       </div>
     );
@@ -58,8 +59,8 @@ export function YearTermPicker({ a, onPick, invalid, describedBy }: {
       </div>
       {terms.length > 0 && (
         <div ref={semGroup} className="flex flex-col gap-2">
-          <p id={semId} className="text-small">Which semester of your {year.label.toLowerCase()}?</p>
-          <SingleChoice labelledBy={semId} numberKeys={false} value={a.yearTerm ?? terms.find((t) => t.semester === a.semester)?.id}
+          <p id={semId} className="text-small">Which semester of your {midSentence(year.label)}?</p>
+          <SingleChoice labelledBy={semId} value={a.yearTerm ?? terms.find((t) => t.semester === a.semester)?.id}
             onSelect={(id) => { const t = terms.find((x) => x.id === id)!; onPick({ yearTerm: t.id, year: t.year as 1 | 2 | 3 | 4, semester: t.semester as 1 | 2 }); }}
             choices={terms.map((t) => ({ value: t.id, label: split(t)[1] }))} invalid={invalid} describedBy={describedBy} />
         </div>

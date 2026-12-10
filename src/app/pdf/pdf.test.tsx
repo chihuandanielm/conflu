@@ -17,6 +17,23 @@ import { RoadmapPdf, registerFonts, urlBreaks } from "./RoadmapPdf.tsx";
 const input: PlanInput = { status: "college-student", majorId: "computer-science", year: 2, trackId: "software-engineering",
   horizon: "graduation", today: "2026-11-15", weeklyHours: 10 };
 
+/** Page 1 rasterized (pdftoppm, 96 dpi), counting pixels near the logo's violet and verdigris in its top sixth. */
+function topColours(buf: Buffer): { violet: number; green: number } {
+  const dir = mkdtempSync(join(tmpdir(), "pdf-top-")), pdf = join(dir, "p.pdf");
+  writeFileSync(pdf, buf);
+  const ppm = execFileSync("pdftoppm", ["-f", "1", "-l", "1", "-r", "96", pdf], { maxBuffer: 64 * 1024 * 1024 });
+  const [, w, h] = /^P6\s+(\d+)\s+(\d+)\s+255\s/.exec(ppm.subarray(0, 40).toString("latin1"))!.map(Number) as number[];
+  const start = ppm.length - w * h * 3;
+  const near = (i: number, [r, g, b]: number[]) => Math.abs(ppm[i] - r) + Math.abs(ppm[i + 1] - g) + Math.abs(ppm[i + 2] - b) < 60;
+  let violet = 0, green = 0;
+  for (let y = 0; y < Math.floor(h / 6); y++) for (let x = 0; x < w; x++) {
+    const i = start + (y * w + x) * 3;
+    if (near(i, [0x54, 0x56, 0x84])) violet++;
+    if (near(i, [0x35, 0x6b, 0x61])) green++;
+  }
+  return { violet, green };
+}
+
 const hasPdftotext = (() => { try { execFileSync("pdftotext", ["-v"], { stdio: "ignore" }); return true; } catch { return false; } })();
 
 describe("PDF", () => {
@@ -59,9 +76,9 @@ describe("PDF", () => {
     expect(all).not.toMatch(/\/-\n/); // no hyphen inserted into wrapped URLs
     // Page 1 alone tells a student where they are going and in what order: the map, and nothing from page 2.
     const one = text(buf, 1);
-    expect(one).toContain("you are here");
+    expect(one).toContain("You are here");
     expect(one).toContain("Land your first role in software engineering");
-    expect(one).toMatch(/year 2 · fall/);
+    expect(one).toMatch(/Year 2 · Fall/);
     expect(one).not.toContain("What you have");
   }, 60_000);
 
@@ -130,8 +147,13 @@ describe("PDF", () => {
     if (process.env.PDF_PREVIEW) writeFileSync(process.env.PDF_PREVIEW, buf);
     const first = text(buf, 1);
     const head = first.split("\n").filter((l) => l.trim()).slice(0, 4).map((l) => l.trim());
-    expect(head[0]).toBe("conflu");
-    expect(head[1]).toBe("career pathway mapper");
+    // The logo is drawn, not typed (owner, 2026-12-10: the new logo), so the first words are the line under it.
+    expect(head[0]).toBe("career pathway mapper");
+    expect(first).not.toMatch(/^\s*conflu\s*$/m);
+    // The new logo's violet fish and verdigris swash are drawn at the top of page 1 (the old mark had neither violet nor a swash).
+    const top = topColours(buf);
+    expect(top.violet, "violet fish").toBeGreaterThan(20);
+    expect(top.green, "verdigris swash and ring").toBeGreaterThan(5);
     expect(first).not.toMatch(/[\\/:#*+~]{6,}/); // no runs of river glyphs
   }, 60_000); // a full render, like the tests above; on a busy CI runner it can take over the 5 s default
 });

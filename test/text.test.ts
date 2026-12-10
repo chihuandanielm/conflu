@@ -96,12 +96,10 @@ test("phases in the data point at real steps", () => {
 void (null as unknown as PlanItem);
 
 // design/DESIGN.md §5: no "unlock", "seamless" or "empower" in what students read ("journey" is left to the scan, which
-// knows the UX term "journey map"). Resource summaries and the degree audit's notes.
-test("no banned words in resource summaries or the degree audit notes (DESIGN.md §5)", () => {
+// knows the UX term "journey map"). Resource summaries. (The degree audit's notes went with the off-Rutgers Courses tab, 2026-12-10.)
+test("no banned words in resource summaries (DESIGN.md §5)", () => {
   const banned = /\b(unlock(s|ed|ing)?|seamless(ly)?|empower(s|ed|ing|ment)?)\b/i;
   for (const r of data.resources) assert.doesNotMatch(r.summary ?? "", banned, `${r.id} summary`);
-  const audit = readFileSync(join(root, "src/app/requirements/DegreeAudit.tsx"), "utf8").replace(/^\s*(\/\/|\*|\/\*).*$/gm, "");
-  assert.doesNotMatch(audit, banned, "src/app/requirements/DegreeAudit.tsx");
 });
 
 // Audit PT4/PT5 (2026-12-05): the docs' counts and constants follow the data and the engine.
@@ -122,15 +120,17 @@ test("README counts and the ALGORITHM.md constants table match the data and the 
   assert.deepEqual(names.filter((n) => !new RegExp(`\\b${n}\\b`).test(table)), []);
 });
 
-test("DESIGN.md §5 describes the landing as it is: its headline, its sentence, and the sand band (audit PT6)", () => {
+test("DESIGN.md §5 describes the landing as it is: its headline, its sentence, and its green words (audit PT6)", () => {
   const design = readFileSync(join(root, "design/DESIGN.md"), "utf8");
   const words = design.slice(design.indexOf("## 5. Words"), design.indexOf("## 6."));
   const landing = readFileSync(join(root, "src/app/landing/Landing.tsx"), "utf8");
   const h1 = landing.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)![1].replace(/<[^>]+>|\{" "\}/g, " ").replace(/\s+/g, " ").trim();
-  assert.equal(h1, "You know your goal, see how to get there.");
+  assert.equal(h1, "Map your plan around your career goal.");
   assert.ok(words.includes(`"${h1}"`), "§5 quotes the landing's headline");
   const lead = landing.match(/<p className="mt-6[^"]*">([^<]+)<\/p>/)![1];
   assert.ok(words.includes(lead), "§5 quotes the landing's sentence");
   assert.ok(!/Many streams, one plan/.test(design), "the old headline is gone");
-  assert.ok(design.includes(`The headline's "get there." band`), "§2's sand row names the band the landing draws");
+  // Owner, 2026-12-10: the headline's last words are verdigris text, not on the sand band, and §2 says so.
+  assert.ok(!design.includes(`"get there." band`), "§2 no longer names a band the landing doesn't draw");
+  assert.ok(design.includes(`("career goal.")`), "§2's green row names the headline's green words");
 });

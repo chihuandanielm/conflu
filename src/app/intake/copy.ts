@@ -36,7 +36,7 @@ export const SCREEN_COPY: Partial<Record<ScreenId, StepCopy>> = {
   year: { question: "Where are you in school?" },
   horizon: { question: "Your timing" }, // only used when it also asks when a grad-school applicant will apply
   skills: { question: "What can you already do?", help: "Tap anything that fits and skip the rest." },
-  time: { question: "How much time do you have?", help: "A rough guess is fine. The plan fits to it." },
+  time: { question: "How much time do you have?", help: "A rough guess is fine, you can update your time commitment later on." },
   about: { question: "About you (optional)",
     help: "Everything here is optional. Answers only add programs you may qualify for, or hide ones you can't apply to." },
 };

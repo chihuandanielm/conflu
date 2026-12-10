@@ -1,4 +1,4 @@
-import { act, fireEvent, render, screen, within } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import { emptyAnswers, type Answers } from "../intake/model.ts";
 import { createSaved, type SavedPlan } from "../state/plan.ts";
@@ -50,16 +50,17 @@ describe("started goals (engine 0.14.0)", () => {
     const { get } = setup(createSaved({ ...cs, year: 1, semester: 1, yearTerm: "1F", experience: ["linkedin"] }, "2026-10-01"));
     const li = get().plan.terms.flatMap((t) => t.items).find((i) => i.goalId === "p-linkedin-setup")!;
     expect(li.started).toBeGreaterThan(0);
-    expect(screen.getAllByText(`started, about ${Math.round(li.started! * 100)}% done`).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(`Started, about ${Math.round(li.started! * 100)}% done`).length).toBeGreaterThan(0);
   });
 });
 
 describe("results page", () => {
   it("reads top to bottom: where you stand, do this now, this semester, coming up, then the big picture", () => {
     setup(createSaved({ ...cs, semester: 1, yearTerm: "2F", experience: ["resume", "club"], skills: ["python"] }, "2026-11-15"));
-    // The title is where the student is headed, with "your plan" as its small label (direction A, docs/DESIGN_RESEARCH.md).
-    expect(screen.getByRole("heading", { level: 1, name: "your plan Land your first role in software engineering" })).toBeInTheDocument();
-    expect(screen.getByText("software engineering · computer science · second year, fall semester · rutgers–new brunswick · 5 free hours a week")).toBeInTheDocument();
+    // The title is where the student is headed, with "Your plan" as its small label (direction A, docs/DESIGN_RESEARCH.md).
+    expect(screen.getByRole("heading", { level: 1, name: "Your plan Land your first role in software engineering" })).toBeInTheDocument();
+    // Names keep their capitals (owner, 2026-12-10): before, this read "rutgers–new brunswick".
+    expect(screen.getByText("Software engineering · Computer Science · Second year, fall semester · Rutgers–New Brunswick · 5 free hours a week")).toBeInTheDocument();
     // Phase 4 (docs/IMPROVEMENT_PLAN.md 4.1): three blocks, Now, This semester, and Your path.
     const order = ["Do this now", "This semester", "Your path", "Where you're headed", "Semester by semester", "What you have", "What you need"]
       .map((name) => screen.getByRole("heading", { name }));
@@ -291,7 +292,7 @@ describe("results page", () => {
     const sem = screen.getByRole("heading", { name: "This semester" }).closest("section")!;
     fireEvent.click(within(sem).getAllByRole("button")[0]);
     const dialog = screen.getByRole("dialog");
-    expect(within(dialog).getByText(/^(must-do|high priority|worth doing|if you have time)$/)).toBeInTheDocument();
+    expect(within(dialog).getByText(/^(Must-do|Essential must-do|High priority|Worth doing|If you have time)$/)).toBeInTheDocument();
     fireEvent.click(within(dialog).getByRole("button", { name: /Not for me/ }));
     await act(async () => {});
     expect(get().skipped.length).toBe(1);
@@ -383,19 +384,14 @@ describe("results page", () => {
     expect(screen.getByText(/last checked/)).toBeInTheDocument();
   });
 
-  it("explains the degree audit on the Courses tab for a school outside Rutgers (Phase 6.2)", async () => {
-    setup(createSaved({ ...cs, school: "other" }, "2026-11-15"));
-    expect(screen.getAllByRole("tab").map((t) => t.textContent?.replace(/\d+/g, "").trim())).toEqual(["Plan", "Map", "Resources", "Courses"]);
-    fireEvent.click(screen.getByRole("tab", { name: /Courses/ }));
-    await act(async () => {});
-    expect(screen.getByRole("heading", { name: "Check your degree audit" })).toBeTruthy();
-    for (const h of ["Major courses", "General education", "Credits by year"]) expect(screen.getByText(h)).toBeTruthy();
-    expect(screen.queryByText(/On track to graduate/)).toBeNull();
-  });
-
   it("says up front what changes for a school outside Rutgers (Phase 6.3)", () => {
     setup(createSaved({ ...cs, school: "other" }, "2026-11-15"));
     expect(screen.getAllByText(/Your school isn't Rutgers/).length).toBeGreaterThan(0);
+    // There's no Courses tab off Rutgers (owner, 2026-12-10), so the note doesn't send the student to one (engine 0.25.3).
+    for (const n of screen.getAllByText(/Your school isn't Rutgers/)) {
+      expect(n.textContent).not.toMatch(/Courses tab/);
+      expect(n.textContent).toMatch(/For courses, check your school's degree audit\./);
+    }
   });
 });
 
@@ -431,5 +427,39 @@ describe("making the PDF is announced while it works (audit 2026-12-09 jkno-06)"
     const live = [...document.querySelectorAll('[aria-live="polite"]')].map((n) => n.textContent ?? "");
     expect(live.some((t) => /Preparing your PDF/.test(t)), JSON.stringify(live)).toBe(true);
     vi.doUnmock("../pdf/download.ts");
+  });
+});
+
+describe("the owner's results-page edits (2026-12-10)", () => {
+  it("'Do this now' is bold, and 'Review on the Map tab ->' is violet with one unbroken underline", () => {
+    setup();
+    const now = screen.getByRole("heading", { level: 2, name: "Do this now" });
+    expect(now).toHaveClass("font-bold");
+    const review = screen.getByRole("button", { name: /^(Review|Edit it) on the Map tab/ });
+    expect(review).toHaveClass("text-violet");
+    expect(review.children).toHaveLength(1);
+    expect(review.textContent).toMatch(/Map tab ->$/);
+  });
+
+  it("the Map tab has no stream sentence", async () => {
+    setup();
+    fireEvent.click(screen.getByRole("tab", { name: /^Map/ })); await act(async () => {});
+    expect(screen.getByRole("heading", { name: "Your full map" })).toBeInTheDocument();
+    expect(screen.queryByText(/Every goal is a stream/)).toBeNull();
+  });
+
+  it("the Resources tab opens on the two short lines the owner wrote", async () => {
+    setup();
+    fireEvent.click(screen.getByRole("tab", { name: /^Resources/ })); await act(async () => {});
+    expect(screen.getByText("What you can use or apply to this semester: what this semester's steps need, and the programs, scholarships, clubs, and research open to your year, path, and major.")).toBeInTheDocument();
+    expect(screen.getByText("Best for you first: what your steps need now, then your path and major, your Rutgers campus, what is open now, and what pays.")).toBeInTheDocument();
+  });
+
+  it("has a Courses tab only on a Rutgers campus, where the course lists come from", () => {
+    setup();
+    expect(screen.getByRole("tab", { name: /^Courses/ })).toBeInTheDocument();
+    cleanup();
+    setup(createSaved({ ...cs, school: "other" }, "2026-11-15"));
+    expect(screen.getAllByRole("tab").map((t) => t.textContent!.replace(/\d+/g, ""))).toEqual(["Plan", "Map", "Resources"]);
   });
 });

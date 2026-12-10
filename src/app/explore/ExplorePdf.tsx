@@ -32,7 +32,7 @@ export function ExplorePdf({ stage, date, version }: { stage: StageId | null; da
         <Masthead />
         <Text style={s.title}>My direction plan</Text>
         <Text style={[s.fact, { textAlign: "center", marginTop: 3 }]}>
-          {picked ? `${picked.label.toLowerCase()} · ${picked.pace}, ${picked.total}` : "about six weeks, about 2 hours a week"}
+          {picked ? `${picked.label} · ${picked.pace}, ${picked.total}` : "About six weeks, about 2 hours a week"}
         </Text>
 
         {/* Start here, on the sage-green "look here first" fill. */}

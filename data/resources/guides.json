@@ -1323,10 +1323,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200,
-        "finalUrl": "https://writingcenter.unc.edu/tips-and-tools/honors-theses/"
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": [
         "guide"
@@ -1754,9 +1754,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": [
         "guide"
@@ -2034,10 +2035,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "broken",
         "checkedOn": "2026-12-10",
-        "httpStatus": null,
-        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
+        "httpStatus": 404,
+        "note": "Link failed (HTTP 404); needs a new URL."
       },
       "tags": [
         "guide"

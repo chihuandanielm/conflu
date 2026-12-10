@@ -2,12 +2,13 @@
 // @react-pdf/renderer (never a screenshot), in the four colours, Quantico and IBM Plex Mono. Loaded only when a student
 // clicks Download PDF. Page 1 is the confluence map, fitted to the page; then where you stand; then every semester, each
 // goal drawn as a piece of its stream with its steps as boxes to tick with a pen; then the resources, as boxes.
-import { Circle, Document, Font, Line, Link, Page, Path, StyleSheet, Svg, Text, View } from "@react-pdf/renderer";
+import { Circle, Document, Font, G, Line, Link, Page, Path, StyleSheet, Svg, Text, View } from "@react-pdf/renderer";
 import type { Plan, PlanInput, PlanItem } from "../../engine/types.ts";
 import { factLine, mapModel } from "../map/facts.ts";
 import { layoutConfluence, type MapLayout } from "../map/confluence-map.js";
+import { LOGO } from "./logo.ts";
 import { PALETTE } from "../palette.ts";
-import { audience, contactParts, shortUrl } from "../resources/format.ts";
+import { audience, contactParts, kindLabel, shortUrl } from "../resources/format.ts";
 import { byGroup, payLabel, seasonLabel, whereLabel, whyListed, type Tailored } from "../resources/tailor.ts";
 import { brokenApplyNote, brokenLinkNote, lastChecked, statusNote } from "../data/resources.ts";
 import { howTo, type StepProgress } from "../state/steps.ts";
@@ -41,7 +42,7 @@ const C = { ...PALETTE, ink: "#34302C" };
 // US Letter is 612 x 792 pt; 40pt side margins (54px in the prototype).
 const PAGE = { w: 612, h: 792, side: 40, top: 33, bottom: 52 };
 const W = PAGE.w - PAGE.side * 2;
-/** The centered masthead on page 1: the conflu mark, the name, and a drafting rule. Its height in points. */
+/** The centered masthead on page 1: the conflu logo and a drafting rule. Its height in points. */
 const MAST = 124;
 const MAP_FONT = 7.5; // goal names on the map (10px in the prototype)
 /** The core of the PDF (the map, where you stand, this semester and next in full, later semesters in brief, and the
@@ -82,24 +83,24 @@ const s = StyleSheet.create({
 });
 
 /**
- * The masthead (design/DESIGN.md §7.6): centered, calm. The conflu mark (the favicon's confluence drawn out: three
- * parallel streams that join at a green dot and run on to a ring with a small dot beside it), the name in Quantico,
- * and a faint drafting rule with ticks that ends in a dot at each side.
+ * The masthead (design/DESIGN.md §7.6): centered, calm. The conflu logo, the same file the site shows (src/app/brand,
+ * read by ./logo.ts; owner, 2026-12-10: the new logo on both PDFs), then a faint drafting rule with ticks that ends in a
+ * dot at each side.
  */
 export const Masthead = () => {
   const rule = 168, ticks = Array.from({ length: 15 }, (_, i) => 6 + i * 11.14);
+  const [, , vw, vh] = LOGO.viewBox.split(" ").map(Number);
+  const logoW = 132;
   return (
     <View style={{ height: MAST, alignItems: "center" }}>
-      <Svg width={58} height={68} viewBox="0 0 44 52">
-        <Path d="M7 3 C7 15 22 17 22 29" fill="none" stroke={C.blue} strokeWidth={1.5} />
-        <Path d="M22 3 L22 29" fill="none" stroke={C.blue} strokeWidth={1.5} />
-        <Path d="M37 3 C37 15 22 17 22 29" fill="none" stroke={C.blue} strokeWidth={1.5} />
-        <Line x1={22} y1={29} x2={22} y2={42.5} stroke={C.blue} strokeWidth={2.4} />
-        <Circle cx={22} cy={29} r={3.4} fill={C.green} />
-        <Circle cx={22} cy={46} r={3.4} fill={C.sage} stroke={C.blue} strokeWidth={1.5} />
-        <Circle cx={30} cy={46} r={1.3} fill={C.blue} />
+      <Svg width={logoW} height={(logoW * vh) / vw} viewBox={LOGO.viewBox}>
+        {LOGO.shapes.map((sh, i) => {
+          const paint = { fill: sh.fill ?? "none", fillRule: sh.fillRule, stroke: sh.stroke, strokeWidth: sh.strokeWidth,
+            strokeLinecap: sh.strokeLinecap, strokeLinejoin: sh.strokeLinejoin };
+          const shape = sh.kind === "path" ? <Path d={sh.d!} {...paint} /> : <Circle cx={sh.cx!} cy={sh.cy!} r={sh.r!} {...paint} />;
+          return sh.transform ? <G key={i} transform={sh.transform}>{shape}</G> : <G key={i}>{shape}</G>;
+        })}
       </Svg>
-      <Text style={{ fontFamily: "Barlow", fontWeight: 700, fontSize: 25, color: C.blue, marginTop: 6, letterSpacing: 1.2 }}>conflu</Text>
       <Svg width={rule} height={9} viewBox={`0 0 ${rule} 9`} style={{ marginTop: 5 }}>
         <Line x1={4} y1={4.5} x2={rule - 4} y2={4.5} stroke={C.blue} strokeWidth={0.75} />
         {ticks.map((x, i) => <Line key={x} x1={x} y1={i % 7 === 0 ? 1.5 : 3} x2={x} y2={4.5} stroke={C.sand} strokeWidth={0.75} />)}
@@ -152,16 +153,16 @@ function PdfMap({ L, k }: { L: MapLayout; k: number }) {
       </Svg>
       {L.terms.map((t) => (
         <Text key={t.code} style={[s.fact, { position: "absolute", fontSize: mf * k, left: (L.sides === 2 ? 0 : L.rightEdge - fs * 0.4) * k, top: topOf(t.y + fs * 1.75, mf) }]}>
-          {t.label.toLowerCase()}{t.more ? `  (+${t.more} more in the list)` : ""}
+          {t.label}{t.more ? `  (+${t.more} more in the list)` : ""}
         </Text>
       ))}
-      <Text style={[s.fact, { position: "absolute", fontSize: mf * k, left: L.source.textX * k, top: topOf(L.source.textY + mf * 0.35, mf) }]}>{L.source.label.toLowerCase()}</Text>
+      <Text style={[s.fact, { position: "absolute", fontSize: mf * k, left: L.source.textX * k, top: topOf(L.source.textY + mf * 0.35, mf) }]}>{L.source.label}</Text>
       {L.labels.map((l) => (
         <View key={l.id} style={{ position: "absolute", top: l.y * k, left: (l.align === "right" ? l.x - l.w : l.x) * k, width: l.w * k }}>
           {l.lines.map((ln, i) => (
             <Text key={i} style={{ fontSize: fs * k, lineHeight: L.lineHeight / fs, textAlign: l.align }}>{ln}</Text>
           ))}
-          <Text style={[s.fact, { fontSize: mf * k, lineHeight: 1.5, textAlign: l.align }]}>{l.done ? "done" : l.meta}</Text>
+          <Text style={[s.fact, { fontSize: mf * k, lineHeight: 1.5, textAlign: l.align }]}>{l.done ? "Done" : l.meta}</Text>
         </View>
       ))}
       {L.mouth.lines.map((ln, i) => (
@@ -246,7 +247,7 @@ function ResourceBox({ t, why = null }: { t: Tailored; why?: string | null }) {
       ))}
       {brokenLinkNote(r) && <Text style={[s.notice, { fontSize: 8.5 }]}>{brokenLinkNote(r)}</Text>}
       {brokenApplyNote(r) && <Text style={[s.notice, { fontSize: 8.5 }]}>{brokenApplyNote(r)}</Text>}
-      <Text style={s.fact}>{whereLabel(r).toLowerCase()}  {r.type.replace(/[_-]+/g, " ")}</Text>
+      <Text style={s.fact}>{whereLabel(r)}  {kindLabel(r.type)}</Text>
       {r.summary && <Text style={s.small}>{r.summary}</Text>}
       <Text style={s.small}>{audience(r)}</Text>
       {facts && <Text style={s.fact}>{facts}</Text>}
@@ -347,7 +348,7 @@ export function RoadmapPdf({ plan, input, summary, resources, date, done = [], p
           <View key={t.code}>
             <View style={s.term} minPresenceAhead={110}>
               <Text style={s.h2}>{i ? t.label : "This semester"}</Text>
-              <Text style={s.fact}>{i ? `${t.items.length} ${t.items.length === 1 ? "goal" : "goals"}` : `${t.label.toLowerCase()}  sized to your ${summary.hours} free hours a week`}</Text>
+              <Text style={s.fact}>{i ? `${t.items.length} ${t.items.length === 1 ? "goal" : "goals"}` : `${t.label}  sized to your ${summary.hours} free hours a week`}</Text>
             </View>
             {t.items.length === 0 && <Text style={[s.small, { marginTop: 4 }]}>{t.capacityHours === 0 ? "A break: no plan this term." : "Nothing scheduled."}</Text>}
             {mine(t).map((it) => {
@@ -376,7 +377,7 @@ export function RoadmapPdf({ plan, input, summary, resources, date, done = [], p
             </View>
             {plan.terms.slice(FULL_TERMS).map((t) => (
               <View key={t.code} style={{ marginTop: 7 }} wrap={false}>
-                <Text style={[s.fact, { marginBottom: 2 }]}>{t.label.toLowerCase()}  {t.items.length ? `${t.items.length} ${t.items.length === 1 ? "goal" : "goals"}` : t.capacityHours === 0 ? "a break" : "open"}</Text>
+                <Text style={[s.fact, { marginBottom: 2 }]}>{t.label}  {t.items.length ? `${t.items.length} ${t.items.length === 1 ? "goal" : "goals"}` : t.capacityHours === 0 ? "a break" : "open"}</Text>
                 <View style={{ flexDirection: "row", flexWrap: "wrap", columnGap: 16 }}>
                   {inWorkOrder(t.items, plan.edges).map((it) => {
                     const again = told.has(it.goalId);

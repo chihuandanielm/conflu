@@ -50,3 +50,18 @@ export function contactParts(r: Resource): { label: string; value: string; href?
   if (c.how) out.push({ label: "How", value: c.how });
   return out;
 }
+
+/** A resource's kind as words, first letter capital ("summer_program" → "Summer program"), for the facts line. */
+export const kindLabel = (type: string) => { const w = type.replace(/[_-]+/g, " "); return w.charAt(0).toUpperCase() + w.slice(1); };
+
+/**
+ * A name as it reads mid-sentence: the first letter drops to lowercase only when the first word is an ordinary word,
+ * so "Software engineering" → "software engineering", while "UX and product design", "AI and machine learning", "IT
+ * infrastructure" and names like "Rutgers" keep their capitals (owner, 2026-12-10: proper names stay capitalized).
+ */
+export function midSentence(name: string): string {
+  const first = name.split(/[\s,(]/)[0];
+  if (/[A-Z].*[A-Z&]/.test(first) || PROPER.has(first)) return name;
+  return name.charAt(0).toLowerCase() + name.slice(1);
+}
+const PROPER = new Set(["Rutgers", "New", "NJ", "Google", "Microsoft"]);

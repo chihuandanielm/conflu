@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.25.2";
+export const ENGINE_VERSION = "0.25.3";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -709,7 +709,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   if (programOnly.length) warnings.push(`${track.name} usually includes ${programOnly.map((x) => `"${x}"`).join(" and ")}, which ${programOnly.length > 1 ? "are" : "is"} only open to students in that degree program. An advisor can tell you whether a change of major makes sense.`);
   if (input.enrollment === "part-time") warnings.push("You're part-time, so this plan spaces goals at a full-time pace for your year. If you'll graduate later, plan by credits with an advisor, and check whether internships or scholarships you want require full-time enrollment.");
   // Engine 0.15.0: what changes for a student at another school, said once, up front.
-  if (input.school === "other") warnings.push("Your school isn't Rutgers, so this plan links national programs and how-to guides instead of campus offices. Where a step needs your own school, it says what to look for there. For courses, the Courses tab explains how to read your degree audit.");
+  if (input.school === "other") warnings.push("Your school isn't Rutgers, so this plan links national programs and how-to guides instead of campus offices. Where a step needs your own school, it says what to look for there. For courses, check your school's degree audit.");
   if (offPath) {
     const mine = track.bridge!.majors?.[input.majorId];
     const KEEP = /^(Python|Spanish-language|RN|DPD|GIS|SQL|PA|HAZWOPER|ML)\b/;

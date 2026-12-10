@@ -1,8 +1,7 @@
 import { brokenApplyNote, brokenLinkNote, lastChecked, needsEligibilityCheck, statusNote, workNote } from "../data/resources.ts";
-import { audience, contactParts, shortUrl } from "./format.ts";
+import { audience, contactParts, kindLabel, shortUrl } from "./format.ts";
 import { payLabel, seasonLabel, whereLabel, type Tailored } from "./tailor.ts";
 
-const kindLabel = (type: string) => type.replace(/[_-]+/g, " ");
 /** A "how to reach them" line that only repeats the Visit site button says nothing; leave it out. */
 const FILLER = /^use the contact or apply page on the home site\.?$/i;
 
@@ -35,7 +34,7 @@ export function ResourceCard({ t, identity, inDrawer = false, why = null }: { t:
         {t.forYou && <span className="ml-2 text-small">For students like you</span>}
       </h3>
       {/* 2. Where it is from, and the kind of thing. */}
-      <p className="fact">{[whereLabel(r).toLowerCase(), kindLabel(r.type), ...facts.map((f) => String(f).toLowerCase())].join(" · ")}</p>
+      <p className="fact">{[whereLabel(r), kindLabel(r.type), ...facts.map((f) => String(f))].join(" · ")}</p>
       {/* 3. What it is, in full. */}
       {r.summary && <p>{r.summary}</p>}
       {/* 4. What to do, right under what it is (Phase 2.5): the one action, on a sand panel. */}

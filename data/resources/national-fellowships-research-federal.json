@@ -541,15 +541,16 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200,
+        "httpStatus": 403,
         "eligibility": {
           "source": "https://www.training.nih.gov/research-training/pb/sip/",
           "checkedOn": "2026-12-10",
           "quote": "To apply for the NIH SIP and SIP subprograms in Summer 2027, you must be a U.S. citizen or permanent resident.",
           "via": "read on the official page by the site owner (quoted)"
-        }
+        },
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },

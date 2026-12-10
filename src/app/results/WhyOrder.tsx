@@ -1,3 +1,4 @@
+import { midSentence } from "../resources/format.ts";
 import { useId, useState } from "react";
 import { tracks } from "../data/dataset.ts";
 
@@ -18,7 +19,7 @@ export function WhyOrder({ trackId }: { trackId?: string }) {
         Why this order
       </button>
       <div id={panel} hidden={!open} className="mt-2 max-w-[44em]">
-        <p>Each semester lists the most important goals first, ranked by what {track.name.toLowerCase()} recruiters look for.</p>
+        <p>Each semester lists the most important goals first, ranked by what {midSentence(track.name)} recruiters look for.</p>
         <p className="mt-1.5">{track.recruiterFocus}</p>
         {track.recruiterSources?.length ? (
           <p className="mt-1.5 text-small">Sources:{" "}

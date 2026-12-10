@@ -301,8 +301,7 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200,
-        "finalUrl": "https://students-residents.aamc.org/fee-assistance-program/fee-assistance-program"
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -956,10 +955,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200,
-        "finalUrl": "https://www.sophe.org/membership/join-sophe/student-membership-health-education/"
+        "httpStatus": null,
+        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
       },
       "tags": []
     },
@@ -1732,10 +1731,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 405,
-        "note": "Site refused the automated check (HTTP 405); open it by hand."
+        "httpStatus": 202
       },
       "tags": []
     },

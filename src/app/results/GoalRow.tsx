@@ -7,7 +7,7 @@ export function PriorityTag({ it }: { it: Pick<PlanItem, "importance" | "gate"> 
   const must = it.importance === "must" || it.gate;
   return (
     <span className={`fact px-1.5 leading-[1.5] ${must ? "bg-blue text-sage" : "border-[1.5px] border-blue text-blue"}`}>
-      {must ? "must-do" : IMPORTANCE[it.importance].label.toLowerCase()}
+      {must ? "Must-do" : IMPORTANCE[it.importance].label}
     </span>
   );
 }
@@ -32,9 +32,9 @@ export function GoalRow({ it, onOpen, next, small = false, done = false, ruled =
       <span className={`title text-blue underline-offset-4 group-hover:underline ${small ? "text-[1.125rem] leading-[1.2]" : "text-[1.3125rem] leading-[1.2]"}`}>{it.title}</span>
       <span aria-hidden="true" className="col-start-3 row-start-1 font-mono text-blue">-&gt;</span>
       <span className="col-start-2 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-        {done ? <span className="fact">done</span> : <>{!small && <PriorityTag it={it} />}<span className="fact">{small && it.gate ? `must-do · ${fact}` : fact}</span>
+        {done ? <span className="fact">Done</span> : <>{!small && <PriorityTag it={it} />}<span className="fact">{small && it.gate ? `must-do · ${fact}` : fact}</span>
           {/* Engine 0.14.0: a goal the student has partly done says so. */}
-          {it.started ? <span className="fact">started, about {Math.round(it.started * 100)}% done</span> : null}</>}
+          {it.started ? <span className="fact">Started, about {Math.round(it.started * 100)}% done</span> : null}</>}
       </span>
       {next && <span className="col-start-2 text-small">{next}</span>}
     </button>

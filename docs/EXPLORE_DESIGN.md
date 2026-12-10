@@ -27,11 +27,12 @@ outside link is a resource from `data/`, like the rest of the site.
 ## The page, top to bottom
 
 1. **Masthead** as on the landing, with "Back to the start".
-2. **Hero.** Kicker "for students still deciding". H1: "Not sure yet? Find a *direction.*" (the sage-green band). One
-   line: a direction is where you look next, and you can change it; about six weeks, a couple of hours a week. Jump
-   links to the plan, the quizzes, the workday and the PDF.
+2. **Hero.** No kicker (removed 2026-12-10). H1: "Not sure yet? Find a *direction.*" ("direction." in verdigris text, no
+   band, owner 2026-12-10). One line: "It's not simple to decide what career pathway suits you most, but this guide
+   serves to pinpoint what direction best fits you based on online tests, reflection, and guided research." Jump
+   links to the plan, the quizzes, the workday and the PDF. "Back to the start" is one underlined run, arrow included.
 3. **Where are you now?** Three picks (violet when picked), optional: In high school / Year 1 or 2 of college /
-   Later in college, or changing course. A pick shows **Start here** (one first move, the weekly pace, the total) and
+   Later in college, or changing course. No "Optional..." line under the heading (removed 2026-12-10). A pick shows **Start here** (one first move, with the site it names linked straight to it; no pace or total in the box since 2026-12-10) and
    filters the links below. Nothing is saved: the pick lives in the page only.
 4. **Six steps to a direction**, numbered rings on a line (the map language of the site), each with a time, what to
    do (worded per stage), its links (sites from `explore.json`, resources from `data/resources`), and a "Done when"
@@ -44,7 +45,7 @@ outside link is a resource from `data/`, like the rest of the site.
    5. Try a small piece of it: volunteering, a club, a day shadowing, a paid micro-internship (with the CPT/OPT rule);
       CyberStart America for high school.
    6. Pick a direction for now, then build the plan (high school: look for colleges and majors that lead there).
-5. **Three career quizzes** (CareerExplorer, the O*NET Interest Profiler, the BigFuture Career Quiz) as cards:
+5. **Career Quizzes** (CareerExplorer, the O*NET Interest Profiler, the BigFuture Career Quiz) as cards:
    what it focuses on, what you get, the time, cost and account labels, and "Take the quiz".
 6. **See the workday**: five cards (Forage, CareerOneStop videos, the Occupational Outlook Handbook, Career Girls,
    Parker Dewey), then **More places to see the work**, a list whose rows open (height and fade) to show each one's

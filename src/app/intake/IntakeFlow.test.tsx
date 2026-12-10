@@ -17,17 +17,17 @@ describe("IntakeFlow", () => {
 
   it("starts on the landing, and Build my plan fades it out, then records that the student is in college", async () => {
     render(<IntakeFlow onBuild={() => {}} />);
-    expect(screen.getByRole("heading", { level: 1, name: "You know your goal, see how to get there." })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1, name: "Map your plan around your career goal." })).toBeInTheDocument();
     // How it works (the story, tested in landing/story), then the numbers behind the site.
     expect(screen.getByRole("heading", { level: 2, name: "How it works" })).toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "The whole path, as a map" })).toBeNull();
-    expect(screen.getByText("checked resources")).toBeInTheDocument();
-    // The button in the hero and in the closing panel; none in the nav, none at the end of the story.
-    expect(within(screen.getByRole("navigation")).queryByRole("button")).toBeNull();
+    expect(within(screen.getByRole("region", { name: "The numbers behind it" })).getByText("Resources")).toBeInTheDocument();
+    // The button in the hero and in the closing panel; the nav has only "The site's purpose", none at the end of the story.
+    expect(within(screen.getByRole("navigation")).getAllByRole("button").map((b) => b.textContent)).toEqual(["The site's purpose"]);
     expect(screen.getAllByRole("button", { name: /^Build my plan/ })).toHaveLength(2);
     fireEvent.click(screen.getAllByRole("button", { name: /^Build my plan/ })[0]); await act(async () => {});
     // The words fade, then the questions fade in.
-    expect(heading()).toBe("You know your goal, see how to get there.");
+    expect(heading()).toBe("Map your plan around your career goal.");
     await leaveLanding();
     expect(heading()).toBe("What do you study?");
     expect(saved().status).toBe("college-student");
@@ -80,11 +80,17 @@ describe("IntakeFlow", () => {
     expect(saved().trackId).toBe("veterinary-medicine");
   });
 
-  it("asks the time frame right after the goal; number keys still pick on one-question screens", async () => {
+  it("asks the time frame right after the goal; number keys pick nothing anywhere (owner, 2026-12-10)", async () => {
     render(<IntakeFlow onBuild={() => {}} startAt="track" initialAnswers={nb} />);
     fireEvent.click(screen.getByRole("radio", { name: /Software engineering/ })); advance(); await act(async () => {});
     expect(heading()).toBe("How soon do you want to get there?");
+    expect(document.querySelectorAll("kbd")).toHaveLength(0);
+    expect(screen.queryByText(/Number keys/)).not.toBeInTheDocument();
+    expect(screen.getByText("Enter continues, Escape goes back.")).toBeInTheDocument();
     fireEvent.keyDown(window, { key: "4" }); advance(); await act(async () => {});
+    expect(saved().horizon).toBeUndefined();
+    expect(heading()).toBe("How soon do you want to get there?");
+    fireEvent.click(screen.getByRole("radio", { name: /By graduation/ })); advance(); await act(async () => {});
     expect(saved().horizon).toBe("graduation");
     expect(heading()).toBe("Where are you in school?");
   });
@@ -178,7 +184,7 @@ describe("IntakeFlow", () => {
     render(<IntakeFlow onBuild={() => {}} startAt="skills" initialAnswers={full} />);
     expect(screen.getByRole("heading", { level: 2, name: "Which skills are you comfortable with?" })).toBeInTheDocument();
     expect(screen.getByRole("heading", { level: 2, name: /Do you have any of these certifications\?/ })).toBeInTheDocument();
-    expect(screen.getByText("optional")).toBeInTheDocument();
+    expect(screen.getByText("Optional")).toBeInTheDocument();
   });
 
   // M04: the skills step shows the skills the student's end goal and major call for first (O*NET 31.0, see
@@ -266,7 +272,7 @@ describe("IntakeFlow", () => {
     expect(heading()).toBe("What do you study?");
     await pop();
     await leaveLanding();
-    expect(screen.getByRole("heading", { level: 1, name: "You know your goal, see how to get there." })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1, name: "Map your plan around your career goal." })).toBeInTheDocument();
     // On the landing there is no entry left to hold: the next Back leaves, as it should from a site's first page.
     expect(history.state).toBeNull();
   });

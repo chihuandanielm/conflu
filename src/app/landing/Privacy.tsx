@@ -1,8 +1,12 @@
+import { ENGINE_VERSION } from "../../engine/engine.ts";
+import { dataVersion } from "../data/dataset.ts";
+import { FeedbackForm } from "../feedback/FeedbackForm.tsx";
+
 /**
  * Privacy and data (the landing's last section), in the shape of the owner's portfolio: a folded note with the short
  * claims first, then a plain account. Every claim is checked against the code: storage keys in src/app/state/ and
  * src/app/feedback/, the CSP and referrer policy in vite.config.ts and index.html, self-hosted fonts in styles.css, and
- * Formspree only behind the feedback form (CLAUDE.md). Keep it true when any of those change.
+ * Formspree only behind the feedback form (CLAUDE.md), which also sits at the end of this note. Keep it true when any of those change.
  */
 export function Privacy() {
   const claims = ["No cookies from this site", "No tracking or analytics", "No accounts", "Your plan is built on your device"];
@@ -22,7 +26,7 @@ export function Privacy() {
           <ul aria-label="Security summary" className="fact flex flex-wrap justify-center gap-x-5 gap-y-1">
             {sub.map((c) => <li key={c}>{c}</li>)}
           </ul>
-          <p className="kicker mt-2">on your device</p>
+          <p className="kicker mt-2">On your device</p>
           <dl className="grid gap-x-5 gap-y-2 min-[600px]:grid-cols-[9em_1fr]">
             <dt className="label">Your plan</dt>
             <dd>Built in your browser. Your answers, plan, ticked steps and ticked courses are saved in this browser's local storage. They aren't sent to any server.</dd>
@@ -35,14 +39,14 @@ export function Privacy() {
             <dt className="label">PDF</dt>
             <dd>Made in your browser. It marks programs matched to your optional “About you” answers, and marks none if you skip those questions.</dd>
           </dl>
-          <p className="kicker mt-2">outside services</p>
+          <p className="kicker mt-2">Outside services</p>
           <dl className="grid gap-x-5 gap-y-2 min-[600px]:grid-cols-[9em_1fr]">
             <dt className="label">GitHub Pages</dt>
             <dd>Hosts the site. Gets standard request data, including your IP address. GitHub's privacy statement applies.</dd>
             <dt className="label">Formspree</dt>
             <dd>Only used if you send feedback. Gets your email, your message and your IP address.</dd>
           </dl>
-          <p className="kicker mt-2">security</p>
+          <p className="kicker mt-2">Security</p>
           <dl className="grid gap-x-5 gap-y-2 min-[600px]:grid-cols-[9em_1fr]">
             <dt className="label">Code</dt>
             <dd>Only code from this site runs on the page.</dd>
@@ -51,7 +55,7 @@ export function Privacy() {
             <dt className="label">Fonts</dt>
             <dd>Hosted on this site.</dd>
           </dl>
-          <p>Questions or problems: use the feedback form at the bottom of your plan.</p>
+          <FeedbackForm prompt="Questions or problems?" className="mt-2 border-t-[1.5px] border-blue pt-2" dataVersion={dataVersion} engineVersion={ENGINE_VERSION} />
         </div>
       </details>
     </footer>

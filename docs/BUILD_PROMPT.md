@@ -85,7 +85,7 @@ A thin progress bar sits at the top, with a step count ("4 of 12"). No sidebar a
 
 **Interaction rules**
 - Single-choice answers advance automatically after a short beat (about 250ms), showing the selection first. Multi-select and optional questions use Continue.
-- Keyboard: Enter continues, number keys pick options, Escape goes back, Tab order is logical.
+- Keyboard: Enter continues, Escape goes back, Tab order is logical. (Number keys picked options until the owner removed them on 2026-12-10.)
 - Optional questions show "Skip" and a one-line note on why the question is asked.
 - Answers save to `localStorage` on every step, so a refresh resumes where the student left off.
 - Announce each new question with `aria-live` so screen readers follow along.

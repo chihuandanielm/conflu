@@ -31,7 +31,7 @@ export function StatusStrip({ term, doneCount, weeklyHours, onHours }: {
   const cells = Math.max(weeklyHours, used);
   return (
     <div data-testid="standing" className="flex flex-col gap-1.5 min-[900px]:gap-2">
-      <p className="fact max-[899px]:hidden">this semester</p>
+      <p className="fact max-[899px]:hidden">This semester</p>
       <p className="font-display text-[1.5rem] leading-none font-bold min-[900px]:text-[clamp(1.75rem,1.4rem+1.2vw,2.25rem)]">{term.label}</p>
       <p>{termBudget(term, weeklyHours)} <span className="whitespace-nowrap">{standingNumbers(term, doneCount)}.</span></p>
       {/* The meter: one cell per free hour a week. The blue line colour is "look here first": what this semester takes. */}
@@ -40,7 +40,7 @@ export function StatusStrip({ term, doneCount, weeklyHours, onHours }: {
           <span key={i} className={`h-3.5 border-[1.5px] ${i < used ? (i < weeklyHours ? "border-ochre bg-ochre" : "border-ochre") : "border-blue"}`} />
         ))}
       </div>
-      <p className="fact max-[899px]:hidden">hours a week used</p>
+      <p className="fact max-[899px]:hidden">Hours a week used</p>
       <p className="text-small min-[900px]:mt-2">
         <label htmlFor={id}>Free hours a week:</label>{" "}
         <select id={id} value={weeklyHours} onChange={(e) => onHours(Number(e.target.value))}

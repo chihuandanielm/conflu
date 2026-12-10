@@ -48,7 +48,7 @@ export function ConfluenceMap({ model, done, fontSize, label, termOf, onOpen }: 
           <g key={t.code}>
             <line x1={0} x2={r1(L.width)} y1={r1(t.y + fs * 0.4)} y2={r1(t.y + fs * 0.4)} stroke={P.sand} strokeWidth={1.5} strokeDasharray="1.5 5" strokeLinecap="round" />
             <text x={r1(L.sides === 2 ? 0 : L.width)} textAnchor={L.sides === 2 ? "start" : "end"} y={r1(t.y + fs * 1.75)} fontFamily={MONO} fontSize={r1(L.metaSize)} fill={P.blue} letterSpacing="0.04em">
-              {t.label.toLowerCase()}{t.more ? `  (+${t.more} more in the list)` : ""}
+              {t.label}{t.more ? `  (+${t.more} more in the list)` : ""}
             </text>
           </g>
         ))}
@@ -64,7 +64,7 @@ export function ConfluenceMap({ model, done, fontSize, label, termOf, onOpen }: 
         <circle cx={r1(L.source.x)} cy={r1(L.source.y)} r={r1(L.source.r * 1.9)} fill={P.sage} stroke={P.blue} strokeWidth={1.5} />
         <circle cx={r1(L.source.x)} cy={r1(L.source.y)} r={r1(L.source.r * 0.8)} fill={P.green} />
         <text x={r1(L.source.textX)} y={r1(L.source.textY + L.metaSize * 0.35)} fontFamily={MONO} fontSize={r1(L.metaSize)} fill={P.blue} letterSpacing="0.04em">
-          {L.source.label.toLowerCase()}
+          {L.source.label}
         </text>
         {/* The mouth: the streams end on a bar; one line carries on to the outcome. */}
         <line x1={r1(L.mouth.x0 - 4)} x2={r1(L.mouth.x1 + 4)} y1={r1(L.mouth.y)} y2={r1(L.mouth.y)} stroke={P.blue} strokeWidth={2.4} strokeLinecap="square" />
@@ -88,7 +88,7 @@ export function ConfluenceMap({ model, done, fontSize, label, termOf, onOpen }: 
                   <>
                     <span className="line-clamp-2 underline-offset-4 group-hover:underline">{l.title}</span>
                     {term && <span className="sr-only">, {term}</span>}
-                    <span className="block font-mono" style={{ fontSize: L.metaSize, lineHeight: `${L.metaSize * 1.5}px` }}>{l.done ? "done" : l.meta}</span>
+                    <span className="block font-mono" style={{ fontSize: L.metaSize, lineHeight: `${L.metaSize * 1.5}px` }}>{l.done ? "Done" : l.meta}</span>
                   </>
                 );
                 return onOpen

@@ -36,9 +36,9 @@ The token names are kept from the first palette so class names stay stable. On 2
 | `--ink` | `#34302C` | Words: warm charcoal. Every sentence, label and fact. | the text |
 | `--blue` | `#34302C` | Structure, in the same charcoal: headings, rules, borders, buttons, tabs, filters. | lines |
 | `--violet` | `#545684` | **Yours, or a way out.** The answers you picked (radios, checklist picks, "Already done?" picks), links, the focus ring. | a few marks |
-| `--sand` | `#B5CBB6` | **Look here first** (a sage-green fill, ink on it). The headline's "get there." band, the "Do this now" title bar, a missing answer's panel, the sample plan's note, the closing panel on the landing. | a little |
+| `--sand` | `#B5CBB6` | **Look here first** (a sage-green fill, ink on it). The "Do this now" title bar, a missing answer's panel, the sample plan's note, the closing panel on the landing. | a little |
 | `--ochre` | `#6882B2` | The line for "look here first", in blue: the bar beside a missing answer or a notice, and the hours meter. Never words. | almost none |
-| `--green` | `#356B61` | **Done** (verdigris). Ticks, the drawer's progress bar, done dots, the on-track label (paper text on it). | almost none |
+| `--green` | `#356B61` | **Done** (verdigris). Ticks, the drawer's progress bar, done dots, the on-track label (paper text on it). One exception, set by the owner on 2026-12-10: the key words of the landing's headline ("career goal.") and the Explore page's ("direction.") are verdigris text (5.4:1 on paper), in place of the sage-green band they used to sit on. | almost none |
 | `--umber` | `#2B2420` | The dark ground inside the landing's window, behind the ASCII painting. | one window |
 
 Rules that follow from the jobs:
@@ -89,12 +89,12 @@ Sentence case everywhere. No all-caps labels, no letter-spaced eyebrows, no deco
 
 The landing page explains the site in plain sentences a student would say to a friend. The pattern to keep when the wording changes:
 
-1. The logo, and "a career plan, one semester at a time" small, in mono.
+1. The logo, and the "The site's purpose" button, which opens a pop-up on the page (not a new site) with the site's purpose.
 2. A short kicker saying who it is for: "for college students".
-3. The headline: "You know your goal, see how to get there." The last words sit on the "look here first" band.
+3. The headline: "Map your plan around your career goal." The last words are verdigris (owner, 2026-12-10), not on a band.
 4. One sentence on what you tell it and what it gives back: "Know where you stand, then tell Conflu your end goal, and you'll get a structured plan with clear resources."
 5. The button.
-6. Lower down, after the story: the numbers behind it and "No sign-up or account needed", then privacy in plain sentences. The phrase "a general trajectory, not a blueprint" stays in the PDF's footer.
+6. Lower down, after the story: the numbers behind it ("1103 Resources", "74 Majors", "64 Career Paths") and "No sign-up or account needed - Your data is saved locally", then privacy in plain sentences. The phrase "a general trajectory, not a blueprint" stays in the PDF's footer.
 
 Not used anywhere: bullets drawn with symbols, taglines, three-word slogans in a row, icons beside every sentence, words like "journey", "unlock", "seamless", "empower", exclamation marks. Buttons say what they do ("Start", "Continue", "Build my plan", "Open this goal", "Mark as done").
 
@@ -127,19 +127,19 @@ The fact line under any goal is always in this order: kind, hours, `must-do` if 
 
 Direction A, "Field guide" (2026-11-24, docs/DESIGN_RESEARCH.md): a catalogue page on bone paper.
 
-- **Masthead:** the script logo on the left (`src/app/brand/conflu-logo.svg`: "Conflu" in charcoal, its swash ending in a line of dots and a ring in verdigris, the goal; a thin charcoal stream runs from the C's tail under the word and up to the swash, and a violet fish, the student, swims it with its mouth on the line, the word resting just above it), "a career plan, one semester at a time" in mono in the middle (from 900px), a 1.5px rule under it. No buttons in it.
-- **Hero:** words on the left, the painting on the right (from 900px; on a phone the words come first and the window sits under them). A drafting kicker ("for college students" after a short rule); the headline "You know your goal, see how to **get there.**" in bold Barlow, the last words on the ochre "look here first" band with charcoal text; "Know where you stand, then tell Conflu your end goal, and you'll get a structured plan with clear resources."; then the square **Build my plan** button (solid charcoal). A returning visitor sees "See my map" when their plan is built and its map finalized (it opens the plan on the Map tab), "Continue your plan" when the plan is built but still a draft, or "Continue where you left off" mid-questions; and "Start over" as a text button. The closing panel's button says the same.
-- **The painting** sits in a retro window (a striped charcoal-hairline title bar with two small squares, no label), on the umber ground, with two crop corners outside it, a ruler under it, and the caption "A confluence of streams will carry you toward your goal". The sky hatching is gone: the sky is the window's umber, and only the sun's glow is drawn.
+- **Masthead:** the script logo on the left (`src/app/brand/conflu-logo.svg`: "Conflu" in charcoal, its swash ending in a line of dots and a ring in verdigris, the goal; a thin charcoal stream runs from the C's tail under the word and up to the swash, and a violet fish, the student, swims it with its mouth on the line, the word resting just above it), the "The site's purpose" text button on the right (a native pop-up dialog with the owner's purpose text; Escape or Close shuts it), a 1.5px rule under it.
+- **Hero:** words on the left, the painting on the right (from 900px; on a phone the words come first and the window sits under them). A drafting kicker ("For college students" after a short rule); the headline "Map your plan around your **career goal.**" in bold Barlow, the last words in verdigris; "Know where you stand, then tell Conflu your end goal, and you'll get a structured plan with clear resources."; then the square **Build my plan** button (solid charcoal). A returning visitor sees "See my map" when their plan is built and its map finalized (it opens the plan on the Map tab), "Continue your plan" when the plan is built but still a draft, or "Continue where you left off" mid-questions; and "Start over" as a text button. The closing panel's button says the same.
+- **The painting** sits in a retro window (a striped charcoal-hairline title bar with two small squares, no label), on the umber ground, with two crop corners outside it, a ruler under it, and the caption "A confluence of streams will flow towards your goal.". The sky hatching is gone: the sky is the window's umber, and only the sun's glow is drawn.
 - **The paint-in (first visit in a browser session):** back to front over about 2.6 s; the sun blooms, the peaks resolve with each cell flickering through random glyphs for 0.18 s, the tree line, meadow and pines fill in, and the river is traced last. Afterwards only the water shimmers (30 fps). Reduced motion: the finished painting, still.
 - **The painting's colours** are seven warm tones in `scene.ts` (umber, warm grey, slate violet, grey-violet, dusty rose, ochre, bone). They are the one exception to the colour tokens and only ever appear in the painting. Its glyphs are 6px: an image made of characters, not text to read.
 - **How it works** (docs/STORY_DESIGN.md) is the landing's hook: one sample student (`src/app/state/sample.ts`) from the first question to a finished plan. A charcoal spine runs down the left and grows as you scroll; a dot pops at each step; it ends in the logo's verdigris ring.
-  - Four short steps, each a caption ("step N", a bold title, one sentence) beside a frozen screen in a window: **Tell it where you are** (three questions at an even pace: a campus, a career goal, then 5 hours, each answer fading to violet, each question dissolving into the next in place), **Get what to do now** (this semester's panel, its hours meter popping in cell by cell, then "Do this now" opening down from its bar), **See the whole path** (the must-do goals' map drawing itself, stream by stream, down to the career goal; never cropped), **Do it, one step at a time** (a goal's steps ticked off in verdigris, each tick popping and the line striking through).
+  - Four short steps, each a caption ("Step N", a bold title, a sentence) beside a frozen screen in a window: **Tell it where you are**, with "A 3 minute intake, measuring where you're at in your journey, and how much time you have to dedicate towards your end goal." (three questions at an even pace: a campus, a career goal, then 5 hours, each answer fading to violet, each question dissolving into the next in place), **Get what to do now** (this semester's panel, its hours meter popping in cell by cell, then "Do this now" opening down from its bar), **See your whole path.** (the must-do goals' map drawing itself, stream by stream, down to the career goal; never cropped), **Mark your steps complete as you go.** (no sentence; a goal's steps ticked off in verdigris, each tick popping and the line striking through).
   - Nothing is pinned. Each step plays once, on a clock of 3–8 s (70% speed), when its window is well in view, then settles; scrolling back up leaves it finished. The window glides in first with its caption, then the screen's pieces follow, overlapping. The four steps take about 3 screens on a laptop.
   - Nothing is cut off: windows are as tall as their screens, except the question screens and the finished plan, which fade out at the bottom.
   - Each step teaches one colour's job. When its action is done, drafting corners snap in around it and the window's title bar shows a swatch and a mono label: "your pick", "look here first", "your goal", "done". No tints, no dimming.
-  - The end, **Your plan, start to finish**: the sample's whole results page rises in once, frozen. No button of its own: the closing panel, just after, has it.
+  - The end, **Your plan**: the sample's whole results page rises in once, frozen. No button of its own: the closing panel, just after, has it.
   - Every screen is the app's own component with the sample's real plan, `inert` and `aria-hidden`; each caption has a screen-reader line saying what it shows. "Skip to the finished plan" jumps to the end.
-- **Then:** three numbers from the data and a fourth cell, "No sign-up or account needed"; a sage-green closing panel, "Visualize your goal", with the button; the logo (up to 490 px, centred), and **Privacy and data**, centred (a closed `details`): what the site keeps and where, the outside services (GitHub Pages, Formspree), the security settings. No link out.
+- **Then:** the numbers, stacked in one column (owner, 2026-12-10): each row a bold number and a plain word, with a rule between rows: resources, majors (each counted once, not per campus) and career paths, all counted from the data, then "**No sign-up or account needed** - Your data is saved locally". Then "No goal yet?" with its six-step sentence, "A guide for high school and college students." and the Find a direction button; a sage-green closing panel, "Visualize your goal", with the button; the logo (up to 490 px, centred), and **Privacy and data**, centred (a closed `details`): what the site keeps and where, the outside services (GitHub Pages, Formspree), the security settings, and last "Questions or problems? Send feedback", the same feedback form as at the foot of a plan.
 - **Leaving:** every button runs the same exit. The words fade (0.35 s), the page jumps to the top while nothing shows, then the next screen fades in.
 
 ### 7.2 Questions
@@ -156,8 +156,8 @@ Every question uses one shell. Changing, adding or removing questions never touc
   5. Back (outline, left) ... Skip (text button, when optional) and Continue (solid, right)
   6. the keyboard hint in mono, hidden under 600px
 - **Controls, all the same language:**
-  - *One choice:* ruled rows, 54px tall, a mono key number in a small square, the label, an optional second line. Hover underlines the label. Selected is solid blue.
-  - *Many choices (experience, skills, identity):* the same ruled rows with an open square instead of a key number; selected rows are solid blue with a tick in the square. Groups get a `--text-lead` heading and a shore rule between them. Search is a ruled input (bottom line only).
+  - *One choice:* ruled rows, 54px tall, the label (no key numbers since 2026-12-10), an optional second line. Hover underlines the label. Selected is solid blue.
+  - *Many choices (experience, skills, identity):* the same ruled rows with an open square at the start; selected rows are solid blue with a tick in the square. Groups get a `--text-lead` heading and a shore rule between them. Search is a ruled input (bottom line only).
   - *Pickers with long lists (major, track):* suggested rows first, then "Show all" as a text button that opens the rest in the same list.
   - *Hours:* five rows like any single choice. No slider.
 - **Review screen:** the same sheet. Each answer is a ruled row: the question in `--text-small`, the answer in body, "Change" as a text button on the right. "Build my plan" is the solid button.
@@ -192,7 +192,7 @@ the big picture comes after the work.
 
 ### 7.4a Tabs
 
-The results page has up to four tabs, directly under the header: **Plan**, **Map**, **Resources**, and **Courses** (for a Rutgers major: the courses the major requires by year, from the newest catalog, with the catalog's name, the date it was last checked, and a link to the official page).
+The results page has up to four tabs, directly under the header: **Plan**, **Map**, **Resources**, and **Courses** (only on a Rutgers campus, since 2026-12-10; a student at another school sees three tabs. For a Rutgers major: the courses the major requires by year, from the newest catalog, with the catalog's name, the date it was last checked, and a link to the official page).
 
 - A row of text tabs sitting on a 1.5px blue line that runs the width of the content. Each tab is at least 48px tall; 20px side padding and `--text-body` on wide screens, 6px and `--text-small` on a phone, sized to its label so every label fits.
 - The current tab is solid blue with sage text. The others are plain blue text; hover fills them the same way a button does.
@@ -304,3 +304,11 @@ Rules:
 | A new kind of goal | | One entry in `LANE_GLYPH` and `LANE_NAME` |
 | A new screen | | One scene in `SCENES`, one `goTo` |
 | A colour | | The four tokens in one CSS file and `PALETTE` in `river.js`. Then re-check contrast: the rules in section 2 assume blue is the only ink dark enough to read. |
+
+## Capitals (owner, 2026-12-10)
+
+Names keep their capitals everywhere, on the site and in the PDF: campuses ("Rutgers–New Brunswick"), majors, career
+paths, terms ("Fall 2026"), degrees. Nothing lowercases a name for style: no `text-transform: lowercase` and no
+`.toLowerCase()` on text a student reads. Small labels (kickers, facts, tags such as "Step 2 of 5", "Must-do", "Done")
+start with a capital, like a sentence. A name set inside a sentence goes through `midSentence()`
+(src/app/resources/format.ts), which lowercases only an ordinary first word, so "UX", "AI", "IT" and "NJ" stay as they are.

@@ -11,7 +11,11 @@ const quick = "min-h-12 border-[1.5px] border-blue px-3 py-1.5 text-left text-sm
  * student's email is required so we can reply; the endings and openings are one-tap fills. A hidden honeypot field
  * catches bots, and sending is limited in this browser to one every 10 minutes and 3 a day.
  */
-export function FeedbackForm({ dataVersion, engineVersion, now = () => Date.now() }: { dataVersion: string; engineVersion: string; now?: () => number }) {
+export function FeedbackForm({ dataVersion, engineVersion, now = () => Date.now(), prompt = "Is this plan right for you?", className = "mt-4" }: {
+  dataVersion: string; engineVersion: string; now?: () => number;
+  /** The words before "Send feedback": the plan asks about the plan; the landing's Privacy and data note asks for questions. */
+  prompt?: string; className?: string;
+}) {
   const ids = useId();
   const email = useRef<HTMLInputElement>(null), message = useRef<HTMLTextAreaElement>(null);
   const [status, setStatus] = useState("");
@@ -36,9 +40,9 @@ export function FeedbackForm({ dataVersion, engineVersion, now = () => Date.now(
   };
 
   return (
-    <details className="group mt-4">
+    <details className={`group ${className}`}>
       <summary className="flex min-h-12 cursor-pointer list-none flex-wrap items-center gap-x-1 [&::-webkit-details-marker]:hidden">
-        Is this plan right for you? <span className="underline underline-offset-4">Send feedback</span>
+        {prompt} <span className="text-violet underline underline-offset-4">Send feedback</span>
       </summary>
       <form action={FEEDBACK_ACTION} method="POST" target="_blank" onSubmit={onSubmit} className="mt-4 flex max-w-[36em] flex-col gap-3">
         <input type="hidden" name="_subject" value={FEEDBACK_SUBJECT} />
