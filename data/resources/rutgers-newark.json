@@ -267,7 +267,8 @@
       "identity": [
         "first-generation",
         "low-income",
-        "underrepresented"
+        "underrepresented",
+        "us-citizen-or-pr"
       ],
       "interests": [
         "research",
@@ -287,7 +288,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://afc.newark.rutgers.edu/mcnair/",
+          "checkedOn": "2026-12-10",
+          "quote": "Applicants must be a U.S. citizen or permanent resident.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },

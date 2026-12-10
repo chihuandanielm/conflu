@@ -781,7 +781,8 @@
         4
       ],
       "identity": [
-        "disability"
+        "disability",
+        "us-citizen"
       ],
       "interests": [],
       "pay": "paid",
@@ -799,7 +800,13 @@
         "state": "search-confirmed",
         "checkedOn": "2026-12-09",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
-        "httpStatus": 403
+        "httpStatus": 403,
+        "eligibility": {
+          "source": "https://www.dol.gov/agencies/odep/wrp/resources/FAQs-for-WRP-Participants",
+          "checkedOn": "2026-12-10",
+          "quote": "Candidates must be U.S. citizens.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },

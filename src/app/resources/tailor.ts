@@ -140,6 +140,10 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
  * organization, a research opening), then the best of the rest, at most six, in value order. `list` is already sorted.
  */
 export const START_KINDS: GroupId[] = ["programs", "aid", "orgs", "research"];
+/** The line under "Start here": what `startHere` really picks (audit 2026-12-09 DGI-05: it had promised "the best match
+ *  of each kind" and then listed three clubs). */
+export const startHereLead = (thisTerm: boolean) =>
+  `The top program, scholarship or aid, organization and research opening for you ${thisTerm ? "this semester" : "across your plan"}, where there is one, then the next best of any type.`;
 export function startHere(all: Tailored[], size = 6): Tailored[] {
   // Never lead with a link that fails, or with a program for a group the student didn't tick (engine 0.23.0).
   const list = all.filter((t) => t.resource.verification.state !== "broken" && !t.check);

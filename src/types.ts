@@ -68,6 +68,9 @@ export interface Resource {
     finalUrl?: string;            // where the url redirected, when that differs
     note?: string;                // why a check failed or what to do
     applyBroken?: true;           // the applyUrl failed the last check (scripts/check-links.mjs); the Apply link is not shown
+    /** Where a citizenship or other legal rule in `identity` was read (audit 2026-12-09): the official page, the day it
+     *  was read, its words, and how (opened, or found by a search limited to the official site). The link check keeps it. */
+    eligibility?: { source: string; checkedOn: string; quote: string; via?: string };
   };
   tags: string[];
 }

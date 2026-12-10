@@ -1,6 +1,12 @@
-import { groupFit, LEGAL } from "../../engine/engine.ts";
+import { groupFit, identitySet, LEGAL } from "../../engine/engine.ts";
+import type { PlanInput } from "../../engine/types.ts";
 import type { Resource } from "../../types.ts";
 import { resources } from "./dataset.ts";
+
+/** What a resource card compares a program's groups with: the same answers the list ranks by (the engine's
+ *  `identitySet`: ticked boxes, gender, and the citizenship answer), so a card never says "For students like you" and
+ *  "Check eligibility" at once (audit 2026-12-09 DGI-04). */
+export const cardIdentity = (input: PlanInput): string[] => [...identitySet(input)];
 
 export const resourceById = new Map<string, Resource>(resources.map((r) => [r.id, r]));
 

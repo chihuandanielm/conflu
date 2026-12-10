@@ -3,6 +3,21 @@ import type { Resource } from "../../types.ts";
 import { majors } from "../data/dataset.ts";
 import { identityLabel } from "../intake/model.ts";
 
+/** Who a group program is for, named as a group (audit 2026-12-09 DGI-13): the intake's answer labels ("Woman",
+ *  "Living with a disability") are one student's answer and read wrongly on a card. Tags not listed use the intake label. */
+const GROUP: Record<string, string> = {
+  women: "women", men: "men", nonbinary: "non-binary students", disability: "students with disabilities",
+  "first-generation": "first-generation college students", "low-income": "students from low-income households",
+  "pell-eligible": "Pell Grant eligible students", black: "Black or African American students",
+  latino: "Hispanic or Latino students", "asian-american": "Asian American students",
+  "pacific-islander": "Native Hawaiian or Pacific Islander students", "native-american": "American Indian or Alaska Native students",
+  lgbtq: "LGBTQ+ students", veteran: "veterans and service members", transfer: "transfer students",
+  underrepresented: "students from groups underrepresented in the field", "underrepresented-stem": "students underrepresented in STEM",
+  international: "international students", undocumented: "undocumented or DACA students",
+  "migrant-farmworker": "students from migrant or farmworker families",
+};
+const groupLabel = (tag: string) => GROUP[tag] ?? identityLabel(tag);
+
 const YEAR = { 1: "first-year", 2: "second-year", 3: "third-year", 4: "fourth-year" } as Record<string, string>;
 
 /** "Who it's for" in plain words: years, majors, and any group or legal requirement. */
@@ -14,7 +29,7 @@ export function audience(r: Resource): string {
   const after = extra.length ? `${yearText ? "; also " : ""}${extra.map((e) => (e === "grad" ? "graduate students" : "alumni")).join(" and ")}` : "";
   const majorText = r.majors.includes("all") ? "any major"
     : r.majors.map((m) => majors.find((x) => x.id === m)?.name ?? m).slice(0, 3).join(", ") + (r.majors.length > 3 ? `, and ${r.majors.length - 3} more` : "");
-  const groups = r.identity.filter((x) => !LEGAL.has(x)).map(identityLabel);
+  const groups = r.identity.filter((x) => !LEGAL.has(x)).map(groupLabel);
   const legal = r.identity.filter((x) => LEGAL.has(x)).map(identityLabel);
   const parts = [`${capital(yearText)}${after}, ${majorText}.`];
   if (groups.length) parts.push(`For: ${groups.join("; ")}.`);

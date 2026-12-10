@@ -19,7 +19,9 @@
         2,
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "research"
       ],
@@ -37,7 +39,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://goldwaterscholarship.gov/eligibility/",
+          "checkedOn": "2026-12-10",
+          "quote": "U.S. citizens, U.S. nationals, and permanent residents (who must submit a photocopy of their Permanent Resident Card).",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },
@@ -52,7 +60,9 @@
       "years": [
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "public-service"
       ],
@@ -70,7 +80,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.truman.gov/apply/applying/eligibility",
+          "checkedOn": "2026-12-10",
+          "quote": "US Citizens, US National residents of American Samoa, or expecting their citizenship by the date of the award. Resident aliens (green card holders) are not eligible.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },
@@ -89,7 +105,9 @@
         2,
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "environment",
         "tribal-policy"
@@ -108,7 +126,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.udall.gov/OurPrograms/Scholarship/FAQs",
+          "checkedOn": "2026-12-10",
+          "quote": "U.S. citizens, U.S. nationals, or U.S. permanent residents.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },
@@ -126,7 +150,9 @@
         3,
         4
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "languages",
         "national-security"
@@ -145,7 +171,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.borenawards.org/application-instructions-boren-scholarships",
+          "checkedOn": "2026-12-10",
+          "quote": "Only U.S. citizens are eligible.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },
@@ -161,7 +193,9 @@
         4,
         "alumni"
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "study-abroad",
         "teaching"
@@ -180,7 +214,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://us.fulbrightonline.org/about/eligibility",
+          "checkedOn": "2026-12-10",
+          "quote": "U.S. citizenship or nationality at the time of the application deadline; permanent residents are not eligible.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },
@@ -277,7 +317,9 @@
         4,
         "grad"
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "grad-school",
         "research"
@@ -296,7 +338,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.nsf.gov/funding/initiatives/grfp/eligibility",
+          "checkedOn": "2026-12-10",
+          "quote": "U.S. citizens, nationals, or permanent residents at the time of submission.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },
@@ -324,7 +372,9 @@
         2,
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "research"
       ],
@@ -342,7 +392,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.nsf.gov/funding/initiatives/reu/students",
+          "checkedOn": "2026-12-10",
+          "quote": "Student participants must be U.S. citizens, U.S. nationals, or U.S. permanent residents.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },
@@ -457,7 +513,9 @@
         3,
         4
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "research",
         "biomedical"
@@ -476,7 +534,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.training.nih.gov/research-training/pb/sip/",
+          "checkedOn": "2026-12-10",
+          "quote": "Applicants must be a U.S. citizen or permanent resident.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },
@@ -535,7 +599,9 @@
         3,
         4
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "research",
         "energy"
@@ -554,7 +620,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://science.osti.gov/wdts/suli/Eligibility",
+          "checkedOn": "2026-12-10",
+          "quote": "U.S. citizen or lawful permanent resident at the time of application.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },
@@ -572,7 +644,9 @@
       "years": [
         2
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "environment",
         "research"
@@ -591,7 +665,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.noaa.gov/office-education/hollings-scholarship/prospective/faq",
+          "checkedOn": "2026-12-10",
+          "quote": "Only U.S. citizens may apply.",
+          "via": "search limited to the official site (the page itself could not be opened from the audit sandbox)"
+        }
       },
       "tags": []
     },

@@ -1,3 +1,4 @@
+import { cardIdentity } from "../data/resources.ts";
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import type { PlanItem, PlanTerm } from "../../engine/types.ts";
@@ -366,7 +367,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
       </div>
 
       <AnimatePresence>
-        {open && <GoalDrawer key={open.item.goalId} item={open.item} term={open.term} identity={input.identity ?? []} trackId={input.trackId} onClose={close} onDone={done} onSkip={skip}
+        {open && <GoalDrawer key={open.item.goalId} item={open.item} term={open.term} identity={cardIdentity(input)} trackId={input.trackId} onClose={close} onDone={done} onSkip={skip}
           progress={progress} onToggleStep={onToggleStep} weeks={open.term.code === plan.terms[0]?.code ? termWeeks(open.term, hours) : undefined} />}
       </AnimatePresence>
     </div>

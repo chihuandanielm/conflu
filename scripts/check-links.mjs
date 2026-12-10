@@ -60,7 +60,9 @@ export async function check(url) {
 export function merge(prev, result, day, apply = null) {
   const final = result.finalUrl ? stableUrl(result.finalUrl) : null;
   const moved = final && normalize(final) !== normalize(stableUrl(prev.url)) ? { finalUrl: final } : {};
-  const base = { checkedOn: day, httpStatus: result.httpStatus, ...moved, ...(apply?.state === "broken" ? { applyBroken: true } : {}) };
+  // The eligibility source is a person's reading of the program's rules, not a link result: every check keeps it.
+  const eligibility = prev.verification?.eligibility ? { eligibility: prev.verification.eligibility } : {};
+  const base = { checkedOn: day, httpStatus: result.httpStatus, ...moved, ...(apply?.state === "broken" ? { applyBroken: true } : {}), ...eligibility };
   if (result.state === "blocked" && prev.verification?.state === "search-confirmed") {
     const { applyBroken: _old, ...kept } = prev.verification; // the new apply result decides, not the old one
     return { ...kept, ...base, state: "search-confirmed", note: `Confirmed by search; automated check was refused (${result.why}).` };
