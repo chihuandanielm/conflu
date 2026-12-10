@@ -253,6 +253,7 @@ for (const [id, p] of Object.entries(skillRel.paths)) {
   if (p.occupations.length && !p.verification?.bls && !p.note) errors.push(`skill-relevance › ${id}: no BLS citation and no note`);
 }
 for (const [id, m] of Object.entries(skillRel.majors)) for (const s of m.first) if (!skillIds.has(s)) errors.push(`skill-relevance › ${id}: unknown skill ${s}`);
+for (const [id, m] of Object.entries(skillRel.majors)) if (m.mainOccupation && (!m.occupations.includes(m.mainOccupation.code) || !m.mainOccupation.source?.startsWith("https://www.onetonline.org/"))) errors.push(`skill-relevance › ${id}: main occupation must be one of its occupations, with its O*NET source`);
 
 if (errors.length) {
   console.error(errors.join("\n"));

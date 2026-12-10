@@ -50,7 +50,7 @@ test("paths: first and more name intake skills once, each with its O*NET evidenc
   }
 });
 
-test("majors: first names intake skills that meet the rule in at least half the major's occupations", () => {
+test("majors: first names intake skills that meet the rule in at least half the major's occupations (a stand-in: or in its main occupation)", () => {
   for (const [id, m] of Object.entries(rel.majors) as [string, any][]) {
     assert.ok(m.verification.onet.source.startsWith("https://www.onetcenter.org/crosswalks/"), id);
     assert.ok(m.rankedOn.length, `${id}: no rated occupation from the crosswalk`);
@@ -58,7 +58,8 @@ test("majors: first names intake skills that meet the rule in at least half the 
     for (const s of m.first) {
       assert.ok(options.includes(s), `${id}: ${s}`);
       assert.equal(m.evidence[s].of, m.rankedOn.length);
-      assert.ok(m.evidence[s].meets * 2 >= m.evidence[s].of, `${id}: ${s}`);
+      assert.ok(m.evidence[s].meets * 2 >= m.evidence[s].of || m.evidence[s].main, `${id}: ${s}`);
+      if (m.evidence[s].main) assert.ok(["modeling", "dsa", "lab"].includes(s), `${id}: only a stand-in comes from the main occupation`);
     }
   }
 });
@@ -97,7 +98,8 @@ test("majors: a stand-in needs 3.5 in half the major's occupations; modeling onl
   for (const [id, m] of Object.entries(rel.majors) as [string, any][]) {
     for (const s of ["modeling", "dsa", "lab"]) if (m.first.includes(s)) {
       assert.equal(m.evidence[s].minImportance, 3.5, `${id}: ${s}`);
-      assert.ok(m.evidence[s].meets * 2 >= m.evidence[s].of, `${id}: ${s}`);
+      const e = m.evidence[s];
+      assert.ok(e.meets * 2 >= e.of || (e.main && e.main.code === m.mainOccupation?.code && e.main.importance >= 3.5), `${id}: ${s}`);
     }
     if (m.first.includes("modeling")) assert.equal(clusterOf.get(id), "business", `${id}: Financial modeling`);
     if (m.first.includes("dsa")) {
@@ -107,5 +109,20 @@ test("majors: a stand-in needs 3.5 in half the major's occupations; modeling onl
   }
   assert.ok(!rel.majors["nursing"].first.includes("lab"));
   assert.ok(rel.majors["biochemistry"].first.includes("lab"));
+  assert.ok(rel.majors["chemistry"].first.includes("lab"));
+  assert.ok(rel.majors["biological-sciences"].first.includes("lab"));
+  assert.ok(rel.majors["computer-science"].first.includes("dsa"));
+  assert.ok(rel.majors["data-science"].first.includes("dsa"));
   assert.ok(rel.majors["finance"].first.includes("modeling"));
+});
+
+test("majors: a recorded main occupation is one of the major's occupations, cited on O*NET OnLine", () => {
+  const owner = { "chemistry": "19-2031.00", "biological-sciences": "19-1029.04", "computer-science": "15-1252.00", "data-science": "15-2051.00" };
+  for (const [id, code] of Object.entries(owner)) assert.equal(rel.majors[id].mainOccupation?.code, code, id);
+  for (const [id, m] of Object.entries(rel.majors) as [string, any][]) {
+    if (!m.mainOccupation) continue;
+    assert.ok(m.rankedOn.includes(m.mainOccupation.code), `${id}: main occupation is ranked`);
+    assert.equal(m.mainOccupation.source, `https://www.onetonline.org/link/summary/${m.mainOccupation.code}`, id);
+    assert.ok(m.mainOccupation.title, id);
+  }
 });

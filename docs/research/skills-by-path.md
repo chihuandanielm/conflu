@@ -1,6 +1,6 @@
 # Which skills each end goal and major calls for (audit M04)
 
-Checked 2026-12-10. Data: `data/skill-relevance.json` (data 2026.12.10-8; stand-in rule for paths 2026.12.10-9, for majors 2026.12.10-10). Generator: `scripts/skill-demand.ts`.
+Checked 2026-12-10. Data: `data/skill-relevance.json` (data 2026.12.10-8; stand-in rule for paths 2026.12.10-9, for majors 2026.12.10-10 and -11). Generator: `scripts/skill-demand.ts`.
 Tests: `test/skill-relevance.test.ts`, `src/app/intake/skills.test.ts`, `src/app/intake/IntakeFlow.test.tsx`.
 
 ## The problem
@@ -107,10 +107,16 @@ removals:
 
 None of the six paths that lost Financial modeling has financial analysis or accounting software flagged In Demand.
 
-**Stand-ins from a major** (owner decision 2026-12-10, data 2026.12.10-10). Majors follow the same stricter rule. A
-major adds a stand-in only when its O*NET element is **3.5 or above in at least half** of the major's ranked
-occupations, and only from the right majors, mapped by the major's `cluster` in `data/majors.json` (the data has no
-`area` field for majors; `cluster` is the major's area):
+**Stand-ins from a major** (owner decisions 2026-12-10, data 2026.12.10-10 and 2026.12.10-11). Majors follow the same
+stricter rule as paths. A major adds a stand-in when its O*NET element is **3.5 or above** either
+
+- in **at least half** of the major's ranked occupations, or
+- in the major's **main occupation**: the O*NET occupation named after the major's field (Chemists for Chemistry,
+  Biologists for Biological Sciences; the owner named Software Developers for Computer Science and Data Scientists for
+  Data Science). It is recorded as `mainOccupation`, with its O*NET OnLine page, in `data/skill-relevance.json`.
+
+and only from the right majors, mapped by the major's `cluster` in `data/majors.json` (the data has no `area` field
+for majors; `cluster` is the major's area):
 
 | Stand-in | Majors that may add it | Majors in the group |
 |---|---|---|
@@ -118,32 +124,83 @@ occupations, and only from the right majors, mapped by the major's `cluster` in 
 | Data structures and algorithms practice | cluster `tech-engineering`, and at least half of the ranked occupations are software or data roles (SOC 15-) | Computer Science, Information Technology, Mathematics, Statistics, Data Science |
 | Lab techniques | any major | all |
 
-This took 28 stand-ins off 27 majors (three more only reorder, since a stand-in's count now counts 3.5 and above):
+The main occupation only adds a stand-in; every other skill still needs half the major's occupations.
 
-- **Lab techniques** off 18: Nursing (Science 3.5 or above in 0 of 5 occupations), Chemistry (3 of 8), Biological
-  Sciences (6 of 13), Psychology, Pharmacy, Mathematics, Statistics, Physics, Mechanical, Biomedical, Packaging,
-  Chemical, Civil, Industrial and Electrical and Computer Engineering, Environmental Sciences, Public Policy and
-  Anthropology. Twelve majors keep it: Biochemistry, Molecular Biology and Biochemistry, Cell Biology and
-  Neuroscience, Genetics, Biotechnology, Neuroscience and Behavior, Cognitive Science, Nutritional Sciences, Food
-  Science, Agriculture and Food Systems, Marine Sciences and Aerospace Engineering.
-- **Financial modeling** off 6: Marketing, Supply Chain and Business Analytics and IT (below 3.5 in half), Pharmacy,
-  Health Administration and Public Administration (not business majors). Finance and Accounting keep it.
-- **Algorithms practice** off all 4 that had it: Computer Science (Programming 3.5 or above in 11 of 24 occupations),
-  Data Science (4 of 13), Information Technology (6 of 16) and Information Systems (a business major). No major
-  adds it now. It still shows first on the four coding paths, so a Computer Science student aiming at Software
-  engineering sees it from the path.
+**Main occupations.** 38 majors have one. The columns give the main occupation's importance for each stand-in's
+element; "Adds through it" names the stand-ins the major gets only because of it (the others meet the half rule, or
+aren't allowed for the major's group):
 
-Reported, not forced: the owner asked for guard tests that a Chemistry or Biology major still adds Lab techniques.
-Under the rule as decided neither does: Chemistry's crosswalk mixes chemists with managers, technicians and
-inspectors who rate Science lower, and Biological Sciences misses half by one occupation (6 of 13). The guard tests
-use Biochemistry and Genetics instead, which meet the rule. A Chemistry or Biology student on one of the 16 paths that
-list Lab techniques first (Medicine, Clinical lab science, Pharmaceutical industry and others) still sees it from the
-path.
+| Major | Main occupation (O*NET) | Science | Programming | Economics and Accounting | Adds through it |
+|---|---|---|---|---|---|
+| Computer Science | [15-1252.00 Software Developers](https://www.onetonline.org/link/summary/15-1252.00) | 2.12 | 4.00 | 2.47 | Algorithms practice |
+| Mechanical Engineering | [17-2141.00 Mechanical Engineers](https://www.onetonline.org/link/summary/17-2141.00) | 3.75 | 2.38 | 2.39 | Lab techniques |
+| Biomedical Engineering | [17-2031.00 Bioengineers and Biomedical Engineers](https://www.onetonline.org/link/summary/17-2031.00) | 3.88 | 3.12 | 2.09 | Lab techniques |
+| Biological Sciences | [19-1029.04 Biologists](https://www.onetonline.org/link/summary/19-1029.04) | 4.62 | 3.00 | 2.20 | Lab techniques |
+| Nursing | [29-1141.00 Registered Nurses](https://www.onetonline.org/link/summary/29-1141.00) | 2.88 | 1.62 | 1.74 | — |
+| Pharmacy (PharmD) | [29-1051.00 Pharmacists](https://www.onetonline.org/link/summary/29-1051.00) | 3.12 | 1.50 | 2.18 | — |
+| Exercise Science | [29-1128.00 Exercise Physiologists](https://www.onetonline.org/link/summary/29-1128.00) | 2.88 | 1.75 | 1.80 | — |
+| Accounting | [13-2011.00 Accountants and Auditors](https://www.onetonline.org/link/summary/13-2011.00) | 1.25 | 2.00 | 4.38 | — |
+| Supply Chain Management | [11-3071.04 Supply Chain Managers](https://www.onetonline.org/link/summary/11-3071.04) | 1.12 | 1.62 | 3.81 | Financial modeling |
+| Economics | [19-3011.00 Economists](https://www.onetonline.org/link/summary/19-3011.00) | 1.88 | 2.12 | 4.46 | Financial modeling |
+| Political Science | [19-3094.00 Political Scientists](https://www.onetonline.org/link/summary/19-3094.00) | 2.62 | 1.50 | 2.42 | — |
+| Mathematics | [15-2021.00 Mathematicians](https://www.onetonline.org/link/summary/15-2021.00) | 3.62 | 2.50 | 1.80 | Lab techniques |
+| Sociology | [19-3041.00 Sociologists](https://www.onetonline.org/link/summary/19-3041.00) | 3.12 | 1.75 | 1.85 | — |
+| Biochemistry | [19-1021.00 Biochemists and Biophysicists](https://www.onetonline.org/link/summary/19-1021.00) | 4.75 | 2.25 | 1.70 | — |
+| Health Administration | [11-9111.00 Medical and Health Services Managers](https://www.onetonline.org/link/summary/11-9111.00) | 2.50 | 2.00 | 3.30 | — |
+| Chemical Engineering | [17-2041.00 Chemical Engineers](https://www.onetonline.org/link/summary/17-2041.00) | 4.12 | 2.25 | 2.57 | Lab techniques |
+| Chemistry | [19-2031.00 Chemists](https://www.onetonline.org/link/summary/19-2031.00) | 4.12 | 2.12 | 2.00 | Lab techniques |
+| Music | [27-2042.00 Musicians and Singers](https://www.onetonline.org/link/summary/27-2042.00) | 1.12 | 1.25 | 1.54 | — |
+| Anthropology | [19-3091.00 Anthropologists and Archeologists](https://www.onetonline.org/link/summary/19-3091.00) | 3.00 | 1.50 | 1.80 | — |
+| Environmental Sciences | [19-2041.00 Environmental Scientists and Specialists, Including Health](https://www.onetonline.org/link/summary/19-2041.00) | 4.00 | 2.00 | 1.81 | Lab techniques |
+| Dance | [27-2031.00 Dancers](https://www.onetonline.org/link/summary/27-2031.00) | 1.00 | 1.00 | 2.11 | — |
+| Civil Engineering | [17-2051.00 Civil Engineers](https://www.onetonline.org/link/summary/17-2051.00) | 3.75 | 1.88 | 2.81 | Lab techniques |
+| Industrial Engineering | [17-2112.00 Industrial Engineers](https://www.onetonline.org/link/summary/17-2112.00) | 2.12 | 1.88 | 2.56 | — |
+| Plant Science | [19-1013.00 Soil and Plant Scientists](https://www.onetonline.org/link/summary/19-1013.00) | 4.00 | 2.12 | 2.38 | Lab techniques |
+| Graphic Design | [27-1024.00 Graphic Designers](https://www.onetonline.org/link/summary/27-1024.00) | 1.12 | 2.12 | 2.32 | — |
+| Food Science | [19-1012.00 Food Scientists and Technologists](https://www.onetonline.org/link/summary/19-1012.00) | 3.88 | 1.50 | 2.50 | — |
+| Nutritional Sciences | [29-1031.00 Dietitians and Nutritionists](https://www.onetonline.org/link/summary/29-1031.00) | 3.25 | 1.75 | 2.28 | — |
+| Urban Planning and Design | [19-3051.00 Urban and Regional Planners](https://www.onetonline.org/link/summary/19-3051.00) | 2.62 | 1.75 | 2.56 | — |
+| Statistics | [15-2041.00 Statisticians](https://www.onetonline.org/link/summary/15-2041.00) | 3.50 | 3.00 | 2.24 | Lab techniques |
+| Art and Visual Arts | [27-1013.00 Fine Artists, Including Painters, Sculptors, and Illustrators](https://www.onetonline.org/link/summary/27-1013.00) | 1.00 | 1.62 | 2.02 | — |
+| History | [19-3093.00 Historians](https://www.onetonline.org/link/summary/19-3093.00) | 2.62 | 1.38 | 1.63 | — |
+| Physics | [19-2012.00 Physicists](https://www.onetonline.org/link/summary/19-2012.00) | 4.88 | 3.75 | 1.70 | Lab techniques |
+| Data Science | [15-2051.00 Data Scientists](https://www.onetonline.org/link/summary/15-2051.00) | 2.50 | 3.75 | 1.84 | Algorithms practice |
+| Journalism and Media Studies | [27-3023.00 News Analysts, Reporters, and Journalists](https://www.onetonline.org/link/summary/27-3023.00) | 1.12 | 1.75 | 2.08 | — |
+| Aerospace Engineering | [17-2011.00 Aerospace Engineers](https://www.onetonline.org/link/summary/17-2011.00) | 4.00 | 2.12 | 1.74 | — |
+| Animal Science | [19-1011.00 Animal Scientists](https://www.onetonline.org/link/summary/19-1011.00) | 4.00 | 2.00 | 2.43 | Lab techniques |
+| Genetics | [19-1029.03 Geneticists](https://www.onetonline.org/link/summary/19-1029.03) | 4.12 | 1.88 | 1.57 | — |
+| Labor and Employment Relations | [13-1075.00 Labor Relations Specialists](https://www.onetonline.org/link/summary/13-1075.00) | 1.00 | 1.25 | 2.52 | — |
+
+**No clear main occupation** (36 majors; they stay on the half rule): Information Technology and Informatics, Psychology, Neuroscience and Behavior, Public Health, Finance, Marketing, Human Resource Management, Communication, Criminal Justice, Social Work, Packaging Engineering, Leadership and Management, Spanish, Theater, Agriculture and Food Systems, Environmental Studies, Marine Sciences, Public Policy, Religion, French, Filmmaking, Molecular Biology and Biochemistry, Biotechnology, Business Analytics and Information Technology, Philosophy, Art History, Women's and Gender Studies, Management Science and Information Systems, Cognitive Science, Special Education and Elementary Education, English, Cell Biology and Neuroscience, Electrical and Computer Engineering, Public Administration, Sport Management, Digital Studies. For these the crosswalk has no
+occupation named after the field (Communication, Theater, the languages, Religion and Philosophy, which have only
+postsecondary teaching), or more than one that is (Finance: Financial Managers, Personal Financial Advisors and
+Financial Quantitative Analysts; Marketing: Marketing Managers and Marketing Specialists; Psychology and Social Work:
+several kinds of psychologist and social worker; Electrical and Computer Engineering, Molecular Biology and
+Biochemistry, Cell Biology and Neuroscience: one occupation per named field).
+
+**What students see now** (data 2026.12.10-11):
+
+- **Lab techniques** comes from 24 majors. Chemistry (Chemists, Science 4.12) and Biological Sciences (Biologists,
+  4.62) add it again through their main occupation, as do Physics, Mathematics (Mathematicians 3.62), Statistics
+  (Statisticians 3.50), Environmental Sciences, Plant and Animal Science, and Mechanical, Biomedical, Chemical and Civil
+  Engineering. Nursing doesn't: Registered Nurses rate Science 2.88, and no Nursing occupation reaches 3.5. Psychology,
+  Pharmacy (Pharmacists 3.12), Industrial and Packaging Engineering, Public Policy and Anthropology don't either.
+- **Algorithms practice** comes from Computer Science (Software Developers, Programming 4.00; 10 of its 24
+  occupations reach 3.5) and Data Science (Data Scientists 3.75; 4 of 13). Information Technology has no clear main
+  occupation and reaches 3.5 in 6 of 16; Mathematics and Statistics' main occupations rate Programming below 3.5;
+  Information Systems is a business major.
+- **Financial modeling** comes from Finance and Accounting (half rule), and from Supply Chain (Supply Chain Managers,
+  Economics and Accounting 3.81) and Economics (Economists 4.46) through their main occupation. Marketing, Business
+  Analytics and IT and the non-business majors (Pharmacy, Health Administration, Public Administration) don't.
+
+Under data 2026.12.10-10 (the half rule alone) Chemistry and Biological Sciences had lost Lab techniques (3 of 8 and 6
+of 13 occupations) and Computer Science and Data Science had lost algorithms practice; that was reported, and the main
+occupation rule is the owner's answer.
 
 **For a major.** The major's occupations come from the crosswalk, keeping those with O*NET ratings. Postsecondary
 teaching (25-1xxx) is left out unless it is all the crosswalk has (Religion, Philosophy, Women's and Gender Studies):
 an undergraduate degree doesn't lead there directly. The major adds a skill that meets the path rule in at least half
-of those occupations; a stand-in needs 3.5 in at least half and the right major (above).
+of those occupations; a stand-in needs 3.5 in at least half or in the main occupation, and the right major (above).
 
 **Together** (the skills step): the path's first skills, then the major's that aren't already there, at most 10.
 Then "Show N more": the path's listed software, then everything else in the intake's order. A picked skill always
@@ -159,8 +216,8 @@ exploring has no target. For both, the major leads.
   every major adds Professional writing except Art, whose one rated occupation, Fine Artists, rates Writing below
   3.0), and Performing arts (Actors, Musicians and Singers, Dancers rate Writing below 3.0).
 - **Nursing**: Public speaking (Speaking 4.00) and Professional writing (Writing 3.75) for Registered Nurses
-  (29-1141.00). Excel is listed for nurses but not In Demand, so it leads "+ more". The Nursing major no longer adds
-  Lab techniques: Science is below 3.5 in all 5 of its occupations. Python, SQL and Tableau are only under "+ more".
+  (29-1141.00). Excel is listed for nurses but not In Demand, so it leads "+ more". The Nursing major doesn't add
+  Lab techniques: Science is below 3.5 in all 5 of its occupations, Registered Nurses (its main occupation) included. Python, SQL and Tableau are only under "+ more".
 - **Data analytics** (Data Scientists 15-2051.00, Business Intelligence Analysts 15-2051.01): Excel, Python, SQL,
   Tableau or Power BI, R or SPSS, Git and MATLAB are all In Demand; then Public speaking, algorithms practice and
   Professional writing. That is 10, the cap; no path now has more than 10.
@@ -254,15 +311,15 @@ ranking is still from O*NET's own importance ratings and In Demand flags.
 
 ## Majors
 
-The major adds these after the path's own (meets the rule in n of the major's ranked occupations). For a stand-in, n counts occupations at 3.5 or above.
+The major adds these after the path's own (meets the rule in n of the major's ranked occupations). For a stand-in, n counts occupations at 3.5 or above. A stand-in below half came from the major's main occupation (see "Main occupations" above).
 
 | Major | CIP | Occupations ranked on | Adds first |
 |---|---|---|---|
-| Computer Science | 11.0701 | 24 | Public speaking (24/24), Professional writing (24/24), Python (17/24), SQL (16/24), Excel (lookups, pivots) (12/24) |
+| Computer Science | 11.0701 | 24 | Public speaking (24/24), Professional writing (24/24), Python (17/24), SQL (16/24), Excel (lookups, pivots) (12/24), Data structures and algorithms practice (10/24) |
 | Information Technology and Informatics | 11.0401 | 16 | Public speaking (16/16), Professional writing (16/16), Python (11/16), SQL (10/16) |
-| Mechanical Engineering | 14.1901 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (6/7), Python (4/7), CAD (SOLIDWORKS, Onshape) (4/7) |
-| Biomedical Engineering | 14.0501 | 3 | Public speaking (3/3), Professional writing (3/3), Excel (lookups, pivots) (2/3) |
-| Biological Sciences | 26.0101 | 13 | Public speaking (13/13), Professional writing (13/13), Excel (lookups, pivots) (10/13) |
+| Mechanical Engineering | 14.1901 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (6/7), Python (4/7), CAD (SOLIDWORKS, Onshape) (4/7), Lab techniques (3/7) |
+| Biomedical Engineering | 14.0501 | 3 | Public speaking (3/3), Professional writing (3/3), Excel (lookups, pivots) (2/3), Lab techniques (1/3) |
+| Biological Sciences | 26.0101 | 13 | Public speaking (13/13), Professional writing (13/13), Excel (lookups, pivots) (10/13), Lab techniques (6/13) |
 | Psychology | 42.0101 | 6 | Public speaking (6/6), Professional writing (6/6) |
 | Neuroscience and Behavior | 26.1501 | 7 | Public speaking (7/7), Professional writing (7/7), Lab techniques (6/7), Excel (lookups, pivots) (5/7) |
 | Nursing | 51.3801 | 5 | Public speaking (5/5), Professional writing (5/5) |
@@ -272,8 +329,8 @@ The major adds these after the path's own (meets the rule in n of the major's ra
 | Finance | 52.0801 | 14 | Public speaking (14/14), Professional writing (14/14), Excel (lookups, pivots) (13/14), Financial modeling (10/14) |
 | Accounting | 52.0301 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (6/7), Financial modeling (5/7) |
 | Marketing | 52.1401 | 7 | Excel (lookups, pivots) (7/7), Public speaking (7/7), Professional writing (7/7) |
-| Supply Chain Management | 52.0203 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (7/11) |
-| Economics | 45.0601 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (7/11) |
+| Supply Chain Management | 52.0203 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (7/11), Financial modeling (1/11) |
+| Economics | 45.0601 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (7/11), Financial modeling (2/11) |
 | Human Resource Management | 52.1001 | 15 | Public speaking (15/15), Professional writing (15/15), Excel (lookups, pivots) (14/15) |
 | Communication | 09.0101 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (3/5) |
 | Political Science | 45.1001 | 8 | Public speaking (8/8), Professional writing (8/8), Excel (lookups, pivots) (6/8) |
@@ -282,28 +339,28 @@ The major adds these after the path's own (meets the rule in n of the major's ra
 | Packaging Engineering | 15.1503 | 9 | Public speaking (9/9), Professional writing (9/9), Excel (lookups, pivots) (8/9) |
 | Leadership and Management | 52.0201 | 41 | Public speaking (41/41), Professional writing (41/41), Excel (lookups, pivots) (33/41) |
 | Spanish | 16.0905 | 2 | Public speaking (2/2), Professional writing (2/2), Excel (lookups, pivots) (1/2), A second language (1/2) |
-| Mathematics | 27.0101 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (9/11) |
+| Mathematics | 27.0101 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (9/11), Lab techniques (4/11) |
 | Sociology | 45.1101 | 8 | Public speaking (8/8), Professional writing (8/8), Excel (lookups, pivots) (5/8) |
 | Theater | 50.0501 | 5 | Public speaking (5/5), Professional writing (4/5), Excel (lookups, pivots) (3/5) |
 | Agriculture and Food Systems | 01.0000 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (4/5), Lab techniques (3/5) |
 | Biochemistry | 26.0202 | 7 | Excel (lookups, pivots) (7/7), Public speaking (7/7), Professional writing (7/7), Lab techniques (4/7) |
 | Environmental Studies | 03.0103 | 10 | Excel (lookups, pivots) (10/10), Public speaking (10/10), Professional writing (10/10) |
 | Health Administration | 51.0701 | 1 | Excel (lookups, pivots) (1/1), Public speaking (1/1), Professional writing (1/1) |
-| Chemical Engineering | 14.0701 | 3 | Public speaking (3/3), Professional writing (3/3), Excel (lookups, pivots) (2/3), CAD (SOLIDWORKS, Onshape) (2/3) |
+| Chemical Engineering | 14.0701 | 3 | Public speaking (3/3), Professional writing (3/3), Excel (lookups, pivots) (2/3), CAD (SOLIDWORKS, Onshape) (2/3), Lab techniques (1/3) |
 | Marine Sciences | 40.0607 | 4 | Excel (lookups, pivots) (4/4), Public speaking (4/4), Professional writing (4/4), Lab techniques (3/4), Python (2/4) |
 | Public Policy | 44.0501 | 2 | Excel (lookups, pivots) (2/2), Public speaking (2/2), Professional writing (2/2), Python (1/2), R or SPSS (1/2) |
 | Religion | 38.0201 | 1 | Public speaking (1/1), Professional writing (1/1) |
-| Chemistry | 40.0501 | 8 | Public speaking (8/8), Professional writing (8/8), Excel (lookups, pivots) (7/8) |
+| Chemistry | 40.0501 | 8 | Public speaking (8/8), Professional writing (8/8), Excel (lookups, pivots) (7/8), Lab techniques (3/8) |
 | Music | 50.0901 | 2 | Public speaking (2/2), Professional writing (1/2) |
 | French | 16.0901 | 2 | Public speaking (2/2), Professional writing (2/2), Excel (lookups, pivots) (1/2), A second language (1/2) |
 | Anthropology | 45.0201 | 1 | Excel (lookups, pivots) (1/1), Public speaking (1/1), Professional writing (1/1), A second language (1/1) |
-| Environmental Sciences | 03.0104 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (10/11) |
+| Environmental Sciences | 03.0104 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (10/11), Lab techniques (3/11) |
 | Dance | 50.0301 | 2 | Public speaking (1/2), Professional writing (1/2) |
-| Civil Engineering | 14.0801 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (4/5), CAD (SOLIDWORKS, Onshape) (4/5) |
+| Civil Engineering | 14.0801 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (4/5), CAD (SOLIDWORKS, Onshape) (4/5), Lab techniques (2/5) |
 | Industrial Engineering | 14.3501 | 12 | Public speaking (12/12), Professional writing (12/12), Excel (lookups, pivots) (7/12) |
 | Filmmaking | 50.0602 | 6 | Public speaking (6/6), Professional writing (5/6), Excel (lookups, pivots) (3/6) |
 | Molecular Biology and Biochemistry | 26.0210 | 8 | Public speaking (8/8), Professional writing (8/8), Excel (lookups, pivots) (6/8), Lab techniques (6/8) |
-| Plant Science | 01.1101 | 6 | Public speaking (6/6), Professional writing (6/6), Excel (lookups, pivots) (4/6) |
+| Plant Science | 01.1101 | 6 | Public speaking (6/6), Professional writing (6/6), Excel (lookups, pivots) (4/6), Lab techniques (1/6) |
 | Biotechnology | 26.1201 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (5/7), Lab techniques (5/7) |
 | Business Analytics and Information Technology | 52.1301 | 8 | Excel (lookups, pivots) (8/8), Public speaking (8/8), Professional writing (8/8), SQL (5/8), Python (4/8), Tableau or Power BI (4/8) |
 | Philosophy | 38.0101 | 1 | Public speaking (1/1), Professional writing (1/1) |
@@ -314,17 +371,17 @@ The major adds these after the path's own (meets the rule in n of the major's ra
 | Management Science and Information Systems | 52.1201 | 4 | Public speaking (4/4), Professional writing (4/4), Excel (lookups, pivots) (3/4), Python (3/4), SQL (3/4), Tableau or Power BI (2/4) |
 | Nutritional Sciences | 30.1901 | 10 | Public speaking (10/10), Professional writing (10/10), Excel (lookups, pivots) (5/10), Lab techniques (5/10) |
 | Urban Planning and Design | 04.0301 | 3 | Public speaking (3/3), Professional writing (3/3), Excel (lookups, pivots) (2/3), CAD (SOLIDWORKS, Onshape) (2/3) |
-| Statistics | 27.0501 | 10 | Excel (lookups, pivots) (10/10), Public speaking (10/10), Professional writing (10/10), Python (6/10), SQL (6/10), R or SPSS (6/10) |
+| Statistics | 27.0501 | 10 | Excel (lookups, pivots) (10/10), Public speaking (10/10), Professional writing (10/10), Python (6/10), SQL (6/10), R or SPSS (6/10), Lab techniques (3/10) |
 | Cognitive Science | 30.2501 | 2 | Excel (lookups, pivots) (2/2), Public speaking (2/2), Professional writing (2/2), Lab techniques (1/2) |
 | Special Education and Elementary Education | 13.1001 | 7 | Public speaking (7/7), Professional writing (7/7) |
 | English | 23.0101 | 2 | Public speaking (2/2), Professional writing (2/2), Excel (lookups, pivots) (1/2) |
 | Art and Visual Arts | 50.0702 | 1 | Public speaking (1/1) |
 | History | 54.0101 | 8 | Public speaking (8/8), Professional writing (7/8), Excel (lookups, pivots) (4/8) |
-| Physics | 40.0801 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (3/5) |
-| Data Science | 30.7001 | 13 | Public speaking (13/13), Professional writing (13/13), Excel (lookups, pivots) (10/13), SQL (9/13), Python (8/13) |
+| Physics | 40.0801 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (3/5), Lab techniques (2/5) |
+| Data Science | 30.7001 | 13 | Public speaking (13/13), Professional writing (13/13), Excel (lookups, pivots) (10/13), SQL (9/13), Python (8/13), Data structures and algorithms practice (4/13) |
 | Journalism and Media Studies | 09.0401 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (3/5) |
 | Aerospace Engineering | 14.0201 | 2 | Excel (lookups, pivots) (2/2), CAD (SOLIDWORKS, Onshape) (2/2), Public speaking (2/2), Professional writing (2/2), Python (1/2), MATLAB (1/2), Lab techniques (1/2) |
-| Animal Science | 01.0901 | 6 | Public speaking (6/6), Professional writing (6/6), Excel (lookups, pivots) (3/6) |
+| Animal Science | 01.0901 | 6 | Public speaking (6/6), Professional writing (6/6), Excel (lookups, pivots) (3/6), Lab techniques (1/6) |
 | Cell Biology and Neuroscience | 26.0401 | 13 | Public speaking (13/13), Professional writing (13/13), Lab techniques (9/13), Excel (lookups, pivots) (7/13) |
 | Electrical and Computer Engineering | 14.1001 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (5/7), Python (5/7), MATLAB (5/7) |
 | Genetics | 26.0801 | 6 | Public speaking (6/6), Professional writing (6/6), Lab techniques (5/6), Excel (lookups, pivots) (4/6), R or SPSS (3/6) |

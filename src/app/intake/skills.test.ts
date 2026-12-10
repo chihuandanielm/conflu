@@ -49,8 +49,15 @@ describe("skillChoices", () => {
     expect(ids(skillChoices(skills, "nursing", "nursing-clinical")!.first)).not.toContain("lab");
   });
 
+  it("a major also adds a stand-in when its main occupation reaches 3.5 (owner decision 2026-12-10)", () => {
+    expect(ids(skillChoices(skills, "chemistry", "nursing-clinical")!.first)).toContain("lab");
+    expect(ids(skillChoices(skills, "biological-sciences", "nursing-clinical")!.first)).toContain("lab");
+    expect(ids(skillChoices(skills, "computer-science", "nursing-clinical")!.first)).toContain("dsa");
+    expect(ids(skillChoices(skills, "data-science", "nursing-clinical")!.first)).toContain("dsa");
+    expect(ids(skillChoices(skills, "nursing", "nursing-clinical")!.first)).not.toContain("lab");
+  });
+
   it("majors that meet the stricter rule still add their stand-in", () => {
-    // Chemistry and Biological Sciences don't reach 3.5 in half their occupations; see docs/research/skills-by-path.md.
     expect(ids(skillChoices(skills, "biochemistry", "nursing-clinical")!.first)).toContain("lab");
     expect(ids(skillChoices(skills, "genetics", "nursing-clinical")!.first)).toContain("lab");
     expect(ids(skillChoices(skills, "finance", "nursing-clinical")!.first)).toContain("modeling");

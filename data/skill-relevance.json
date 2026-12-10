@@ -19,7 +19,7 @@
     "tier1": 4,
     "tier2": 3.5,
     "maxFirst": 10,
-    "text": "A rated skill (importance on O*NET's 1-5 scale) shows first at 3.0 (Important) or above; tier 1 at 4.0 (Very important), tier 2 at 3.5. Software shows first when O*NET flags it In Demand for one of the path's occupations (tier 1); software O*NET lists for the occupation without that flag leads the '+ more' list (tier 3). For a major, a skill shows first when it meets the same test in at least half of the major's crosswalked occupations (postsecondary teaching left out unless it is all the crosswalk has). Three skills have no exact O*NET measure and use a stand-in (Financial modeling: Economics and Accounting knowledge; Data structures and algorithms practice: Programming; Lab techniques: Science). On a path a stand-in shows first only at 3.5 or above, Financial modeling only on business and finance paths (area business-finance), and algorithms practice only on software engineering, data analytics, AI and machine learning engineering, and game development (M04 review). A major adds a stand-in by the same 3.5, in at least half of its occupations: Financial modeling only from business-cluster majors, algorithms practice only from tech-engineering majors whose occupations are mostly software or data roles (SOC 15-) (owner decision 2026-12-10).",
+    "text": "A rated skill (importance on O*NET's 1-5 scale) shows first at 3.0 (Important) or above; tier 1 at 4.0 (Very important), tier 2 at 3.5. Software shows first when O*NET flags it In Demand for one of the path's occupations (tier 1); software O*NET lists for the occupation without that flag leads the '+ more' list (tier 3). For a major, a skill shows first when it meets the same test in at least half of the major's crosswalked occupations (postsecondary teaching left out unless it is all the crosswalk has). Three skills have no exact O*NET measure and use a stand-in (Financial modeling: Economics and Accounting knowledge; Data structures and algorithms practice: Programming; Lab techniques: Science). On a path a stand-in shows first only at 3.5 or above, Financial modeling only on business and finance paths (area business-finance), and algorithms practice only on software engineering, data analytics, AI and machine learning engineering, and game development (M04 review). A major adds a stand-in by the same 3.5, in at least half of its occupations: Financial modeling only from business-cluster majors, algorithms practice only from tech-engineering majors whose occupations are mostly software or data roles (SOC 15-) (owner decision 2026-12-10). A major also adds a stand-in when its main occupation (the O*NET occupation named after its field, recorded as mainOccupation) rates it 3.5 or above, within the same group limits; a major without a clear main occupation stays on the half rule (owner decision 2026-12-10).",
     "standIn": 3.5
   },
   "measures": {
@@ -6461,12 +6461,18 @@
         "15-2051.02",
         "25-1021.00"
       ],
+      "mainOccupation": {
+        "code": "15-1252.00",
+        "title": "Software Developers",
+        "source": "https://www.onetonline.org/link/summary/15-1252.00"
+      },
       "first": [
         "speaking",
         "writing",
         "python",
         "sql",
-        "excel"
+        "excel",
+        "dsa"
       ],
       "evidence": {
         "speaking": {
@@ -6488,6 +6494,15 @@
         "excel": {
           "of": 24,
           "meets": 12
+        },
+        "dsa": {
+          "of": 24,
+          "meets": 10,
+          "minImportance": 3.5,
+          "main": {
+            "code": "15-1252.00",
+            "importance": 4
+          }
         }
       },
       "verification": {
@@ -6608,12 +6623,18 @@
         "17-2141.02",
         "25-1032.00"
       ],
+      "mainOccupation": {
+        "code": "17-2141.00",
+        "title": "Mechanical Engineers",
+        "source": "https://www.onetonline.org/link/summary/17-2141.00"
+      },
       "first": [
         "speaking",
         "writing",
         "excel",
         "python",
-        "cad"
+        "cad",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -6635,6 +6656,15 @@
         "cad": {
           "of": 7,
           "meets": 4
+        },
+        "lab": {
+          "of": 7,
+          "meets": 3,
+          "minImportance": 3.5,
+          "main": {
+            "code": "17-2141.00",
+            "importance": 3.75
+          }
         }
       },
       "verification": {
@@ -6662,10 +6692,16 @@
         "17-2031.00",
         "25-1032.00"
       ],
+      "mainOccupation": {
+        "code": "17-2031.00",
+        "title": "Bioengineers and Biomedical Engineers",
+        "source": "https://www.onetonline.org/link/summary/17-2031.00"
+      },
       "first": [
         "speaking",
         "writing",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -6679,6 +6715,15 @@
         "excel": {
           "of": 3,
           "meets": 2
+        },
+        "lab": {
+          "of": 3,
+          "meets": 1,
+          "minImportance": 3.5,
+          "main": {
+            "code": "17-2031.00",
+            "importance": 3.88
+          }
         }
       },
       "verification": {
@@ -6714,10 +6759,16 @@
         "25-1042.00",
         "25-2031.00"
       ],
+      "mainOccupation": {
+        "code": "19-1029.04",
+        "title": "Biologists",
+        "source": "https://www.onetonline.org/link/summary/19-1029.04"
+      },
       "first": [
         "speaking",
         "writing",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -6731,6 +6782,15 @@
         "excel": {
           "of": 13,
           "meets": 10
+        },
+        "lab": {
+          "of": 13,
+          "meets": 6,
+          "minImportance": 3.5,
+          "main": {
+            "code": "19-1029.04",
+            "importance": 4.62
+          }
         }
       },
       "verification": {
@@ -6864,6 +6924,11 @@
         "29-1141.03",
         "29-1141.04"
       ],
+      "mainOccupation": {
+        "code": "29-1141.00",
+        "title": "Registered Nurses",
+        "source": "https://www.onetonline.org/link/summary/29-1141.00"
+      },
       "first": [
         "speaking",
         "writing"
@@ -6900,6 +6965,11 @@
         "25-1071.00",
         "29-1051.00"
       ],
+      "mainOccupation": {
+        "code": "29-1051.00",
+        "title": "Pharmacists",
+        "source": "https://www.onetonline.org/link/summary/29-1051.00"
+      },
       "first": [
         "speaking",
         "writing",
@@ -6976,6 +7046,11 @@
       "occupations": [
         "29-1128.00"
       ],
+      "mainOccupation": {
+        "code": "29-1128.00",
+        "title": "Exercise Physiologists",
+        "source": "https://www.onetonline.org/link/summary/29-1128.00"
+      },
       "first": [
         "excel",
         "speaking",
@@ -7090,6 +7165,11 @@
         "13-2082.00",
         "25-1011.00"
       ],
+      "mainOccupation": {
+        "code": "13-2011.00",
+        "title": "Accountants and Auditors",
+        "source": "https://www.onetonline.org/link/summary/13-2011.00"
+      },
       "first": [
         "speaking",
         "writing",
@@ -7112,7 +7192,11 @@
         "modeling": {
           "of": 7,
           "meets": 5,
-          "minImportance": 3.5
+          "minImportance": 3.5,
+          "main": {
+            "code": "13-2011.00",
+            "importance": 4.38
+          }
         }
       },
       "verification": {
@@ -7196,10 +7280,16 @@
         "13-1081.02",
         "25-1011.00"
       ],
+      "mainOccupation": {
+        "code": "11-3071.04",
+        "title": "Supply Chain Managers",
+        "source": "https://www.onetonline.org/link/summary/11-3071.04"
+      },
       "first": [
         "speaking",
         "writing",
-        "excel"
+        "excel",
+        "modeling"
       ],
       "evidence": {
         "speaking": {
@@ -7213,6 +7303,15 @@
         "excel": {
           "of": 11,
           "meets": 7
+        },
+        "modeling": {
+          "of": 11,
+          "meets": 1,
+          "minImportance": 3.5,
+          "main": {
+            "code": "11-3071.04",
+            "importance": 3.81
+          }
         }
       },
       "verification": {
@@ -7253,10 +7352,16 @@
         "25-1063.00",
         "25-2031.00"
       ],
+      "mainOccupation": {
+        "code": "19-3011.00",
+        "title": "Economists",
+        "source": "https://www.onetonline.org/link/summary/19-3011.00"
+      },
       "first": [
         "speaking",
         "writing",
-        "excel"
+        "excel",
+        "modeling"
       ],
       "evidence": {
         "speaking": {
@@ -7270,6 +7375,15 @@
         "excel": {
           "of": 11,
           "meets": 7
+        },
+        "modeling": {
+          "of": 11,
+          "meets": 2,
+          "minImportance": 3.5,
+          "main": {
+            "code": "19-3011.00",
+            "importance": 4.46
+          }
         }
       },
       "verification": {
@@ -7416,6 +7530,11 @@
         "25-1065.00",
         "25-2031.00"
       ],
+      "mainOccupation": {
+        "code": "19-3094.00",
+        "title": "Political Scientists",
+        "source": "https://www.onetonline.org/link/summary/19-3094.00"
+      },
       "first": [
         "speaking",
         "writing",
@@ -7763,10 +7882,16 @@
         "25-1022.00",
         "25-2031.00"
       ],
+      "mainOccupation": {
+        "code": "15-2021.00",
+        "title": "Mathematicians",
+        "source": "https://www.onetonline.org/link/summary/15-2021.00"
+      },
       "first": [
         "speaking",
         "writing",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -7780,6 +7905,15 @@
         "excel": {
           "of": 11,
           "meets": 9
+        },
+        "lab": {
+          "of": 11,
+          "meets": 4,
+          "minImportance": 3.5,
+          "main": {
+            "code": "15-2021.00",
+            "importance": 3.62
+          }
         }
       },
       "verification": {
@@ -7817,6 +7951,11 @@
         "19-4061.00",
         "25-1067.00"
       ],
+      "mainOccupation": {
+        "code": "19-3041.00",
+        "title": "Sociologists",
+        "source": "https://www.onetonline.org/link/summary/19-3041.00"
+      },
       "first": [
         "speaking",
         "writing",
@@ -7961,6 +8100,11 @@
         "19-4021.00",
         "25-1042.00"
       ],
+      "mainOccupation": {
+        "code": "19-1021.00",
+        "title": "Biochemists and Biophysicists",
+        "source": "https://www.onetonline.org/link/summary/19-1021.00"
+      },
       "first": [
         "excel",
         "speaking",
@@ -7983,7 +8127,11 @@
         "lab": {
           "of": 7,
           "meets": 4,
-          "minImportance": 3.5
+          "minImportance": 3.5,
+          "main": {
+            "code": "19-1021.00",
+            "importance": 4.75
+          }
         }
       },
       "verification": {
@@ -8062,6 +8210,11 @@
       "occupations": [
         "11-9111.00"
       ],
+      "mainOccupation": {
+        "code": "11-9111.00",
+        "title": "Medical and Health Services Managers",
+        "source": "https://www.onetonline.org/link/summary/11-9111.00"
+      },
       "first": [
         "excel",
         "speaking",
@@ -8100,11 +8253,17 @@
         "17-2041.00",
         "25-1032.00"
       ],
+      "mainOccupation": {
+        "code": "17-2041.00",
+        "title": "Chemical Engineers",
+        "source": "https://www.onetonline.org/link/summary/17-2041.00"
+      },
       "first": [
         "speaking",
         "writing",
         "excel",
-        "cad"
+        "cad",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -8122,6 +8281,15 @@
         "cad": {
           "of": 3,
           "meets": 2
+        },
+        "lab": {
+          "of": 3,
+          "meets": 1,
+          "minImportance": 3.5,
+          "main": {
+            "code": "17-2041.00",
+            "importance": 4.12
+          }
         }
       },
       "verification": {
@@ -8282,10 +8450,16 @@
         "25-1052.00",
         "25-2031.00"
       ],
+      "mainOccupation": {
+        "code": "19-2031.00",
+        "title": "Chemists",
+        "source": "https://www.onetonline.org/link/summary/19-2031.00"
+      },
       "first": [
         "speaking",
         "writing",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -8299,6 +8473,15 @@
         "excel": {
           "of": 8,
           "meets": 7
+        },
+        "lab": {
+          "of": 8,
+          "meets": 3,
+          "minImportance": 3.5,
+          "main": {
+            "code": "19-2031.00",
+            "importance": 4.12
+          }
         }
       },
       "verification": {
@@ -8325,6 +8508,11 @@
         "25-2031.00",
         "27-2042.00"
       ],
+      "mainOccupation": {
+        "code": "27-2042.00",
+        "title": "Musicians and Singers",
+        "source": "https://www.onetonline.org/link/summary/27-2042.00"
+      },
       "first": [
         "speaking",
         "writing"
@@ -8401,6 +8589,11 @@
         "19-3091.00",
         "25-1061.00"
       ],
+      "mainOccupation": {
+        "code": "19-3091.00",
+        "title": "Anthropologists and Archeologists",
+        "source": "https://www.onetonline.org/link/summary/19-3091.00"
+      },
       "first": [
         "excel",
         "speaking",
@@ -8452,10 +8645,16 @@
         "19-4071.00",
         "25-1053.00"
       ],
+      "mainOccupation": {
+        "code": "19-2041.00",
+        "title": "Environmental Scientists and Specialists, Including Health",
+        "source": "https://www.onetonline.org/link/summary/19-2041.00"
+      },
       "first": [
         "speaking",
         "writing",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -8469,6 +8668,15 @@
         "excel": {
           "of": 11,
           "meets": 10
+        },
+        "lab": {
+          "of": 11,
+          "meets": 3,
+          "minImportance": 3.5,
+          "main": {
+            "code": "19-2041.00",
+            "importance": 4
+          }
         }
       },
       "verification": {
@@ -8499,6 +8707,11 @@
         "27-2031.00",
         "27-2032.00"
       ],
+      "mainOccupation": {
+        "code": "27-2031.00",
+        "title": "Dancers",
+        "source": "https://www.onetonline.org/link/summary/27-2031.00"
+      },
       "first": [
         "speaking",
         "writing"
@@ -8535,11 +8748,17 @@
         "17-2051.02",
         "25-1032.00"
       ],
+      "mainOccupation": {
+        "code": "17-2051.00",
+        "title": "Civil Engineers",
+        "source": "https://www.onetonline.org/link/summary/17-2051.00"
+      },
       "first": [
         "speaking",
         "writing",
         "excel",
-        "cad"
+        "cad",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -8557,6 +8776,15 @@
         "cad": {
           "of": 5,
           "meets": 4
+        },
+        "lab": {
+          "of": 5,
+          "meets": 2,
+          "minImportance": 3.5,
+          "main": {
+            "code": "17-2051.00",
+            "importance": 3.75
+          }
         }
       },
       "verification": {
@@ -8591,6 +8819,11 @@
         "17-2112.03",
         "25-1032.00"
       ],
+      "mainOccupation": {
+        "code": "17-2112.00",
+        "title": "Industrial Engineers",
+        "source": "https://www.onetonline.org/link/summary/17-2112.00"
+      },
       "first": [
         "speaking",
         "writing",
@@ -8746,10 +8979,16 @@
         "25-9021.00",
         "45-1011.00"
       ],
+      "mainOccupation": {
+        "code": "19-1013.00",
+        "title": "Soil and Plant Scientists",
+        "source": "https://www.onetonline.org/link/summary/19-1013.00"
+      },
       "first": [
         "speaking",
         "writing",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -8763,6 +9002,15 @@
         "excel": {
           "of": 6,
           "meets": 4
+        },
+        "lab": {
+          "of": 6,
+          "meets": 1,
+          "minImportance": 3.5,
+          "main": {
+            "code": "19-1013.00",
+            "importance": 4
+          }
         }
       },
       "verification": {
@@ -8942,6 +9190,11 @@
         "27-1019.00",
         "27-1024.00"
       ],
+      "mainOccupation": {
+        "code": "27-1024.00",
+        "title": "Graphic Designers",
+        "source": "https://www.onetonline.org/link/summary/27-1024.00"
+      },
       "first": [
         "speaking",
         "writing",
@@ -9060,6 +9313,11 @@
         "19-4013.00",
         "25-1041.00"
       ],
+      "mainOccupation": {
+        "code": "19-1012.00",
+        "title": "Food Scientists and Technologists",
+        "source": "https://www.onetonline.org/link/summary/19-1012.00"
+      },
       "first": [
         "excel",
         "speaking",
@@ -9082,7 +9340,11 @@
         "lab": {
           "of": 2,
           "meets": 1,
-          "minImportance": 3.5
+          "minImportance": 3.5,
+          "main": {
+            "code": "19-1012.00",
+            "importance": 3.88
+          }
         }
       },
       "verification": {
@@ -9173,6 +9435,11 @@
         "29-1031.00",
         "29-2051.00"
       ],
+      "mainOccupation": {
+        "code": "29-1031.00",
+        "title": "Dietitians and Nutritionists",
+        "source": "https://www.onetonline.org/link/summary/29-1031.00"
+      },
       "first": [
         "speaking",
         "writing",
@@ -9227,6 +9494,11 @@
         "25-1031.00",
         "25-1069.00"
       ],
+      "mainOccupation": {
+        "code": "19-3051.00",
+        "title": "Urban and Regional Planners",
+        "source": "https://www.onetonline.org/link/summary/19-3051.00"
+      },
       "first": [
         "speaking",
         "writing",
@@ -9279,13 +9551,19 @@
         "19-3022.00",
         "25-1022.00"
       ],
+      "mainOccupation": {
+        "code": "15-2041.00",
+        "title": "Statisticians",
+        "source": "https://www.onetonline.org/link/summary/15-2041.00"
+      },
       "first": [
         "excel",
         "speaking",
         "writing",
         "python",
         "sql",
-        "r"
+        "r",
+        "lab"
       ],
       "evidence": {
         "excel": {
@@ -9311,6 +9589,15 @@
         "r": {
           "of": 10,
           "meets": 6
+        },
+        "lab": {
+          "of": 10,
+          "meets": 3,
+          "minImportance": 3.5,
+          "main": {
+            "code": "15-2041.00",
+            "importance": 3.5
+          }
         }
       },
       "verification": {
@@ -9465,6 +9752,11 @@
         "27-1013.00",
         "27-1019.00"
       ],
+      "mainOccupation": {
+        "code": "27-1013.00",
+        "title": "Fine Artists, Including Painters, Sculptors, and Illustrators",
+        "source": "https://www.onetonline.org/link/summary/27-1013.00"
+      },
       "first": [
         "speaking"
       ],
@@ -9499,6 +9791,11 @@
         "25-2031.00",
         "39-7011.00"
       ],
+      "mainOccupation": {
+        "code": "19-3093.00",
+        "title": "Historians",
+        "source": "https://www.onetonline.org/link/summary/19-3093.00"
+      },
       "first": [
         "speaking",
         "writing",
@@ -9546,10 +9843,16 @@
         "25-1054.00",
         "25-2031.00"
       ],
+      "mainOccupation": {
+        "code": "19-2012.00",
+        "title": "Physicists",
+        "source": "https://www.onetonline.org/link/summary/19-2012.00"
+      },
       "first": [
         "speaking",
         "writing",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -9563,6 +9866,15 @@
         "excel": {
           "of": 5,
           "meets": 3
+        },
+        "lab": {
+          "of": 5,
+          "meets": 2,
+          "minImportance": 3.5,
+          "main": {
+            "code": "19-2012.00",
+            "importance": 4.88
+          }
         }
       },
       "verification": {
@@ -9598,12 +9910,18 @@
         "15-2051.02",
         "25-1199.00"
       ],
+      "mainOccupation": {
+        "code": "15-2051.00",
+        "title": "Data Scientists",
+        "source": "https://www.onetonline.org/link/summary/15-2051.00"
+      },
       "first": [
         "speaking",
         "writing",
         "excel",
         "sql",
-        "python"
+        "python",
+        "dsa"
       ],
       "evidence": {
         "speaking": {
@@ -9625,6 +9943,15 @@
         "python": {
           "of": 13,
           "meets": 8
+        },
+        "dsa": {
+          "of": 13,
+          "meets": 4,
+          "minImportance": 3.5,
+          "main": {
+            "code": "15-2051.00",
+            "importance": 3.75
+          }
         }
       },
       "verification": {
@@ -9660,6 +9987,11 @@
         "27-3043.05",
         "43-9081.00"
       ],
+      "mainOccupation": {
+        "code": "27-3023.00",
+        "title": "News Analysts, Reporters, and Journalists",
+        "source": "https://www.onetonline.org/link/summary/27-3023.00"
+      },
       "first": [
         "speaking",
         "writing",
@@ -9701,6 +10033,11 @@
         "17-2011.00",
         "25-1032.00"
       ],
+      "mainOccupation": {
+        "code": "17-2011.00",
+        "title": "Aerospace Engineers",
+        "source": "https://www.onetonline.org/link/summary/17-2011.00"
+      },
       "first": [
         "excel",
         "cad",
@@ -9738,7 +10075,11 @@
         "lab": {
           "of": 2,
           "meets": 1,
-          "minImportance": 3.5
+          "minImportance": 3.5,
+          "main": {
+            "code": "17-2011.00",
+            "importance": 4
+          }
         }
       },
       "verification": {
@@ -9764,10 +10105,16 @@
         "25-9021.00",
         "45-1011.00"
       ],
+      "mainOccupation": {
+        "code": "19-1011.00",
+        "title": "Animal Scientists",
+        "source": "https://www.onetonline.org/link/summary/19-1011.00"
+      },
       "first": [
         "speaking",
         "writing",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -9781,6 +10128,15 @@
         "excel": {
           "of": 6,
           "meets": 3
+        },
+        "lab": {
+          "of": 6,
+          "meets": 1,
+          "minImportance": 3.5,
+          "main": {
+            "code": "19-1011.00",
+            "importance": 4
+          }
         }
       },
       "verification": {
@@ -9937,6 +10293,11 @@
         "25-1042.00",
         "29-9092.00"
       ],
+      "mainOccupation": {
+        "code": "19-1029.03",
+        "title": "Geneticists",
+        "source": "https://www.onetonline.org/link/summary/19-1029.03"
+      },
       "first": [
         "speaking",
         "writing",
@@ -9956,7 +10317,11 @@
         "lab": {
           "of": 6,
           "meets": 5,
-          "minImportance": 3.5
+          "minImportance": 3.5,
+          "main": {
+            "code": "19-1029.03",
+            "importance": 4.12
+          }
         },
         "excel": {
           "of": 6,
@@ -9999,6 +10364,11 @@
         "25-1011.00",
         "25-1112.00"
       ],
+      "mainOccupation": {
+        "code": "13-1075.00",
+        "title": "Labor Relations Specialists",
+        "source": "https://www.onetonline.org/link/summary/13-1075.00"
+      },
       "first": [
         "speaking",
         "writing",

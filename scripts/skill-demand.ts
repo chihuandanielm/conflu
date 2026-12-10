@@ -133,14 +133,18 @@ for (const [majorId, m] of Object.entries(data.majors) as [string, any][]) {
   const withData = (m.occupations as string[]).filter((c) => rated.has(c));
   const nonTeaching = withData.filter((c) => !c.startsWith("25-1"));
   const codes = nonTeaching.length ? nonTeaching : withData;
+  // A stand-in also comes from the major's main occupation at 3.5 (owner decision 2026-12-10).
+  const mainCode: string | undefined = m.mainOccupation?.code;
   const rows = order.filter((opt) => majorAllows(opt, majorId, codes)).map((opt) => {
     const hits = codes.filter((c) => meetsFor(opt, evidence(opt, c)));
-    return { opt, n: hits.length };
-  }).filter((r) => codes.length && r.n * 2 >= codes.length);
+    const viaMain = !!mainCode && !!measures[opt].standIn && codes.includes(mainCode) && meetsFor(opt, evidence(opt, mainCode));
+    return { opt, n: hits.length, main: viaMain ? { code: mainCode!, importance: evidence(opt, mainCode!)!.importance } : undefined };
+  }).filter((r) => codes.length && (r.n * 2 >= codes.length || r.main));
   rows.sort((a, b) => b.n - a.n || order.indexOf(a.opt) - order.indexOf(b.opt));
   m.first = rows.map((r) => r.opt);
   m.evidence = Object.fromEntries(rows.map((r) => [r.opt,
-    measures[r.opt].standIn ? { of: codes.length, meets: r.n, minImportance: measures[r.opt].minImportance } : { of: codes.length, meets: r.n }]));
+    !measures[r.opt].standIn ? { of: codes.length, meets: r.n }
+      : { of: codes.length, meets: r.n, minImportance: measures[r.opt].minImportance, ...(r.main ? { main: r.main } : {}) }]));
   m.rankedOn = codes;
 }
 
