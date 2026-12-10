@@ -181,6 +181,41 @@ describe("IntakeFlow", () => {
     expect(screen.getByText("optional")).toBeInTheDocument();
   });
 
+  // M04: the skills step shows the skills the student's end goal and major call for first (O*NET 31.0, see
+  // docs/research/skills-by-path.md), and every other skill one tap away under "Show N more".
+  describe("skills step ranks by end goal and major (M04)", () => {
+    const skillsShown = () => within(screen.getByRole("list", { name: "Skills" })).getAllByRole("button").map((b) => b.textContent);
+    const at = (majorId: string, trackId: string) =>
+      render(<IntakeFlow onBuild={() => {}} startAt="skills" initialAnswers={{ ...full, majorId, trackId }} />);
+
+    it("a nursing student sees writing and speaking first, not Python, SQL or Tableau", () => {
+      at("nursing", "nursing-clinical");
+      const first = skillsShown();
+      expect(first).toEqual(expect.arrayContaining(["Professional writing", "Public speaking"]));
+      for (const s of ["Python", "SQL", "Tableau or Power BI"]) expect(first).not.toContain(s);
+    });
+
+    it("a data analytics student sees Python, SQL and Tableau first, with professional writing", () => {
+      at("statistics", "data-analytics");
+      expect(skillsShown()).toEqual(expect.arrayContaining(["Python", "SQL", "Tableau or Power BI", "R or SPSS", "Professional writing"]));
+    });
+
+    it("the end goal leads and the major adds: a computer science major aiming at nursing", () => {
+      at("computer-science", "nursing-clinical");
+      const first = skillsShown();
+      expect(first.slice(0, 2)).toEqual(["Public speaking", "Professional writing"]);
+      expect(first).toContain("Python"); // from the major, after the path's own
+    });
+
+    it("every other skill stays one tap away", () => {
+      at("nursing", "nursing-clinical");
+      const shown = skillsShown().length;
+      fireEvent.click(screen.getByRole("button", { name: `Show ${18 - shown} more skills options` }));
+      expect(skillsShown()).toHaveLength(18);
+      expect(skillsShown()).toContain("Python");
+    });
+  });
+
   it("puts every optional, personal question on one last screen that can be skipped in one tap", async () => {
     render(<IntakeFlow onBuild={() => {}} startAt="about" initialAnswers={{ ...full, experience: ["resume"] }} />);
     expect(heading()).toBe("About you (optional)");

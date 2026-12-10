@@ -102,6 +102,7 @@ data/
   goals.json         154 milestones: competencies, weights, hours, time windows, prerequisites, linked resources, steps, done-when, guides
   tracks.json        65 career paths, each with an area: per-goal weight boosts, must-do gates, suppressed goals, timing overrides
   intake.json        intake questions and which goals each answer marks done
+  skill-relevance.json  which skills the intake shows first per path and major, from O*NET 31.0 with BLS citations (docs/research/skills-by-path.md)
   vocab.json         allowed values for type, scope, status, years, pay, season, identity
   version.json       data version stamped into every plan
   resources/

@@ -1,0 +1,47 @@
+import { describe, expect, it } from "vitest";
+import { dataset, tracks, majors, skillRelevance } from "../data/dataset.ts";
+import { skillChoices, SKILLS_FIRST_MAX } from "./model.ts";
+
+// M04: which skills the skills step shows first, from data/skill-relevance.json (O*NET 31.0; method in
+// docs/research/skills-by-path.md). The end goal leads, the major adds, the rest stays one tap away.
+const skills = dataset.intake.skills;
+const ids = (o: { id: string }[]) => o.map((x) => x.id);
+
+describe("skillChoices", () => {
+  it("nursing: writing and speaking first; Python, SQL and Tableau only under more", () => {
+    const { first, rest } = skillChoices(skills, "nursing", "nursing-clinical")!;
+    expect(ids(first)).toEqual(expect.arrayContaining(["writing", "speaking"]));
+    for (const s of ["python", "sql", "viz"]) { expect(ids(first)).not.toContain(s); expect(ids(rest)).toContain(s); }
+  });
+
+  it("data analytics: the data tools first, and writing too", () => {
+    const { first } = skillChoices(skills, "psychology", "data-analytics")!;
+    expect(ids(first)).toEqual(expect.arrayContaining(["python", "sql", "viz", "r", "writing"]));
+  });
+
+  it("the path's skills come before the major's", () => {
+    const { first } = skillChoices(skills, "computer-science", "nursing-clinical")!;
+    expect(ids(first).slice(0, 2)).toEqual(["speaking", "writing"]);
+    expect(ids(first)).toContain("python");
+    expect(ids(first).indexOf("python")).toBeGreaterThan(ids(first).indexOf("writing"));
+  });
+
+  it("a path with no single occupation (research, still exploring) follows the major", () => {
+    expect(ids(skillChoices(skills, "statistics", "exploring")!.first)).toEqual(expect.arrayContaining(["python", "sql", "r"]));
+    expect(ids(skillChoices(skills, "nursing", "research-phd")!.first)).not.toContain("python");
+  });
+
+  it("with no path and no major there is nothing to rank by", () => {
+    expect(skillChoices(skills, undefined, undefined)).toBeNull();
+  });
+
+  it("every path and major pair: every skill once, writing first wherever O*NET rates it Important for the path", () => {
+    for (const t of tracks) for (const m of [undefined, ...majors.map((x) => x.id)]) {
+      const c = skillChoices(skills, m, t.id);
+      if (!c) continue;
+      expect([...ids(c.first), ...ids(c.rest)].sort()).toEqual(ids(skills).sort());
+      expect(c.first.length).toBeLessThanOrEqual(SKILLS_FIRST_MAX);
+      if (skillRelevance.paths[t.id].first.includes("writing")) expect(ids(c.first), `${t.id} × ${m}`).toContain("writing");
+    }
+  });
+});

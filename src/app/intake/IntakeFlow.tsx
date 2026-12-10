@@ -17,7 +17,7 @@ import { SingleChoice, type Choice } from "./controls/SingleChoice.tsx";
 import { TrackPicker } from "./controls/TrackPicker.tsx";
 import { YearTermPicker } from "./controls/YearTermPicker.tsx";
 import {
-  emptyAnswers, firstIncomplete, identityLabel, isAnswered, isMulti, isSummerBreak, majorOfferedAt, OPTIONAL, screenOf, screensFor, stepsFor,
+  emptyAnswers, firstIncomplete, identityLabel, isAnswered, isMulti, isSummerBreak, majorOfferedAt, OPTIONAL, screenOf, screensFor, skillChoices, stepsFor,
   type Answers, type Enrollment, type GradApps, type Graduation, type School, type ScreenId, type StepId,
 } from "./model.ts";
 
@@ -323,7 +323,8 @@ function renderPart(part: StepId, a: Answers, labelledBy: string, missing: boole
     case "experience":
       return <ExperiencePicker majorId={a.majorId} selected={a.experience} onToggle={(id) => toggle("experience", id)} />;
     case "skills":
-      return <RankedChips label="Skills" options={intake.skills} majorId={a.majorId} trackId={a.trackId} selected={a.skills} onToggle={(id) => toggle("skills", id)} />;
+      return <RankedChips label="Skills" options={intake.skills} majorId={a.majorId} trackId={a.trackId} selected={a.skills} onToggle={(id) => toggle("skills", id)}
+        order={skillChoices(intake.skills, a.majorId, a.trackId)} />;
     case "credentials":
       return <RankedChips label="Certifications" options={intake.credentials} majorId={a.majorId} trackId={a.trackId} selected={a.credentials} onToggle={(id) => toggle("credentials", id)} />;
     case "hours":

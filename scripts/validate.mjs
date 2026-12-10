@@ -241,6 +241,19 @@ for (const st of explore.steps) for (const l of st.links) {
   if (l.resource && !allResources.has(l.resource)) errors.push(`explore › step ${st.id}: unknown resource ${l.resource}`);
 }
 
+// ---- the skills step's order (data/skill-relevance.json, M04; test/skill-relevance.test.ts checks the same and more) ----
+const skillRel = JSON.parse(readFileSync(join(root, "data/skill-relevance.json"), "utf8"));
+const skillIds = new Set(intake.skills.map((s) => s.id));
+for (const t of tracks) if (!skillRel.paths[t.id]) errors.push(`skill-relevance: no entry for path ${t.id}`);
+for (const m of majors) if (!skillRel.majors[m.id]) errors.push(`skill-relevance: no entry for major ${m.id}`);
+for (const [id, p] of Object.entries(skillRel.paths)) {
+  for (const s of [...p.first, ...p.more]) if (!skillIds.has(s)) errors.push(`skill-relevance › ${id}: unknown skill ${s}`);
+  for (const o of p.occupations) if (!o.source?.startsWith("https://www.onetonline.org/")) errors.push(`skill-relevance › ${id}: ${o.code} needs its O*NET source`);
+  if (p.verification?.bls && !vocab.verificationStates.includes(p.verification.bls.state)) errors.push(`skill-relevance › ${id}: unknown BLS verification state`);
+  if (p.occupations.length && !p.verification?.bls && !p.note) errors.push(`skill-relevance › ${id}: no BLS citation and no note`);
+}
+for (const [id, m] of Object.entries(skillRel.majors)) for (const s of m.first) if (!skillIds.has(s)) errors.push(`skill-relevance › ${id}: unknown skill ${s}`);
+
 if (errors.length) {
   console.error(errors.join("\n"));
   console.error(`\n${errors.length} problem(s) in ${total} resources.`);
