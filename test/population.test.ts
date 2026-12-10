@@ -31,3 +31,20 @@ test("a junior starting from zero is planned to apply for a target-field interns
   // and volunteering, 50 h): there the choice is the same owner decision as at 5 h. Every other case places it.
   assert.deepEqual(missed, ["cybersecurity 3S 10h", "market-social-research 3S 10h", "nonprofit-public-management 3S 10h"]);
 });
+
+test("every planned step has somewhere to start, for every persona on every date (audit FH06)", async () => {
+  // Engine 0.15.0's promise: a resource, a how-to guide, or what to look for at the student's own school. A marketing
+  // student's hackathon and an art student's job simulation had none.
+  const { PERSONAS, TERM_DATES, on } = await import("../scripts/personas.ts");
+  const goals = new Map(d.goals.map((g) => [g.id, g]));
+  const empty = new Set<string>(); let items = 0;
+  for (const persona of PERSONAS) for (const td of TERM_DATES) for (const weeklyHours of [5, 15]) {
+    const input = { ...on(persona, td.date), weeklyHours, ...(td.semester ? { semester: td.semester } : {}) } as PlanInput;
+    for (const t of buildPlan(input, d).terms) for (const it of t.items) {
+      items++;
+      if (!it.resources.length && !it.findOnCampus && !(goals.get(it.goalId.split("@")[0])!.guides ?? []).length) empty.add(`${persona.id} ${it.goalId}`);
+    }
+  }
+  assert.ok(items > 10000);
+  assert.deepEqual([...empty].sort(), []);
+});

@@ -143,3 +143,23 @@ test("federal and citizens-only programs carry their citizenship rule, with its 
     assert.match(src?.checkedOn ?? "", /^\d{4}-\d{2}-\d{2}$/, `${id} says when the rule was read`);
   }
 });
+
+test("the aid check names TAG, which undocumented New Jersey students reach through the state's own form (audit AE06)", () => {
+  // TAG's only other step is the FAFSA, which an undocumented student can't file; the aid check is their way to it.
+  assert.ok(goal.get("f-aid-check")!.resources.includes("nj-tag"));
+  const undoc = base({ citizenship: "undocumented", location: "nj", school: "rutgers-newark", year: 2, today: "2026-09-10" });
+  assert.equal(can("nj-tag", undoc), true);
+  // The step is planned, so the Resources tab lists TAG under it ("Helps with"). Which four cards the step itself
+  // shows first is ranked by score, not the goal's order: that rule is an owner decision (audit DGI-02).
+  const p = buildPlan(undoc, d);
+  assert.ok(p.terms.flatMap((t) => t.items).some((i) => i.goalId.startsWith("f-aid-check")), "the aid check is planned");
+  assert.ok(!shown(p).has("f-fafsa"), "and the FAFSA, TAG's other step, is not");
+});
+
+test("a step's wording fits every student it's planned for (audit DGI-11, DGI-09)", () => {
+  // The exam step read "(MCAT, LSAT, GRE, PCAT)" to a pre-med and a pre-law student alike.
+  assert.doesNotMatch(goal.get("a-test-prep")!.title, /MCAT|LSAT|GRE|PCAT/);
+  // The FAFSA is planned every year; its first step had told a third-year to create the account they already have.
+  assert.doesNotMatch(goal.get("f-fafsa")!.steps![0], /^Create your StudentAid\.gov account/);
+  assert.match(goal.get("f-fafsa")!.steps![0], /log in/i);
+});

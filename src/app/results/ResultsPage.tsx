@@ -156,6 +156,8 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
   const [pdfState, setPdfState] = useState<"idle" | "working" | "error" | "stale">("idle");
   const downloadPdf = async () => {
     setPdfState("working");
+    // Said aloud too (audit 2026-12-09 jkno-06): on a slow phone the page can be busy for several seconds.
+    setAnnouncement("Preparing your PDF. It downloads when it's ready.");
     try {
       const { downloadRoadmapPdf } = await import("../pdf/download.ts");
       await downloadRoadmapPdf(saved);

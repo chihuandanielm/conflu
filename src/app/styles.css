@@ -97,7 +97,8 @@
 
 /* Element defaults sit in the base layer, so a utility class (text-sage on a heading, leading-[0.95]) can override them. */
 @layer base {
-html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+/* Room above a focused control for the sticky tabs on the results page (WCAG 2.4.11, audit 2026-12-09 jkno-03). */
+html { color-scheme: light; -webkit-text-size-adjust: 100%; scroll-padding-top: 4rem; }
 body {
   margin: 0;
   background-color: var(--sage);

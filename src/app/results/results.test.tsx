@@ -420,3 +420,16 @@ describe("the PDF says it reflects the optional answers about you", () => {
     expect(within(header).getByText("The PDF marks programs matched to your optional “About you” answers, and marks none if you skip those questions.")).toBeInTheDocument();
   });
 });
+
+describe("making the PDF is announced while it works (audit 2026-12-09 jkno-06)", () => {
+  it("tells a screen reader the PDF is being prepared, not only when it downloads", async () => {
+    // At 4x CPU the page made no announcement for about 12 seconds; only the disabled button's label changed.
+    vi.doMock("../pdf/download.ts", () => ({ downloadRoadmapPdf: () => new Promise(() => {}) }));
+    setup();
+    await act(async () => { fireEvent.click(screen.getByRole("button", { name: "Download PDF" })); });
+    expect(screen.getByRole("button", { name: "Preparing PDF" })).toBeDisabled();
+    const live = [...document.querySelectorAll('[aria-live="polite"]')].map((n) => n.textContent ?? "");
+    expect(live.some((t) => /Preparing your PDF/.test(t)), JSON.stringify(live)).toBe(true);
+    vi.doUnmock("../pdf/download.ts");
+  });
+});
