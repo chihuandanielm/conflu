@@ -14,7 +14,7 @@ const heading = (page: Page) => page.getByRole("heading", { level: 1 });
 test("CS sophomore on the software track: intake to plan, mark done, PDF", async ({ page }) => {
   const seen = watch(page);
   await page.goto("./");
-  await expect(heading(page)).toHaveText("You know your goal, see how to get there.");
+  await expect(heading(page)).toHaveText("Map your plan around your career goal.");
   // The landing's painted scene is a canvas; the old session river is gone everywhere.
   await expect(page.locator("canvas")).toHaveCount(1);
   await expect(page.locator("canvas[data-river]")).toHaveCount(0);
@@ -79,8 +79,8 @@ test("CS sophomore on the software track: intake to plan, mark done, PDF", async
   await expect(page.getByText("Computer Science", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Build my plan" }).click();
 
-  await expect(heading(page)).toHaveText("your plan Land your first role in software engineering");
-  await expect(page.getByText("software engineering · computer science · second year, fall semester · rutgers–new brunswick · 10 free hours a week")).toBeVisible();
+  await expect(heading(page)).toHaveText("Your plan Land your first role in software engineering");
+  await expect(page.getByText("Software engineering · Computer Science · Second year, fall semester · Rutgers–New Brunswick · 10 free hours a week")).toBeVisible();
   for (const name of ["Do this now", "This semester", "Your path", "Where you're headed", "Semester by semester"]) {
     await expect(page.getByRole("heading", { name })).toBeVisible();
   }
@@ -168,8 +168,8 @@ test("phone: a Newark student gets a one-sided map, a bottom-sheet drawer, and N
   await expect(heading(page)).toHaveText("Check your answers");
   expect(new URL(page.url()).hash).toBe("");
   await page.getByRole("button", { name: "Build my plan" }).click();
-  await expect(heading(page)).toHaveText(/^your plan /);
-  await expect(page.getByText(/nursing · third year, fall semester · rutgers–newark ·/)).toBeVisible();
+  await expect(heading(page)).toHaveText(/^Your plan /);
+  await expect(page.getByText(/Nursing · Third year, fall semester · Rutgers–Newark ·/)).toBeVisible();
   // The first screen on a phone: the header's actions in one row, the tabs, where you stand, and "Do this now".
   // Measure once the self-hosted fonts are in (a fallback font is wider and would skew the layout).
   await page.evaluate(() => document.fonts.ready);
@@ -198,9 +198,9 @@ test("phone: a Newark student gets a one-sided map, a bottom-sheet drawer, and N
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   // Resources name Newark's offices, and never New Brunswick's.
   await page.getByRole("tab", { name: /^Resources/ }).click();
-  await expect(page.getByText(/^rutgers–newark /).first()).toBeVisible();
-  // A New Brunswick-only office would read "rutgers–new brunswick  <kind>"; shared ones name both campuses.
-  await expect(page.getByText(/^rutgers–new brunswick {2}/)).toHaveCount(0);
+  await expect(page.getByText(/^Rutgers–Newark /).first()).toBeVisible();
+  // A New Brunswick-only office would read "Rutgers–New Brunswick · <kind>"; shared ones name both campuses.
+  await expect(page.getByText(/^Rutgers–New Brunswick · /)).toHaveCount(0);
   expect(seen.violations).toEqual([]);
   expect(seen.offsite).toEqual([]);
 });
@@ -218,16 +218,16 @@ test("browser Back steps back through the questions, then to the landing from th
   await expect(heading(page)).toHaveText("What do you study?");
   expect(page.url()).toMatch(/\/conflu\/$/);
   await page.goBack();
-  await expect(heading(page)).toHaveText("You know your goal, see how to get there.");
+  await expect(heading(page)).toHaveText("Map your plan around your career goal.");
   // A shared link straight to the review, then the plan: Back from the plan is the landing, with the plan kept.
   const share = { v: 1, m: "computer-science", y: 2, q: "2F", t: "software-engineering", h: "graduation", s: "rutgers-nb", w: 10, u: "full", l: "nj", e: [], k: [], r: [] };
   await page.goto(`./#plan=${Buffer.from(JSON.stringify(share)).toString("base64url")}`);
   await page.reload(); // a hash change alone doesn't reload the page; a link opened from a message does
   await expect(heading(page)).toHaveText("Check your answers");
   await page.getByRole("button", { name: "Build my plan" }).click();
-  await expect(heading(page)).toHaveText(/^your plan /);
+  await expect(heading(page)).toHaveText(/^Your plan /);
   await page.goBack();
-  await expect(heading(page)).toHaveText("You know your goal, see how to get there.");
+  await expect(heading(page)).toHaveText("Map your plan around your career goal.");
   await expect(page.getByRole("button", { name: /^Continue your plan/ }).first()).toBeVisible();
   expect(second).toBeTruthy();
 });
@@ -247,10 +247,10 @@ for (const phone of [false, true]) {
   test(`landing and how it works${phone ? " @phone" : ""}`, async ({ page }) => {
     const w = watch(page);
     await page.goto("./");
-    await expect(heading(page)).toHaveText("You know your goal, see how to get there.");
-    await expect(page.getByText("A confluence of streams will carry you toward your goal")).toBeVisible();
+    await expect(heading(page)).toHaveText("Map your plan around your career goal.");
+    await expect(page.getByText("A confluence of streams will flow towards your goal.")).toBeVisible();
     await expect(page.getByText("no account needed")).toHaveCount(0);
-    await expect(page.getByText("No sign-up or account needed")).toBeVisible();
+    await expect(page.getByText("No sign-up or account needed", { exact: true })).toBeVisible();
     await expect(page.getByRole("heading", { level: 2, name: "Visualize your goal" })).toBeAttached();
     await expect(page.getByRole("img", { name: "conflu" })).toBeVisible();
     for (const gone of ["confluence.txt", "fig. 1", "free · no account"]) await expect(page.getByText(gone, { exact: true })).toHaveCount(0);
@@ -299,7 +299,7 @@ for (const phone of [false, true]) {
       await page.evaluate(() => scrollTo(0, document.querySelector('[data-story-step="3"]')!.getBoundingClientRect().top + scrollY - 20));
       await page.waitForTimeout(300);
       await expect(map.getByText("Land your first role in software engineering", { exact: true })).toBeInViewport();
-      await expect(map.getByText("you are here", { exact: true })).toBeInViewport();
+      await expect(map.getByText("You are here", { exact: true })).toBeInViewport();
       expect(await map.evaluate((w) => w.getBoundingClientRect().height >= w.querySelector("svg")!.getBoundingClientRect().height)).toBe(true);
       expect(await map.locator("svg > path").evaluateAll((ps) => ps.every((p) => getComputedStyle(p).opacity === "1"))).toBe(true);
       await expect(picked).toHaveCount(3);
@@ -314,7 +314,7 @@ for (const phone of [false, true]) {
     // Skip to the finished plan: focus lands on the end, and the finished sample plan is there, frozen, with no button of its own.
     await page.evaluate(() => scrollTo(0, 0));
     await story.getByRole("button", { name: /^Skip to the finished plan/ }).click();
-    const end = page.getByRole("heading", { level: 3, name: "Your plan, start to finish" });
+    const end = page.getByRole("heading", { level: 3, name: "Your plan", exact: true });
     await expect(end).toBeFocused();
     await expect(end).toBeInViewport();
     const finale = page.locator("section[aria-labelledby=story-end]");

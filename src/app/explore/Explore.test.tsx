@@ -33,6 +33,44 @@ describe("the Not sure yet? page", () => {
     expect(heading()).toBeInTheDocument();
   });
 
+  it("says the owner's words (2026-12-10): green \"direction.\" with no band, the new intro, no 'Optional' line, Career Quizzes", () => {
+    history.replaceState(null, "", "/#explore");
+    render(<App />);
+    const word = within(heading()).getByText("direction.");
+    expect(word).toHaveClass("text-green");
+    expect(word.className).not.toMatch(/\bbg-sand\b/);
+    expect(screen.getByText(/^It's not simple to decide what career pathway suits you most, but this guide serves to pinpoint what direction best fits you based on online tests, reflection, and guided research\.$/)).toBeInTheDocument();
+    expect(screen.queryByText(/Optional\. It changes where you start/)).toBeNull();
+    expect(screen.queryByText(/A direction is where you look next/)).toBeNull();
+    expect(screen.getByRole("heading", { level: 2, name: "Career Quizzes" })).toBeInTheDocument();
+    expect(screen.getByText("These sites show what a regular workday is like in dedicated fields with videos, duties, and simulations.")).toBeInTheDocument();
+  });
+
+  it("'Back to the start' is one underlined run, arrow included, so the line doesn't break after the arrow", () => {
+    history.replaceState(null, "", "/#explore");
+    render(<App />);
+    const back = screen.getByRole("button", { name: /Back to the start/ });
+    expect(back.children).toHaveLength(1);
+    expect(back.firstElementChild!.textContent).toBe("<-\u00a0Back to the start");
+  });
+
+  it("each stage's Start here names a site you can click straight to, with no hours line in the box", async () => {
+    history.replaceState(null, "", "/#explore");
+    render(<App />);
+    for (const [stage, name, url] of [
+      ["In high school", "BigFuture Career Quiz", "https://bigfuture.collegeboard.org/career-search/career-quiz"],
+      ["Year 1 or 2 of college", "O*NET Interest Profiler", "https://onetinterestprofiler.org/"],
+      ["Later in college, or changing course", "My Next Move", "https://www.mynextmove.org"],
+    ]) {
+      fireEvent.click(screen.getByRole("button", { name: stage })); await settle();
+      const box = screen.getByText("Start here").closest(".win") as HTMLElement;
+      const a = within(box).getByRole("link", { name: new RegExp(`^${name.replace(/[*]/g, "\\*")}`) });
+      expect(a).toHaveAttribute("href", url);
+      expect(a).toHaveAttribute("target", "_blank");
+      expect(box.textContent).not.toMatch(/hours? a week|about \d+ weeks/);
+    }
+  });
+
   it("opens straight from a shared #explore link", () => {
     history.replaceState(null, "", "/#explore");
     render(<App />);
@@ -70,7 +108,7 @@ describe("the Not sure yet? page", () => {
     fireEvent.click(screen.getByRole("button", { name: "In high school" }));
     expect(screen.getByRole("button", { name: "In high school" })).toHaveAttribute("aria-pressed", "true");
     expect(screen.getByText("Start here")).toBeInTheDocument();
-    expect(screen.getByText(/Take the BigFuture Career Quiz/)).toBeInTheDocument();
+    expect(screen.getByText("Start here").closest(".win")!.textContent).toMatch(/Take the BigFuture Career Quiz/);
     const plan = screen.getByRole("region", { name: "Six steps to a direction" });
     expect(within(plan).queryByText(/Rutgers/)).toBeNull();
     expect(within(plan).getByRole("link", { name: /CyberStart America/ })).toBeInTheDocument();

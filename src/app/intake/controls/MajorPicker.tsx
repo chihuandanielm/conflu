@@ -24,7 +24,7 @@ export function MajorPicker({ value, onSelect, labelledBy, school, invalid, desc
       <p className="sr-only" aria-live="polite">{matches.length} majors match</p>
       <div>
         {matches.length ? (
-          <SingleChoice labelledBy={labelledBy} numberKeys={false} invalid={invalid} describedBy={describedBy} value={value} onSelect={onSelect}
+          <SingleChoice labelledBy={labelledBy} invalid={invalid} describedBy={describedBy} value={value} onSelect={onSelect}
             choices={matches.map((m) => ({ value: m.id, label: m.name }))} />
         ) : (
           <p>

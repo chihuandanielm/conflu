@@ -9,10 +9,10 @@ import type { StepCopy } from "./copy.ts";
  * (see `notice`). The progress gauge sits above the sheet, outside it, so it stays still while sheets change.
  */
 export function QuestionShell({ copy, headingId, children, onBack, onContinue, continueLabel = "Continue",
-  showContinue = true, onSkip, secondary, focusHeading = true, notice, keyHint = true }: {
+  showContinue = true, onSkip, secondary, focusHeading = true, notice }: {
   copy: StepCopy; headingId: string; children: ReactNode;
   onBack: () => void; onContinue: () => void; continueLabel?: string; showContinue?: boolean;
-  onSkip?: () => void; secondary?: ReactNode; focusHeading?: boolean; notice?: ReactNode; keyHint?: boolean;
+  onSkip?: () => void; secondary?: ReactNode; focusHeading?: boolean; notice?: ReactNode;
 }) {
   const h1 = useRef<HTMLHeadingElement>(null);
   useEffect(() => { if (focusHeading) h1.current?.focus({ preventScroll: true }); }, [headingId, focusHeading]);
@@ -31,7 +31,7 @@ export function QuestionShell({ copy, headingId, children, onBack, onContinue, c
         {showContinue && <Button onClick={onContinue}>{continueLabel}</Button>}
       </nav>
       <p className="fact mt-4 hidden min-[600px]:block">
-        {keyHint ? "Number keys pick an option, Enter continues, Escape goes back." : "Enter continues, Escape goes back."}
+        Enter continues, Escape goes back.
       </p>
     </main>
   );

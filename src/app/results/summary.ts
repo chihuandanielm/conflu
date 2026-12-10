@@ -1,6 +1,7 @@
 // What the results page says before any details: where the student is headed, what they already have, and what they
 // need. Pure functions over the plan and answers, so the page and the PDF say the same thing.
 import type { Plan, PlanItem, Track } from "../../engine/types.ts";
+import { midSentence } from "../resources/format.ts";
 import { competencyNames, goals, intake, tracks } from "../data/dataset.ts";
 import { campusName, majorName, trackName, yearTermLabel, type Answers } from "../intake/model.ts";
 
@@ -17,7 +18,7 @@ export function planSummary(a: Answers): string {
 export function outcomeText(trackId: string | undefined): string {
   const t = tracks.find((x) => x.id === trackId) as Track | undefined;
   if (!t || t.id === "exploring") return "Find the direction that fits you, with a strong start on the basics";
-  const field = t.name.charAt(0).toLowerCase() + t.name.slice(1);
+  const field = midSentence(t.name);
   return t.outcome === "grad-school" ? `Get into graduate or professional school for ${field}` : `Land your first role in ${field}`;
 }
 

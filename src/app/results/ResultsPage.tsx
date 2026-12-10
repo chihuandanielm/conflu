@@ -8,7 +8,6 @@ import { ConfluenceMap } from "../map/ConfluenceMap.tsx";
 import { mapModel, termWeeks } from "../map/facts.ts";
 import { FeedbackForm } from "../feedback/FeedbackForm.tsx";
 import { SAMPLE_WHO } from "../state/sample.ts";
-import { DegreeAudit } from "../requirements/DegreeAudit.tsx";
 import { OnTrack } from "../requirements/OnTrack.tsx";
 import { requirementsFor } from "../requirements/requirements.ts";
 import { ResourcesTab } from "../resources/ResourcesTab.tsx";
@@ -109,8 +108,8 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
   const [tab, setTab] = useState<Tab>(initialTab ?? "plan");
   const tabIds = { plan: useId(), map: useId(), resources: useId(), courses: useId() };
   const hasCourses = !!requirementsFor(answers.majorId, answers.school);
-  // Phase 6.2: with no course list (another school), the Courses tab explains the degree audit instead.
-  const TABS = ALL_TABS;
+  // The course lists are Rutgers' own (one per major and campus), so another school's student gets no Courses tab (owner, 2026-12-10).
+  const TABS = hasCourses ? ALL_TABS : ALL_TABS.filter((t) => t.id !== "courses");
   const panelId = useId();
   /** Back to the top of the panel, once the new one is in (the tabs stay stuck at the top of the window). */
   const toPanelTop = useCallback(() => {
@@ -192,10 +191,10 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
         {/* The title is where the student is headed, set large; "your plan" is its small drafting label. */}
         <div className="max-w-[860px]">
           <Title ref={h1} tabIndex={-1}>
-            <span className="kicker font-normal text-ink">{sample ? "sample plan" : "your plan"}</span>{" "}
+            <span className="kicker font-normal text-ink">{sample ? "Sample plan" : "Your plan"}</span>{" "}
             <span className="mt-3 block text-[clamp(2.125rem,1.4rem+3vw,4rem)] leading-[0.95] tracking-[-0.005em]">{outcomeText(answers.trackId)}</span>
           </Title>
-          <p className="fact mt-3">{planSummary(answers).toLowerCase()}</p>
+          <p className="fact mt-3">{planSummary(answers)}</p>
         </div>
         <div>
           <div className="mt-4 flex w-fit max-w-full flex-wrap gap-2 [&_.btn]:whitespace-nowrap [&_.btn]:px-3 [&_.btn]:text-small min-[600px]:[&_.btn]:px-4 min-[600px]:[&_.btn]:text-body">
@@ -340,7 +339,6 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
                   <div className="pt-10">{banner()}</div>
                   <section aria-labelledby="map-h" className="py-10">
                     <h2 id="map-h" className="text-h2">Your full map</h2>
-                    <p className="mt-2 max-w-[40em]">Every goal is a stream. It joins the river in the semester you start it and stays in it to the end.</p>
                     <div className="mt-5">
                       <ConfluenceMap model={fullModel} done={saved.completedGoals} label="Your plan as a confluence: every goal joining one river"
                         termOf={termOf} onOpen={openGoal} />
@@ -356,7 +354,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
               {tab === "resources" && <div className="py-10"><ResourcesTab plan={plan} input={input} /></div>}
 
               {/* The courses the major requires, by year, from the official Rutgers catalog (dated and linked). */}
-              {tab === "courses" && <div className="py-10">{hasCourses ? <OnTrack answers={answers} ephemeral={sample} /> : <DegreeAudit />}</div>}
+              {tab === "courses" && hasCourses && <div className="py-10"><OnTrack answers={answers} ephemeral={sample} /></div>}
             </motion.div>
           </AnimatePresence>
 

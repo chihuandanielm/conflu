@@ -61,8 +61,15 @@ describe("colour (DESIGN.md §2)", () => {
     for (const [fg, bg] of [["sand", "sage"], ["ochre", "sage"]]) expect(ratio(token(fg), token(bg))).toBeLessThan(AA);
   });
 
+  // One exception, set by the owner on 2026-12-10: the key words of the landing's and the Explore page's headlines
+  // ("career goal.", "direction.") are verdigris instead of on a sage band. Verdigris on paper is 5.4:1 (AA, tested above).
+  const HEADLINE_GREEN = /data-headline-green/;
+  it("green words appear only in the two headlines the owner chose", () => {
+    expect(tags.filter(({ tag }) => HEADLINE_GREEN.test(tag)).map(({ p }) => p.split("/").pop())).toEqual(["Explore.tsx", "Landing.tsx"]);
+  });
+
   it("never sets words in sand, ochre or green: those classes only on fills and decorative marks", () => {
-    const bad = tags.filter(({ tag }) => /(?<![\w-])text-(sand|ochre|green)\b/.test(tag) && !/aria-hidden/.test(tag));
+    const bad = tags.filter(({ tag }) => /(?<![\w-])text-(sand|ochre|green)\b/.test(tag) && !/aria-hidden/.test(tag) && !HEADLINE_GREEN.test(tag));
     expect(bad.map((b) => `${b.p}: ${b.tag.slice(0, 120)}`)).toEqual([]);
   });
 

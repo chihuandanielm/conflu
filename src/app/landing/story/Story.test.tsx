@@ -5,10 +5,10 @@ import { SAMPLE_ANSWERS } from "../../state/sample.ts";
 
 const story = () => screen.getByRole("region", { name: "How it works" });
 const STEPS: [string, string | null][] = [
-  ["Tell it where you are", null],
+  ["Tell it where you are", "A 3 minute intake, measuring where you're at in your journey, and how much time you have to dedicate towards your end goal."],
   ["Get what to do now", "This semester's goals, sized to your free hours, with one thing to do first and where to go for it."],
-  ["See the whole path", "Every goal joins the river in the semester it starts, all the way to your goal."],
-  ["Do it, one step at a time", "Every goal breaks into small steps, from real guides. Tick them off as you go."],
+  ["See your whole path.", "Every goal joins the river in the semester it starts, all the way to your goal."],
+  ["Mark your steps complete as you go.", null],
 ];
 
 describe("How it works (the landing's story, docs/STORY_DESIGN.md)", () => {
@@ -21,9 +21,10 @@ describe("How it works (the landing's story, docs/STORY_DESIGN.md)", () => {
     // No intro line under the heading, and no button at the end: the landing's closing panel, just after, has it.
     expect(within(story()).queryByText(/One student/)).toBeNull();
     const h3 = within(story()).getAllByRole("heading", { level: 3 }).map((h) => h.textContent);
-    expect(h3).toEqual([...STEPS.map(([t]) => t), "Your plan, start to finish"]);
+    expect(h3).toEqual([...STEPS.map(([t]) => t), "Your plan"]);
     for (const [, text] of STEPS) if (text) expect(within(story()).getByText(text)).toBeInTheDocument();
-    // Step 1 is its title alone.
+    // Step 4's sentence was removed (owner, 2026-12-10).
+    expect(within(story()).queryByText(/Every goal breaks into small steps/)).toBeNull();
     expect(within(story()).queryByText(/Your campus, major, year/)).toBeNull();
     expect(within(story()).getByText(/^Every semester to graduation, with the places to go, a map, resources and your major's courses\.$/)).toBeInTheDocument();
     expect(within(story()).queryByText(/This one is the sample student's/)).toBeNull();
@@ -76,7 +77,7 @@ describe("How it works (the landing's story, docs/STORY_DESIGN.md)", () => {
   it("Skip to the finished plan moves focus to the end of the story", async () => {
     render(<App />);
     fireEvent.click(within(story()).getByRole("button", { name: /^Skip to the finished plan/ })); await act(async () => {});
-    expect(document.activeElement).toBe(screen.getByRole("heading", { level: 3, name: "Your plan, start to finish" }));
+    expect(document.activeElement).toBe(screen.getByRole("heading", { level: 3, name: "Your plan" }));
   });
 
   it("saves nothing: the sample lives in memory only", () => {

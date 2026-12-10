@@ -46,7 +46,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
     setF({ ...f, ...(o.on && rowId !== "when" && o.id !== "all" ? (rowId === "type" ? { group: "all" } : rowId === "where" ? { scope: "all" } : { pay: "all" }) : o.patch) });
   const rowView = (name: string, children: ReactNode) => (
     <div role="group" aria-label={name} className="flex items-start gap-2">
-      <span className="fact w-14 flex-none pt-[15px]">{name.toLowerCase()}</span>
+      <span className="fact w-14 flex-none pt-[15px]">{name}</span>
       <div className="flex flex-wrap items-center gap-1">{children}</div>
     </div>
   );
@@ -59,11 +59,13 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
     <section aria-labelledby="res-h" className="flex flex-col gap-6">
       <div>
         <h2 id="res-h" className="text-h2">{thisTerm ? "Resources for this semester" : "All resources for your plan"}</h2>
+        {/* Two short lines (owner, 2026-12-10), then the dates caveat as a small fact. */}
         <p className="mt-2 max-w-[44em]">
           {thisTerm ? "What you can use or apply to this semester: what this semester's steps need, and the programs, scholarships, clubs, and research open to your year, path, and major."
             : "Everything for your plan, including what later semesters' steps will need."}
-          {" "}Best for you first: what your steps need {thisTerm ? "now" : "soonest"}, then your path and major{input.school !== "other" ? ", your Rutgers campus" : ""}, what is open now, and what pays. Dates are the usual ones: check each program's site for this year's dates and eligibility.
         </p>
+        <p className="mt-2 max-w-[44em]">Best for you first: what your steps need {thisTerm ? "now" : "soonest"}, then your path and major{input.school !== "other" ? ", your Rutgers campus" : ""}, what is open now, and what pays.</p>
+        <p className="fact mt-2 max-w-[44em]">Dates are the usual ones. Check each program's site for this year's dates and eligibility.</p>
       </div>
 
       {/* On a phone the filters fold behind one button, so the first resource is on the first screen; wide screens show them. */}

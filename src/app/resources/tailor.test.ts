@@ -4,6 +4,7 @@ import type { PlanInput } from "../../engine/types.ts";
 import { dataset, goals } from "../data/dataset.ts";
 import { cardIdentity, needsEligibilityCheck } from "../data/resources.ts";
 import { audience } from "./format.ts";
+import { emptyAnswers } from "../intake/model.ts";
 import { applyFilters, emptyActions, filterOptions, noFilters, tailoredResources, thisSemester, whereLabel } from "./tailor.ts";
 
 const base: PlanInput = { status: "college-student", majorId: "computer-science", year: 2, trackId: "software-engineering",
@@ -206,5 +207,25 @@ describe("This semester, filter counts, and a way out of an empty list", () => {
     const now = thisSemester(plan);
     for (const t of applyFilters(tailoredResources(plan, base), { ...noFilters, now }))
       expect(t.goalIds.some((g) => now.goals.includes(g)) || plan.ongoing.some((o) => t.goalIds.includes(o.goalId)) || (t.resource.type !== "guide" && t.resource.years.includes(base.year)), t.resource.id).toBe(true);
+  });
+});
+
+describe("names keep their capitals (owner, 2026-12-10)", () => {
+  it("mid-sentence, only an ordinary first word drops to lowercase", async () => {
+    const { midSentence, kindLabel } = await import("./format.ts");
+    expect(midSentence("Software engineering")).toBe("software engineering");
+    expect(midSentence("UX and product design")).toBe("UX and product design");
+    expect(midSentence("AI and machine learning engineering")).toBe("AI and machine learning engineering");
+    expect(midSentence("IT infrastructure, cloud, and support")).toBe("IT infrastructure, cloud, and support");
+    expect(midSentence("Teaching K-12 (NJ certification)")).toBe("teaching K-12 (NJ certification)");
+    expect(kindLabel("summer_program")).toBe("Summer program");
+  });
+
+  it("the results page shows campus, major and term names with their capitals", async () => {
+    const { planSummary } = await import("../results/summary.ts");
+    const s = planSummary({ ...emptyAnswers(), status: "college-student", majorId: "computer-science", year: 2, trackId: "ux-design",
+      school: "rutgers-nb", weeklyHours: 6 } as never);
+    expect(s).toMatch(/Rutgers–New Brunswick/);
+    expect(s).toMatch(/Computer Science/);
   });
 });

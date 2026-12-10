@@ -70,3 +70,21 @@ export function stepLinks(st: Step, stage: StageId | null): Shown[] {
 /** Steps 4 and 5 link Rutgers offices; a college student elsewhere gets the same idea at their own school. */
 export const hasRutgers = (st: Step, stage: StageId | null) => stepLinks(st, stage).some((l) => l.where);
 export const NOT_RUTGERS = "Not at Rutgers? Your own school's career center and student activities office do the same.";
+
+/**
+ * A stage's "Start here" sentence, cut where it names a site from data/explore.json, so the page can link the name
+ * straight to it (owner, 2026-12-10). Longest names first, so "O*NET Interest Profiler" wins over a shorter name inside it.
+ */
+export function linkSites(text: string): (string | Site)[] {
+  const byLength = [...sites].sort((a, b) => b.name.length - a.name.length);
+  const out: (string | Site)[] = [];
+  let rest = text;
+  for (;;) {
+    let best: { at: number; s: Site } | null = null;
+    for (const s of byLength) { const at = rest.indexOf(s.name); if (at >= 0 && (!best || at < best.at)) best = { at, s }; }
+    if (!best) { if (rest) out.push(rest); return out; }
+    if (best.at > 0) out.push(rest.slice(0, best.at));
+    out.push(best.s);
+    rest = rest.slice(best.at + best.s.name.length);
+  }
+}

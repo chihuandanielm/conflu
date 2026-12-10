@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { midSentence } from "../../resources/format.ts";
 
 export interface Chip { id: string; label: string }
 
@@ -46,7 +47,7 @@ export function ChipList({ chips, selected, onToggle, label, more, focusId }: {
       </ul>
       {more && more.count > 0 && (
         <button type="button" aria-expanded={false} onClick={more.onExpand} className="btn btn--text mt-2"
-          aria-label={`Show ${more.count} more ${more.label.toLowerCase()} options`}>
+          aria-label={`Show ${more.count} more ${midSentence(more.label)} options`}>
           Show {more.count} more
         </button>
       )}

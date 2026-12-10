@@ -27,7 +27,7 @@ A screen moves on by itself only when the student picks the **last required ques
 
 **Year and semester** is two small steps, not one list of nine. The student picks the year from 5 choices (first to fourth, or "Fifth year or later"). The list then collapses to that year, with "Change year", and "Fall semester / Spring semester" takes its place. "Fifth year or later" needs no semester. If only the year is picked, the missing-answer line says "Pick fall or spring to continue."
 
-Number keys pick options only on screens with one list of options. With two lists, "2" would be ambiguous.
+No number keys: the owner removed them on 2026-12-10. Enter continues and Escape goes back on every screen.
 
 Older saved progress (one step per question) resumes on the screen that now asks that question (`screenOf` in `src/app/intake/model.ts`).
 

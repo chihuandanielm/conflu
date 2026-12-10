@@ -32,7 +32,7 @@ export function TrackPicker({ majorId, value, onSelect, labelledBy, invalid, des
       )}
       {searching && matches === 0 && <p>No paths match. Try another word, or pick Still exploring.</p>}
       {/* No number keys: the list runs past nine, and the numbers stopped at 9. */}
-      <SingleChoice labelledBy={labelledBy} numberKeys={false} invalid={invalid} describedBy={describedBy} value={value} onSelect={onSelect} choices={choices} />
+      <SingleChoice labelledBy={labelledBy} invalid={invalid} describedBy={describedBy} value={value} onSelect={onSelect} choices={choices} />
       {hidden > 0 && (
         <button type="button" aria-expanded={false} onClick={() => setShowAll(true)}
           className="btn btn--text self-start">

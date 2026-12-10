@@ -185,12 +185,10 @@ export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStart
   } else {
     const single = parts.length === 1;
     const copy: StepCopy = single ? COPY[parts[0] as keyof typeof COPY] : SCREEN_COPY[step]!;
-    // Number keys only where one list of options owns the screen (with two lists, "2" would be ambiguous).
-    const numbered = parts.filter((p) => !isMulti(p) && p !== "major" && p !== "track").length === 1;
     const anyAbout = !!(answers.location || answers.citizenship || answers.gender || answers.identity.length);
     screen = (
       <QuestionShell focusHeading copy={copy} headingId={headingId}
-        onBack={back} onContinue={next} keyHint={numbered}
+        onBack={back} onContinue={next}
         continueLabel={state.returnToReview ? "Back to review"
           : step === "experience" && !answers.experience.length ? "None yet, continue"
           : step === "about" && !anyAbout ? "Skip these" : "Continue"}
@@ -202,7 +200,7 @@ export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStart
         <div className="flex flex-col gap-6">
           {parts.map((p, i) => (
             <Part key={p} first={i === 0} part={p} single={single} message={p === "year" && answers.year && !answers.semester ? "Pick fall or spring to continue." : MISSING[p]} headingId={single ? headingId : partHeadingId(p)} missing={missing.includes(p)}>
-              {renderPart(p, answers, single ? headingId : partHeadingId(p), missing.includes(p), numbered, choose, toggle)}
+              {renderPart(p, answers, single ? headingId : partHeadingId(p), missing.includes(p), choose, toggle)}
             </Part>
           ))}
         </div>
@@ -270,7 +268,7 @@ function Part({ part, single, first, headingId, missing, message, children }: {
           <div className="mb-4">
             <h2 id={headingId} tabIndex={-1} className="text-lead">
               {PART_TITLE[part] ?? c.question}
-              {part === "credentials" && <span className="fact ml-3 align-middle">optional</span>}
+              {part === "credentials" && <span className="fact ml-3 align-middle">Optional</span>}
             </h2>
             {help && <p className="mt-1 text-small">{help}</p>}
             {c.why && <p className="mt-2 text-small">{c.why}</p>}
@@ -283,12 +281,12 @@ function Part({ part, single, first, headingId, missing, message, children }: {
   );
 }
 
-function renderPart(part: StepId, a: Answers, labelledBy: string, missing: boolean, numbered: boolean,
+function renderPart(part: StepId, a: Answers, labelledBy: string, missing: boolean,
   choose: (p: Partial<Answers>, part: StepId) => void,
   toggle: (field: "experience" | "skills" | "credentials" | "identity", id: string) => void): ReactNode {
   const invalid = { invalid: missing, describedBy: missing ? missingId(part) : undefined };
   const single = <V extends string | number>(choices: Choice<V>[], value: V | undefined, patch: (v: V) => Partial<Answers>) =>
-    <SingleChoice labelledBy={labelledBy} numberKeys={numbered} choices={choices} value={value} onSelect={(v) => choose(patch(v), part)} {...invalid} />;
+    <SingleChoice labelledBy={labelledBy} choices={choices} value={value} onSelect={(v) => choose(patch(v), part)} {...invalid} />;
   /** Optional questions: tapping the picked answer again clears it. */
   const optional = <V extends string>(choices: Choice<V>[], value: V | undefined, key: "location" | "citizenship" | "gender") =>
     single(choices, value, (v) => ({ [key]: v === value ? undefined : v }));

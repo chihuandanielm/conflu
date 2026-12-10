@@ -1,3 +1,4 @@
+import { midSentence } from "../resources/format.ts";
 import { useEffect, useRef } from "react";
 import type { Plan, PlanItem, PlanTerm } from "../../engine/types.ts";
 import { tracks } from "../data/dataset.ts";
@@ -35,7 +36,10 @@ export function DraftLine({ plan, finalized, weeklyHours, onEdit }: { plan: Plan
         <h2 id="draftline-h" className="text-[1.1875rem]">{finalized ? "Your final map" : "This is a draft map"}</h2>
         <p className="text-small">{finalized ? `Sized to ${weeklyHours ? `your ${weeklyHours} free hours a week` : "your time"}.` : `${extra} extra ${extra === 1 ? "option" : "options"} to review.`}</p>
       </div>
-      <button type="button" className="btn btn--text" onClick={onEdit}>{finalized ? "Edit it on the Map tab" : "Review on the Map tab"}<span aria-hidden="true" className="font-mono">-&gt;</span></button>
+      <button type="button" className="btn btn--text text-violet" onClick={onEdit}>
+        {/* One run of text, arrow included, so the underline doesn't break at the flex gap (owner, 2026-12-10). */}
+        <span>{finalized ? "Edit it on the Map tab" : "Review on the Map tab"}<span aria-hidden="true" className="font-mono">{"\u00a0->"}</span></span>
+      </button>
     </section>
   );
 }
@@ -99,7 +103,7 @@ export function EditMap({ plan, trackId, onOpen, onDone, onSkip, onUndoSkip, arr
     <section aria-labelledby="edit-h" id="edit-map">
       <h2 ref={heading} id="edit-h" tabIndex={-1} className="scroll-mt-16 text-h2">Edit your map</h2>
       <p className="mt-2 max-w-[44em]">
-        Each semester lists the most important goals first{track ? `, ranked by what ${track.name.toLowerCase()} recruiters look for` : ""}.
+        Each semester lists the most important goals first{track ? `, ranked by what ${midSentence(track.name)} recruiters look for` : ""}.
         {" "}The reasons and their sources are under "Why this order" on the Plan tab.
       </p>
       {plan.terms.filter((t) => t.items.length).map((t) => (

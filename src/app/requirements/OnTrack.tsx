@@ -45,7 +45,7 @@ export function OnTrack({ answers, ephemeral = false }: { answers: Answers; /** 
           ? `${p.done} of ${p.due} requirements from earlier years ticked${p.done === p.due ? ": you're on track." : "."}`
           : "You're in your first year: start with the year 1 courses below."}
       </p>
-      <p className="fact mt-3">{r.degree.toLowerCase()}{r.credits?.major ? ` · ${r.credits.major} credits in the major` : ""}{r.credits?.total ? ` · ${r.credits.total} credits in all` : ""}</p>
+      <p className="fact mt-3">{r.degree}{r.credits?.major ? ` · ${r.credits.major} credits in the major` : ""}{r.credits?.total ? ` · ${r.credits.total} credits in all` : ""}</p>
       <p className="mt-2 max-w-[44em]">
         From the {r.catalog} (last checked {checkedOn(r.checked)}).{" "}
         <a href={r.pageUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">

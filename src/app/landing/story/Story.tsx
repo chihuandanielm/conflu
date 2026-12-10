@@ -65,7 +65,7 @@ export function Story() {
         <div>
           <h2 id="how-h" className="text-[2.625rem] leading-none min-[760px]:text-[3.5rem]">How it works</h2>
         </div>
-        <button type="button" onClick={skip} className="btn btn--text -mr-2">Skip to the finished plan <span aria-hidden="true" className="font-mono">-&gt;</span></button>
+        <button type="button" onClick={skip} className="btn btn--text -mr-2"><span>Skip to the finished plan<span aria-hidden="true" className="font-mono">{"\u00a0->"}</span></span></button>
       </div>
 
       <div ref={steps} className="relative mt-6 min-[900px]:mt-10">
@@ -75,6 +75,7 @@ export function Story() {
           <motion.span style={{ scaleY: grown }} className="absolute top-0 left-1/2 h-full w-[1.5px] origin-top -translate-x-1/2 bg-blue will-change-transform" />
         </div>
         <Step n={1} title="Tell it where you are" accent="violet" mark="your pick" reduced={reduced} fixed
+          text="A 3 minute intake, measuring where you're at in your journey, and how much time you have to dedicate towards your end goal."
           shows="the question screens, where a campus, then a career goal, then 5 free hours a week are picked in violet.">
           {(s) => <IntakeScene {...s} />}
         </Step>
@@ -83,13 +84,12 @@ export function Story() {
           shows="the plan: this semester's panel with its hours meter, and the Do this now window.">
           {(s) => term && <ResultsScene {...s} plan={core} term={term} />}
         </Step>
-        <Step n={3} title="See the whole path" accent="blue" mark="your goal" reduced={reduced}
+        <Step n={3} title="See your whole path." accent="blue" mark="your goal" reduced={reduced}
           text="Every goal joins the river in the semester it starts, all the way to your goal."
           shows="the map of the plan's must-do goals drawing itself from now down to the career goal.">
           {(s) => <MapScene {...s} plan={sample.plan} />}
         </Step>
-        <Step n={4} title="Do it, one step at a time" accent="green" mark="done" reduced={reduced}
-          text="Every goal breaks into small steps, from real guides. Tick them off as you go."
+        <Step n={4} title="Mark your steps complete as you go." accent="green" mark="done" reduced={reduced}
           shows="a goal's steps being ticked off one by one, turning the done colour.">
           {(s) => term && <NextScene {...s} plan={core} term={term} />}
         </Step>
@@ -124,7 +124,7 @@ function Step({ n, title, text, shows, accent, mark, reduced, fixed = false, chi
       <div className="grid min-w-0 flex-1 gap-4 min-[900px]:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] min-[900px]:items-center min-[900px]:gap-12">
         {/* The caption arrives with its window, line by line. */}
         <div className="min-[900px]:max-w-[22em]">
-          <p className="kicker sa sa-rise" style={d(0)}>step {n}</p>
+          <p className="kicker sa sa-rise" style={d(0)}>Step {n}</p>
           <h3 id={`story-${n}`} className="sa sa-rise mt-3 text-[clamp(1.6rem,1.2rem+1.8vw,2.75rem)] leading-[1]" style={d(70)}>{title}</h3>
           {text && <p className="sa sa-rise mt-3 max-[899px]:text-small" style={d(140)}>{text}</p>}
           <p className="sr-only">Beside it is a picture of {shows}</p>
@@ -216,7 +216,7 @@ function IntakeScene({ play, reduced }: Scene) {
     <div className="story-sheet story-q min-w-0" data-state={state(q)}>
       <ProgressBar label="Intake progress" max={3} value={q + 1} caption={`Question ${q + 1} of 3`} />
       <div className="mt-3">
-        <QuestionShell copy={{ question }} headingId={id} focusHeading={false} keyHint={false} onBack={noop} onContinue={noop}>{body}</QuestionShell>
+        <QuestionShell copy={{ question }} headingId={id} focusHeading={false} onBack={noop} onContinue={noop}>{body}</QuestionShell>
       </div>
     </div>
   );
@@ -225,11 +225,11 @@ function IntakeScene({ play, reduced }: Scene) {
     // width and, on a phone, the screens overflow the window and get cut off.
     <div className="absolute inset-0 grid grid-cols-[minmax(0,1fr)] content-start px-[clamp(10px,3vw,28px)] pt-4">
       {screen(0, "story-q-school", COPY.school.question,
-        <SingleChoice numberKeys={false} labelledBy="story-q-school" choices={schools} value={beat >= 1 ? "rutgers-nb" : undefined} onSelect={noop} />)}
+        <SingleChoice labelledBy="story-q-school" choices={schools} value={beat >= 1 ? "rutgers-nb" : undefined} onSelect={noop} />)}
       {screen(1, "story-q-goal", COPY.track.question,
-        <SingleChoice numberKeys={false} labelledBy="story-q-goal" choices={goals} value={beat >= 3 ? SAMPLE_ANSWERS.trackId : undefined} onSelect={noop} />)}
+        <SingleChoice labelledBy="story-q-goal" choices={goals} value={beat >= 3 ? SAMPLE_ANSWERS.trackId : undefined} onSelect={noop} />)}
       {screen(2, "story-q-time", "How much time do you have?",
-        <Corners at={CALLOUT[0]}><SingleChoice numberKeys={false} labelledBy="story-q-time" choices={hours} value={beat >= 5 ? 5 : undefined} onSelect={noop} /></Corners>)}
+        <Corners at={CALLOUT[0]}><SingleChoice labelledBy="story-q-time" choices={hours} value={beat >= 5 ? 5 : undefined} onSelect={noop} /></Corners>)}
     </div>
   );
 }
@@ -241,7 +241,7 @@ function ResultsScene({ plan, term }: Scene & { plan: Plan; term: PlanTerm }) {
   return (
     <div ref={root} className="px-[clamp(10px,3vw,28px)] pt-5 pb-6">
       <div className="sa sa-rise max-[699px]:hidden" style={d(200)}>
-        <p className="kicker">sample plan</p>
+        <p className="kicker">Sample plan</p>
         <p className="mt-2 font-display text-[clamp(1.5rem,1.1rem+1.6vw,2.5rem)] leading-[0.95] font-bold">{outcomeText(SAMPLE_ANSWERS.trackId)}</p>
       </div>
       <div className="grid gap-x-8 gap-y-4 min-[700px]:mt-5 min-[700px]:grid-cols-[minmax(0,220px)_minmax(0,1fr)]">
@@ -327,7 +327,7 @@ function NextScene({ play, reduced, plan, term }: Scene & { plan: Plan; term: Pl
   const beat = useBeats(play, reduced, how.steps.map((_, i) => ms(750 + i * (1350 / Math.max(1, n - 1)))));
   return (
     <div className="sa sa-rise px-[clamp(12px,3vw,30px)] pt-5 pb-6" style={d(200)}>
-      <p className="fact">{term.label.toLowerCase()}</p>
+      <p className="fact">{term.label}</p>
       <p className="mt-1.5 font-display text-[clamp(1.4rem,1.1rem+1vw,1.75rem)] leading-[1.1] font-bold">{item.title}</p>
       <p className="mt-2"><PriorityTag it={item} /></p>
       <Corners at={CALLOUT[3]} className="mt-5">
@@ -372,8 +372,8 @@ function Finale({ ref, sample, reduced }: { ref: React.Ref<HTMLElement>; sample:
         </motion.span>
       </div>
       <div className="min-w-0 flex-1 pt-8">
-        <p className="kicker">the result</p>
-        <h3 id="story-end" tabIndex={-1} className="mt-3 text-[clamp(1.6rem,1.2rem+1.8vw,2.75rem)] leading-[1]">Your plan, start to finish</h3>
+        <p className="kicker">The result</p>
+        <h3 id="story-end" tabIndex={-1} className="mt-3 text-[clamp(1.6rem,1.2rem+1.8vw,2.75rem)] leading-[1]">Your plan</h3>
         <p className="mt-3 max-w-[36em]">Every semester to graduation, with the places to go, a map, resources and your major's courses.</p>
         <p className="sr-only">Below is a picture of the sample student's finished plan, as it appears on the results page.</p>
         <motion.div aria-hidden="true" inert initial={reduced ? false : { opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }}

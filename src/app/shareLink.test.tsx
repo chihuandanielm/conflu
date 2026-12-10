@@ -41,7 +41,7 @@ describe("another tab starts over", () => {
     await screen.findByRole("tab", { name: /Plan/ });
     act(() => { localStorage.removeItem(PLAN_KEY); window.dispatchEvent(new StorageEvent("storage", { key: PLAN_KEY })); });
     // Screens fade, so wait for the landing.
-    expect(await screen.findByRole("heading", { level: 1, name: "You know your goal, see how to get there." }, { timeout: 3000 })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { level: 1, name: "Map your plan around your career goal." }, { timeout: 3000 })).toBeInTheDocument();
   });
 });
 
@@ -59,7 +59,7 @@ describe("browser Back after the questions", () => {
     fireEvent.click(screen.getByRole("button", { name: "Build my plan" }));
     await screen.findByRole("tab", { name: /Plan/ }, { timeout: 3000 });
     act(() => { window.history.replaceState(null, "", "/"); window.dispatchEvent(new PopStateEvent("popstate", { state: null })); });
-    expect(await screen.findByRole("heading", { level: 1, name: "You know your goal, see how to get there." }, { timeout: 3000 })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { level: 1, name: "Map your plan around your career goal." }, { timeout: 3000 })).toBeInTheDocument();
     expect(screen.getAllByRole("button", { name: /^Continue your plan/ }).length).toBeGreaterThan(0);
   });
 });

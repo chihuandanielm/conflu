@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { intake, uiIntake } from "../data/dataset.ts";
 import { Button } from "../ui/Button.tsx";
 import { COPY } from "./copy.ts";
+import { midSentence } from "../resources/format.ts";
 import {
   identityLabel, yearTermLabel, majorName, missingSteps, optionLabel, OPTIONAL, questionSteps, trackName, type Answers, type StepId,
 } from "./model.ts";
@@ -82,7 +83,7 @@ export function Review({ answers, onEdit, onBack, onBuild, onStartOver }: {
               <dd className="col-start-1 min-w-0">{needed ? "Needed" : answerText(s, answers)}</dd>
               <dd className="col-start-2 row-span-2 row-start-1">
                 <button type="button" onClick={() => onEdit(s)} className="btn btn--text"
-                  aria-label={`${needed ? "Answer" : "Change"} ${SHORT[s]?.toLowerCase()}: ${COPY[s as keyof typeof COPY].question}`}>
+                  aria-label={`${needed ? "Answer" : "Change"} ${midSentence(SHORT[s] ?? "")}: ${COPY[s as keyof typeof COPY].question}`}>
                   {needed ? "Answer" : "Change"}
                 </button>
               </dd>

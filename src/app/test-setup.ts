@@ -17,3 +17,10 @@ if (typeof globalThis.IntersectionObserver !== "function") {
     root = null; rootMargin = ""; thresholds = [];
   } as unknown as typeof IntersectionObserver;
 }
+
+// jsdom has no <dialog> methods. These open and close it the way a browser does, without the top layer.
+if (typeof HTMLDialogElement !== "undefined" && !HTMLDialogElement.prototype.showModal) {
+  HTMLDialogElement.prototype.showModal = function (this: HTMLDialogElement) { this.open = true; };
+  HTMLDialogElement.prototype.show = function (this: HTMLDialogElement) { this.open = true; };
+  HTMLDialogElement.prototype.close = function (this: HTMLDialogElement) { this.open = false; this.dispatchEvent(new Event("close")); };
+}

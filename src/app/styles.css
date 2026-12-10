@@ -185,10 +185,12 @@ a { color: var(--violet); text-decoration-color: var(--violet); }
      hairlines for the landing's painting. The stripes are flat colour bands, not a gradient. */
   .win { border: var(--line) solid var(--blue); background: var(--sage); }
   .win-bar { display: grid; grid-template-columns: 12px 1fr 12px; align-items: center; gap: 10px; min-height: 28px; padding: 0 10px;
-    border-bottom: var(--line) solid var(--blue); font: var(--text-fact) / 1.2 var(--font-mono); color: var(--ink); text-transform: lowercase; letter-spacing: 0.03em; }
+    border-bottom: var(--line) solid var(--blue); font: var(--text-fact) / 1.2 var(--font-mono); color: var(--ink); letter-spacing: 0.03em; }
   .win-bar::before, .win-bar::after { content: ""; width: 10px; height: 10px; border: var(--line) solid var(--blue); background: var(--sage); }
   .win-bar > * { justify-self: center; background: var(--sage); padding: 0 10px; margin: 0; font: inherit; letter-spacing: inherit; }
   .win-bar--now { background: repeating-linear-gradient(var(--sand) 0 2px, var(--sage) 2px 4px); }
+  /* The landing's purpose pop-up (Purpose.tsx): bone paper covers the page behind it, so the pop-up reads on its own. */
+  .purpose::backdrop { background-color: var(--sage); background-image: var(--grain); }
   .win-bar--quiet { background: repeating-linear-gradient(var(--sage) 0 5px, var(--blue) 5px 6px); }
   /* Paper for a panel that must hide what scrolls under it (the sticky tabs): the page's colour and grain. */
   .paper, .bg-sage { background-color: var(--sage); background-image: var(--grain); }

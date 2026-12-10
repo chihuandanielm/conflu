@@ -29,7 +29,7 @@ This file has two parts:
 The new logo ends in a line with two dots and a ring: stops on a route, then the goal. The site's whole metaphor is streams joining one river. So the story is built on one **spine**: a single charcoal line that runs down the left of the section.
 - It draws itself as the visitor scrolls.
 - A dot fills at each step as that step plays.
-- It ends in the logo's ring at "Your plan, start to finish".
+- It ends in the logo's ring at "Your plan".
 
 The visitor literally follows the line from the first question to the goal. The spine is what carries the eye between steps, so the steps don't feel like separate slides.
 
@@ -39,8 +39,8 @@ The visitor literally follows the line from the first question to the goal. The 
 |---|---|---|
 | 1. Tell it where you are | A campus gets picked, then 5 free hours a week | **Violet:** your picks |
 | 2. Get what to do now | This semester's panel arrives, the hours meter fills, "Do this now" lands | **Ochre:** look here first |
-| 3. See the whole path | The map draws itself downward from "you are here" to the career goal | **Charcoal streams:** the plan's shape |
-| 4. Do it, one step at a time | A goal's steps tick off one by one, the bar fills | **Verdigris:** done |
+| 3. See your whole path. | The map draws itself downward from "you are here" to the career goal | **Charcoal streams:** the plan's shape |
+| 4. Mark your steps complete as you go. | A goal's steps tick off one by one, the bar fills | **Verdigris:** done |
 | End | The finished plan rises into view, with the button | All of them together |
 
 **Callouts instead of spotlights.** The rules allow no tints or dimming, so the thing to look at is framed with **drafting marks** instead: four small corner marks that draw in around it, and a short mono label in the window's title bar ("your pick", "look here first", "your goal", "done"). It's the same drafting language as the hero's crop marks and ruler.
@@ -69,8 +69,8 @@ The first build pinned each step for 1.6 screens and scrubbed it with the scroll
 **Each step's scene (about 2 s):**
 1. **Tell it where you are:** the campus options cascade in (40 ms apart); one is pressed (a quick dip) and turns violet; the sheet slides away left and the time question slides in from the right, like turning to the next question; 5 hours gets pressed; the corners snap round it; "your pick" appears in the window bar.
 2. **Get what to do now:** this semester's panel slides in; the hours meter's cells pop in one by one, 4 of the 5 filled ochre; the "Do this now" window opens down from its title bar; the corners snap round it; "look here first".
-3. **See the whole path:** the semester lines fade in, the streams trace down semester by semester, the names fade in beside them, the river's mouth and the goal dot pop; "your goal".
-4. **Do it, one step at a time:** the goal's steps tick off one by one (each tick pops, the line strikes through, the count goes up, the bar fills verdigris); "done".
+3. **See your whole path.** the semester lines fade in, the streams trace down semester by semester, the names fade in beside them, the river's mouth and the goal dot pop; "your goal".
+4. **Mark your steps complete as you go.** the goal's steps tick off one by one (each tick pops, the line strikes through, the count goes up, the bar fills verdigris); "done".
 - **End:** the finished plan rises in once, the spine reaches the ring and the ring pops. The button follows in the landing's closing panel.
 
 **Reduced motion:** no movement at all; every scene is shown finished from the start.
@@ -118,11 +118,11 @@ The owner found it all still a bit quick. Every delay, beat and duration in the 
 Plain, short, no hype (the owner's standing rule).
 
 - **Intro:** "How it works" (the line under it was removed on 2026-11-26, at the owner's request).
-- **Step 1, "Tell it where you are":** the title alone (its sentence was removed on 2026-12-01, at the owner's request).
+- **Step 1, "Tell it where you are":** "A 3 minute intake, measuring where you're at in your journey, and how much time you have to dedicate towards your end goal." (owner, 2026-12-10)
 - **Step 2, "Get what to do now":** "This semester's goals, sized to your free hours, with one thing to do first and where to go for it."
-- **Step 3, "See the whole path":** "Every goal joins the river in the semester it starts, all the way to your goal."
-- **Step 4, "Do it, one step at a time":** "Every goal breaks into small steps, from real guides. Tick them off as you go."
-- **End, "Your plan, start to finish":** "Every semester to graduation, with the places to go, a map, resources and your major's courses." ("This one is the sample student's." was removed on 2026-12-01.) (No button here: the closing panel, just after, has it.)
+- **Step 3, "See your whole path.":** "Every goal joins the river in the semester it starts, all the way to your goal."
+- **Step 4, "Mark your steps complete as you go.":** the title alone (its sentence was removed on 2026-12-10, at the owner's request).
+- **End, "Your plan":** "Every semester to graduation, with the places to go, a map, resources and your major's courses." ("This one is the sample student's." was removed on 2026-12-01.) (No button here: the closing panel, just after, has it.)
 
 ## 6. Accessibility
 

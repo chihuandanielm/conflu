@@ -4,7 +4,7 @@ import logoUrl from "../brand/conflu-logo.svg?url";
 import { toTop } from "../ui/scroll.ts";
 import {
   ACCOUNT_LABEL, COST_LABEL, forWhom, hasRutgers, NOT_RUTGERS, siteLabels, sitesIn, stages, stepLinks, steps, stepText, stepTitle,
-  fits, type Shown, type Site, type StageId,
+  fits, linkSites, type Shown, type Site, type StageId,
 } from "./model.ts";
 
 const EASE = [0.22, 0.61, 0.36, 1] as const;
@@ -43,7 +43,7 @@ function SiteCard({ s, cta }: { s: Site; cta: string }) {
         <div>
           {s.logo && <img src={`${import.meta.env.BASE_URL}${s.logo}`} alt="" className="mb-3 h-10 w-auto" />}
           <h3 id={`site-${s.id}`} className="text-[1.75rem] leading-[1.05]">{s.name}</h3>
-          <p className="fact mt-1">by {s.by}</p>
+          <p className="fact mt-1">By {s.by}</p>
         </div>
         <p><span className="font-display font-bold">Focus. </span>{s.focus}</p>
         <p>{s.what}</p>
@@ -72,7 +72,7 @@ const StepLink = ({ l }: { l: Shown }) => (
 
 /**
  * "Not sure yet?" (docs/EXPLORE_DESIGN.md): the step before a plan, for students without a goal. One optional question
- * (where you are now) tailors a six-step plan to pick a direction; three career quizzes; five places to see the workday
+ * (where you are now) tailors a six-step plan to pick a direction; the career quizzes; five places to see the workday
  * and a longer list that opens row by row; the plan as a one-to-two page PDF; and the way on to "Build my plan".
  * Nothing is saved or sent: the stage and the ticks live in this page only.
  */
@@ -98,18 +98,20 @@ export function Explore({ onBack, onBuild }: { onBack: () => void; onBuild: () =
     <div className="mx-auto max-w-[1240px] px-5 min-[760px]:px-8">
       <nav className="flex items-center justify-between gap-4 border-b-[1.5px] border-blue py-4">
         <img src={logoUrl} alt="conflu" width={1940} height={1110} className="h-[46px] w-auto min-[760px]:h-[54px]" />
-        <button type="button" onClick={onBack} className="btn btn--text"><span aria-hidden="true" className="font-mono">&lt;- </span>Back to the start</button>
+        <button type="button" onClick={onBack} className="btn btn--text">
+          {/* One run of text, arrow included, so the underline doesn't break at the flex gap (owner, 2026-12-10). */}
+          <span><span aria-hidden="true" className="font-mono">&lt;-{"\u00a0"}</span>Back to the start</span>
+        </button>
       </nav>
 
       {/* The hero: the same frame as the landing's, with the band on "direction." */}
       <header className="py-10 min-[900px]:py-16">
-        <p className="kicker">for students still deciding</p>
-        <h1 ref={h1} tabIndex={-1} className="mt-5 max-w-[14em] text-[clamp(2.75rem,1.7rem+4.2vw,5rem)] leading-[0.92] tracking-[-0.01em] text-ink">
-          Not sure yet? Find a{" "}<span className="mt-[0.06em] inline-block bg-sand px-[0.12em] pb-[0.08em] leading-[0.92] text-ink">direction.</span>
+        <h1 ref={h1} tabIndex={-1} className="max-w-[14em] text-[clamp(2.75rem,1.7rem+4.2vw,5rem)] leading-[0.92] tracking-[-0.01em] text-ink">
+          Not sure yet? Find a <span data-headline-green className="text-green">direction.</span>
         </h1>
-        <p className="mt-6 max-w-[34em] text-lead">A direction is where you look next, and you can change it. In about six weeks, a couple of hours a week, you go from no idea to a short list you've tested.</p>
+        <p className="mt-6 max-w-[34em] text-lead">It's not simple to decide what career pathway suits you most, but this guide serves to pinpoint what direction best fits you based on online tests, reflection, and guided research.</p>
         <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2" aria-label="On this page">
-          {[["#plan", "The plan"], ["#quizzes", "Career quizzes"], ["#workday", "See the workday"], ["#pdf", "Download it"]].map(([h, t]) => (
+          {[["#plan", "The plan"], ["#quizzes", "Career Quizzes"], ["#workday", "See the workday"], ["#pdf", "Download it"]].map(([h, t]) => (
             <li key={h}><a href={h} onClick={(e) => { e.preventDefault(); document.querySelector(h)?.scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); }}>{t}</a></li>
           ))}
         </ul>
@@ -119,7 +121,6 @@ export function Explore({ onBack, onBuild }: { onBack: () => void; onBuild: () =
       <Reveal>
         <section aria-labelledby="stage-h" className="border-t-[1.5px] border-blue py-10">
           <h2 id="stage-h" className="text-h1">Where are you now?</h2>
-          <p className="fact mt-2">Optional. It changes where you start and which links show. Nothing is saved.</p>
           <div role="group" aria-labelledby="stage-h" className="mt-6 grid gap-2.5 min-[760px]:grid-cols-3">
             {stages.map((s) => {
               const on = s.id === stage;
@@ -136,9 +137,9 @@ export function Explore({ onBack, onBuild }: { onBack: () => void; onBuild: () =
               <motion.div key={picked.id} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
                 transition={{ duration: reduce ? 0 : 0.25, ease: EASE }} className="win mt-6" role="status">
                 <div className="win-bar win-bar--now"><span className="font-display text-[1.125rem] font-bold">Start here</span></div>
-                <div className="flex flex-col gap-3 p-5 min-[760px]:flex-row min-[760px]:items-baseline min-[760px]:justify-between min-[760px]:gap-10 min-[760px]:p-6">
-                  <p className="text-lead">{picked.start}</p>
-                  <p className="fact shrink-0">{picked.pace}, {picked.total}</p>
+                <div className="p-5 min-[760px]:p-6">
+                  <p className="text-lead">{linkSites(picked.start).map((part, i) => typeof part === "string" ? part
+                    : <Out key={i} href={part.url} className="font-bold">{part.name}</Out>)}</p>
                 </div>
               </motion.div>
             )}
@@ -187,7 +188,7 @@ export function Explore({ onBack, onBuild }: { onBack: () => void; onBuild: () =
       {/* The three quizzes. */}
       <section id="quizzes" aria-labelledby="quiz-h" className="scroll-mt-6 border-t-[1.5px] border-blue py-10">
         <Reveal>
-          <h2 id="quiz-h" className="text-h1">Three career quizzes</h2>
+          <h2 id="quiz-h" className="text-h1">Career Quizzes</h2>
           <p className="mt-2 max-w-[40em]">Each asks what you enjoy and suggests careers. Take one; a second makes the overlap easier to see. None of them is a verdict.</p>
         </Reveal>
         <div className="mt-8 grid gap-6 min-[900px]:grid-cols-3">
@@ -199,7 +200,7 @@ export function Explore({ onBack, onBuild }: { onBack: () => void; onBuild: () =
       <section id="workday" aria-labelledby="work-h" className="scroll-mt-6 border-t-[1.5px] border-blue py-10">
         <Reveal>
           <h2 id="work-h" className="text-h1">See the workday</h2>
-          <p className="mt-2 max-w-[40em]">A quiz says what might fit. These show what the job is like on a Tuesday: videos, the duties, a simulation, and a small paid project.</p>
+          <p className="mt-2 max-w-[40em]">These sites show what a regular workday is like in dedicated fields with videos, duties, and simulations.</p>
         </Reveal>
         <div className="mt-8 grid gap-6 min-[760px]:grid-cols-2 min-[1100px]:grid-cols-3">
           {sitesIn("workday").filter((s) => fits(s, stage)).map((s, i) => <Reveal key={s.id} delay={reduce ? 0 : (i % 3) * 0.06}><SiteCard s={s} cta="Open it" /></Reveal>)}
@@ -246,7 +247,7 @@ export function Explore({ onBack, onBuild }: { onBack: () => void; onBuild: () =
         <Reveal className="grid items-center gap-6 min-[900px]:grid-cols-[1fr_auto]">
           <div>
             <h2 id="pdf-h" className="text-h1">Take the plan with you</h2>
-            <p className="mt-2 max-w-[40em]">{picked ? `Your plan for "${picked.label.toLowerCase()}"` : "The plan"} on one to two pages: the six steps with boxes to tick, the links, and lines for your shortlist. Print it or keep it on your phone.</p>
+            <p className="mt-2 max-w-[40em]">{picked ? `Your plan for "${picked.label}"` : "The plan"} on one to two pages: the six steps with boxes to tick, the links, and lines for your shortlist. Print it or keep it on your phone.</p>
           </div>
           <div className="flex flex-col gap-2">
             <button type="button" onClick={download} disabled={pdf === "busy"} className="btn btn--solid min-h-[54px] justify-between gap-6">
