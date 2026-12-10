@@ -62,6 +62,15 @@ export function App() {
     return () => window.removeEventListener("hashchange", onHash);
   }, []);
   const toLanding = useCallback(() => setView((v) => ({ name: "intake", key: (v.name === "intake" ? v.key : 0) + 1 })), []);
+  // Browser Back from the plan or the Explore page (audit jkno-08): the questions' history entry is the one that pops,
+  // so go to the landing, which offers "Continue your plan". The questions handle their own Back (IntakeFlow).
+  const viewName = view.name;
+  useEffect(() => {
+    if (viewName === "intake") return;
+    const onPop = () => { if (window.location.hash !== EXPLORE_HASH) toLanding(); };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, [viewName, toLanding]);
 
   let screen: ReactNode;
   if (view.name === "explore") {

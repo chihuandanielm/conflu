@@ -102,21 +102,24 @@ export function OnTrack({ answers, ephemeral = false }: { answers: Answers; /** 
 
 function Row({ item, id, checked, onToggle }: { item: RequirementItem; id: string; checked: boolean; onToggle: () => void }) {
   return (
-    <li className="flex items-start gap-3 py-1.5">
-      <input id={id} type="checkbox" className="tick" checked={checked} onChange={onToggle} />
-      <label htmlFor={id} className="cursor-pointer">
-        {item.kind === "course" ? (
-          <>
-            {item.label && <span className="block font-bold">{item.label}: one of</span>}
-            {item.options.map((o, k) => (
-              <span key={o.code + o.title} className="block">
-                {k > 0 && <span className="fact mr-2">or</span>}{optionText(o)}
-              </span>
-            ))}
-          </>
-        ) : (
-          <span className="block">{item.text}</span>
-        )}
+    <li>
+      {/* The whole row is the target, at least 48px tall (design/DESIGN.md §9, audit jkno-04); the box keeps its look. */}
+      <label htmlFor={id} className="tick-row flex cursor-pointer items-start gap-3 py-1.5">
+        <input id={id} type="checkbox" className="tick" checked={checked} onChange={onToggle} />
+        <span>
+          {item.kind === "course" ? (
+            <>
+              {item.label && <span className="block font-bold">{item.label}: one of</span>}
+              {item.options.map((o, k) => (
+                <span key={o.code + o.title} className="block">
+                  {k > 0 && <span className="fact mr-2">or</span>}{optionText(o)}
+                </span>
+              ))}
+            </>
+          ) : (
+            <span className="block">{item.text}</span>
+          )}
+        </span>
       </label>
     </li>
   );

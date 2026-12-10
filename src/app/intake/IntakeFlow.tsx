@@ -142,6 +142,24 @@ export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStart
   const parts = partsOf(step, answers);
   const missing = state.showMissing ? missingOn(step, answers) : [];
 
+  // The browser's Back (audit jkno-08): while the questions or the review show, one history entry stands for them, so
+  // Back goes back a screen, the same as the Back button, instead of leaving the site. Each Back re-arms the entry
+  // until the landing, which keeps none: Back from there leaves, as from any site's first page. The address never
+  // changes, so no answer is ever in it.
+  const stepRef = useRef(step);
+  stepRef.current = step;
+  useEffect(() => {
+    if (step !== "intro" && (history.state as { conflu?: string } | null)?.conflu !== "questions") history.pushState({ conflu: "questions" }, "");
+  }, [step]);
+  useEffect(() => {
+    const onPop = (e: PopStateEvent) => {
+      if (stepRef.current === "intro" || (e.state as { conflu?: string } | null)?.conflu === "questions") return;
+      cancelAdvance(); dispatch({ type: "back" });
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+
   // Keyboard: Enter continues, Escape goes back. Buttons and text fields handle their own Enter.
   useEffect(() => {
     if (step === "intro") return;

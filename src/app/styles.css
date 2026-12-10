@@ -168,6 +168,8 @@ a { color: var(--violet); text-decoration-color: var(--violet); }
 
   /* A step to tick: an open square; ticked, it is done, so it turns green with a sage tick. */
   .tick { appearance: none; flex: none; width: 18px; height: 18px; margin: 4px 0 0; border: var(--line) solid var(--blue); background: var(--sage); cursor: pointer; display: grid; place-items: center; }
+  /* A tick's row is its label and the target: at least 48px tall (design/DESIGN.md §9, audit jkno-04). */
+  .tick-row { min-height: 48px; }
   .tick:checked { background: var(--green); border-color: var(--green); }
   .tick:checked::after { content: ""; width: 9px; height: 5px; border-left: 2px solid var(--sage); border-bottom: 2px solid var(--sage); transform: translateY(-1px) rotate(-45deg); }
 

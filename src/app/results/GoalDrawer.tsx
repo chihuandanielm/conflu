@@ -118,10 +118,14 @@ export function GoalDrawer({ item, term, identity, trackId, onClose, onDone, onS
               const id = `step-${item.goalId}-${i}`;
               const on = checked.includes(i);
               return (
-                <li key={id} className="grid grid-cols-[22px_1.25rem_1fr] items-start gap-2.5 border-b-[1.5px] border-blue py-2.5">
-                  <input id={id} type="checkbox" className="tick" checked={on} onChange={() => onToggleStep(item, i)} />
-                  <span aria-hidden="true" className="fact text-blue">{i + 1}</span>
-                  <label htmlFor={id} className={`cursor-pointer ${on ? "line-through decoration-green decoration-2" : ""}`}><span className="sr-only">Step {i + 1}: </span>{linkStep(step, places)}</label>
+                <li key={id} className="border-b-[1.5px] border-blue">
+                  {/* The whole row is the target, at least 48px tall (design/DESIGN.md §9, audit jkno-04). A link in the
+                      step still opens the link: a label does nothing when the click lands on a link inside it. */}
+                  <label htmlFor={id} className="tick-row grid cursor-pointer grid-cols-[22px_1.25rem_1fr] items-start gap-2.5 py-2.5">
+                    <input id={id} type="checkbox" className="tick" checked={on} onChange={() => onToggleStep(item, i)} />
+                    <span aria-hidden="true" className="fact text-blue">{i + 1}</span>
+                    <span className={on ? "line-through decoration-green decoration-2" : ""}><span className="sr-only">Step {i + 1}: </span>{linkStep(step, places)}</span>
+                  </label>
                 </li>
               );
             })}

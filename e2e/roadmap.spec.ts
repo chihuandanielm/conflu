@@ -122,6 +122,13 @@ test("CS sophomore on the software track: intake to plan, mark done, PDF", async
   await expect(onTrack.getByText(/2026–2027 New Brunswick Undergraduate Catalog \(last checked/)).toBeVisible();
   await onTrack.getByRole("checkbox").first().check();
   await expect(onTrack.getByText(/1 of \d+ requirements from earlier years ticked/)).toBeVisible();
+  // Every row is its tick's label and at least 48px tall; the box keeps its 18px look (audit jkno-04).
+  for (const row of await onTrack.locator("label.tick-row").all()) expect((await row.boundingBox())!.height).toBeGreaterThanOrEqual(47.5);
+  expect((await onTrack.getByRole("checkbox").first().boundingBox())!.width).toBeLessThan(24);
+  // A click on the row's words ticks it too.
+  await onTrack.locator("label.tick-row").nth(1).click({ position: { x: 120, y: 12 } });
+  await expect(onTrack.getByText(/2 of \d+ requirements from earlier years ticked/)).toBeVisible();
+  await onTrack.locator("label.tick-row").nth(1).click({ position: { x: 120, y: 12 } });
   await page.getByRole("tab", { name: "Plan" }).click();
 
   // The draft map (engine 0.9.0): one line on the Plan tab leads to the Map tab, where the banner says it can be
@@ -193,6 +200,33 @@ test("phone: a Newark student gets a one-sided map, a bottom-sheet drawer, and N
   await expect(page.getByText(/^rutgers–new brunswick {2}/)).toHaveCount(0);
   expect(seen.violations).toEqual([]);
   expect(seen.offsite).toEqual([]);
+});
+
+test("browser Back steps back through the questions, then to the landing from the plan (audit jkno-08)", async ({ page }) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: /^Build my plan/ }).first().click();
+  await expect(heading(page)).toHaveText("What do you study?");
+  await page.getByRole("radio", { name: "Rutgers–New Brunswick" }).click();
+  await page.getByRole("searchbox", { name: "Search majors" }).fill("Computer Science");
+  await page.keyboard.press("Enter");
+  await expect(heading(page)).not.toHaveText("What do you study?");
+  const second = await heading(page).textContent();
+  await page.goBack();
+  await expect(heading(page)).toHaveText("What do you study?");
+  expect(page.url()).toMatch(/\/conflu\/$/);
+  await page.goBack();
+  await expect(heading(page)).toHaveText("You know your goal, see how to get there.");
+  // A shared link straight to the review, then the plan: Back from the plan is the landing, with the plan kept.
+  const share = { v: 1, m: "computer-science", y: 2, q: "2F", t: "software-engineering", h: "graduation", s: "rutgers-nb", w: 10, u: "full", l: "nj", e: [], k: [], r: [] };
+  await page.goto(`./#plan=${Buffer.from(JSON.stringify(share)).toString("base64url")}`);
+  await page.reload(); // a hash change alone doesn't reload the page; a link opened from a message does
+  await expect(heading(page)).toHaveText("Check your answers");
+  await page.getByRole("button", { name: "Build my plan" }).click();
+  await expect(heading(page)).toHaveText(/^your plan /);
+  await page.goBack();
+  await expect(heading(page)).toHaveText("You know your goal, see how to get there.");
+  await expect(page.getByRole("button", { name: /^Continue your plan/ }).first()).toBeVisible();
+  expect(second).toBeTruthy();
 });
 
 /** Scrolls the page down to `to` a little each frame, like a steady trackpad, so the story's forward-only progress plays. */

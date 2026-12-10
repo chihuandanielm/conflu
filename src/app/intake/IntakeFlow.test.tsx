@@ -210,4 +210,29 @@ describe("IntakeFlow", () => {
     fireEvent.keyDown(window, { key: "Escape" }); await act(async () => {});
     expect(heading()).toBe("How soon do you want to get there?");
   });
+
+  it("browser Back steps back through the questions and reaches the landing, never leaving the site (audit jkno-08)", async () => {
+    history.replaceState(null, "", location.pathname);
+    const depth = history.length;
+    localStorage.setItem(INTAKE_KEY, JSON.stringify({ answers: { ...nb, trackId: "software-engineering", seen: ["status", "school", "major", "track"] }, step: "horizon", returnToReview: false }));
+    render(<IntakeFlow onBuild={() => {}} />);
+    fireEvent.click(screen.getAllByRole("button", { name: /^Continue where you left off/ })[0]); await act(async () => {});
+    await leaveLanding();
+    expect(heading()).toBe("How soon do you want to get there?");
+    // One entry stands for the questions, however many screens the student goes through.
+    expect(history.length).toBe(depth + 1);
+    expect(history.state).toMatchObject({ conflu: "questions" });
+    // The browser's Back: the entry pops (popstate with the landing's state) and the flow goes back one screen.
+    const pop = async () => { history.replaceState(null, "", location.pathname); window.dispatchEvent(new PopStateEvent("popstate", { state: null })); await act(async () => {}); };
+    await pop();
+    expect(heading()).toBe("Where do you want to end up?");
+    expect(history.state).toMatchObject({ conflu: "questions" });
+    await pop();
+    expect(heading()).toBe("What do you study?");
+    await pop();
+    await leaveLanding();
+    expect(screen.getByRole("heading", { level: 1, name: "You know your goal, see how to get there." })).toBeInTheDocument();
+    // On the landing there is no entry left to hold: the next Back leaves, as it should from a site's first page.
+    expect(history.state).toBeNull();
+  });
 });

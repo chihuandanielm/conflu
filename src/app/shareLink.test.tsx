@@ -44,3 +44,22 @@ describe("another tab starts over", () => {
     expect(await screen.findByRole("heading", { level: 1, name: "You know your goal, see how to get there." }, { timeout: 3000 })).toBeInTheDocument();
   });
 });
+
+// Audit jkno-08: the questions keep one history entry so browser Back steps back through them. Once the plan is built,
+// that entry is still on top, so Back from the plan goes to the landing (which offers "Continue your plan") rather
+// than doing nothing.
+describe("browser Back after the questions", () => {
+  beforeEach(() => { localStorage.clear(); sessionStorage.clear(); window.matchMedia = ((q: string) => ({ matches: q.includes("reduce"), media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {}, onchange: null, dispatchEvent: () => false })) as typeof window.matchMedia; });
+  afterEach(() => { window.history.replaceState(null, "", "/"); });
+
+  it("goes from the plan to the landing", async () => {
+    open(shareHash(full));
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Check your answers");
+    expect(window.history.state).toMatchObject({ conflu: "questions" });
+    fireEvent.click(screen.getByRole("button", { name: "Build my plan" }));
+    await screen.findByRole("tab", { name: /Plan/ }, { timeout: 3000 });
+    act(() => { window.history.replaceState(null, "", "/"); window.dispatchEvent(new PopStateEvent("popstate", { state: null })); });
+    expect(await screen.findByRole("heading", { level: 1, name: "You know your goal, see how to get there." }, { timeout: 3000 })).toBeInTheDocument();
+    expect(screen.getAllByRole("button", { name: /^Continue your plan/ }).length).toBeGreaterThan(0);
+  });
+});
