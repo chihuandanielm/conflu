@@ -1,8 +1,9 @@
-import { render, screen } from "@testing-library/react";
+import { act, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { App } from "./App.tsx";
 import { shareHash } from "./state/share.ts";
 import { emptyAnswers, type Answers } from "./intake/model.ts";
+import { createSaved, persist, PLAN_KEY } from "./state/plan.ts";
 
 const full: Answers = { ...emptyAnswers(), status: "college-student", school: "rutgers-nb", majorId: "computer-science", year: 2, semester: 1, yearTerm: "2F",
   enrollment: "full-time", trackId: "software-engineering", horizon: "graduation", summer: "full" };
@@ -26,5 +27,20 @@ describe("opening a share link", () => {
     open(shareHash(full));
     expect(screen.queryByText(/This plan link didn't open/)).toBeNull();
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Check your answers");
+  });
+});
+
+// Fix-checker on jkno-02: another tab's Start over used to leave this tab's results blank.
+describe("another tab starts over", () => {
+  beforeEach(() => { localStorage.clear(); sessionStorage.clear(); window.matchMedia = ((q: string) => ({ matches: q.includes("reduce"), media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {}, onchange: null, dispatchEvent: () => false })) as typeof window.matchMedia; });
+
+  it("takes this tab back to the landing instead of a blank page", async () => {
+    persist(createSaved(full, "2026-10-21"));
+    open("");
+    fireEvent.click(screen.getAllByRole("button", { name: /^Continue your plan/ })[0]);
+    await screen.findByRole("tab", { name: /Plan/ });
+    act(() => { localStorage.removeItem(PLAN_KEY); window.dispatchEvent(new StorageEvent("storage", { key: PLAN_KEY })); });
+    // Screens fade, so wait for the landing.
+    expect(await screen.findByRole("heading", { level: 1, name: "You know your goal, see how to get there." }, { timeout: 3000 })).toBeInTheDocument();
   });
 });

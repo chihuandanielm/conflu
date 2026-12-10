@@ -39,7 +39,12 @@ export function App() {
 
   const update = useCallback((s: SavedPlan) => { setSaved(s); persist(s); }, []);
   // Another tab saved (a goal marked done, a new plan, Start over): take its copy before this tab writes again.
-  useOtherTabChanges(PLAN_KEY, () => setSaved(loadSaved()));
+  // If it started over there, this tab goes back to the landing too, rather than results with no plan.
+  useOtherTabChanges(PLAN_KEY, () => {
+    const next = loadSaved();
+    setSaved(next);
+    if (!next) setView((v) => (v.name === "results" ? { name: "intake", key: 1 } : v));
+  });
   const startOver = useCallback(() => {
     // Ticked steps and courses go too, so the next student on a shared computer starts clean.
     remove(INTAKE_KEY); remove(STEPS_KEY); remove(COURSES_KEY); clearSaved(); setSaved(null);
