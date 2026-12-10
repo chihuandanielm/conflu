@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.25.1";
+export const ENGINE_VERSION = "0.25.2";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -506,7 +506,8 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   // prepares for the junior-year internship after a first-year's early application is done.
   const fedDone = (m: Node, t: number) => (m.completeAt !== null && m.completeAt < t) || (m.placedAt.length > 0 && m.placedAt.every((x) => x < t) && t > m.win.l && !m.goal.lateOk);
   const feedsDone = (n: Node, t: number) => {
-    const fed = [...nodes.values()].filter((m) => (n.goal.feeds ?? []).includes(m.baseId));
+    // Only applications the plan itself holds: a draft's extra options (n.extra) must not change what is planned.
+    const fed = [...nodes.values()].filter((m) => !m.extra && (n.goal.feeds ?? []).includes(m.baseId));
     return fed.length > 0 && fed.every((m) => fedDone(m, t));
   };
   for (let t = nowIdx; t <= endIdx; t++) {

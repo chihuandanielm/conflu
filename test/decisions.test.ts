@@ -153,3 +153,9 @@ test("DGI-01 / DGI-07: a program for students like them ranks higher on a step o
   assert.deepEqual(wrong, []);
   assert.ok(lowered > 0, "off its field, a program for the student's group no longer gets the +2");
 });
+
+test("C5 in a draft: options shown only in the draft never count as applications still ahead (simulate R24)", () => {
+  const base = input({ majorId: "dance", trackId: "performing-arts", year: 2, semester: 2, today: "2027-06-20", weeklyHours: 15, horizon: "1yr" });
+  const sig = (p: Plan) => p.terms.map((t) => `${t.code}:${t.items.filter((x) => !x.option).map((x) => x.goalId).join(",")}`).join(" | ");
+  assert.equal(sig(buildPlan({ ...base, draft: true }, d)), sig(buildPlan(base, d)));
+});
