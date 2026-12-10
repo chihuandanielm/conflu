@@ -119,7 +119,7 @@ shown first is marked ✓ below when that path's BLS page also names it: writing
 communication that the page says includes writing), speaking (a "Speaking" or "Communication" quality), a second
 language (Interpreters: fluency in two languages), financial modeling (Financial Analysts), Python (programming
 named), R (statistics named), SQL (databases named), Excel (spreadsheets named), CAD (computer-aided design named).
-Of 275 path-skill pairs shown first, **190 rest on O*NET alone**: nearly every software skill, Lab techniques
+Of the 275 path-skill pairs that qualify to show first (two of them, on Data analytics and AI and machine learning engineering, fall past the 10-skill cap on screen), **190 rest on O*NET alone**: nearly every software skill, Lab techniques
 everywhere, and every skill on Clinical research (no Handbook page covers clinical research coordinators). Their
 ranking is still from O*NET's own importance ratings and In Demand flags.
 
