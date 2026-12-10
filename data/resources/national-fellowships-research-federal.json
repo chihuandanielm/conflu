@@ -38,7 +38,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "eligibility": {
           "source": "https://goldwaterscholarship.gov/students/overview/",
@@ -79,7 +79,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "eligibility": {
           "source": "https://www.truman.gov/apply/applying/bulletin-information",
@@ -125,7 +125,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "eligibility": {
           "source": "https://www.udall.gov/OurPrograms/Scholarship/FAQs",
@@ -170,7 +170,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "eligibility": {
           "source": "https://www.borenawards.org/application-instructions-boren-scholarships",
@@ -213,7 +213,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "eligibility": {
           "source": "https://us.fulbrightonline.org/about/eligibility",
@@ -252,7 +252,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (timed out).",
         "httpStatus": null
       },
@@ -290,7 +290,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -337,7 +337,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "eligibility": {
           "source": "https://www.nsf.gov/funding/initiatives/grfp/eligibility",
@@ -391,7 +391,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "eligibility": {
           "source": "https://www.nsf.gov/funding/initiatives/reu/students",
@@ -446,7 +446,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -485,7 +485,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -532,15 +532,16 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200,
+        "state": "blocked",
+        "checkedOn": "2026-12-10",
+        "httpStatus": 403,
         "eligibility": {
           "source": "https://www.training.nih.gov/research-training/pb/sip/",
           "checkedOn": "2026-12-10",
           "quote": "To apply for the NIH SIP and SIP subprograms in Summer 2027, you must be a U.S. citizen or permanent resident.",
           "via": "read on the official page by the site owner (quoted)"
-        }
+        },
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -576,7 +577,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -619,7 +620,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "eligibility": {
           "source": "https://science.osti.gov/wdts/suli/Eligibility",
@@ -664,7 +665,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "eligibility": {
           "source": "https://www.noaa.gov/office-education/hollings-scholarship/prospective",
@@ -717,7 +718,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -757,7 +758,7 @@
       "statusNote": "Renamed in 2026. In April 2026 CISA canceled its CyberCorps summer internships during a DHS funding lapse. Check whether your school participates.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -793,7 +794,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -834,7 +835,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -874,7 +875,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -912,7 +913,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -954,7 +955,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -987,7 +988,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1019,7 +1020,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1051,7 +1052,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1091,7 +1092,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1129,7 +1130,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1169,7 +1170,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []

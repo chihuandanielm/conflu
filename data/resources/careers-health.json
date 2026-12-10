@@ -219,10 +219,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200,
-        "finalUrl": "https://www.ada.org/education/testing/exams/dental-admission-test-dat"
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -824,7 +824,7 @@
         "state": "search-confirmed",
         "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (bot wall).",
-        "httpStatus": 200,
+        "httpStatus": 202,
         "finalUrl": "https://my.ache.org/login?ec=302&startURL=%2Fmembership"
       },
       "tags": []
