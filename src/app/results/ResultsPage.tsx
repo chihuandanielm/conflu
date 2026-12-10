@@ -1,3 +1,4 @@
+import { cardIdentity } from "../data/resources.ts";
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import type { PlanItem, PlanTerm } from "../../engine/types.ts";
@@ -14,7 +15,8 @@ import { ResourcesTab } from "../resources/ResourcesTab.tsx";
 import { tailoredResources } from "../resources/tailor.ts";
 import { diff, finalize, isOutdated, markDone, markDoneMany, refresh, reopenDraft, setHours, skipGoal, undoDone, undoSkip, type SavedPlan } from "../state/plan.ts";
 import { shareHash } from "../state/share.ts";
-import { loadSteps, toggleStep } from "../state/steps.ts";
+import { loadSteps, STEPS_KEY, toggleStep } from "../state/steps.ts";
+import { useOtherTabChanges } from "../state/storage.ts";
 import { isStaleBuildError, ReloadNotice } from "../staleBuild.tsx";
 import { todayISO } from "../today.ts";
 import { toTop } from "../ui/scroll.ts";
@@ -72,6 +74,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
   const [open, setOpen] = useState<{ item: PlanItem; term: PlanTerm } | null>(null);
   // The sample plan starts with no ticks and keeps them in memory, so it never mixes with the student's own.
   const [progress, setProgress] = useState(() => (sample ? {} : loadSteps()));
+  useOtherTabChanges(STEPS_KEY, () => { if (!sample) setProgress(loadSteps()); });
   const onToggleStep = useCallback((item: PlanItem, i: number) => setProgress((p) => toggleStep(p, item, i, !sample)), [sample]);
   const [announcement, setAnnouncement] = useState("");
   const h1 = useRef<HTMLHeadingElement>(null);
@@ -155,6 +158,8 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
   const [pdfState, setPdfState] = useState<"idle" | "working" | "error" | "stale">("idle");
   const downloadPdf = async () => {
     setPdfState("working");
+    // Said aloud too (audit 2026-12-09 jkno-06): on a slow phone the page can be busy for several seconds.
+    setAnnouncement("Preparing your PDF. It downloads when it's ready.");
     try {
       const { downloadRoadmapPdf } = await import("../pdf/download.ts");
       await downloadRoadmapPdf(saved);
@@ -366,7 +371,7 @@ export function ResultsPage({ saved, onChange, onEdit, onStartOver, sample = fal
       </div>
 
       <AnimatePresence>
-        {open && <GoalDrawer key={open.item.goalId} item={open.item} term={open.term} identity={input.identity ?? []} trackId={input.trackId} onClose={close} onDone={done} onSkip={skip}
+        {open && <GoalDrawer key={open.item.goalId} item={open.item} term={open.term} identity={cardIdentity(input)} trackId={input.trackId} onClose={close} onDone={done} onSkip={skip}
           progress={progress} onToggleStep={onToggleStep} weeks={open.term.code === plan.terms[0]?.code ? termWeeks(open.term, hours) : undefined} />}
       </AnimatePresence>
     </div>

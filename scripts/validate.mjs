@@ -40,6 +40,8 @@ for (const file of readdirSync(resDir).filter((f) => f.endsWith(".json"))) {
     } else if (r.campuses) errors.push(`${at}: only Rutgers resources carry campuses`);
     if (r.applyUrl && !/^https:\/\//.test(r.applyUrl)) errors.push(`${at}: applyUrl must start with https://`);
     if (!vocab.verificationStates.includes(r.verification?.state)) errors.push(`${at}: unknown verification state "${r.verification?.state}"`);
+    if (r.areas !== undefined && (!Array.isArray(r.areas) || !r.areas.length || r.areas.some((a) => !(vocab.areas ?? []).some((x) => x.id === a)))) errors.push(`${at}: areas must be a non-empty list of area ids (data/vocab.json areas)`);
+    if (r.areas !== undefined && !r.verification?.areas?.source) errors.push(`${at}: areas need verification.areas with the official page that names the field`);
     if (r.paths !== undefined && (!Array.isArray(r.paths) || !r.paths.length || r.paths.some((p) => !pathIds.has(p)))) errors.push(`${at}: paths must be a non-empty list of path ids`);
     if (!Array.isArray(r.majors) || r.majors.length === 0) errors.push(`${at}: majors must be a non-empty array`);
     for (const m of r.majors || []) if (m !== "all" && !majorIds.has(m)) errors.push(`${at}: unknown major "${m}"`);
@@ -113,6 +115,7 @@ for (const g of goals) {
   if (g.forNextYear && g.repeat !== "yearly") errors.push(`goals › ${g.id}: forNextYear only applies to yearly goals`);
   // Lead time and purpose (engine 0.10.0).
   if (g.minTermsLeft !== undefined && !(Number.isInteger(g.minTermsLeft) && g.minTermsLeft >= 1 && g.minTermsLeft <= 4)) errors.push(`goals › ${g.id}: minTermsLeft must be 1–4`);
+  for (const f of g.feeds ?? []) if (f === g.id || !goals.some((x) => x.id === f && x.category === "applications")) errors.push(`goals › ${g.id}: feeds must name application goals (${f})`);
   for (const s of g.supersededBy ?? []) if (s === g.id || !goals.some((x) => x.id === s)) errors.push(`goals › ${g.id}: supersededBy has unknown goal ${s}`);
   if (g.majorRule !== undefined && (g.majorRule !== "only" || !g.majors)) errors.push(`goals › ${g.id}: majorRule "only" needs a majors list`);
   if (g.alternative !== undefined) {
@@ -237,6 +240,20 @@ for (const st of explore.steps) for (const l of st.links) {
   if (l.site && !siteIds.has(l.site)) errors.push(`explore › step ${st.id}: unknown site ${l.site}`);
   if (l.resource && !allResources.has(l.resource)) errors.push(`explore › step ${st.id}: unknown resource ${l.resource}`);
 }
+
+// ---- the skills step's order (data/skill-relevance.json, M04; test/skill-relevance.test.ts checks the same and more) ----
+const skillRel = JSON.parse(readFileSync(join(root, "data/skill-relevance.json"), "utf8"));
+const skillIds = new Set(intake.skills.map((s) => s.id));
+for (const t of tracks) if (!skillRel.paths[t.id]) errors.push(`skill-relevance: no entry for path ${t.id}`);
+for (const m of majors) if (!skillRel.majors[m.id]) errors.push(`skill-relevance: no entry for major ${m.id}`);
+for (const [id, p] of Object.entries(skillRel.paths)) {
+  for (const s of [...p.first, ...p.more]) if (!skillIds.has(s)) errors.push(`skill-relevance › ${id}: unknown skill ${s}`);
+  for (const o of p.occupations) if (!o.source?.startsWith("https://www.onetonline.org/")) errors.push(`skill-relevance › ${id}: ${o.code} needs its O*NET source`);
+  if (p.verification?.bls && !vocab.verificationStates.includes(p.verification.bls.state)) errors.push(`skill-relevance › ${id}: unknown BLS verification state`);
+  if (p.occupations.length && !p.verification?.bls && !p.note) errors.push(`skill-relevance › ${id}: no BLS citation and no note`);
+}
+for (const [id, m] of Object.entries(skillRel.majors)) for (const s of m.first) if (!skillIds.has(s)) errors.push(`skill-relevance › ${id}: unknown skill ${s}`);
+for (const [id, m] of Object.entries(skillRel.majors)) if (m.mainOccupation && (!m.occupations.includes(m.mainOccupation.code) || !m.mainOccupation.source?.startsWith("https://www.onetonline.org/"))) errors.push(`skill-relevance › ${id}: main occupation must be one of its occupations, with its O*NET source`);
 
 if (errors.length) {
   console.error(errors.join("\n"));

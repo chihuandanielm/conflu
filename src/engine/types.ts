@@ -40,6 +40,9 @@ export interface Goal {
   /** Engine 0.10.0: fall and spring terms that must remain before graduation, counting the start term, for the goal to be
    *  finished and to pay off (a thesis 2, a minor 3). It never starts with fewer. */
   minTermsLeft?: number;
+  /** Engine 0.25.0: applications this goal prepares for (career research, informational interviews, volunteering). It is
+   *  never started once that application is done, so it comes before it or not at all. */
+  feeds?: string[];
   /** Engine 0.17.0: planned only for a student whose major isn't one of the path's usual majors (mapping the courses
    * the path needs), and always shown as a bridge step. */
   bridgeOnly?: boolean;
@@ -105,6 +108,10 @@ export interface ResourceLite {
   /** Engine 0.18.0: the career paths (track ids) this resource is for. When set, it shows only to students on one of
    * them, whatever their major, and ranks above a general card. */
   paths?: string[];
+  /** Engine 0.25.1 (audit DGI-01): the career areas (data/vocab.json areas) a program for a group names as its field
+   * ("Black and Latinx students in computing"). It still shows to every major; it is "for students like you", and ranks
+   * higher for that, only on a path in one of them. */
+  areas?: string[];
 }
 
 export interface IntakeOption { id: string; label: string; completes: { goal: string; strength: number }[] }

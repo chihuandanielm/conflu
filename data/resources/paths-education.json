@@ -41,7 +41,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -84,7 +84,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -121,7 +121,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "finalUrl": "https://breakthroughcollaborative.org/apply-fellow/"
       },
@@ -156,7 +156,7 @@
       "statusNote": null,
       "verification": {
         "state": "broken",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 307,
         "note": "Link failed (HTTP 307); needs a new URL."
       },
@@ -197,7 +197,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -237,7 +237,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "finalUrl": "https://oucp.newark.rutgers.edu/partnerships/america-reads-counts/"
       },
@@ -276,7 +276,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "finalUrl": "https://exceptionalchildren.org/membership/student-membership/pre-service-student-membership"
       },
@@ -314,7 +314,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -354,9 +354,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-10",
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -395,7 +396,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -435,7 +436,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -462,7 +463,9 @@
         3,
         4
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [],
       "pay": "paid",
       "season": "summer",
@@ -477,9 +480,15 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
-        "httpStatus": 403
+        "httpStatus": 403,
+        "eligibility": {
+          "source": "https://www.loc.gov/internships-and-fellowships/overview/junior-fellows-program/",
+          "checkedOn": "2026-12-10",
+          "quote": "Open only to U.S. citizens; permanent residents are not eligible.",
+          "via": "read on the official page by the site owner (paraphrased)"
+        }
       },
       "tags": []
     },
@@ -519,7 +528,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -559,7 +568,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -601,7 +610,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -641,7 +650,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -683,7 +692,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 429).",
         "httpStatus": 429
       },
@@ -726,7 +735,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -768,7 +777,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -810,7 +819,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },

@@ -1,8 +1,9 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { LEGAL } from "../../engine/engine.ts";
+import { inField, LEGAL } from "../../engine/engine.ts";
 import type { PlanItem, PlanTerm } from "../../engine/types.ts";
 import type { Resource } from "../../types.ts";
+import { tracks } from "../data/dataset.ts";
 import { brokenLinkNote, resourceById } from "../data/resources.ts";
 import { factLine } from "../map/facts.ts";
 import { ResourceCard } from "../resources/ResourceCard.tsx";
@@ -91,10 +92,12 @@ export function GoalDrawer({ item, term, identity, trackId, onClose, onDone, onS
   const checked = checkedSteps(item, progress);
   const doneCount = how.steps.filter((_, i) => checked.includes(i)).length;
   const allChecked = how.steps.length > 0 && doneCount === how.steps.length;
+  const area = tracks.find((t) => t.id === trackId)?.area;
   // Where to go: the goal's resources, then its how-to guides, as the same boxes as the Resources tab.
   const boxes: Tailored[] = [...new Map([...item.resources.map((r) => resourceById.get(r.id)), ...how.guides]
     .filter((r): r is Resource => !!r).map((r) => [r.id, r])).values()]
-    .map((r) => ({ resource: r, group: groupOf(r), forYou: r.identity.some((x) => !LEGAL.has(x) && identity.includes(x)), goalIds: [], goals: [], fit: "plan", now: true, score: 0 }));
+    // "For students like you" only within the field a program names (engine 0.25.1, audit DGI-01).
+    .map((r) => ({ resource: r, group: groupOf(r), forYou: r.identity.some((x) => !LEGAL.has(x) && identity.includes(x)) && inField(r, area), goalIds: [], goals: [], fit: "plan", now: true, score: 0 }));
   const places = boxes.map((b) => b.resource);
   const sources = guideSources(how.guides);
 
@@ -115,10 +118,14 @@ export function GoalDrawer({ item, term, identity, trackId, onClose, onDone, onS
               const id = `step-${item.goalId}-${i}`;
               const on = checked.includes(i);
               return (
-                <li key={id} className="grid grid-cols-[22px_1.25rem_1fr] items-start gap-2.5 border-b-[1.5px] border-blue py-2.5">
-                  <input id={id} type="checkbox" className="tick" checked={on} onChange={() => onToggleStep(item, i)} />
-                  <span aria-hidden="true" className="fact text-blue">{i + 1}</span>
-                  <label htmlFor={id} className={`cursor-pointer ${on ? "line-through decoration-green decoration-2" : ""}`}><span className="sr-only">Step {i + 1}: </span>{linkStep(step, places)}</label>
+                <li key={id} className="border-b-[1.5px] border-blue">
+                  {/* The whole row is the target, at least 48px tall (design/DESIGN.md §9, audit jkno-04). A link in the
+                      step still opens the link: a label does nothing when the click lands on a link inside it. */}
+                  <label htmlFor={id} className="tick-row grid cursor-pointer grid-cols-[22px_1.25rem_1fr] items-start gap-2.5 py-2.5">
+                    <input id={id} type="checkbox" className="tick" checked={on} onChange={() => onToggleStep(item, i)} />
+                    <span aria-hidden="true" className="fact text-blue">{i + 1}</span>
+                    <span className={on ? "line-through decoration-green decoration-2" : ""}><span className="sr-only">Step {i + 1}: </span>{linkStep(step, places)}</span>
+                  </label>
                 </li>
               );
             })}

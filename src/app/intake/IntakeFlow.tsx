@@ -17,7 +17,7 @@ import { SingleChoice, type Choice } from "./controls/SingleChoice.tsx";
 import { TrackPicker } from "./controls/TrackPicker.tsx";
 import { YearTermPicker } from "./controls/YearTermPicker.tsx";
 import {
-  emptyAnswers, firstIncomplete, identityLabel, isAnswered, isMulti, isSummerBreak, majorOfferedAt, OPTIONAL, screenOf, screensFor, stepsFor,
+  emptyAnswers, firstIncomplete, identityLabel, isAnswered, isMulti, isSummerBreak, majorOfferedAt, OPTIONAL, screenOf, screensFor, skillChoices, stepsFor,
   type Answers, type Enrollment, type GradApps, type Graduation, type School, type ScreenId, type StepId,
 } from "./model.ts";
 
@@ -87,10 +87,12 @@ function resumeStep(): ScreenId {
   return screenOf(missing && saved.step === "review" ? missing : saved.step, a);
 }
 
-export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStartOver, initialAnswers, onExplore }: {
+export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStartOver, initialAnswers, onExplore, brokenLink }: {
   onBuild: (a: Answers) => void; onExplore?: () => void; startAt?: StepId | ScreenId; onContinuePlan?: () => void; onStartOver?: () => void; initialAnswers?: Answers;
   /** A saved plan whose map is finalized: the landing offers "See my map". */
   mapReady?: boolean;
+  /** The page was opened from a plan link that couldn't be read: the landing says so. */
+  brokenLink?: boolean;
 }) {
   const [state, dispatch] = useReducer(reducer, undefined, (): IntakeState => {
     const s = initialIntake();
@@ -140,6 +142,24 @@ export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStart
   const parts = partsOf(step, answers);
   const missing = state.showMissing ? missingOn(step, answers) : [];
 
+  // The browser's Back (audit jkno-08): while the questions or the review show, one history entry stands for them, so
+  // Back goes back a screen, the same as the Back button, instead of leaving the site. Each Back re-arms the entry
+  // until the landing, which keeps none: Back from there leaves, as from any site's first page. The address never
+  // changes, so no answer is ever in it.
+  const stepRef = useRef(step);
+  stepRef.current = step;
+  useEffect(() => {
+    if (step !== "intro" && (history.state as { conflu?: string } | null)?.conflu !== "questions") history.pushState({ conflu: "questions" }, "");
+  }, [step]);
+  useEffect(() => {
+    const onPop = (e: PopStateEvent) => {
+      if (stepRef.current === "intro" || (e.state as { conflu?: string } | null)?.conflu === "questions") return;
+      cancelAdvance(); dispatch({ type: "back" });
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+
   // Keyboard: Enter continues, Escape goes back. Buttons and text fields handle their own Enter.
   useEffect(() => {
     if (step === "intro") return;
@@ -156,7 +176,7 @@ export function IntakeFlow({ onBuild, startAt, onContinuePlan, mapReady, onStart
   let screen: ReactNode;
   if (step === "intro") {
     screen = <Landing hasProgress={hasProgress} onStart={() => dispatch({ type: "start" })}
-      onResume={() => dispatch({ type: "go", step: resumeStep() })} onContinuePlan={onContinuePlan} mapReady={mapReady} onExplore={onExplore}
+      onResume={() => dispatch({ type: "go", step: resumeStep() })} onContinuePlan={onContinuePlan} mapReady={mapReady} onExplore={onExplore} brokenLink={brokenLink}
       onStartOver={() => { onStartOver?.(); dispatch({ type: "reset" }); dispatch({ type: "start" }); }} />;
   } else if (step === "review") {
     screen = <Review answers={answers} onBack={back}
@@ -303,7 +323,8 @@ function renderPart(part: StepId, a: Answers, labelledBy: string, missing: boole
     case "experience":
       return <ExperiencePicker majorId={a.majorId} selected={a.experience} onToggle={(id) => toggle("experience", id)} />;
     case "skills":
-      return <RankedChips label="Skills" options={intake.skills} majorId={a.majorId} trackId={a.trackId} selected={a.skills} onToggle={(id) => toggle("skills", id)} />;
+      return <RankedChips label="Skills" options={intake.skills} majorId={a.majorId} trackId={a.trackId} selected={a.skills} onToggle={(id) => toggle("skills", id)}
+        order={skillChoices(intake.skills, a.majorId, a.trackId)} />;
     case "credentials":
       return <RankedChips label="Certifications" options={intake.credentials} majorId={a.majorId} trackId={a.trackId} selected={a.credentials} onToggle={(id) => toggle("credentials", id)} />;
     case "hours":

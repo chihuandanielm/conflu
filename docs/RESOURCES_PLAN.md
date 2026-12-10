@@ -67,7 +67,13 @@ sweep of every path × 3 majors × 4 years × 2 dates × draft on and off (2,992
 - Every resource gets a value score: tied to this term's must-do or planned step, tied to the student's path, for
   their major, for students like them, at their own campus, open this season, paid or funded, link checked. The tab
   opens with **Start here**: the top picks across types, at least one from each of Programs, Aid, Orgs and Research
-  when the student has any, on the "look here first" band. Every group below is sorted by the same score. No cap: the
+  when the student has any, on the "look here first" band. Since the 2026-12-09 audit (owner decisions), Start here
+  offers only what the student can start: open to their class year (BL-07); no research opening with under two
+  semesters left, and no summer program with no summer before graduation (BL-08, DGI-08); in the aid slot, only aid a
+  goal on the plan, the path or the major points to, and no paid role for an international or undocumented student, so
+  the slot stays empty when nothing fits (AE07, DGI-06). The full list below keeps them all. A paid role tells an
+  international or undocumented student to check work authorization, and says "Needs U.S. work authorization." where
+  the program's own description does (AE05). Every group below is sorted by the same score. No cap: the
   full count is always shown and every resource stays reachable.
 - Each box says why it is there: "Helps with: (goal)", or "For (path) students", or "For (major) majors".
 - Test: the score order puts a resource for the student's path and this term's goal above a general one; Start here

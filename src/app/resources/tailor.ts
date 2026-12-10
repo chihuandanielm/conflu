@@ -1,7 +1,7 @@
 // The "Your resources" list: everything attached to the student's planned goals, plus every resource
 // for their path, major and year. Eligibility uses the engine's own rule (eligibleFor), so the tab and the plan
 // never disagree: a stated citizenship or gender can rule a program out; unticked boxes never do (engine 0.23.0).
-import { availableAt, eligibleFor, fitsStudent, groupFit, identitySet, LEGAL, studentTrack, VERIFIED } from "../../engine/engine.ts";
+import { availableAt, eligibleFor, fitsStudent, groupFit, identitySet, inField, LEGAL, studentTrack, VERIFIED } from "../../engine/engine.ts";
 import type { Plan, PlanInput, ResourceLite } from "../../engine/types.ts";
 import type { Resource } from "../../types.ts";
 import { campuses, dataset, goals, majors, resources, tracks } from "../data/dataset.ts";
@@ -40,6 +40,10 @@ export interface Tailored {
   fit: "plan" | "path" | "major" | "all";
   /** For "This semester": usable or open to apply to now (docs/RESOURCES_PLAN.md C). */
   now: boolean;
+  /** Why Start here leaves it out though the list keeps it (owner decisions on the 2026-12-09 audit): not open to the
+   *  student's year (BL-07), research or a summer program the student has no time left to start (BL-08, DGI-08), or aid
+   *  that nothing on their plan, path or major points to, or a paid role, in the aid slot (AE07, DGI-06). */
+  notForStart?: "year" | "no-time" | "aid-fit";
   /** Value for this student, highest first (docs/RESOURCES_PLAN.md D). */
   score: number;
 }
@@ -48,6 +52,8 @@ const goalById = new Map(goals.map((g) => [g.id, g]));
 /** Every goal that points to a resource, whether or not it is on this student's plan. */
 const goalsOf = new Map<string, typeof goals>();
 for (const g of goals) for (const rid of [...g.resources, ...(g.guides ?? [])]) goalsOf.set(rid, [...(goalsOf.get(rid) ?? []), g]);
+/** Pay that means the student is employed, so U.S. work authorization matters (audit AE05). */
+export const PAID_WORK = new Set(["paid", "salary", "stipend"]);
 const FUNDED = new Set(["paid", "stipend", "scholarship", "salary", "grant", "prize", "tuition"]);
 /** Class year of a term code ("2F" → 2); after graduation ("G1") any year's resource fits. */
 const yearOfCode = (code: string) => (/^\d/.test(code) ? Number(code[0]) : 5);
@@ -72,7 +78,15 @@ function inSeason(season: string | null, term: "F" | "S" | "U", group: GroupId):
  */
 export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
   const identity = identitySet(input);
-  const { track } = studentTrack(input, dataset);
+  const { track, pathTrack } = studentTrack(input, dataset);
+  // Start here only offers what the student can still start (audit BL-07, BL-08, DGI-08): their class year as the plan
+  // has it, and, when the plan runs to graduation, whether a summer and a second semester are still ahead.
+  const codes = plan.terms.map((t) => t.code);
+  const startYear = yearOfCode(codes[0] ?? "1F");
+  const toGrad = codes.some((c) => c === "4S" || c.startsWith("G"));
+  const undergradLeft = codes.filter((c) => /^\d/.test(c)).length;
+  const summerLeft = !toGrad || codes.slice(1).some((c) => /^\dU$/.test(c));
+  const workLimited = input.citizenship === "international" || input.citizenship === "undocumented";
   const pathGoal = (gid: string) => gid in track.boosts || track.gates.includes(gid);
   // A step this student could be given (the engine's candidate rules, engine 0.22.0): not another path's step, not a
   // grad-school step on a job path, not another major's step unless the path asks for it, not suppressed.
@@ -119,7 +133,8 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
       && (!steps.length || steps.some(stepOpen));
     if (!viaPlan && !direct) continue;
     const fitGroups = groupFit(r.identity.filter((x) => !LEGAL.has(x)), identity);
-    const forYou = fitGroups === "match", check = fitGroups === "unmatched";
+    // Engine 0.25.1 (audit DGI-01): "for students like you" only within the field a program names (ColorStack: computing).
+    const forYou = fitGroups === "match" && inField(r, pathTrack.area), check = fitGroups === "unmatched";
     const group = groupOf(r);
     const fit: Tailored["fit"] = viaPlan ? "plan" : r.paths ? "path" : r.majors.includes("all") ? "all" : "major";
     const score = (r.scope === "rutgers" ? 3 : 0) + (r.scope === "new_jersey" && input.location === "nj" ? 2 : 0)
@@ -127,7 +142,12 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
       + (VERIFIED.has(r.verification.state) ? 0.5 : r.verification.state === "broken" ? -2 : r.verification.state === "blocked" ? -0.5 : 0)
       + (viaPlan ? a!.rank : 0) + (r.paths ? 2 : 0) + (!r.majors.includes("all") && r.majors.includes(input.majorId as never) ? 1 : 0)
       + (inSeason(r.season, term, group) ? 1 : 0) + (group !== "orgs" && group !== "tools" && r.pay && FUNDED.has(r.pay) ? 1 : 0);
-    out.push({ resource: r, group, forYou, ...(check ? { check } : {}), fit, now: (viaPlanNow || direct) && r.status !== "paused", score,
+    // Research openings and theses take more than one semester (the engine plans its research steps with two or more
+    // left, `minTermsLeft`), and a summer program needs a summer before graduation.
+    const notForStart: Tailored["notForStart"] = startYear <= 4 && r.type !== "guide" && !r.years.includes(startYear as never) ? "year"
+      : toGrad && ((group === "research" && undergradLeft < 2) || (r.season === "summer" && !summerLeft)) ? "no-time"
+      : group === "aid" && (fit === "all" || (workLimited && !!r.pay && PAID_WORK.has(r.pay))) ? "aid-fit" : undefined;
+    out.push({ resource: r, group, forYou, ...(check ? { check } : {}), ...(notForStart ? { notForStart } : {}), fit, now: (viaPlanNow || direct) && r.status !== "paused", score,
       goalIds: viaPlan ? [...a!.ids].sort() : [], goals: viaPlan ? [...a!.titles].sort() : [] });
   }
   const statusRank = { active: 0, changed: 1, paused: 2, ended: 3 } as const;
@@ -140,9 +160,15 @@ export function tailoredResources(plan: Plan, input: PlanInput): Tailored[] {
  * organization, a research opening), then the best of the rest, at most six, in value order. `list` is already sorted.
  */
 export const START_KINDS: GroupId[] = ["programs", "aid", "orgs", "research"];
+/** The line under "Start here": what `startHere` really picks (audit 2026-12-09 DGI-05: it had promised "the best match
+ *  of each kind" and then listed three clubs). */
+export const startHereLead = (thisTerm: boolean) =>
+  `The top program, scholarship or aid, organization and research opening for you ${thisTerm ? "this semester" : "across your plan"}, where there is one you can start, then the next best of any type.`;
 export function startHere(all: Tailored[], size = 6): Tailored[] {
   // Never lead with a link that fails, or with a program for a group the student didn't tick (engine 0.23.0).
-  const list = all.filter((t) => t.resource.verification.state !== "broken" && !t.check);
+  // Nor with what the student can't start now: another year's program, research or a summer they have no time left
+  // for, or aid nothing on their plan points to; an aid slot with nothing that fits stays empty (audit AE07, DGI-06).
+  const list = all.filter((t) => t.resource.verification.state !== "broken" && !t.check && !t.notForStart);
   const picks = new Set<Tailored>();
   for (const g of START_KINDS) { const best = list.find((t) => t.group === g); if (best) picks.add(best); }
   for (const t of list) { if (picks.size >= size) break; picks.add(t); }

@@ -122,3 +122,64 @@ test("a New Jersey employer card doesn't tell a student at another school it rec
   const bad = d.resources.filter((r) => r.scope !== "rutgers" && /recruits Rutgers students/.test(r.summary)).map((r) => r.id);
   assert.deepEqual(bad, []);
 });
+
+test("federal and citizens-only programs carry their citizenship rule, with its source (audit 2026-12-09 AE01-AE04)", () => {
+  // Each rule was read on the program's official site (verification.eligibility.source). Until then an international
+  // student was offered NSF REUs in Start here and an undocumented student the Rutgers–Newark McNair program.
+  const citizenOrPr = ["nsf-reu", "dimacs-reu", "nih-sip", "doe-suli", "nsf-grfp", "rutgers-newark-mcnair", "goldwater", "udall"];
+  const citizenOnly = ["noaa-hollings", "truman", "boren", "fulbright", "wrp", "cdc-phap", "rangel-sep", "loc-junior-fellows", "nj-space-grant", "marshall"];
+  const citizen = base({ citizenship: "us-citizen" }), pr = base({ citizenship: "us-pr" }), unsaid = base({ citizenship: "skip" });
+  const intl = base({ citizenship: "international" }), undoc = base({ citizenship: "undocumented" });
+  for (const id of [...citizenOrPr, ...citizenOnly]) {
+    const r = res.get(id)!;
+    assert.ok(r, id);
+    assert.equal(can(id, citizen), true, `${id} for a U.S. citizen`);
+    assert.equal(can(id, unsaid), true, `${id} hidden from a student who didn't say`);
+    assert.equal(can(id, intl), false, `${id} for an international student`);
+    assert.equal(can(id, undoc), false, `${id} for an undocumented student`);
+    assert.equal(can(id, pr), citizenOrPr.includes(id), `${id} for a permanent resident`);
+    const src = (r.verification as { eligibility?: { source?: string; checkedOn?: string } }).eligibility;
+    assert.match(src?.source ?? "", /^https:\/\//, `${id} cites the page its rule comes from`);
+    assert.match(src?.checkedOn ?? "", /^\d{4}-\d{2}-\d{2}$/, `${id} says when the rule was read`);
+  }
+});
+
+test("the Marshall Scholarship is offered on both national-fellowship steps (owner check, 2026-12-10)", () => {
+  // Open only to U.S. citizens (dual citizens included), so the citizenship test above covers who sees it.
+  for (const id of ["a-fellowship-advising", "a-fellowship-apps"]) assert.ok(goal.get(id)!.resources.includes("marshall"), id);
+  assert.deepEqual(res.get("marshall")!.years, [4, "alumni"]);
+});
+
+test("Road to Wall Street is for first-years only: they apply to join as sophomores (owner check, 2026-12-10)", () => {
+  const r = res.get("rbs-road-to-wall-street")!;
+  assert.deepEqual(r.years, [1]);
+  const src = (r.verification as { eligibility?: { source?: string; checkedOn?: string } }).eligibility;
+  assert.match(src?.source ?? "", /^https:\/\/[a-z.]*business\.rutgers\.edu\//);
+});
+
+test("the FAFSA card says eligible noncitizens can file too, with its source (audit AE12, checked by the owner)", () => {
+  const r = res.get("fafsa")!;
+  assert.match(r.summary, /eligible noncitizens/i);
+  assert.match(r.summary, /refugees/);
+  assert.match((r.verification as { eligibility?: { source?: string } }).eligibility?.source ?? "", /^https:\/\/studentaid\.gov\//);
+});
+
+test("the aid check names TAG, which undocumented New Jersey students reach through the state's own form (audit AE06)", () => {
+  // TAG's only other step is the FAFSA, which an undocumented student can't file; the aid check is their way to it.
+  assert.ok(goal.get("f-aid-check")!.resources.includes("nj-tag"));
+  const undoc = base({ citizenship: "undocumented", location: "nj", school: "rutgers-newark", year: 2, today: "2026-09-10" });
+  assert.equal(can("nj-tag", undoc), true);
+  // The step is planned, so the Resources tab lists TAG under it ("Helps with"). Which four cards the step itself
+  // shows first is ranked by score, not the goal's order: that rule is an owner decision (audit DGI-02).
+  const p = buildPlan(undoc, d);
+  assert.ok(p.terms.flatMap((t) => t.items).some((i) => i.goalId.startsWith("f-aid-check")), "the aid check is planned");
+  assert.ok(!shown(p).has("f-fafsa"), "and the FAFSA, TAG's other step, is not");
+});
+
+test("a step's wording fits every student it's planned for (audit DGI-11, DGI-09)", () => {
+  // The exam step read "(MCAT, LSAT, GRE, PCAT)" to a pre-med and a pre-law student alike.
+  assert.doesNotMatch(goal.get("a-test-prep")!.title, /MCAT|LSAT|GRE|PCAT/);
+  // The FAFSA is planned every year; its first step had told a third-year to create the account they already have.
+  assert.doesNotMatch(goal.get("f-fafsa")!.steps![0], /^Create your StudentAid\.gov account/);
+  assert.match(goal.get("f-fafsa")!.steps![0], /log in/i);
+});

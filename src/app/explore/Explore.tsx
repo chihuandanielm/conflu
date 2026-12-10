@@ -172,10 +172,10 @@ export function Explore({ onBack, onBuild }: { onBack: () => void; onBuild: () =
                   <p className="mt-3 max-w-[44em]">{stepText(st, stage)}</p>
                   {links.length > 0 && <ul className="mt-4 max-w-[44em] border-l-[3px] border-ochre pl-4">{links.map((l) => <StepLink key={l.key} l={l} />)}</ul>}
                   {stage !== "hs" && hasRutgers(st, stage) && <p className="fact mt-3 max-w-[44em]">{NOT_RUTGERS}</p>}
-                  <div className="mt-4 flex max-w-[44em] items-start gap-3">
+                  <label htmlFor={`done-${st.id}`} className="tick-row mt-4 flex max-w-[44em] cursor-pointer items-start gap-3">
                     <input id={`done-${st.id}`} type="checkbox" className="tick" checked={isDone} onChange={() => setDone((d) => toggle(d, st.id))} />
-                    <label htmlFor={`done-${st.id}`}><span className="font-display font-bold">Done when: </span>{st.doneWhen}</label>
-                  </div>
+                    <span><span className="font-display font-bold">Done when: </span>{st.doneWhen}</span>
+                  </label>
                 </Reveal>
               </li>
             );

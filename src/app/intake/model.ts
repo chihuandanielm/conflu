@@ -3,7 +3,7 @@
 import type { Goal, PlanInput, Track } from "../../engine/types.ts";
 import { CALENDAR, campusOf } from "../../engine/engine.ts";
 import type { Major } from "../../types.ts";
-import { areas, dataset, intake, majors, tracks, uiIntake } from "../data/dataset.ts";
+import { areas, dataset, intake, majors, skillRelevance, tracks, uiIntake } from "../data/dataset.ts";
 
 export type Horizon = PlanInput["horizon"];
 export type Summer = NonNullable<PlanInput["summer"]>;
@@ -228,6 +228,27 @@ export function relevance(o: ChecklistOption, majorId?: string, trackId?: string
     else if (!g.majors || (majorId && g.majors.includes(majorId))) best = Math.max(best, 1 + g.baseWeight);
   }
   return best;
+}
+
+// ---------- the skills step (M04) ----------
+/** At most this many skills show before "Show N more". */
+export const SKILLS_FIRST_MAX = skillRelevance.rule.maxFirst;
+/**
+ * The skills step's order, from O*NET 31.0 (data/skill-relevance.json; docs/research/skills-by-path.md). First: the
+ * skills the end goal's occupations rate Important or list as In Demand, then the ones the major's occupations add, up
+ * to SKILLS_FIRST_MAX. Rest: the path's other listed software, then everything else in the intake's order. Null when
+ * there is no path or major to rank by (the caller keeps its own order).
+ */
+export function skillChoices(options: ChecklistOption[], majorId?: string, trackId?: string): { first: ChecklistOption[]; rest: ChecklistOption[] } | null {
+  const path = trackId ? skillRelevance.paths[trackId] : undefined;
+  const major = majorId ? skillRelevance.majors[majorId] : undefined;
+  const firstIds = [...new Set([...(path?.first ?? []), ...(major?.first ?? [])])].slice(0, SKILLS_FIRST_MAX);
+  if (!firstIds.length) return null;
+  const byId = new Map(options.map((o) => [o.id, o]));
+  const first = firstIds.flatMap((id) => byId.get(id) ?? []);
+  const lead = (path?.more ?? []).filter((id) => !firstIds.includes(id)).flatMap((id) => byId.get(id) ?? []);
+  const rest = [...lead, ...options.filter((o) => !firstIds.includes(o.id) && !lead.includes(o))];
+  return { first, rest };
 }
 
 // ---------- the experience step ----------

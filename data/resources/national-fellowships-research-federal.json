@@ -19,7 +19,9 @@
         2,
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "research"
       ],
@@ -36,8 +38,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://goldwaterscholarship.gov/students/overview/",
+          "checkedOn": "2026-12-10",
+          "quote": "You are a U.S. citizen or U.S. national from the 50 states, the District of Columbia, Puerto Rico, Guam, the U.S. Virgin Islands, American Samoa, [...] (or any other U.S. territory or possession) — or you are a permanent resident of the United States.",
+          "via": "read on the official page by the site owner (quoted)"
+        }
       },
       "tags": []
     },
@@ -52,7 +60,9 @@
       "years": [
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "public-service"
       ],
@@ -69,8 +79,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.truman.gov/apply/applying/bulletin-information",
+          "checkedOn": "2026-12-10",
+          "quote": "Open only to U.S. citizens and U.S. nationals from American Samoa; permanent residents and international students are not eligible.",
+          "via": "read on the official page by the site owner (paraphrased)"
+        }
       },
       "tags": []
     },
@@ -89,7 +105,9 @@
         2,
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "environment",
         "tribal-policy"
@@ -107,8 +125,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.udall.gov/OurPrograms/Scholarship/FAQs",
+          "checkedOn": "2026-12-10",
+          "quote": "Are a U.S. citizen, U.S. national, or U.S. permanent resident.",
+          "via": "read on the official page by the site owner (quoted)"
+        }
       },
       "tags": []
     },
@@ -126,7 +150,9 @@
         3,
         4
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "languages",
         "national-security"
@@ -144,8 +170,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.borenawards.org/application-instructions-boren-scholarships",
+          "checkedOn": "2026-12-10",
+          "quote": "Open only to U.S. citizens; permanent residents and other noncitizens are not eligible.",
+          "via": "read on the official page by the site owner (paraphrased)"
+        }
       },
       "tags": []
     },
@@ -161,7 +193,9 @@
         4,
         "alumni"
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "study-abroad",
         "teaching"
@@ -179,8 +213,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://us.fulbrightonline.org/about/eligibility",
+          "checkedOn": "2026-12-10",
+          "quote": "Applicants must be citizens or nationals of the United States of America at the time of the application deadline. Permanent residents are not eligible.",
+          "via": "read on the official page by the site owner (quoted)"
+        }
       },
       "tags": []
     },
@@ -193,16 +233,19 @@
         "all"
       ],
       "years": [
-        4
+        4,
+        "alumni"
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "grad-school"
       ],
       "pay": "scholarship",
       "season": null,
       "typicalDeadline": null,
-      "summary": "Graduate study in the UK.",
+      "summary": "Graduate study in the UK. Open only to U.S. citizens (dual citizens included) with at least a 3.7 GPA from a U.S. four-year college; apply in senior year or soon after graduating.",
       "url": "https://www.marshallscholarship.org/apply",
       "applyUrl": null,
       "contact": {
@@ -212,9 +255,15 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (timed out).",
-        "httpStatus": null
+        "httpStatus": null,
+        "eligibility": {
+          "source": "https://www.marshallscholarship.org/apply/eligibility/",
+          "checkedOn": "2026-12-10",
+          "quote": "Open only to United States citizens, including dual U.S./other citizens who meet all requirements; not open to U.S. permanent residents, visa holders or non-U.S. citizens.",
+          "via": "read on the official page by the site owner (paraphrased); GPA, U.S. degree and recent-graduate rules from the same page via a search limited to marshallscholarship.org"
+        }
       },
       "tags": []
     },
@@ -250,7 +299,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -277,7 +326,9 @@
         4,
         "grad"
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "grad-school",
         "research"
@@ -295,8 +346,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.nsf.gov/funding/initiatives/grfp/eligibility",
+          "checkedOn": "2026-12-10",
+          "quote": "Must, at the time of submission, be a U.S. citizen, national, or a permanent resident (\"green-card\" holder).",
+          "via": "read on the official page by the site owner (quoted)"
+        }
       },
       "tags": []
     },
@@ -324,7 +381,9 @@
         2,
         3
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "research"
       ],
@@ -341,8 +400,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.nsf.gov/funding/initiatives/reu/students",
+          "checkedOn": "2026-12-10",
+          "quote": "Participants in REU Sites or REU Supplements must be U.S. citizens, U.S. nationals, or U.S. permanent residents.",
+          "via": "read on the official page by the site owner (quoted)"
+        }
       },
       "tags": []
     },
@@ -390,7 +455,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -429,7 +494,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -457,7 +522,9 @@
         3,
         4
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "research",
         "biomedical"
@@ -475,8 +542,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.training.nih.gov/research-training/pb/sip/",
+          "checkedOn": "2026-12-10",
+          "quote": "To apply for the NIH SIP and SIP subprograms in Summer 2027, you must be a U.S. citizen or permanent resident.",
+          "via": "read on the official page by the site owner (quoted)"
+        }
       },
       "tags": []
     },
@@ -512,7 +585,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -535,7 +608,9 @@
         3,
         4
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen-or-pr"
+      ],
       "interests": [
         "research",
         "energy"
@@ -553,8 +628,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://science.osti.gov/wdts/suli/Eligibility",
+          "checkedOn": "2026-12-10",
+          "quote": "Citizenship: Must be a United States Citizen or Lawful Permanent Resident at the time of application.",
+          "via": "read on the official page by the site owner (quoted)"
+        }
       },
       "tags": []
     },
@@ -572,7 +653,9 @@
       "years": [
         2
       ],
-      "identity": [],
+      "identity": [
+        "us-citizen"
+      ],
       "interests": [
         "environment",
         "research"
@@ -590,8 +673,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://www.noaa.gov/office-education/hollings-scholarship/prospective",
+          "checkedOn": "2026-12-10",
+          "quote": "Open only to U.S. citizens; not open to permanent residents, international students or DACA recipients.",
+          "via": "read on the official page by the site owner (paraphrased)"
+        }
       },
       "tags": []
     },
@@ -637,7 +726,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -677,7 +766,7 @@
       "statusNote": "Renamed in 2026. In April 2026 CISA canceled its CyberCorps summer internships during a DHS funding lapse. Check whether your school participates.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -713,7 +802,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -754,7 +843,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -794,7 +883,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -832,7 +921,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -874,7 +963,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -907,7 +996,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -939,7 +1028,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -971,7 +1060,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1011,7 +1100,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1049,7 +1138,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -1089,7 +1178,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []

@@ -90,3 +90,19 @@ test("a refused check of a search-confirmed page still clears applyBroken once t
   assert.equal(v.state, "search-confirmed");
   assert.equal(v.applyBroken, undefined);
 });
+
+test("a link check keeps the eligibility source a person recorded (audit 2026-12-09)", () => {
+  const eligibility = { source: "https://example.gov/eligibility", checkedOn: "2026-12-10", quote: "Only U.S. citizens may apply." };
+  const prev = { url: "https://x.org", verification: { state: "link-checked", checkedOn: "2026-12-01", eligibility } };
+  for (const result of [{ state: "link-checked", httpStatus: 200 }, { state: "broken", httpStatus: 404, why: "HTTP 404" }, { state: "blocked", httpStatus: 403, why: "HTTP 403" }])
+    assert.deepEqual(merge(prev, result, "2026-12-14").eligibility, eligibility, result.state);
+  const searched = { url: "https://x.org", verification: { state: "search-confirmed", checkedOn: "2026-12-01", eligibility } };
+  assert.deepEqual(merge(searched, { state: "blocked", httpStatus: 403, why: "HTTP 403" }, "2026-12-14").eligibility, eligibility);
+});
+
+test("a link check keeps the field citation behind `areas` too (engine 0.25.1, audit DGI-01)", () => {
+  const areas = { source: "https://example.org/club", checkedOn: "2026-12-10", quote: "students in computing" };
+  const prev = { url: "https://x.org", verification: { state: "link-checked", checkedOn: "2026-12-01", areas } };
+  for (const result of [{ state: "link-checked", httpStatus: 200 }, { state: "broken", httpStatus: 404, why: "HTTP 404" }, { state: "blocked", httpStatus: 403, why: "HTTP 403" }])
+    assert.deepEqual(merge(prev, result, "2026-12-14").areas, areas, result.state);
+});

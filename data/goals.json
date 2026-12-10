@@ -280,6 +280,12 @@
         "latest": "4F"
       },
       "prereqs": [],
+      "feeds": [
+        "ap-internship-early",
+        "ap-internship-target",
+        "ap-fulltime",
+        "ap-grad-apps"
+      ],
       "season": null,
       "deadline": null,
       "repeat": null,
@@ -349,7 +355,7 @@
       ],
       "why": "Missing it can cost thousands in grants.",
       "steps": [
-        "Create your StudentAid.gov account, and have a parent create one too if you're a dependent student.",
+        "Log in to StudentAid.gov (create an account the first time), and have a parent do the same if you are a dependent student.",
         "Gather your Social Security number, tax information, and records of savings and income.",
         "File the FAFSA as early as you can (it opens each fall) and list your school; New Jersey state aid has its own deadlines.",
         "Watch your email for your FAFSA Submission Summary and fix anything it flags.",
@@ -389,6 +395,7 @@
       "repeat": null,
       "majors": null,
       "resources": [
+        "nj-tag",
         "rutgers-tuition-assistance",
         "nj-gsg",
         "nj-eof",
@@ -1337,7 +1344,6 @@
         "cfi-free",
         "rutgers-microsoft-office",
         "rutgers-linkedin-learning",
-        "rbs-road-to-wall-street",
         "forage-excel-business-finance",
         "standard-chartered-credit-analyst-job-simulation"
       ],
@@ -2092,7 +2098,8 @@
         "Check your level each semester with a placement test or your instructor."
       ],
       "doneWhen": "You can hold a 10-minute conversation on everyday and work topics.",
-      "guides": []
+      "guides": [],
+      "findOnCampus": "your school's language department or language learning center, and its conversation partner or tutoring programs"
     },
     {
       "id": "s-lab-techniques",
@@ -2682,6 +2689,13 @@
         "latest": "4S"
       },
       "prereqs": [],
+      "feeds": [
+        "a-dietetics-apps",
+        "ap-grad-apps",
+        "a-caspa",
+        "a-vmcas",
+        "a-gc-apps"
+      ],
       "season": null,
       "deadline": null,
       "repeat": null,
@@ -3211,7 +3225,8 @@
         "Practice a 2-minute demo and submit your project with a short write-up."
       ],
       "doneWhen": "You've competed in a hackathon and submitted a working project.",
-      "guides": []
+      "guides": [],
+      "findOnCampus": "hackathons, case competitions, or innovation challenges listed by your career center, computing club, or entrepreneurship center"
     },
     {
       "id": "e-design-team",
@@ -3415,7 +3430,8 @@
         "Add them to your resume and LinkedIn as projects, naming the skills you used."
       ],
       "doneWhen": "You've completed two simulations and added them to your resume.",
-      "guides": []
+      "guides": [],
+      "findOnCampus": "your career center, which can point you to free online job simulations in your field"
     },
     {
       "id": "e-internship-explore",
@@ -4493,6 +4509,10 @@
       },
       "prereqs": [
         "p-linkedin-setup"
+      ],
+      "feeds": [
+        "ap-internship-target",
+        "ap-fulltime"
       ],
       "season": null,
       "deadline": null,
@@ -6288,7 +6308,16 @@
       "resources": [
         "rutgers-distinguished-fellowships",
         "rutgers-newark-fellowships",
-        "rutgers-camden-osdfa"
+        "rutgers-camden-osdfa",
+        "truman",
+        "goldwater",
+        "udall",
+        "fulbright",
+        "marshall",
+        "boren",
+        "critical-language-scholarship",
+        "gilman",
+        "nsf-grfp"
       ],
       "splittable": false,
       "lateOk": false,
@@ -6337,6 +6366,7 @@
         "goldwater",
         "truman",
         "fulbright",
+        "marshall",
         "gilman",
         "boren",
         "udall",
@@ -6365,7 +6395,7 @@
     },
     {
       "id": "a-test-prep",
-      "title": "Prep for your entrance exam (MCAT, LSAT, GRE, PCAT)",
+      "title": "Prep for your entrance exam",
       "category": "academics",
       "competencies": {
         "crit": 0.7

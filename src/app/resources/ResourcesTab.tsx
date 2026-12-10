@@ -1,8 +1,9 @@
+import { cardIdentity } from "../data/resources.ts";
 import { useId, useMemo, useState, type ReactNode } from "react";
 import type { Plan, PlanInput } from "../../engine/types.ts";
 import { SectionHead } from "../results/SectionHead.tsx";
 import { ResourceCard } from "./ResourceCard.tsx";
-import { applyFilters, byGroup, emptyActions, filterOptions, isNow, noFilters, startHere, tailoredResources, thisSemester, whyListed, type ResourceFilters } from "./tailor.ts";
+import { applyFilters, byGroup, emptyActions, filterOptions, isNow, noFilters, startHere, startHereLead, tailoredResources, thisSemester, whyListed, type ResourceFilters } from "./tailor.ts";
 
 const PER_GROUP = 6;
 
@@ -36,7 +37,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
   const shown = applyFilters(all, f);
   const groups = byGroup(shown);
   const rows = filterOptions(all, f, hasNow ? now : null);
-  const hasIdentity = (input.identity ?? []).length > 0;
+  const hasIdentity = all.some((t) => t.forYou) || (input.identity ?? []).length > 0;
   const filtered = f.group !== "all" || f.scope !== "all" || f.pay !== "all" || f.forYou;
   const thisTerm = !!f.now;
   const forYouCount = applyFilters(all, { ...f, forYou: true }).length;
@@ -61,7 +62,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
         <p className="mt-2 max-w-[44em]">
           {thisTerm ? "What you can use or apply to this semester: what this semester's steps need, and the programs, scholarships, clubs, and research open to your year, path, and major."
             : "Everything for your plan, including what later semesters' steps will need."}
-          {" "}Best for you first: what your steps need {thisTerm ? "now" : "soonest"}, then your path and major{input.school !== "other" ? ", your Rutgers campus" : ""}, what is open now, and what pays.
+          {" "}Best for you first: what your steps need {thisTerm ? "now" : "soonest"}, then your path and major{input.school !== "other" ? ", your Rutgers campus" : ""}, what is open now, and what pays. Dates are the usual ones: check each program's site for this year's dates and eligibility.
         </p>
       </div>
 
@@ -90,10 +91,10 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
         <section aria-labelledby="res-start" className="flex flex-col gap-4 border-[1.5px] border-ochre bg-sand p-4 text-ink min-[720px]:p-5">
           <div>
             <h2 id="res-start" className="text-h2">Start here</h2>
-            <p className="mt-1 text-small">{thisTerm ? "The best match of each kind for you this semester." : "The best match of each kind across your plan."} Each one is also listed under its type below.</p>
+            <p className="mt-1 text-small">{startHereLead(thisTerm)} Each one is also listed under its type below.</p>
           </div>
           <ul className="grid grid-cols-1 gap-4 min-[720px]:grid-cols-[repeat(auto-fill,minmax(340px,1fr))]">
-            {startHere(shown).map((t) => <li key={t.resource.id}><ResourceCard t={t} identity={input.identity ?? []} why={whyListed(t, input)} /></li>)}
+            {startHere(shown).map((t) => <li key={t.resource.id}><ResourceCard t={t} identity={cardIdentity(input)} why={whyListed(t, input)} /></li>)}
           </ul>
         </section>
       )}
@@ -116,7 +117,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
           <section key={g.id} aria-labelledby={`rg-${g.id}`} className="flex flex-col gap-4">
             <SectionHead id={`rg-${g.id}`} title={g.label} count={`${g.items.length}`} />
             <ul className="grid grid-cols-1 gap-4 min-[720px]:grid-cols-[repeat(auto-fill,minmax(340px,1fr))]">
-              {items.map((t) => <li key={t.resource.id}><ResourceCard t={t} identity={input.identity ?? []} why={whyListed(t, input)} /></li>)}
+              {items.map((t) => <li key={t.resource.id}><ResourceCard t={t} identity={cardIdentity(input)} why={whyListed(t, input)} /></li>)}
             </ul>
             {g.items.length > PER_GROUP && !expanded && (
               <button type="button" aria-expanded={false} onClick={() => setOpen(new Set(open).add(g.id))} className="btn btn--text self-start">

@@ -30,7 +30,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -70,7 +70,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -105,7 +105,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -139,7 +139,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -177,7 +177,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -211,7 +211,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -245,7 +245,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       },
       "tags": []
@@ -279,7 +279,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -314,7 +314,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -341,7 +341,7 @@
       "pay": "free",
       "season": null,
       "typicalDeadline": null,
-      "summary": "Required every year for federal and state aid and most of your college's own aid (at Rutgers, most Rutgers aid); missing it can cost thousands. Undocumented NJ students file the NJ Alternative Financial Aid Application (NJAFAA) instead.",
+      "summary": "Required every year for federal and state aid and most of your college's own aid (at Rutgers, most Rutgers aid); missing it can cost thousands. Eligible noncitizens (such as refugees, asylees and some parolees) can file it too. Undocumented NJ students file the NJ Alternative Financial Aid Application (NJAFAA) instead.",
       "url": "https://studentaid.gov",
       "applyUrl": null,
       "contact": {
@@ -351,8 +351,14 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
+        "eligibility": {
+          "source": "https://studentaid.gov/understand-aid/eligibility/requirements/non-us-citizens",
+          "checkedOn": "2026-12-10",
+          "quote": "Eligible noncitizens include U.S. nationals, permanent and conditional permanent residents, refugees, asylees, qualifying parolees, Cuban-Haitian entrants, T-visa holders and others; undocumented, DACA and TPS students and visa holders are not eligible for federal aid.",
+          "via": "read on the official page by the site owner (paraphrased)"
+        }
       },
       "tags": []
     },
@@ -385,7 +391,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },

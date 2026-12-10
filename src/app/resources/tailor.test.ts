@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { buildPlan } from "../../engine/engine.ts";
 import type { PlanInput } from "../../engine/types.ts";
 import { dataset, goals } from "../data/dataset.ts";
-import { needsEligibilityCheck } from "../data/resources.ts";
+import { cardIdentity, needsEligibilityCheck } from "../data/resources.ts";
 import { audience } from "./format.ts";
 import { applyFilters, emptyActions, filterOptions, noFilters, tailoredResources, thisSemester, whereLabel } from "./tailor.ts";
 
@@ -111,6 +111,39 @@ describe("tailored resources", () => {
   it("describes who a resource is for", () => {
     const r = dataset.resources.find((x) => x.id === "fafsa")!;
     expect(audience(r as never)).toMatch(/any major/);
+  });
+
+  it("names groups as groups, not as one student's intake answer (audit 2026-12-09 DGI-13)", () => {
+    // The card had read "For: Woman." and "For: Living with a disability.", the answer labels from the intake.
+    const card = (identity: string[]) => audience({ ...dataset.resources.find((x) => x.id === "fafsa")!, identity } as never);
+    expect(card(["women"])).toMatch(/For: women\./);
+    expect(card(["women", "nonbinary"])).toMatch(/For: women; non-binary students\./);
+    expect(card(["men"])).toMatch(/For: men\./);
+    expect(card(["disability"])).toMatch(/For: students with disabilities\./);
+    // Every group tag the data uses reads as a group: never the singular answer wording.
+    const tags = new Set(dataset.resources.flatMap((x) => x.identity));
+    expect(tags.size).toBeGreaterThan(10);
+    for (const t of tags) {
+      const text = card([t]);
+      expect(text, t).not.toMatch(/\b(Woman|Man|Living with)\b/);
+      expect(text, t).toMatch(/(For|Requires): /);
+    }
+  });
+});
+
+describe("a card reads the student's answers the way the list does (audit 2026-12-09 DGI-04)", () => {
+  it("never says both 'For students like you' and 'Check eligibility'", () => {
+    // The international office for an international student, TheDream.US for an undocumented one: the card had been
+    // given the ticked boxes only, without the citizenship answer the list ranks by.
+    let forYou = 0;
+    for (const over of [{ citizenship: "international" }, { citizenship: "undocumented" }, { citizenship: "international", identity: ["nonbinary"] }] as Partial<PlanInput>[]) {
+      const input = { ...base, ...over };
+      for (const t of tailoredResources(buildPlan(input, dataset), input)) {
+        if (t.forYou) forYou++;
+        expect(t.forYou && needsEligibilityCheck(t.resource, cardIdentity(input)), `${t.resource.id} for ${JSON.stringify(over)}`).toBe(false);
+      }
+    }
+    expect(forYou).toBeGreaterThan(0);
   });
 });
 

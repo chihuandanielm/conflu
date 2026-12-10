@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 import { buildPlan, groupFit, identitySet } from "../../engine/engine.ts";
 import type { PlanInput } from "../../engine/types.ts";
 import { dataset, majors, tracks } from "../data/dataset.ts";
-import { applyFilters, GROUPS, noFilters, startHere, tailoredResources, thisSemester, type Tailored } from "./tailor.ts";
+import { applyFilters, GROUPS, noFilters, START_KINDS, startHere, tailoredResources, thisSemester, type Tailored } from "./tailor.ts";
 
 let seed = 4242;
 const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2 ** 31) / 2 ** 31);
@@ -110,8 +110,14 @@ describe("ranked by value, nothing capped (docs/RESOURCES_PLAN.md D)", () => {
     for (const v of views) {
       const top = startHere(v.now);
       expect(top.length).toBeLessThanOrEqual(6);
-      for (const g of KEY) if (v.now.some((t) => t.group === g)) expect(top.some((t) => t.group === g), `${g} for ${label(v.input)}`).toBe(true);
-      const bestOf = (g: string) => v.now.find((t) => t.group === g);
+      // Start here never leads with a program for a group the student didn't tick (engine 0.23.0), so a group counts
+      // only when something in it is open to them (audit 2026-12-09: with the REUs' citizenship rule recorded, an
+      // international student's only research item can be one to check).
+      // Owner decisions on the same audit: nor what the student can't start (another year's program, research or a
+      // summer with no time left, aid nothing points to), so the aid slot can stay empty (AE07, BL-07, BL-08).
+      const open = v.now.filter((t) => !t.check && !t.notForStart);
+      for (const g of KEY) if (open.some((t) => t.group === g)) expect(top.some((t) => t.group === g), `${g} for ${label(v.input)}`).toBe(true);
+      const bestOf = (g: string) => open.find((t) => t.group === g);
       for (const g of KEY) { const b = bestOf(g); if (b) expect(top).toContain(b); }
     }
   });
@@ -185,3 +191,18 @@ describe("paused programs (expectation audit H2-03)", () => {
     expect(paused).toBeGreaterThan(0);
   });
 });
+
+describe("Start here says what it picks (audit 2026-12-09 DGI-05)", () => {
+  it("names the four kinds it leads with and that the rest are the next best, not 'one of each kind'", async () => {
+    const { startHereLead } = await import("./tailor.ts");
+    // startHere can hold three clubs (the next best after one of each key kind), so the lead can't promise one per kind.
+    expect(views.some((v) => { const top = startHere(v.now); return new Set(top.map((t) => t.group)).size < top.length; })).toBe(true);
+    for (const thisTerm of [true, false]) {
+      const text = startHereLead(thisTerm);
+      expect(text).not.toMatch(/each kind/);
+      for (const g of START_KINDS) expect(text.toLowerCase()).toContain(LEAD_WORD[g]);
+      expect(text).toMatch(/next best/);
+    }
+  });
+});
+const LEAD_WORD: Record<string, string> = { programs: "program", aid: "scholarship", orgs: "organization", research: "research" };

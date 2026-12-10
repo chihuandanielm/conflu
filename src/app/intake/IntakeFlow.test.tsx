@@ -181,6 +181,41 @@ describe("IntakeFlow", () => {
     expect(screen.getByText("optional")).toBeInTheDocument();
   });
 
+  // M04: the skills step shows the skills the student's end goal and major call for first (O*NET 31.0, see
+  // docs/research/skills-by-path.md), and every other skill one tap away under "Show N more".
+  describe("skills step ranks by end goal and major (M04)", () => {
+    const skillsShown = () => within(screen.getByRole("list", { name: "Skills" })).getAllByRole("button").map((b) => b.textContent);
+    const at = (majorId: string, trackId: string) =>
+      render(<IntakeFlow onBuild={() => {}} startAt="skills" initialAnswers={{ ...full, majorId, trackId }} />);
+
+    it("a nursing student sees writing and speaking first, not Python, SQL or Tableau", () => {
+      at("nursing", "nursing-clinical");
+      const first = skillsShown();
+      expect(first).toEqual(expect.arrayContaining(["Professional writing", "Public speaking"]));
+      for (const s of ["Python", "SQL", "Tableau or Power BI"]) expect(first).not.toContain(s);
+    });
+
+    it("a data analytics student sees Python, SQL and Tableau first, with professional writing", () => {
+      at("statistics", "data-analytics");
+      expect(skillsShown()).toEqual(expect.arrayContaining(["Python", "SQL", "Tableau or Power BI", "R or SPSS", "Professional writing"]));
+    });
+
+    it("the end goal leads and the major adds: a computer science major aiming at nursing", () => {
+      at("computer-science", "nursing-clinical");
+      const first = skillsShown();
+      expect(first.slice(0, 2)).toEqual(["Public speaking", "Professional writing"]);
+      expect(first).toContain("Python"); // from the major, after the path's own
+    });
+
+    it("every other skill stays one tap away", () => {
+      at("nursing", "nursing-clinical");
+      const shown = skillsShown().length;
+      fireEvent.click(screen.getByRole("button", { name: `Show ${18 - shown} more skills options` }));
+      expect(skillsShown()).toHaveLength(18);
+      expect(skillsShown()).toContain("Python");
+    });
+  });
+
   it("puts every optional, personal question on one last screen that can be skipped in one tap", async () => {
     render(<IntakeFlow onBuild={() => {}} startAt="about" initialAnswers={{ ...full, experience: ["resume"] }} />);
     expect(heading()).toBe("About you (optional)");
@@ -209,5 +244,30 @@ describe("IntakeFlow", () => {
     expect(heading()).toBe("Where are you in school?");
     fireEvent.keyDown(window, { key: "Escape" }); await act(async () => {});
     expect(heading()).toBe("How soon do you want to get there?");
+  });
+
+  it("browser Back steps back through the questions and reaches the landing, never leaving the site (audit jkno-08)", async () => {
+    history.replaceState(null, "", location.pathname);
+    const depth = history.length;
+    localStorage.setItem(INTAKE_KEY, JSON.stringify({ answers: { ...nb, trackId: "software-engineering", seen: ["status", "school", "major", "track"] }, step: "horizon", returnToReview: false }));
+    render(<IntakeFlow onBuild={() => {}} />);
+    fireEvent.click(screen.getAllByRole("button", { name: /^Continue where you left off/ })[0]); await act(async () => {});
+    await leaveLanding();
+    expect(heading()).toBe("How soon do you want to get there?");
+    // One entry stands for the questions, however many screens the student goes through.
+    expect(history.length).toBe(depth + 1);
+    expect(history.state).toMatchObject({ conflu: "questions" });
+    // The browser's Back: the entry pops (popstate with the landing's state) and the flow goes back one screen.
+    const pop = async () => { history.replaceState(null, "", location.pathname); window.dispatchEvent(new PopStateEvent("popstate", { state: null })); await act(async () => {}); };
+    await pop();
+    expect(heading()).toBe("Where do you want to end up?");
+    expect(history.state).toMatchObject({ conflu: "questions" });
+    await pop();
+    expect(heading()).toBe("What do you study?");
+    await pop();
+    await leaveLanding();
+    expect(screen.getByRole("heading", { level: 1, name: "You know your goal, see how to get there." })).toBeInTheDocument();
+    // On the landing there is no entry left to hold: the next Back leaves, as it should from a site's first page.
+    expect(history.state).toBeNull();
   });
 });

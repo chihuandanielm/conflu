@@ -240,7 +240,7 @@
       ],
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "note": "Confirmed by search; automated check was refused (bot wall)."
       }
@@ -265,7 +265,7 @@
       ],
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       }
     },
@@ -289,7 +289,7 @@
       ],
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       }
     },
@@ -312,7 +312,7 @@
       ],
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       }
     },
@@ -336,7 +336,7 @@
       ],
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 403,
         "note": "Confirmed by search; automated check was refused (HTTP 403)."
       }
@@ -361,7 +361,7 @@
       ],
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 403,
         "note": "Confirmed by search; automated check was refused (HTTP 403)."
       }
@@ -386,7 +386,7 @@
       ],
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       }
     },
@@ -410,7 +410,7 @@
       "note": "International students: paid work needs CPT or OPT approval first. Ask your international student office before you apply.",
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       }
     },
@@ -434,7 +434,7 @@
       ],
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       }
     },
@@ -457,7 +457,7 @@
       ],
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       }
     },
@@ -481,7 +481,7 @@
       ],
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 403,
         "note": "Confirmed by search; automated check was refused (HTTP 403)."
       }
@@ -506,7 +506,7 @@
       ],
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       }
     },
@@ -530,7 +530,7 @@
       ],
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200
       }
     },
@@ -553,7 +553,7 @@
       ],
       "verification": {
         "state": "broken",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 404,
         "note": "Link failed (HTTP 404); needs a new URL."
       }
@@ -577,7 +577,7 @@
       ],
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 200,
         "finalUrl": "https://www.extern.com/home"
       }
@@ -600,7 +600,7 @@
       ],
       "verification": {
         "state": "broken",
-        "checkedOn": "2026-12-09",
+        "checkedOn": "2026-12-10",
         "httpStatus": 404,
         "finalUrl": "https://www.nationalcyberscholarship.org/",
         "note": "Link failed (HTTP 404); needs a new URL."
