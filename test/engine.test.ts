@@ -108,9 +108,10 @@ test("blocked and broken links get no verified-link bonus", () => {
   const rankWith = (a: ReturnType<typeof variant>, b: ReturnType<typeof variant>) => {
     const ds = { ...data,
       resources: [...data.resources, a, b],
-      goals: data.goals.map((g) => (g.id === item.goalId.split("@")[0] ? { ...g, resources: [a.id, b.id] } : g)) };
+      // The goal's own first resource leads its step (engine 0.25.0), so the template goes first and the two compete for second.
+      goals: data.goals.map((g) => (g.id === item.goalId.split("@")[0] ? { ...g, resources: [template.id, a.id, b.id] } : g)) };
     const it = buildPlan(base, ds).terms[0].items.find((x) => x.goalId === item.goalId)!;
-    return it.resources.map((r) => r.id);
+    return it.resources.map((r) => r.id).filter((id) => id !== template.id);
   };
   // Equal scores fall back to id order, so "aa-" wins unless the other link earns the bonus.
   assert.deepEqual(rankWith(variant("aa-unverified", "unverified"), variant("zz-broken", "broken")), ["aa-unverified", "zz-broken"]);
@@ -290,7 +291,9 @@ test("engine 0.8.1: a goal done late never explains itself as 'early'", () => {
 });
 
 test("identity boost counts only programs the student's major or path would see (engine 0.18.1)", () => {
-  const fg = { ...base, identity: ["first-generation", "low-income"], school: "rutgers-nb" as const, year: 3 as const, weeklyHours: 20 };
+  // Engine 0.25.0 (audit M01): the boost no longer moves goals, so the step is read from the draft map, where it is
+  // planned or offered, with its score breakdown either way.
+  const fg = { ...base, identity: ["first-generation", "low-income"], school: "rutgers-nb" as const, year: 3 as const, weeklyHours: 20, draft: true };
   // Aerospace engineering: the only first-generation mentoring on n-info-interviews is for SAS and RBS majors.
   const aero = placed(buildPlan({ ...fg, majorId: "aerospace-engineering", trackId: "aerospace-defense-engineering" }, data))
     .filter((x) => x.goalId === "n-info-interviews");

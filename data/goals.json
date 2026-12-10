@@ -280,6 +280,12 @@
         "latest": "4F"
       },
       "prereqs": [],
+      "feeds": [
+        "ap-internship-early",
+        "ap-internship-target",
+        "ap-fulltime",
+        "ap-grad-apps"
+      ],
       "season": null,
       "deadline": null,
       "repeat": null,
@@ -2684,6 +2690,13 @@
         "latest": "4S"
       },
       "prereqs": [],
+      "feeds": [
+        "a-dietetics-apps",
+        "ap-grad-apps",
+        "a-caspa",
+        "a-vmcas",
+        "a-gc-apps"
+      ],
       "season": null,
       "deadline": null,
       "repeat": null,
@@ -4498,6 +4511,10 @@
       "prereqs": [
         "p-linkedin-setup"
       ],
+      "feeds": [
+        "ap-internship-target",
+        "ap-fulltime"
+      ],
       "season": null,
       "deadline": null,
       "repeat": null,
@@ -6292,7 +6309,15 @@
       "resources": [
         "rutgers-distinguished-fellowships",
         "rutgers-newark-fellowships",
-        "rutgers-camden-osdfa"
+        "rutgers-camden-osdfa",
+        "truman",
+        "goldwater",
+        "udall",
+        "fulbright",
+        "boren",
+        "critical-language-scholarship",
+        "gilman",
+        "nsf-grfp"
       ],
       "splittable": false,
       "lateOk": false,

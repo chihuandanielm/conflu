@@ -40,6 +40,9 @@ export interface Goal {
   /** Engine 0.10.0: fall and spring terms that must remain before graduation, counting the start term, for the goal to be
    *  finished and to pay off (a thesis 2, a minor 3). It never starts with fewer. */
   minTermsLeft?: number;
+  /** Engine 0.25.0: applications this goal prepares for (career research, informational interviews, volunteering). It is
+   *  never started once that application is done, so it comes before it or not at all. */
+  feeds?: string[];
   /** Engine 0.17.0: planned only for a student whose major isn't one of the path's usual majors (mapping the courses
    * the path needs), and always shown as a bridge step. */
   bridgeOnly?: boolean;

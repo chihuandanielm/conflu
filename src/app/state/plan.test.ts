@@ -101,7 +101,8 @@ describe("draft map, not for me, finalize (engine 0.9.0)", () => {
       yearTerm: "1F", trackId: "packaging-cpg", horizon: "6mo", enrollment: "full-time", weeklyHours: 2, summer: "none",
       experience: ["pharm-intern", "writing-clips", "virtual-sim", "job"] } as Answers;
     const cases: [Answers, string, string][] = [[{ ...cs, year: 2, semester: 1, yearTerm: "2F", weeklyHours: 10 } as Answers, "p-github-setup", "2026-12-05"],
-      [camden, "p-writing-portfolio", "2026-12-05"], [art, "e-join-orgs", "2027-06-20"]];
+      // 2026-11-20, not 12-05: from engine 0.25.0 a fall with under three weeks left plans from spring (audit BL-03).
+      [camden, "p-writing-portfolio", "2026-11-20"], [art, "e-join-orgs", "2027-06-20"]];
     for (const [a, g, day] of cases) for (const fin of [false, true]) {
       const s0 = fin ? finalize(createSaved(a, day), day) : createSaved(a, day);
       expect(placements(s0.plan)[g], `${g} is planned`).toBeDefined();

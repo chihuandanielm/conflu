@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.24.0";
+export const ENGINE_VERSION = "0.25.0";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -45,6 +45,7 @@ export const K = {
   draftCapMax: 10,          //   at most this many (plus must-dos), so the student sees more to choose from
   importanceHigh: 0.85,     // weight at or above which an item is "high" importance for the career path
   importanceMedium: 0.65,   // ... "medium"; below is "low"
+  termOverDays: 21,         // engine 0.25.0: with fewer days than this left, the plan starts at the next term (audit BL-03)
 };
 
 const COMP_NAMES: Record<Competency, string> = {
@@ -97,8 +98,10 @@ function calendarTerm(year: number, todayISO: string): { code: TermCode; remaini
   const y = d.getUTCFullYear(), md = (d.getUTCMonth() + 1) * 100 + d.getUTCDate();
   const at = ([m, day]: readonly [number, number], yr = y) => Date.UTC(yr, m - 1, day, 12);
   const key = ([m, day]: readonly [number, number]) => m * 100 + day;
+  // Engine 0.25.0 (audit BL-03): with under three weeks left (finals, or the last days of summer) the term is over for
+  // planning: remaining is 0, nothing new starts in it, and the plan starts next term. Otherwise the share left, at least 0.2.
   const left = (s: readonly [number, number], e: readonly [number, number]) =>
-    Math.min(1, Math.max(0.2, (at(e) - d.getTime()) / (at(e) - at(s))));
+    at(e) - d.getTime() < K.termOverDays * 86400000 ? 0 : Math.min(1, Math.max(0.2, (at(e) - d.getTime()) / (at(e) - at(s))));
   const C = CALENDAR;
   if (md > key(C.fall.end)) return { code: `${year}S`, remaining: 1 };                         // winter break
   if (md <= key(C.spring.end)) return { code: `${year}S`, remaining: left(C.spring.start, C.spring.end) };
@@ -138,7 +141,12 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   const shift = input.graduation === "year-later" && input.year > 1 ? 1 : 0;
   const planYear = input.year - shift;
   const now = currentTerm(planYear, input.today, input.semester);
-  const nowIdx = idx(now.code), gradIdx = idx("4S");
+  // Engine 0.25.0 (audit BL-03): a term with under three weeks left (remaining 0) is over for planning, so the plan
+  // starts at the next term, with a notice. Over the last term there is no next one, and it plans what it can.
+  const endingIdx = idx(now.code);
+  const termEnding = now.remaining === 0 && endingIdx < T.length - 1;
+  const nowIdx = termEnding ? endingIdx + 1 : endingIdx, gradIdx = idx("4S");
+  const nowShare = termEnding ? 1 : Math.max(now.remaining, 0.2);
   const horizon = data.intake.horizons.find((h) => h.id === input.horizon)!;
   let endIdx = horizon.terms ? Math.min(nowIdx + horizon.terms - 1, T.length - 1)
     : Math.min(gradIdx + (horizon.extraTerms ?? 0), T.length - 1);
@@ -173,7 +181,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
 
   const termCap = T.map((code, i) => {
     const s = seasonOf(code);
-    const frac = i === nowIdx ? now.remaining : 1;
+    const frac = i === nowIdx ? nowShare : 1;
     const flex = s === "U" && summer === "none" ? 0 : weekly * K.weeks[s] * K.realism * frac;
     const block = s === "U" ? summerBlock * (i === nowIdx ? (frac > 0.6 ? 1 : 0) : 1)
       : s === "G" ? 1 : (input.openToCoop ?? true) ? 1 : 0;
@@ -216,7 +224,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   // Engine 0.8.0: in the final year the track's outcome is the must-do: the full-time job search, or graduate and
   // professional school applications for tracks that lead there.
   const finalGoal = track.outcome === "grad-school" ? "ap-grad-apps" : "ap-fulltime";
-  if (yearOfIdx(idx(now.code)) >= 4 && !(track.suppress ?? []).includes(finalGoal)) gates.add(finalGoal);
+  if (yearOfIdx(nowIdx) >= 4 && !(track.suppress ?? []).includes(finalGoal)) gates.add(finalGoal);
   for (const key of [...skippedIds].sort()) {
     const g = goals.get(key.split("@")[0]);
     if (!g) continue;
@@ -385,7 +393,9 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     // Early-college goals long past their ideal window are catch-ups: still worth doing, but not ahead of the student's
     // own year (a senior's job search beats "meet an advisor"), unless they're required or needed for something selected.
     const stale = nowIdx > n.win.b + K.staleTerms && !n.gate && !n.addedAsPrereq.length ? K.staleDiscount : 1;
-    n.staticScore = n.weight * (1 + K.coverageAlpha * n.coverage) * n.eligibility * focus * stale;
+    // Engine 0.25.0 (audit M01): identity answers rank a goal's programs, never the goal itself, so ticking a box can't
+    // move another goal out of the plan ("these answers never remove anything"). n.eligibility still feeds the why line.
+    n.staticScore = n.weight * (1 + K.coverageAlpha * n.coverage) * focus * stale;
   }
 
   // 7. Schedule term by term --------------------------------------------------
@@ -484,6 +494,20 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   const finalCap = Math.min(K.goalCapMax, Math.max(K.goalCapMin, Math.round(K.goalCapBase + weekly / K.goalCapPerHours)));
   // The draft map (engine 0.9.0) shows more options per term for the student to cross out or keep.
   const goalCap = finalCap;
+  // Engine 0.25.0 (audit C7): a goal that can't finish before its window closes isn't started, so a low-importance
+  // two-term job never takes the last slot of its last term (a must-do or what one needs still starts).
+  const cantFinish = (n: Node, t: number) => n.mode === "flex" && !n.placedAt.length && !n.goal.lateOk
+    && (Math.min(n.win.l, endIdx) - t + 1) * n.perTerm < n.remaining - 1e-6;
+  // Engine 0.25.0 (audit C5): a goal that feeds an application (career research, informational interviews,
+  // volunteering) does nothing for it once the application is done, so it isn't started after that.
+  // Done means finished, or worked on with its window now closed (a split application that ends partway).
+  // A feeder is dropped only when every application it feeds that's in the plan is behind it: career research still
+  // prepares for the junior-year internship after a first-year's early application is done.
+  const fedDone = (m: Node, t: number) => (m.completeAt !== null && m.completeAt < t) || (m.placedAt.length > 0 && m.placedAt.every((x) => x < t) && t > m.win.l && !m.goal.lateOk);
+  const feedsDone = (n: Node, t: number) => {
+    const fed = [...nodes.values()].filter((m) => (n.goal.feeds ?? []).includes(m.baseId));
+    return fed.length > 0 && fed.every((m) => fedDone(m, t));
+  };
   for (let t = nowIdx; t <= endIdx; t++) {
     const cap = termCap[t];
     const termItems = new Map<string, PlanItem>();
@@ -515,7 +539,8 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     const otherRoundHere = (n: Node) => (placements.get(t) ?? []).some((x) => x.goalId !== n.key && x.goalId.split("@")[0] === n.baseId);
     const batch = [...nodes.values()].filter((n) => !n.extra && n.completeAt === null && !termItems.has(n.key) && !tried.has(n.key) && !otherRoundHere(n) && sameTermReady(n, t) && urgency(n, t) > 0
       && !(n.mode === "block" && n.placedAt.length > 0) && !(n.mode === "integrated" && n.placedAt.length > 0)
-      && (phase === 2 || tier(n) < 3));
+      && (phase === 2 || tier(n) < 3)
+      && !feedsDone(n, t) && !(cantFinish(n, t) && !n.gate && !protectedAt(n, t) && !outcomeChain(n, t)));
     if (!batch.length) break;
     batch.sort((x, y) => tier(x) - tier(y) || rankAt(y, t) - rankAt(x, t) || x.key.localeCompare(y.key));
 
@@ -593,7 +618,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   if (input.draft) {
     const draftCap = Math.min(K.draftCapMax, finalCap * K.draftCapScale);
     const free = [...nodes.values()].filter((n) => n.completeAt === null && !n.placedAt.length);
-    const fits = (n: Node, t: number) => t <= n.win.l && urgency(n, t) > 0 && prereqsReady(n, t) && (n.mode !== "block"
+    const fits = (n: Node, t: number) => !feedsDone(n, t) && !cantFinish(n, t) && t <= n.win.l && urgency(n, t) > 0 && prereqsReady(n, t) && (n.mode !== "block"
       || termCap[t].block - termCap[t].usedBlock >= n.blockNeed);
     // Each option's term: the first one inside its ideal window (urgency peaks at the last chance, which is too late to
     // suggest), else the first term it can happen at all.
@@ -618,6 +643,19 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     }
   }
 
+  // Engine 0.25.0 (audit C3): the next-in-line notice says how many more hours a week would fit the goal, in the first
+  // term it can still go, and offers a summer only to a student who limited theirs and has one left in the goal's window.
+  const nextInLine = (n: Node): string => {
+    let t = nowIdx;
+    while (t <= endIdx && urgency(n, t) <= 0) t++;
+    if (t > endIdx) t = endIdx;
+    const s = seasonOf(T[t]);
+    const weeks = Math.max(1, K.weeks[s] * K.realism * (t === nowIdx ? nowShare : 1));
+    const need = Math.min(n.remaining, n.goal.splittable ? n.perTerm : n.remaining);
+    const h = Math.max(1, Math.ceil(need / weeks));
+    const summerLeft = summer !== "full" && T.some((c, i) => i >= t && i <= Math.min(endIdx, gradIdx) && seasonOf(c) === "U" && (i <= n.win.l || n.goal.lateOk));
+    return `"${n.goal.title}" is essential for ${track.name} and is next in line. To fit it in ${termLabel(T[t], shift).toLowerCase()}, you'd need about ${h} more ${h === 1 ? "hour" : "hours"} a week${summerLeft ? ", or free up a summer" : ""}.`;
+  };
   // 8. Leftovers join the queue: what comes next when the student finishes a goal or has more time ----------
   for (const n of nodes.values()) {
     if (n.completeAt !== null || optionKeys.has(n.key)) continue;
@@ -629,18 +667,25 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     // Only goals that could still happen before the plan ends are "next in line" (a senior has no junior summer left).
     let possible = false;
     for (let t = nowIdx; t <= endIdx && !possible; t++) possible = urgency(n, t) > 0;
+    // Engine 0.25.0 (audit C7): not started, and too little of its window is left to finish it.
+    const noTimeLeft = !n.placedAt.length && cantFinish(n, nowIdx) && !n.gate;
     const blockedForGood = blocked && !!nodes.get(blocked) && !nodes.get(blocked)!.placedAt.length && ![...Array(endIdx - nowIdx + 1).keys()].some((k) => urgency(nodes.get(blocked)!, nowIdx + k) > 0);
     const reason = n.placedAt.length ? "Started in your plan; keep going when you have time."
+      : noTimeLeft && possible ? "Too little of its usual time is left to finish it."
       : !possible ? (n.goal.season === "summer" ? "Needs a summer before you graduate." : "Its usual time has passed for your year.")
       : blockedForGood ? `Depends on "${titleNow(goals.get(blocked!)!, winOf(goals.get(blocked!)!))}", whose usual time has passed.`
       : blocked ? `Comes after "${titleNow(goals.get(blocked)!, winOf(goals.get(blocked)!))}".`
       : summerOnly ? "Needs a full-time summer; you said summers are limited."
       : late ? "Starts after your time frame."
       : "Next in line: it moves into your plan as you finish goals or add hours.";
-    const kind: Plan["backlog"][number]["kind"] = n.placedAt.length ? "continues" : !possible || blockedForGood ? "past" : summerOnly || late ? "not-now" : "next";
+    const kind: Plan["backlog"][number]["kind"] = n.placedAt.length ? "continues" : !possible || blockedForGood || noTimeLeft ? "past" : summerOnly || late ? "not-now" : "next";
     backlog.push({ goalId: n.key, title: titleNow(n.goal, n.win, n.key), reason: n.placedAt.length ? "Continues after this plan." : reason, kind });
     rank.set(n.key, n.staticScore + (n.placedAt.length ? 1 : 0)); // finishing what's started comes first
-    if (n.gate && kind === "next") warnings.push(`"${n.goal.title}" is essential for ${track.name} and is next in line. To fit it sooner, add a few hours a week or free up a summer.`);
+    if (n.gate && kind === "next") warnings.push(nextInLine(n));
+    // Engine 0.25.0 (audit C2): applying this cycle when the round can no longer be met is said, with the next round.
+    if (n.gate && kind === "past" && n.goal.gradStep === "apply" && input.gradApps === "this-cycle" && n.goal.cycle) {
+      warnings.push(`You said you'll apply this cycle, but there isn't time left to "${n.goal.title.toLowerCase()}" before you graduate. The next round opens in ${SEASON[n.goal.cycle.opens]}: to plan for it, change "When will you apply?" to "After a gap year".`);
+    }
     // A must-do from an earlier stage that has passed gets no notice (engine 0.8.0): the plan looks forward, and the
     // final year's must-do is the outcome itself (the job search or applications).
   }
@@ -648,6 +693,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   backlog.sort((a, b) => order[a.kind] - order[b.kind] || (rank.get(b.goalId) ?? 0) - (rank.get(a.goalId) ?? 0) || a.goalId.localeCompare(b.goalId));
 
   // 9. Warnings ------------------------------------------------------------------
+  if (termEnding) warnings.push(`${termLabel(T[endingIdx], shift)} is nearly over, so your plan starts with ${termLabel(T[nowIdx], shift).toLowerCase()}. Finish what you've already started this term.`);
   // No hours-shortfall warning (removed in 0.6.0): the plan is sized to the student's time, and the rest is the "next" queue.
   if (summer !== "full" && nowIdx <= idx("3U") && ("e-internship-target" in track.boosts || track.boosts["ap-internship-target"])) {
     warnings.push(`${track.name} usually runs through a full-time junior-summer internship; limited summers make that harder.`);
@@ -778,7 +824,11 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
       // Engine 0.23.0: a program for a group the student didn't tick goes after everything open to them, so it never
       // leads a step while anything else is listed (unticked is not "no": it stays, labelled "check eligibility").
       // A paused program (its round postponed, so nobody can apply this year) goes after those too, last of all.
-      .sort((a, b) => later(a.r) - later(b.r) || b.s - a.s || a.r.id.localeCompare(b.r.id)).slice(0, 4)
+      .sort((a, b) => later(a.r) - later(b.r) || b.s - a.s || a.r.id.localeCompare(b.r.id))
+      // Engine 0.25.0 (audit DGI-02): the goal's own first resource, when it's open to the student, leads the step, so
+      // "Create your StudentAid.gov account" links StudentAid.gov. On a club goal the directory still leads (0.21.0).
+      .sort((a, b) => (clubGoal ? 0 : Number(b.r.id === g.resources[0] && !later(b.r)) - Number(a.r.id === g.resources[0] && !later(a.r))))
+      .slice(0, 4)
       .map(({ r }) => ({ id: r.id, name: r.name, url: r.url, ...(r.status !== "active" ? { note: r.statusNote ?? r.status } : {}) }));
   }
 }

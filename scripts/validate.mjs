@@ -113,6 +113,7 @@ for (const g of goals) {
   if (g.forNextYear && g.repeat !== "yearly") errors.push(`goals › ${g.id}: forNextYear only applies to yearly goals`);
   // Lead time and purpose (engine 0.10.0).
   if (g.minTermsLeft !== undefined && !(Number.isInteger(g.minTermsLeft) && g.minTermsLeft >= 1 && g.minTermsLeft <= 4)) errors.push(`goals › ${g.id}: minTermsLeft must be 1–4`);
+  for (const f of g.feeds ?? []) if (f === g.id || !goals.some((x) => x.id === f && x.category === "applications")) errors.push(`goals › ${g.id}: feeds must name application goals (${f})`);
   for (const s of g.supersededBy ?? []) if (s === g.id || !goals.some((x) => x.id === s)) errors.push(`goals › ${g.id}: supersededBy has unknown goal ${s}`);
   if (g.majorRule !== undefined && (g.majorRule !== "only" || !g.majors)) errors.push(`goals › ${g.id}: majorRule "only" needs a majors list`);
   if (g.alternative !== undefined) {
