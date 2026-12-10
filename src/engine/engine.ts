@@ -5,7 +5,7 @@ import type {
   ScoreBreakdown, TermCode, Timing, Track,
 } from "./types.ts";
 
-export const ENGINE_VERSION = "0.25.0";
+export const ENGINE_VERSION = "0.25.1";
 
 // ---- Tunable constants (documented in ALGORITHM.md §6). Change them in one place. ----
 export const K = {
@@ -130,6 +130,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
   const T = data.terms, idx = (c: TermCode) => T.indexOf(c);
   const goals = byId(data.goals);
   const { pathTrack, offPath, track, bridged } = studentTrack(input, data);
+  const area = pathTrack.area;
   const pathGoal = (gid: string) => gid in track.boosts || track.gates.includes(gid);
   const forStudent = (r: ResourceLite, g: Goal) => fitsStudent(r, input, track, pathGoal(g.id));
   const resources = byId(data.resources);
@@ -388,7 +389,7 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
     const comp = n.goal.competencies;
     const mass = sum(COMPS.map((c) => comp[c] ?? 0));
     n.coverage = mass ? sum(COMPS.map((c) => (comp[c] ?? 0) * gap[c]!)) / (mass * maxGap) : 0;
-    n.eligibility = identityMatch(n.goal, resources, identity, input, forStudent) ? 1 + K.eligibilityBoost : 1;
+    n.eligibility = identityMatch(n.goal, resources, identity, input, forStudent, area) ? 1 + K.eligibilityBoost : 1;
     const focus = runway <= K.focusRunway && (n.goal.category === "applications" || n.goal.category === "network") ? K.focusBoost : 1;
     // Early-college goals long past their ideal window are catch-ups: still worth doing, but not ahead of the student's
     // own year (a senior's job search beats "meet an advisor"), unless they're required or needed for something selected.
@@ -819,7 +820,8 @@ export function buildPlan(input: PlanInput, data: Dataset): Plan {
       .map((r) => ({ r, s: (r.scope === "rutgers" ? 3 : 0) + (r.scope === "new_jersey" && input.location === "nj" ? 2 : 0)
         + (r.scope === "national" ? 1 : 0) + (r.status === "active" ? 1 : 0) + (VERIFIED.has(r.verification.state) ? 0.5 : 0)
         // +2 for a program for students like them or a legal match (NJ aid for an NJ resident).
-        + (r.identity.some((x) => LEGAL.has(x) && identity.has(x)) || groupFit(groupsOf(r), identity) === "match" ? 2 : 0) + (r.paths ? 2 : r.majors.includes("all") || r.majors.includes(input.majorId) ? 0 : -0.25)
+        // Engine 0.25.1 (audit DGI-01): a group match counts only within the field the program names (`areas`).
+        + (r.identity.some((x) => LEGAL.has(x) && identity.has(x)) || (groupFit(groupsOf(r), identity) === "match" && inField(r, area)) ? 2 : 0) + (r.paths ? 2 : r.majors.includes("all") || r.majors.includes(input.majorId) ? 0 : -0.25)
         + (clubGoal && r.type === "directory" ? K.directoryBonus : 0) }))
       // Engine 0.23.0: a program for a group the student didn't tick goes after everything open to them, so it never
       // leads a step while anything else is listed (unticked is not "no": it stays, labelled "check eligibility").
@@ -861,6 +863,12 @@ export function studentTrack(input: Pick<PlanInput, "trackId" | "majorId">, data
  * otherwise one for every major or theirs, and on the path's own steps (`onPathStep`) one for the path's usual majors
  * too (0.17.0: CS50 for an English major learning Python). Campus, citizenship and status are checked separately.
  */
+/** Engine 0.25.1 (audit DGI-01): whether a program's field (`areas`) includes the student's path's area; one that names
+ *  no field fits every path. "For students like you" and its +2 count only when it does. */
+export function inField(r: Pick<ResourceLite, "areas">, area: string | undefined): boolean {
+  return !r.areas || (!!area && r.areas.includes(area));
+}
+
 export function fitsStudent(r: Pick<ResourceLite, "paths" | "majors">, input: Pick<PlanInput, "majorId">, track: Pick<Track, "id" | "suggestedMajors">, onPathStep: boolean): boolean {
   return r.paths ? r.paths.includes(track.id)
     : r.majors.includes("all") || r.majors.includes(input.majorId) || (onPathStep && r.majors.some((m) => track.suggestedMajors.includes(m)));
@@ -931,9 +939,9 @@ const usable = (g: Goal, res: Map<string, ResourceLite>, input: PlanInput) =>
 /** Identity boost: only resources the student would see on the step count: not ended, at their campus, for their major
  *  or path (the same rules as the step's cards, engine 0.18.1), and legally open to them. */
 function identityMatch(g: Goal, res: Map<string, ResourceLite>, identity: Set<string>, input: PlanInput,
-  forStudent: (r: ResourceLite, g: Goal) => boolean): boolean {
+  forStudent: (r: ResourceLite, g: Goal) => boolean, area: string | undefined): boolean {
   return usable(g, res, input).some((r) => r.status !== "ended" && forStudent(r, g) && eligibleFor(r, identity, input)
-    && r.identity.some((x) => !LEGAL.has(x) && identity.has(x)));
+    && r.identity.some((x) => !LEGAL.has(x) && identity.has(x)) && inField(r, area));
 }
 /** Goal-level legal requirements. Unknown citizenship never hides anything. */
 function meetsRequirements(g: Goal, input: PlanInput): boolean {

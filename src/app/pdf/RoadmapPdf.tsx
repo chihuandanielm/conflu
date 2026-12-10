@@ -235,7 +235,7 @@ function LaterRow({ it, again, term }: { it: PlanItem; again: boolean; term: str
 /** A resource box (design/DESIGN.md §7.4b), for print: the address is written out in full under the name, and is still a live link. */
 function ResourceBox({ t, why = null }: { t: Tailored; why?: string | null }) {
   const r = t.resource;
-  const facts = [payLabel(r.pay), seasonLabel(r.season), r.typicalDeadline ? `Typical deadline: ${r.typicalDeadline}` : null].filter(Boolean).join("  ");
+  const facts = [payLabel(r.pay), seasonLabel(r.season), r.typicalDeadline ? `Usually due ${r.typicalDeadline}` : null].filter(Boolean).join("  ");
   const contact = contactParts(r);
   const checked = lastChecked(r);
   return (

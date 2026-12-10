@@ -130,3 +130,26 @@ test("re-planning a plan around its own placements gives the same plan (what Und
   const known = ["C3 2026-09-03", "C3 2026-10-21", "O2 2026-12-09", "O2 2027-01-21", "L4 2026-09-03", "L4 2027-08-19", "P1 2027-04-28"];
   assert.deepEqual(moved.filter((x) => !known.includes(x)), []);
 });
+
+test("DGI-01 / DGI-07: a program for students like them ranks higher on a step only within the fields it names", () => {
+  // The same students against the same data without `areas`: off the field a program never ranks higher than without
+  // them; on its field nothing changes.
+  const plain = { ...d, resources: d.resources.map((r) => { const { areas: _, ...rest } = r; return rest; }) };
+  const fielded = new Map(d.resources.filter((r) => r.areas).map((r) => [r.id, r.areas!]));
+  assert.ok(fielded.has("colorstack-rutgers-newark"), "ColorStack names its field");
+  const wrong: string[] = [];
+  let lowered = 0;
+  for (const t of d.tracks.filter((x) => x.area)) for (const today of ["2026-10-01", "2027-02-15"]) {
+    const base = input({ majorId: t.suggestedMajors[0] ?? "economics", trackId: t.id, year: 2, today, school: "rutgers-newark", identity: ["black", "latino", "lgbtq"] });
+    const at = (p: Plan) => new Map(p.terms.flatMap((x) => x.items).map((i) => [i.goalId, i.resources.map((r) => r.id)]));
+    const now = at(buildPlan(base, d)), before = at(buildPlan(base, plain));
+    for (const [g, ids] of now) for (const [rid, areas] of fielded) {
+      const was = before.get(g)?.indexOf(rid) ?? -1, is = ids.indexOf(rid);
+      if (was < 0 || is < 0) continue;
+      if (areas.includes(t.area!) ? is !== was : is < was) wrong.push(`${t.id} ${today} ${g}: ${rid} ${was} -> ${is}`);
+      if (is > was) lowered++;
+    }
+  }
+  assert.deepEqual(wrong, []);
+  assert.ok(lowered > 0, "off its field, a program for the student's group no longer gets the +2");
+});

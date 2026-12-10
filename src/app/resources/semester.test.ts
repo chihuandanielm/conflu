@@ -113,7 +113,9 @@ describe("ranked by value, nothing capped (docs/RESOURCES_PLAN.md D)", () => {
       // Start here never leads with a program for a group the student didn't tick (engine 0.23.0), so a group counts
       // only when something in it is open to them (audit 2026-12-09: with the REUs' citizenship rule recorded, an
       // international student's only research item can be one to check).
-      const open = v.now.filter((t) => !t.check);
+      // Owner decisions on the same audit: nor what the student can't start (another year's program, research or a
+      // summer with no time left, aid nothing points to), so the aid slot can stay empty (AE07, BL-07, BL-08).
+      const open = v.now.filter((t) => !t.check && !t.notForStart);
       for (const g of KEY) if (open.some((t) => t.group === g)) expect(top.some((t) => t.group === g), `${g} for ${label(v.input)}`).toBe(true);
       const bestOf = (g: string) => open.find((t) => t.group === g);
       for (const g of KEY) { const b = bestOf(g); if (b) expect(top).toContain(b); }

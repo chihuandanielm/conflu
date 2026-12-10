@@ -1,8 +1,9 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { LEGAL } from "../../engine/engine.ts";
+import { inField, LEGAL } from "../../engine/engine.ts";
 import type { PlanItem, PlanTerm } from "../../engine/types.ts";
 import type { Resource } from "../../types.ts";
+import { tracks } from "../data/dataset.ts";
 import { brokenLinkNote, resourceById } from "../data/resources.ts";
 import { factLine } from "../map/facts.ts";
 import { ResourceCard } from "../resources/ResourceCard.tsx";
@@ -91,10 +92,12 @@ export function GoalDrawer({ item, term, identity, trackId, onClose, onDone, onS
   const checked = checkedSteps(item, progress);
   const doneCount = how.steps.filter((_, i) => checked.includes(i)).length;
   const allChecked = how.steps.length > 0 && doneCount === how.steps.length;
+  const area = tracks.find((t) => t.id === trackId)?.area;
   // Where to go: the goal's resources, then its how-to guides, as the same boxes as the Resources tab.
   const boxes: Tailored[] = [...new Map([...item.resources.map((r) => resourceById.get(r.id)), ...how.guides]
     .filter((r): r is Resource => !!r).map((r) => [r.id, r])).values()]
-    .map((r) => ({ resource: r, group: groupOf(r), forYou: r.identity.some((x) => !LEGAL.has(x) && identity.includes(x)), goalIds: [], goals: [], fit: "plan", now: true, score: 0 }));
+    // "For students like you" only within the field a program names (engine 0.25.1, audit DGI-01).
+    .map((r) => ({ resource: r, group: groupOf(r), forYou: r.identity.some((x) => !LEGAL.has(x) && identity.includes(x)) && inField(r, area), goalIds: [], goals: [], fit: "plan", now: true, score: 0 }));
   const places = boxes.map((b) => b.resource);
   const sources = guideSources(how.guides);
 

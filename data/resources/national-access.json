@@ -614,6 +614,7 @@
       "name": "Out for Undergrad (O4U)",
       "type": "conference",
       "scope": "national",
+      "areas": ["business-finance", "tech-data", "engineering"],
       "majors": [
         "all"
       ],
@@ -639,7 +640,13 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-09",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "areas": {
+          "source": "https://www.outforundergrad.org",
+          "checkedOn": "2026-12-10",
+          "quote": "career conferences for LGBTQ+ undergrads in business, tech, engineering, and marketing",
+          "via": "the description recorded from the official page when its link was checked on 2026-12-09"
+        }
       },
       "tags": []
     },

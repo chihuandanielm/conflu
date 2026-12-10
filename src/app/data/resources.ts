@@ -2,6 +2,7 @@ import { groupFit, identitySet, LEGAL } from "../../engine/engine.ts";
 import type { PlanInput } from "../../engine/types.ts";
 import type { Resource } from "../../types.ts";
 import { resources } from "./dataset.ts";
+import { PAID_WORK } from "../resources/tailor.ts";
 
 /** What a resource card compares a program's groups with: the same answers the list ranks by (the engine's
  *  `identitySet`: ticked boxes, gender, and the citizenship answer), so a card never says "For students like you" and
@@ -37,4 +38,18 @@ export function statusNote(r: Resource): string | null {
 
 export function brokenLinkNote(r: Resource): string | null {
   return r.verification.state === "broken" ? "This link failed when last checked. Search for the name to find the current page." : null;
+}
+
+/**
+ * Paid work and U.S. work authorization (owner decision on audit AE05 / AE16: say it, never hide the program). Only
+ * for a student who said they're international or undocumented, and only on a paid role. Where the program's own
+ * description in data/ says it needs work authorization, the card says so plainly; otherwise it asks the student to
+ * check, because the data holds no rule for that program and none is made up here.
+ */
+export function workNote(r: Pick<Resource, "pay" | "summary">, citizenship: PlanInput["citizenship"]): string | null {
+  if ((citizenship !== "international" && citizenship !== "undocumented") || !r.pay || !PAID_WORK.has(r.pay)) return null;
+  if (/work authorization/i.test(r.summary)) return "Needs U.S. work authorization.";
+  return citizenship === "international"
+    ? "Paid work: check with your international student office that your visa allows it before you apply."
+    : "Paid work: check the program's eligibility page for U.S. work authorization before you apply.";
 }

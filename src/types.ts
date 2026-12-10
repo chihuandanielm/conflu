@@ -52,6 +52,9 @@ export interface Resource {
   interests: string[];
   /** Engine 0.18.0: the career paths (track ids) this resource is for; when set, only students on them see it. */
   paths?: string[];
+  /** Engine 0.25.1 (audit DGI-01): the career areas a program for a group names as its field; "for students like you"
+   *  only on a path in one of them. */
+  areas?: string[];
   pay: string | null;
   season: string | null;
   typicalDeadline: string | null;

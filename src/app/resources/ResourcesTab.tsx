@@ -62,7 +62,7 @@ export function ResourcesTab({ plan, input }: { plan: Plan; input: PlanInput }) 
         <p className="mt-2 max-w-[44em]">
           {thisTerm ? "What you can use or apply to this semester: what this semester's steps need, and the programs, scholarships, clubs, and research open to your year, path, and major."
             : "Everything for your plan, including what later semesters' steps will need."}
-          {" "}Best for you first: what your steps need {thisTerm ? "now" : "soonest"}, then your path and major{input.school !== "other" ? ", your Rutgers campus" : ""}, what is open now, and what pays.
+          {" "}Best for you first: what your steps need {thisTerm ? "now" : "soonest"}, then your path and major{input.school !== "other" ? ", your Rutgers campus" : ""}, what is open now, and what pays. Dates are the usual ones: check each program's site for this year's dates and eligibility.
         </p>
       </div>
 

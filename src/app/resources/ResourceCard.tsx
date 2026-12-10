@@ -1,4 +1,4 @@
-import { brokenApplyNote, brokenLinkNote, lastChecked, needsEligibilityCheck, statusNote } from "../data/resources.ts";
+import { brokenApplyNote, brokenLinkNote, lastChecked, needsEligibilityCheck, statusNote, workNote } from "../data/resources.ts";
 import { audience, contactParts, shortUrl } from "./format.ts";
 import { payLabel, seasonLabel, whereLabel, type Tailored } from "./tailor.ts";
 
@@ -17,12 +17,14 @@ export function ResourceCard({ t, identity, inDrawer = false, why = null }: { t:
   const r = t.resource;
   const checked = lastChecked(r);
   const broken = brokenLinkNote(r);
-  const facts = [payLabel(r.pay), seasonLabel(r.season), r.typicalDeadline ? `Typical deadline: ${r.typicalDeadline}` : null].filter(Boolean);
+  const facts = [payLabel(r.pay), seasonLabel(r.season), r.typicalDeadline ? `Usually due ${r.typicalDeadline}` : null].filter(Boolean);
   const contact = contactParts(r);
   const how = contact.find((c) => c.label === "How" && !FILLER.test(c.value.trim()));
   const reach = contact.filter((c) => c.label !== "How");
   const applyBroken = brokenApplyNote(r);
   const note = statusNote(r);
+  // The card's identity carries the citizenship answer as a tag (cardIdentity), so the work note needs no other input.
+  const work = workNote(r, identity.includes("international") ? "international" : identity.includes("undocumented") ? "undocumented" : undefined);
   const links = [{ label: "Visit site", url: r.url }, ...(r.applyUrl && !applyBroken ? [{ label: "Apply", url: r.applyUrl }] : [])];
   return (
     <article className="flex h-full flex-col gap-2.5 border-[1.5px] border-blue bg-sage p-5">
@@ -40,6 +42,7 @@ export function ResourceCard({ t, identity, inDrawer = false, why = null }: { t:
       {how && <p className="notice text-small">{how.value}</p>}
       {/* 5. Who it is for. */}
       <p className="text-small">{audience(r)}{needsEligibilityCheck(r, identity) ? " Check eligibility." : ""}</p>
+      {work && <p className="notice text-small">{work}</p>}
       {/* 6. Helps with: the plan's goals that point to it; else why it is listed (the student's path or major). */}
       {!inDrawer && (t.goals.length > 0 ? <p className="text-small">Helps with: {t.goals.join("; ")}</p> : why && <p className="text-small">{why}</p>)}
       {/* 7. How to reach them (the action is already above). */}
