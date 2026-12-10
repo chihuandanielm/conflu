@@ -45,6 +45,17 @@ describe("skillChoices", () => {
     expect(ids(skillChoices(skills, "biological-sciences", "clinical-lab-science")!.first)).toContain("lab");
   });
 
+  it("a major adds a stand-in only at 3.5 in half its occupations (owner decision 2026-12-10)", () => {
+    expect(ids(skillChoices(skills, "nursing", "nursing-clinical")!.first)).not.toContain("lab");
+  });
+
+  it("majors that meet the stricter rule still add their stand-in", () => {
+    // Chemistry and Biological Sciences don't reach 3.5 in half their occupations; see docs/research/skills-by-path.md.
+    expect(ids(skillChoices(skills, "biochemistry", "nursing-clinical")!.first)).toContain("lab");
+    expect(ids(skillChoices(skills, "genetics", "nursing-clinical")!.first)).toContain("lab");
+    expect(ids(skillChoices(skills, "finance", "nursing-clinical")!.first)).toContain("modeling");
+  });
+
   it("with no path and no major there is nothing to rank by", () => {
     expect(skillChoices(skills, undefined, undefined)).toBeNull();
   });

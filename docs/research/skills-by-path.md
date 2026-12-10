@@ -1,6 +1,6 @@
 # Which skills each end goal and major calls for (audit M04)
 
-Checked 2026-12-10. Data: `data/skill-relevance.json` (data 2026.12.10-8; stand-in rule 2026.12.10-9). Generator: `scripts/skill-demand.ts`.
+Checked 2026-12-10. Data: `data/skill-relevance.json` (data 2026.12.10-8; stand-in rule for paths 2026.12.10-9, for majors 2026.12.10-10). Generator: `scripts/skill-demand.ts`.
 Tests: `test/skill-relevance.test.ts`, `src/app/intake/skills.test.ts`, `src/app/intake/IntakeFlow.test.tsx`.
 
 ## The problem
@@ -93,28 +93,57 @@ Below that, or off those paths, the stand-in isn't listed for the path and sits 
 took one stand-in off each of 15 paths: Financial modeling from Data analytics, Medicine, Management consulting
 (3.48), Human resources, Healthcare administration and Nonprofit and public management; algorithms practice from UX
 design, Medical devices and biotech, and IT infrastructure; Lab techniques from Pharmacist, AI and machine learning,
-Electrical and hardware engineering, Registered dietitian, Genetic counseling and Clinical research. The stand-in
-rule is for paths; a major still adds a stand-in at 3.0 in half its occupations (the Nursing major adds Lab
-techniques).
+Electrical and hardware engineering, Registered dietitian, Genetic counseling and Clinical research.
 
-Where a direct O*NET measure points the other way, the path was left as the rule puts it and the case is listed
-here for the owner to decide:
+Four of these had a direct O*NET measure pointing the other way. They were reported, and the owner kept all four
+removals:
 
-| Path | Stand-in it lost | Direct O*NET measure |
+| Path | Stand-in it lost | Direct O*NET measure | Decision |
+|---|---|---|---|
+| Pharmacist | Lab techniques (Science 3.12) | Knowledge: Chemistry 4.11, Biology 4.36 (Pharmacists 29-1051.00) | Decided by owner 2026-12-10: removal kept. Chemistry and Biology ratings measure subject knowledge, not bench work. |
+| Registered dietitian | Lab techniques (Science 3.25) | Knowledge: Biology 4.41 (Dietitians and Nutritionists 29-1031.00) | Decided by owner 2026-12-10: removal kept. The Biology rating measures subject knowledge, not bench work. |
+| Genetic counseling | Lab techniques (Science 3.00) | Knowledge: Biology 4.80 (Genetic Counselors 29-9092.00) | Decided by owner 2026-12-10: removal kept. The Biology rating measures subject knowledge, not bench work. |
+| IT infrastructure, cloud, and support | Algorithms practice (Programming 3.50, not a coding path) | Software: Python and PowerShell In Demand (Network and Computer Systems Administrators 15-1244.00) | Decided by owner 2026-12-10: removal kept. Python already shows first there. |
+
+None of the six paths that lost Financial modeling has financial analysis or accounting software flagged In Demand.
+
+**Stand-ins from a major** (owner decision 2026-12-10, data 2026.12.10-10). Majors follow the same stricter rule. A
+major adds a stand-in only when its O*NET element is **3.5 or above in at least half** of the major's ranked
+occupations, and only from the right majors, mapped by the major's `cluster` in `data/majors.json` (the data has no
+`area` field for majors; `cluster` is the major's area):
+
+| Stand-in | Majors that may add it | Majors in the group |
 |---|---|---|
-| Pharmacist | Lab techniques (Science 3.12) | Knowledge: Chemistry 4.11, Biology 4.36 (Pharmacists 29-1051.00) |
-| Registered dietitian | Lab techniques (Science 3.25) | Knowledge: Biology 4.41 (Dietitians and Nutritionists 29-1031.00) |
-| Genetic counseling | Lab techniques (Science 3.00) | Knowledge: Biology 4.80 (Genetic Counselors 29-9092.00) |
-| IT infrastructure, cloud, and support | Algorithms practice (Programming 3.50, not a coding path) | Software: Python and PowerShell In Demand (Network and Computer Systems Administrators 15-1244.00) |
+| Financial modeling | cluster `business` | Finance, Accounting, Marketing, Supply Chain, Economics, Human Resource Management, Leadership and Management, Business Analytics and IT, Information Systems, Labor and Employment Relations, Sport Management |
+| Data structures and algorithms practice | cluster `tech-engineering`, and at least half of the ranked occupations are software or data roles (SOC 15-) | Computer Science, Information Technology, Mathematics, Statistics, Data Science |
+| Lab techniques | any major | all |
 
-Chemistry and Biology knowledge describe the subject, not bench work, and IT roles code without technical
-interviews, so none of these is a measure of the intake's exact skill either. None of the six paths that lost
-Financial modeling has financial analysis or accounting software flagged In Demand.
+This took 28 stand-ins off 27 majors (three more only reorder, since a stand-in's count now counts 3.5 and above):
+
+- **Lab techniques** off 18: Nursing (Science 3.5 or above in 0 of 5 occupations), Chemistry (3 of 8), Biological
+  Sciences (6 of 13), Psychology, Pharmacy, Mathematics, Statistics, Physics, Mechanical, Biomedical, Packaging,
+  Chemical, Civil, Industrial and Electrical and Computer Engineering, Environmental Sciences, Public Policy and
+  Anthropology. Twelve majors keep it: Biochemistry, Molecular Biology and Biochemistry, Cell Biology and
+  Neuroscience, Genetics, Biotechnology, Neuroscience and Behavior, Cognitive Science, Nutritional Sciences, Food
+  Science, Agriculture and Food Systems, Marine Sciences and Aerospace Engineering.
+- **Financial modeling** off 6: Marketing, Supply Chain and Business Analytics and IT (below 3.5 in half), Pharmacy,
+  Health Administration and Public Administration (not business majors). Finance and Accounting keep it.
+- **Algorithms practice** off all 4 that had it: Computer Science (Programming 3.5 or above in 11 of 24 occupations),
+  Data Science (4 of 13), Information Technology (6 of 16) and Information Systems (a business major). No major
+  adds it now. It still shows first on the four coding paths, so a Computer Science student aiming at Software
+  engineering sees it from the path.
+
+Reported, not forced: the owner asked for guard tests that a Chemistry or Biology major still adds Lab techniques.
+Under the rule as decided neither does: Chemistry's crosswalk mixes chemists with managers, technicians and
+inspectors who rate Science lower, and Biological Sciences misses half by one occupation (6 of 13). The guard tests
+use Biochemistry and Genetics instead, which meet the rule. A Chemistry or Biology student on one of the 16 paths that
+list Lab techniques first (Medicine, Clinical lab science, Pharmaceutical industry and others) still sees it from the
+path.
 
 **For a major.** The major's occupations come from the crosswalk, keeping those with O*NET ratings. Postsecondary
 teaching (25-1xxx) is left out unless it is all the crosswalk has (Religion, Philosophy, Women's and Gender Studies):
 an undergraduate degree doesn't lead there directly. The major adds a skill that meets the path rule in at least half
-of those occupations.
+of those occupations; a stand-in needs 3.5 in at least half and the right major (above).
 
 **Together** (the skills step): the path's first skills, then the major's that aren't already there, at most 10.
 Then "Show N more": the path's listed software, then everything else in the intake's order. A picked skill always
@@ -130,8 +159,8 @@ exploring has no target. For both, the major leads.
   every major adds Professional writing except Art, whose one rated occupation, Fine Artists, rates Writing below
   3.0), and Performing arts (Actors, Musicians and Singers, Dancers rate Writing below 3.0).
 - **Nursing**: Public speaking (Speaking 4.00) and Professional writing (Writing 3.75) for Registered Nurses
-  (29-1141.00). Excel is listed for nurses but not In Demand, so it leads "+ more". The Nursing major adds Lab
-  techniques (Science Important in 3 of its 5 occupations). Python, SQL and Tableau are only under "+ more".
+  (29-1141.00). Excel is listed for nurses but not In Demand, so it leads "+ more". The Nursing major no longer adds
+  Lab techniques: Science is below 3.5 in all 5 of its occupations. Python, SQL and Tableau are only under "+ more".
 - **Data analytics** (Data Scientists 15-2051.00, Business Intelligence Analysts 15-2051.01): Excel, Python, SQL,
   Tableau or Power BI, R or SPSS, Git and MATLAB are all In Demand; then Public speaking, algorithms practice and
   Professional writing. That is 10, the cap; no path now has more than 10.
@@ -225,82 +254,82 @@ ranking is still from O*NET's own importance ratings and In Demand flags.
 
 ## Majors
 
-The major adds these after the path's own (meets the rule in n of the major's ranked occupations).
+The major adds these after the path's own (meets the rule in n of the major's ranked occupations). For a stand-in, n counts occupations at 3.5 or above.
 
 | Major | CIP | Occupations ranked on | Adds first |
 |---|---|---|---|
-| Computer Science | 11.0701 | 24 | Public speaking (24/24), Professional writing (24/24), Python (17/24), SQL (16/24), Data structures and algorithms practice (16/24), Excel (lookups, pivots) (12/24) |
-| Information Technology and Informatics | 11.0401 | 16 | Public speaking (16/16), Professional writing (16/16), Python (11/16), Data structures and algorithms practice (11/16), SQL (10/16) |
-| Mechanical Engineering | 14.1901 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (6/7), Lab techniques (5/7), Python (4/7), CAD (SOLIDWORKS, Onshape) (4/7) |
-| Biomedical Engineering | 14.0501 | 3 | Public speaking (3/3), Professional writing (3/3), Excel (lookups, pivots) (2/3), Lab techniques (2/3) |
-| Biological Sciences | 26.0101 | 13 | Public speaking (13/13), Professional writing (13/13), Excel (lookups, pivots) (10/13), Lab techniques (10/13) |
-| Psychology | 42.0101 | 6 | Public speaking (6/6), Professional writing (6/6), Lab techniques (3/6) |
-| Neuroscience and Behavior | 26.1501 | 7 | Public speaking (7/7), Professional writing (7/7), Lab techniques (7/7), Excel (lookups, pivots) (5/7) |
-| Nursing | 51.3801 | 5 | Public speaking (5/5), Professional writing (5/5), Lab techniques (3/5) |
-| Pharmacy (PharmD) | 51.2001 | 2 | Public speaking (2/2), Professional writing (2/2), Excel (lookups, pivots) (1/2), Financial modeling (1/2), Lab techniques (1/2) |
+| Computer Science | 11.0701 | 24 | Public speaking (24/24), Professional writing (24/24), Python (17/24), SQL (16/24), Excel (lookups, pivots) (12/24) |
+| Information Technology and Informatics | 11.0401 | 16 | Public speaking (16/16), Professional writing (16/16), Python (11/16), SQL (10/16) |
+| Mechanical Engineering | 14.1901 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (6/7), Python (4/7), CAD (SOLIDWORKS, Onshape) (4/7) |
+| Biomedical Engineering | 14.0501 | 3 | Public speaking (3/3), Professional writing (3/3), Excel (lookups, pivots) (2/3) |
+| Biological Sciences | 26.0101 | 13 | Public speaking (13/13), Professional writing (13/13), Excel (lookups, pivots) (10/13) |
+| Psychology | 42.0101 | 6 | Public speaking (6/6), Professional writing (6/6) |
+| Neuroscience and Behavior | 26.1501 | 7 | Public speaking (7/7), Professional writing (7/7), Lab techniques (6/7), Excel (lookups, pivots) (5/7) |
+| Nursing | 51.3801 | 5 | Public speaking (5/5), Professional writing (5/5) |
+| Pharmacy (PharmD) | 51.2001 | 2 | Public speaking (2/2), Professional writing (2/2), Excel (lookups, pivots) (1/2) |
 | Public Health | 51.2201 | 3 | Excel (lookups, pivots) (3/3), Public speaking (3/3), Professional writing (3/3) |
 | Exercise Science | 31.0505 | 1 | Excel (lookups, pivots) (1/1), Public speaking (1/1), Professional writing (1/1) |
-| Finance | 52.0801 | 14 | Public speaking (14/14), Professional writing (14/14), Excel (lookups, pivots) (13/14), Financial modeling (13/14) |
-| Accounting | 52.0301 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (6/7), Financial modeling (6/7) |
-| Marketing | 52.1401 | 7 | Excel (lookups, pivots) (7/7), Public speaking (7/7), Professional writing (7/7), Financial modeling (4/7) |
-| Supply Chain Management | 52.0203 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (7/11), Financial modeling (7/11) |
+| Finance | 52.0801 | 14 | Public speaking (14/14), Professional writing (14/14), Excel (lookups, pivots) (13/14), Financial modeling (10/14) |
+| Accounting | 52.0301 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (6/7), Financial modeling (5/7) |
+| Marketing | 52.1401 | 7 | Excel (lookups, pivots) (7/7), Public speaking (7/7), Professional writing (7/7) |
+| Supply Chain Management | 52.0203 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (7/11) |
 | Economics | 45.0601 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (7/11) |
 | Human Resource Management | 52.1001 | 15 | Public speaking (15/15), Professional writing (15/15), Excel (lookups, pivots) (14/15) |
 | Communication | 09.0101 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (3/5) |
 | Political Science | 45.1001 | 8 | Public speaking (8/8), Professional writing (8/8), Excel (lookups, pivots) (6/8) |
 | Criminal Justice | 43.0104 | 2 | Public speaking (2/2), Professional writing (2/2) |
 | Social Work | 44.0701 | 6 | Public speaking (6/6), Professional writing (6/6) |
-| Packaging Engineering | 15.1503 | 9 | Public speaking (9/9), Professional writing (9/9), Excel (lookups, pivots) (8/9), Lab techniques (6/9) |
+| Packaging Engineering | 15.1503 | 9 | Public speaking (9/9), Professional writing (9/9), Excel (lookups, pivots) (8/9) |
 | Leadership and Management | 52.0201 | 41 | Public speaking (41/41), Professional writing (41/41), Excel (lookups, pivots) (33/41) |
 | Spanish | 16.0905 | 2 | Public speaking (2/2), Professional writing (2/2), Excel (lookups, pivots) (1/2), A second language (1/2) |
-| Mathematics | 27.0101 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (9/11), Lab techniques (7/11) |
+| Mathematics | 27.0101 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (9/11) |
 | Sociology | 45.1101 | 8 | Public speaking (8/8), Professional writing (8/8), Excel (lookups, pivots) (5/8) |
 | Theater | 50.0501 | 5 | Public speaking (5/5), Professional writing (4/5), Excel (lookups, pivots) (3/5) |
 | Agriculture and Food Systems | 01.0000 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (4/5), Lab techniques (3/5) |
-| Biochemistry | 26.0202 | 7 | Excel (lookups, pivots) (7/7), Public speaking (7/7), Professional writing (7/7), Lab techniques (7/7) |
+| Biochemistry | 26.0202 | 7 | Excel (lookups, pivots) (7/7), Public speaking (7/7), Professional writing (7/7), Lab techniques (4/7) |
 | Environmental Studies | 03.0103 | 10 | Excel (lookups, pivots) (10/10), Public speaking (10/10), Professional writing (10/10) |
-| Health Administration | 51.0701 | 1 | Excel (lookups, pivots) (1/1), Financial modeling (1/1), Public speaking (1/1), Professional writing (1/1) |
-| Chemical Engineering | 14.0701 | 3 | Public speaking (3/3), Professional writing (3/3), Excel (lookups, pivots) (2/3), CAD (SOLIDWORKS, Onshape) (2/3), Lab techniques (2/3) |
-| Marine Sciences | 40.0607 | 4 | Excel (lookups, pivots) (4/4), Public speaking (4/4), Professional writing (4/4), Lab techniques (4/4), Python (2/4) |
-| Public Policy | 44.0501 | 2 | Excel (lookups, pivots) (2/2), Public speaking (2/2), Professional writing (2/2), Python (1/2), R or SPSS (1/2), Lab techniques (1/2) |
+| Health Administration | 51.0701 | 1 | Excel (lookups, pivots) (1/1), Public speaking (1/1), Professional writing (1/1) |
+| Chemical Engineering | 14.0701 | 3 | Public speaking (3/3), Professional writing (3/3), Excel (lookups, pivots) (2/3), CAD (SOLIDWORKS, Onshape) (2/3) |
+| Marine Sciences | 40.0607 | 4 | Excel (lookups, pivots) (4/4), Public speaking (4/4), Professional writing (4/4), Lab techniques (3/4), Python (2/4) |
+| Public Policy | 44.0501 | 2 | Excel (lookups, pivots) (2/2), Public speaking (2/2), Professional writing (2/2), Python (1/2), R or SPSS (1/2) |
 | Religion | 38.0201 | 1 | Public speaking (1/1), Professional writing (1/1) |
-| Chemistry | 40.0501 | 8 | Public speaking (8/8), Professional writing (8/8), Excel (lookups, pivots) (7/8), Lab techniques (7/8) |
+| Chemistry | 40.0501 | 8 | Public speaking (8/8), Professional writing (8/8), Excel (lookups, pivots) (7/8) |
 | Music | 50.0901 | 2 | Public speaking (2/2), Professional writing (1/2) |
 | French | 16.0901 | 2 | Public speaking (2/2), Professional writing (2/2), Excel (lookups, pivots) (1/2), A second language (1/2) |
-| Anthropology | 45.0201 | 1 | Excel (lookups, pivots) (1/1), Public speaking (1/1), Professional writing (1/1), A second language (1/1), Lab techniques (1/1) |
-| Environmental Sciences | 03.0104 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (10/11), Lab techniques (6/11) |
+| Anthropology | 45.0201 | 1 | Excel (lookups, pivots) (1/1), Public speaking (1/1), Professional writing (1/1), A second language (1/1) |
+| Environmental Sciences | 03.0104 | 11 | Public speaking (11/11), Professional writing (11/11), Excel (lookups, pivots) (10/11) |
 | Dance | 50.0301 | 2 | Public speaking (1/2), Professional writing (1/2) |
-| Civil Engineering | 14.0801 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (4/5), CAD (SOLIDWORKS, Onshape) (4/5), Lab techniques (4/5) |
-| Industrial Engineering | 14.3501 | 12 | Public speaking (12/12), Professional writing (12/12), Excel (lookups, pivots) (7/12), Lab techniques (6/12) |
+| Civil Engineering | 14.0801 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (4/5), CAD (SOLIDWORKS, Onshape) (4/5) |
+| Industrial Engineering | 14.3501 | 12 | Public speaking (12/12), Professional writing (12/12), Excel (lookups, pivots) (7/12) |
 | Filmmaking | 50.0602 | 6 | Public speaking (6/6), Professional writing (5/6), Excel (lookups, pivots) (3/6) |
-| Molecular Biology and Biochemistry | 26.0210 | 8 | Public speaking (8/8), Professional writing (8/8), Lab techniques (8/8), Excel (lookups, pivots) (6/8) |
+| Molecular Biology and Biochemistry | 26.0210 | 8 | Public speaking (8/8), Professional writing (8/8), Excel (lookups, pivots) (6/8), Lab techniques (6/8) |
 | Plant Science | 01.1101 | 6 | Public speaking (6/6), Professional writing (6/6), Excel (lookups, pivots) (4/6) |
-| Biotechnology | 26.1201 | 7 | Public speaking (7/7), Professional writing (7/7), Lab techniques (7/7), Excel (lookups, pivots) (5/7) |
-| Business Analytics and Information Technology | 52.1301 | 8 | Excel (lookups, pivots) (8/8), Public speaking (8/8), Professional writing (8/8), Financial modeling (5/8), SQL (5/8), Python (4/8), Tableau or Power BI (4/8) |
+| Biotechnology | 26.1201 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (5/7), Lab techniques (5/7) |
+| Business Analytics and Information Technology | 52.1301 | 8 | Excel (lookups, pivots) (8/8), Public speaking (8/8), Professional writing (8/8), SQL (5/8), Python (4/8), Tableau or Power BI (4/8) |
 | Philosophy | 38.0101 | 1 | Public speaking (1/1), Professional writing (1/1) |
 | Graphic Design | 50.0409 | 5 | Public speaking (5/5), Professional writing (5/5), Figma (4/5) |
 | Art History | 50.0703 | 4 | Public speaking (4/4), Professional writing (4/4), Excel (lookups, pivots) (2/4) |
 | Women's and Gender Studies | 05.0207 | 1 | Public speaking (1/1), Professional writing (1/1), A second language (1/1) |
-| Food Science | 01.1001 | 2 | Excel (lookups, pivots) (2/2), Public speaking (2/2), Professional writing (2/2), Lab techniques (2/2) |
-| Management Science and Information Systems | 52.1201 | 4 | Public speaking (4/4), Professional writing (4/4), Excel (lookups, pivots) (3/4), Python (3/4), SQL (3/4), Data structures and algorithms practice (3/4), Tableau or Power BI (2/4) |
-| Nutritional Sciences | 30.1901 | 10 | Public speaking (10/10), Professional writing (10/10), Lab techniques (8/10), Excel (lookups, pivots) (5/10) |
+| Food Science | 01.1001 | 2 | Excel (lookups, pivots) (2/2), Public speaking (2/2), Professional writing (2/2), Lab techniques (1/2) |
+| Management Science and Information Systems | 52.1201 | 4 | Public speaking (4/4), Professional writing (4/4), Excel (lookups, pivots) (3/4), Python (3/4), SQL (3/4), Tableau or Power BI (2/4) |
+| Nutritional Sciences | 30.1901 | 10 | Public speaking (10/10), Professional writing (10/10), Excel (lookups, pivots) (5/10), Lab techniques (5/10) |
 | Urban Planning and Design | 04.0301 | 3 | Public speaking (3/3), Professional writing (3/3), Excel (lookups, pivots) (2/3), CAD (SOLIDWORKS, Onshape) (2/3) |
-| Statistics | 27.0501 | 10 | Excel (lookups, pivots) (10/10), Public speaking (10/10), Professional writing (10/10), Python (6/10), SQL (6/10), R or SPSS (6/10), Lab techniques (5/10) |
-| Cognitive Science | 30.2501 | 2 | Excel (lookups, pivots) (2/2), Public speaking (2/2), Professional writing (2/2), Lab techniques (2/2) |
+| Statistics | 27.0501 | 10 | Excel (lookups, pivots) (10/10), Public speaking (10/10), Professional writing (10/10), Python (6/10), SQL (6/10), R or SPSS (6/10) |
+| Cognitive Science | 30.2501 | 2 | Excel (lookups, pivots) (2/2), Public speaking (2/2), Professional writing (2/2), Lab techniques (1/2) |
 | Special Education and Elementary Education | 13.1001 | 7 | Public speaking (7/7), Professional writing (7/7) |
 | English | 23.0101 | 2 | Public speaking (2/2), Professional writing (2/2), Excel (lookups, pivots) (1/2) |
 | Art and Visual Arts | 50.0702 | 1 | Public speaking (1/1) |
 | History | 54.0101 | 8 | Public speaking (8/8), Professional writing (7/8), Excel (lookups, pivots) (4/8) |
-| Physics | 40.0801 | 5 | Public speaking (5/5), Professional writing (5/5), Lab techniques (4/5), Excel (lookups, pivots) (3/5) |
-| Data Science | 30.7001 | 13 | Public speaking (13/13), Professional writing (13/13), Excel (lookups, pivots) (10/13), SQL (9/13), Python (8/13), Data structures and algorithms practice (8/13) |
+| Physics | 40.0801 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (3/5) |
+| Data Science | 30.7001 | 13 | Public speaking (13/13), Professional writing (13/13), Excel (lookups, pivots) (10/13), SQL (9/13), Python (8/13) |
 | Journalism and Media Studies | 09.0401 | 5 | Public speaking (5/5), Professional writing (5/5), Excel (lookups, pivots) (3/5) |
 | Aerospace Engineering | 14.0201 | 2 | Excel (lookups, pivots) (2/2), CAD (SOLIDWORKS, Onshape) (2/2), Public speaking (2/2), Professional writing (2/2), Python (1/2), MATLAB (1/2), Lab techniques (1/2) |
 | Animal Science | 01.0901 | 6 | Public speaking (6/6), Professional writing (6/6), Excel (lookups, pivots) (3/6) |
-| Cell Biology and Neuroscience | 26.0401 | 13 | Public speaking (13/13), Professional writing (13/13), Lab techniques (12/13), Excel (lookups, pivots) (7/13) |
-| Electrical and Computer Engineering | 14.1001 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (5/7), Python (5/7), MATLAB (5/7), Lab techniques (4/7) |
-| Genetics | 26.0801 | 6 | Public speaking (6/6), Professional writing (6/6), Lab techniques (6/6), Excel (lookups, pivots) (4/6), R or SPSS (3/6) |
+| Cell Biology and Neuroscience | 26.0401 | 13 | Public speaking (13/13), Professional writing (13/13), Lab techniques (9/13), Excel (lookups, pivots) (7/13) |
+| Electrical and Computer Engineering | 14.1001 | 7 | Public speaking (7/7), Professional writing (7/7), Excel (lookups, pivots) (5/7), Python (5/7), MATLAB (5/7) |
+| Genetics | 26.0801 | 6 | Public speaking (6/6), Professional writing (6/6), Lab techniques (5/6), Excel (lookups, pivots) (4/6), R or SPSS (3/6) |
 | Labor and Employment Relations | 52.1002 | 10 | Public speaking (10/10), Professional writing (10/10), Excel (lookups, pivots) (9/10) |
-| Public Administration | 44.0401 | 13 | Public speaking (13/13), Professional writing (13/13), Excel (lookups, pivots) (10/13), Financial modeling (7/13) |
+| Public Administration | 44.0401 | 13 | Public speaking (13/13), Professional writing (13/13), Excel (lookups, pivots) (10/13) |
 | Sport Management | 31.0504 | 3 | Public speaking (3/3), Professional writing (2/3) |
 | Digital Studies | 09.0702 | 6 | Public speaking (6/6), Professional writing (6/6), Excel (lookups, pivots) (3/6) |
 

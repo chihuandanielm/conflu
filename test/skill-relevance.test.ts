@@ -91,3 +91,21 @@ test("stand-in skills: 3.5 or more, Financial modeling only on business and fina
   assert.ok(rel.paths["software-engineering"].first.includes("dsa"));
   assert.ok(rel.paths["clinical-lab-science"].first.includes("lab"));
 });
+
+test("majors: a stand-in needs 3.5 in half the major's occupations; modeling only from business majors, algorithms practice only from software and data majors", () => {
+  const clusterOf = new Map(read("majors.json").majors.map((m: { id: string; cluster: string }) => [m.id, m.cluster]));
+  for (const [id, m] of Object.entries(rel.majors) as [string, any][]) {
+    for (const s of ["modeling", "dsa", "lab"]) if (m.first.includes(s)) {
+      assert.equal(m.evidence[s].minImportance, 3.5, `${id}: ${s}`);
+      assert.ok(m.evidence[s].meets * 2 >= m.evidence[s].of, `${id}: ${s}`);
+    }
+    if (m.first.includes("modeling")) assert.equal(clusterOf.get(id), "business", `${id}: Financial modeling`);
+    if (m.first.includes("dsa")) {
+      assert.equal(clusterOf.get(id), "tech-engineering", `${id}: algorithms practice`);
+      assert.ok(m.rankedOn.filter((c: string) => c.startsWith("15-")).length * 2 >= m.rankedOn.length, `${id}: software or data roles`);
+    }
+  }
+  assert.ok(!rel.majors["nursing"].first.includes("lab"));
+  assert.ok(rel.majors["biochemistry"].first.includes("lab"));
+  assert.ok(rel.majors["finance"].first.includes("modeling"));
+});

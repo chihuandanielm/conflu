@@ -19,7 +19,7 @@
     "tier1": 4,
     "tier2": 3.5,
     "maxFirst": 10,
-    "text": "A rated skill (importance on O*NET's 1-5 scale) shows first at 3.0 (Important) or above; tier 1 at 4.0 (Very important), tier 2 at 3.5. Software shows first when O*NET flags it In Demand for one of the path's occupations (tier 1); software O*NET lists for the occupation without that flag leads the '+ more' list (tier 3). For a major, a skill shows first when it meets the same test in at least half of the major's crosswalked occupations (postsecondary teaching left out unless it is all the crosswalk has). Three skills have no exact O*NET measure and use a stand-in (Financial modeling: Economics and Accounting knowledge; Data structures and algorithms practice: Programming; Lab techniques: Science). On a path a stand-in shows first only at 3.5 or above, Financial modeling only on business and finance paths (area business-finance), and algorithms practice only on software engineering, data analytics, AI and machine learning engineering, and game development (M04 review).",
+    "text": "A rated skill (importance on O*NET's 1-5 scale) shows first at 3.0 (Important) or above; tier 1 at 4.0 (Very important), tier 2 at 3.5. Software shows first when O*NET flags it In Demand for one of the path's occupations (tier 1); software O*NET lists for the occupation without that flag leads the '+ more' list (tier 3). For a major, a skill shows first when it meets the same test in at least half of the major's crosswalked occupations (postsecondary teaching left out unless it is all the crosswalk has). Three skills have no exact O*NET measure and use a stand-in (Financial modeling: Economics and Accounting knowledge; Data structures and algorithms practice: Programming; Lab techniques: Science). On a path a stand-in shows first only at 3.5 or above, Financial modeling only on business and finance paths (area business-finance), and algorithms practice only on software engineering, data analytics, AI and machine learning engineering, and game development (M04 review). A major adds a stand-in by the same 3.5, in at least half of its occupations: Financial modeling only from business-cluster majors, algorithms practice only from tech-engineering majors whose occupations are mostly software or data roles (SOC 15-) (owner decision 2026-12-10).",
     "standIn": 3.5
   },
   "measures": {
@@ -39,6 +39,9 @@
       "minImportance": 3.5,
       "areas": [
         "business-finance"
+      ],
+      "majorClusters": [
+        "business"
       ]
     },
     "python": {
@@ -84,7 +87,11 @@
         "data-analytics",
         "ai-ml-engineering",
         "game-interactive-media"
-      ]
+      ],
+      "majorClusters": [
+        "tech-engineering"
+      ],
+      "majorSoc": "15-"
     },
     "git": {
       "onet": "Software: Git, GitHub, GitLab",
@@ -6459,7 +6466,6 @@
         "writing",
         "python",
         "sql",
-        "dsa",
         "excel"
       ],
       "evidence": {
@@ -6476,10 +6482,6 @@
           "meets": 17
         },
         "sql": {
-          "of": 24,
-          "meets": 16
-        },
-        "dsa": {
           "of": 24,
           "meets": 16
         },
@@ -6548,7 +6550,6 @@
         "speaking",
         "writing",
         "python",
-        "dsa",
         "sql"
       ],
       "evidence": {
@@ -6561,10 +6562,6 @@
           "meets": 16
         },
         "python": {
-          "of": 16,
-          "meets": 11
-        },
-        "dsa": {
           "of": 16,
           "meets": 11
         },
@@ -6615,7 +6612,6 @@
         "speaking",
         "writing",
         "excel",
-        "lab",
         "python",
         "cad"
       ],
@@ -6631,10 +6627,6 @@
         "excel": {
           "of": 7,
           "meets": 6
-        },
-        "lab": {
-          "of": 7,
-          "meets": 5
         },
         "python": {
           "of": 7,
@@ -6673,8 +6665,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "lab"
+        "excel"
       ],
       "evidence": {
         "speaking": {
@@ -6686,10 +6677,6 @@
           "meets": 3
         },
         "excel": {
-          "of": 3,
-          "meets": 2
-        },
-        "lab": {
           "of": 3,
           "meets": 2
         }
@@ -6730,8 +6717,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "lab"
+        "excel"
       ],
       "evidence": {
         "speaking": {
@@ -6743,10 +6729,6 @@
           "meets": 13
         },
         "excel": {
-          "of": 13,
-          "meets": 10
-        },
-        "lab": {
           "of": 13,
           "meets": 10
         }
@@ -6789,8 +6771,7 @@
       ],
       "first": [
         "speaking",
-        "writing",
-        "lab"
+        "writing"
       ],
       "evidence": {
         "speaking": {
@@ -6800,10 +6781,6 @@
         "writing": {
           "of": 6,
           "meets": 6
-        },
-        "lab": {
-          "of": 6,
-          "meets": 3
         }
       },
       "verification": {
@@ -6852,7 +6829,8 @@
         },
         "lab": {
           "of": 7,
-          "meets": 7
+          "meets": 6,
+          "minImportance": 3.5
         },
         "excel": {
           "of": 7,
@@ -6888,8 +6866,7 @@
       ],
       "first": [
         "speaking",
-        "writing",
-        "lab"
+        "writing"
       ],
       "evidence": {
         "speaking": {
@@ -6899,10 +6876,6 @@
         "writing": {
           "of": 5,
           "meets": 5
-        },
-        "lab": {
-          "of": 5,
-          "meets": 3
         }
       },
       "verification": {
@@ -6930,9 +6903,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "modeling",
-        "lab"
+        "excel"
       ],
       "evidence": {
         "speaking": {
@@ -6944,14 +6915,6 @@
           "meets": 2
         },
         "excel": {
-          "of": 2,
-          "meets": 1
-        },
-        "modeling": {
-          "of": 2,
-          "meets": 1
-        },
-        "lab": {
           "of": 2,
           "meets": 1
         }
@@ -7086,7 +7049,8 @@
         },
         "modeling": {
           "of": 14,
-          "meets": 13
+          "meets": 10,
+          "minImportance": 3.5
         }
       },
       "verification": {
@@ -7147,7 +7111,8 @@
         },
         "modeling": {
           "of": 7,
-          "meets": 6
+          "meets": 5,
+          "minImportance": 3.5
         }
       },
       "verification": {
@@ -7182,8 +7147,7 @@
       "first": [
         "excel",
         "speaking",
-        "writing",
-        "modeling"
+        "writing"
       ],
       "evidence": {
         "excel": {
@@ -7197,10 +7161,6 @@
         "writing": {
           "of": 7,
           "meets": 7
-        },
-        "modeling": {
-          "of": 7,
-          "meets": 4
         }
       },
       "verification": {
@@ -7239,8 +7199,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "modeling"
+        "excel"
       ],
       "evidence": {
         "speaking": {
@@ -7252,10 +7211,6 @@
           "meets": 11
         },
         "excel": {
-          "of": 11,
-          "meets": 7
-        },
-        "modeling": {
           "of": 11,
           "meets": 7
         }
@@ -7594,8 +7549,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "lab"
+        "excel"
       ],
       "evidence": {
         "speaking": {
@@ -7609,10 +7563,6 @@
         "excel": {
           "of": 9,
           "meets": 8
-        },
-        "lab": {
-          "of": 9,
-          "meets": 6
         }
       },
       "verification": {
@@ -7816,8 +7766,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "lab"
+        "excel"
       ],
       "evidence": {
         "speaking": {
@@ -7831,10 +7780,6 @@
         "excel": {
           "of": 11,
           "meets": 9
-        },
-        "lab": {
-          "of": 11,
-          "meets": 7
         }
       },
       "verification": {
@@ -7985,7 +7930,8 @@
         },
         "lab": {
           "of": 5,
-          "meets": 3
+          "meets": 3,
+          "minImportance": 3.5
         }
       },
       "verification": {
@@ -8036,7 +7982,8 @@
         },
         "lab": {
           "of": 7,
-          "meets": 7
+          "meets": 4,
+          "minImportance": 3.5
         }
       },
       "verification": {
@@ -8117,16 +8064,11 @@
       ],
       "first": [
         "excel",
-        "modeling",
         "speaking",
         "writing"
       ],
       "evidence": {
         "excel": {
-          "of": 1,
-          "meets": 1
-        },
-        "modeling": {
           "of": 1,
           "meets": 1
         },
@@ -8162,8 +8104,7 @@
         "speaking",
         "writing",
         "excel",
-        "cad",
-        "lab"
+        "cad"
       ],
       "evidence": {
         "speaking": {
@@ -8179,10 +8120,6 @@
           "meets": 2
         },
         "cad": {
-          "of": 3,
-          "meets": 2
-        },
-        "lab": {
           "of": 3,
           "meets": 2
         }
@@ -8231,7 +8168,8 @@
         },
         "lab": {
           "of": 4,
-          "meets": 4
+          "meets": 3,
+          "minImportance": 3.5
         },
         "python": {
           "of": 4,
@@ -8265,8 +8203,7 @@
         "speaking",
         "writing",
         "python",
-        "r",
-        "lab"
+        "r"
       ],
       "evidence": {
         "excel": {
@@ -8286,10 +8223,6 @@
           "meets": 1
         },
         "r": {
-          "of": 2,
-          "meets": 1
-        },
-        "lab": {
           "of": 2,
           "meets": 1
         }
@@ -8352,8 +8285,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "lab"
+        "excel"
       ],
       "evidence": {
         "speaking": {
@@ -8365,10 +8297,6 @@
           "meets": 8
         },
         "excel": {
-          "of": 8,
-          "meets": 7
-        },
-        "lab": {
           "of": 8,
           "meets": 7
         }
@@ -8477,8 +8405,7 @@
         "excel",
         "speaking",
         "writing",
-        "language",
-        "lab"
+        "language"
       ],
       "evidence": {
         "excel": {
@@ -8494,10 +8421,6 @@
           "meets": 1
         },
         "language": {
-          "of": 1,
-          "meets": 1
-        },
-        "lab": {
           "of": 1,
           "meets": 1
         }
@@ -8532,8 +8455,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "lab"
+        "excel"
       ],
       "evidence": {
         "speaking": {
@@ -8547,10 +8469,6 @@
         "excel": {
           "of": 11,
           "meets": 10
-        },
-        "lab": {
-          "of": 11,
-          "meets": 6
         }
       },
       "verification": {
@@ -8621,8 +8539,7 @@
         "speaking",
         "writing",
         "excel",
-        "cad",
-        "lab"
+        "cad"
       ],
       "evidence": {
         "speaking": {
@@ -8638,10 +8555,6 @@
           "meets": 4
         },
         "cad": {
-          "of": 5,
-          "meets": 4
-        },
-        "lab": {
           "of": 5,
           "meets": 4
         }
@@ -8681,8 +8594,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "lab"
+        "excel"
       ],
       "evidence": {
         "speaking": {
@@ -8696,10 +8608,6 @@
         "excel": {
           "of": 12,
           "meets": 7
-        },
-        "lab": {
-          "of": 12,
-          "meets": 6
         }
       },
       "verification": {
@@ -8787,8 +8695,8 @@
       "first": [
         "speaking",
         "writing",
-        "lab",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -8799,13 +8707,14 @@
           "of": 8,
           "meets": 8
         },
-        "lab": {
-          "of": 8,
-          "meets": 8
-        },
         "excel": {
           "of": 8,
           "meets": 6
+        },
+        "lab": {
+          "of": 8,
+          "meets": 6,
+          "minImportance": 3.5
         }
       },
       "verification": {
@@ -8888,8 +8797,8 @@
       "first": [
         "speaking",
         "writing",
-        "lab",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -8900,13 +8809,14 @@
           "of": 7,
           "meets": 7
         },
-        "lab": {
-          "of": 7,
-          "meets": 7
-        },
         "excel": {
           "of": 7,
           "meets": 5
+        },
+        "lab": {
+          "of": 7,
+          "meets": 5,
+          "minImportance": 3.5
         }
       },
       "verification": {
@@ -8943,7 +8853,6 @@
         "excel",
         "speaking",
         "writing",
-        "modeling",
         "sql",
         "python",
         "viz"
@@ -8960,10 +8869,6 @@
         "writing": {
           "of": 8,
           "meets": 8
-        },
-        "modeling": {
-          "of": 8,
-          "meets": 5
         },
         "sql": {
           "of": 8,
@@ -9176,7 +9081,8 @@
         },
         "lab": {
           "of": 2,
-          "meets": 2
+          "meets": 1,
+          "minImportance": 3.5
         }
       },
       "verification": {
@@ -9206,7 +9112,6 @@
         "excel",
         "python",
         "sql",
-        "dsa",
         "viz"
       ],
       "evidence": {
@@ -9227,10 +9132,6 @@
           "meets": 3
         },
         "sql": {
-          "of": 4,
-          "meets": 3
-        },
-        "dsa": {
           "of": 4,
           "meets": 3
         },
@@ -9275,8 +9176,8 @@
       "first": [
         "speaking",
         "writing",
-        "lab",
-        "excel"
+        "excel",
+        "lab"
       ],
       "evidence": {
         "speaking": {
@@ -9287,13 +9188,14 @@
           "of": 10,
           "meets": 10
         },
-        "lab": {
-          "of": 10,
-          "meets": 8
-        },
         "excel": {
           "of": 10,
           "meets": 5
+        },
+        "lab": {
+          "of": 10,
+          "meets": 5,
+          "minImportance": 3.5
         }
       },
       "verification": {
@@ -9383,8 +9285,7 @@
         "writing",
         "python",
         "sql",
-        "r",
-        "lab"
+        "r"
       ],
       "evidence": {
         "excel": {
@@ -9410,10 +9311,6 @@
         "r": {
           "of": 10,
           "meets": 6
-        },
-        "lab": {
-          "of": 10,
-          "meets": 5
         }
       },
       "verification": {
@@ -9464,7 +9361,8 @@
         },
         "lab": {
           "of": 2,
-          "meets": 2
+          "meets": 1,
+          "minImportance": 3.5
         }
       },
       "verification": {
@@ -9651,7 +9549,6 @@
       "first": [
         "speaking",
         "writing",
-        "lab",
         "excel"
       ],
       "evidence": {
@@ -9662,10 +9559,6 @@
         "writing": {
           "of": 5,
           "meets": 5
-        },
-        "lab": {
-          "of": 5,
-          "meets": 4
         },
         "excel": {
           "of": 5,
@@ -9710,8 +9603,7 @@
         "writing",
         "excel",
         "sql",
-        "python",
-        "dsa"
+        "python"
       ],
       "evidence": {
         "speaking": {
@@ -9731,10 +9623,6 @@
           "meets": 9
         },
         "python": {
-          "of": 13,
-          "meets": 8
-        },
-        "dsa": {
           "of": 13,
           "meets": 8
         }
@@ -9849,7 +9737,8 @@
         },
         "lab": {
           "of": 2,
-          "meets": 1
+          "meets": 1,
+          "minImportance": 3.5
         }
       },
       "verification": {
@@ -9947,7 +9836,8 @@
         },
         "lab": {
           "of": 13,
-          "meets": 12
+          "meets": 9,
+          "minImportance": 3.5
         },
         "excel": {
           "of": 13,
@@ -9994,8 +9884,7 @@
         "writing",
         "excel",
         "python",
-        "matlab",
-        "lab"
+        "matlab"
       ],
       "evidence": {
         "speaking": {
@@ -10017,10 +9906,6 @@
         "matlab": {
           "of": 7,
           "meets": 5
-        },
-        "lab": {
-          "of": 7,
-          "meets": 4
         }
       },
       "verification": {
@@ -10070,7 +9955,8 @@
         },
         "lab": {
           "of": 6,
-          "meets": 6
+          "meets": 5,
+          "minImportance": 3.5
         },
         "excel": {
           "of": 6,
@@ -10174,8 +10060,7 @@
       "first": [
         "speaking",
         "writing",
-        "excel",
-        "modeling"
+        "excel"
       ],
       "evidence": {
         "speaking": {
@@ -10189,10 +10074,6 @@
         "excel": {
           "of": 13,
           "meets": 10
-        },
-        "modeling": {
-          "of": 13,
-          "meets": 7
         }
       },
       "verification": {

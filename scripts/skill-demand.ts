@@ -39,8 +39,10 @@ const csv = (name: string) => parseCsv(readFileSync(join(dir, `${name}.csv`), "u
 
 type Measure = {
   kind: "rated" | "software"; file?: string; element?: string; examples?: string[]; categories?: string[];
-  /** A stand-in (no exact O*NET measure): on a path it needs `minImportance`, and only on these `areas` or `paths`. */
+  /** A stand-in (no exact O*NET measure): it needs `minImportance`, and shows only on these `areas` or `paths`,
+   *  and is added only by majors in these `majorClusters` (dsa: also software or data roles, SOC 15-). */
   standIn?: boolean; minImportance?: number; areas?: string[]; paths?: string[];
+  majorClusters?: string[]; majorSoc?: string;
 };
 const data = JSON.parse(readFileSync(file, "utf8"));
 const measures = data.measures as Record<string, Measure>;
@@ -114,17 +116,31 @@ for (const [pathId, p] of Object.entries(data.paths) as [string, any][]) {
   p.evidence = Object.fromEntries(ranked.map((r) => [r.opt, r.ev]));
 }
 
-for (const m of Object.values(data.majors) as any[]) {
+const clusterOf = new Map<string, string>(
+  JSON.parse(readFileSync(join(root, "data/majors.json"), "utf8")).majors.map((m: { id: string; cluster: string }) => [m.id, m.cluster]));
+/** Whether a major may add a stand-in at all (owner decision 2026-12-10): the same 3.5 as paths, and the right majors. */
+function majorAllows(opt: string, majorId: string, codes: string[]): boolean {
+  const m = measures[opt];
+  if (!m.standIn) return true;
+  if (m.majorClusters && !m.majorClusters.includes(clusterOf.get(majorId) ?? "")) return false;
+  if (m.majorSoc && codes.filter((c) => c.startsWith(m.majorSoc!)).length * 2 < codes.length) return false;
+  return true;
+}
+const meetsFor = (opt: string, e: Ev) =>
+  isFirst(opt, e) && (!measures[opt].standIn || (e?.importance ?? 0) >= (measures[opt].minImportance ?? rule.important));
+
+for (const [majorId, m] of Object.entries(data.majors) as [string, any][]) {
   const withData = (m.occupations as string[]).filter((c) => rated.has(c));
   const nonTeaching = withData.filter((c) => !c.startsWith("25-1"));
   const codes = nonTeaching.length ? nonTeaching : withData;
-  const rows = order.map((opt) => {
-    const hits = codes.filter((c) => isFirst(opt, evidence(opt, c)));
+  const rows = order.filter((opt) => majorAllows(opt, majorId, codes)).map((opt) => {
+    const hits = codes.filter((c) => meetsFor(opt, evidence(opt, c)));
     return { opt, n: hits.length };
   }).filter((r) => codes.length && r.n * 2 >= codes.length);
   rows.sort((a, b) => b.n - a.n || order.indexOf(a.opt) - order.indexOf(b.opt));
   m.first = rows.map((r) => r.opt);
-  m.evidence = Object.fromEntries(rows.map((r) => [r.opt, { of: codes.length, meets: r.n }]));
+  m.evidence = Object.fromEntries(rows.map((r) => [r.opt,
+    measures[r.opt].standIn ? { of: codes.length, meets: r.n, minImportance: measures[r.opt].minImportance } : { of: codes.length, meets: r.n }]));
   m.rankedOn = codes;
 }
 
