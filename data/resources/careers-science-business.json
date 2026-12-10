@@ -236,8 +236,7 @@
       "verification": {
         "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200,
-        "finalUrl": "https://sorry.rutgers.edu/index.html?foodsci.rutgers.edu/undergraduate/club"
+        "httpStatus": 200
       },
       "tags": [],
       "campuses": [
@@ -839,10 +838,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 403,
-        "note": "Site refused the automated check (HTTP 403); open it by hand."
+        "httpStatus": 200,
+        "finalUrl": "https://careers.bankofamerica.com/en-us/errors/404"
       },
       "tags": []
     },

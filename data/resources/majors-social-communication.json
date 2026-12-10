@@ -289,10 +289,9 @@
       "status": "paused",
       "statusNote": "The 2026 application cycle was postponed pending State Department updates.",
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -511,9 +510,8 @@
       "verification": {
         "state": "blocked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 503,
-        "finalUrl": "https://www.socialworkers.org/maintenance",
-        "note": "Site refused the automated check (HTTP 503); open it by hand."
+        "httpStatus": null,
+        "note": "Site refused the automated check (timed out); open it by hand."
       },
       "tags": []
     },

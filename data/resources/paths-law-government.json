@@ -157,9 +157,8 @@
       "verification": {
         "state": "blocked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 503,
-        "finalUrl": "https://www.socialworkers.org/maintenance",
-        "note": "Site refused the automated check (HTTP 503); open it by hand."
+        "httpStatus": null,
+        "note": "Site refused the automated check (timed out); open it by hand."
       },
       "tags": []
     },
@@ -439,10 +438,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -523,8 +521,8 @@
       "verification": {
         "state": "search-confirmed",
         "checkedOn": "2026-12-10",
-        "note": "Confirmed by search; automated check was refused (bot wall).",
-        "httpStatus": 200
+        "note": "Confirmed by search; automated check was refused (HTTP 403).",
+        "httpStatus": 403
       },
       "tags": []
     },

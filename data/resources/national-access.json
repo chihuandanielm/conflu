@@ -385,10 +385,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -427,9 +426,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
+        "state": "blocked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 200
+        "httpStatus": 200,
+        "note": "Site refused the automated check (bot wall); open it by hand."
       },
       "tags": []
     },
@@ -642,15 +642,15 @@
       "status": "active",
       "statusNote": null,
       "verification": {
+        "state": "link-checked",
+        "checkedOn": "2026-12-10",
+        "httpStatus": 200,
         "areas": {
           "source": "https://www.outforundergrad.org",
           "checkedOn": "2026-12-10",
           "quote": "career conferences for LGBTQ+ undergrads in business, tech, engineering, and marketing",
           "via": "the description recorded from the official page when its link was checked on 2026-12-09"
-        },
-        "state": "link-checked",
-        "checkedOn": "2026-12-10",
-        "httpStatus": 200
+        }
       },
       "tags": []
     },
@@ -771,10 +771,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -852,10 +851,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1244,10 +1242,9 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": 202,
-        "note": "Site refused the automated check (bot wall); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
@@ -1829,10 +1826,9 @@
       "status": "ended",
       "statusNote": "Ran its final cohort in summer 2026 after RWJF ended funding; there is no 2027 cohort (shpep.org and AAMC both say so). Kept so the site can suggest alternatives.",
       "verification": {
-        "state": "blocked",
+        "state": "link-checked",
         "checkedOn": "2026-12-10",
-        "httpStatus": null,
-        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
+        "httpStatus": 200
       },
       "tags": []
     },
