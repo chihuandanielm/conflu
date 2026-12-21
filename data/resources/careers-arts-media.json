@@ -36,7 +36,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -71,7 +71,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -113,7 +113,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -153,7 +153,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": null,
         "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
       },
@@ -193,7 +193,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -228,7 +228,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -271,7 +271,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -312,7 +312,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -351,7 +351,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -392,7 +392,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -428,7 +428,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -469,7 +469,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -509,7 +509,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -551,7 +551,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -593,7 +593,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -634,7 +634,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -676,7 +676,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -715,7 +715,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -749,7 +749,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -790,7 +790,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -829,7 +829,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -863,7 +863,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []

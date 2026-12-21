@@ -38,7 +38,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200,
         "finalUrl": "https://www.ift.org/ift-membership/membership-types/student"
       },
@@ -80,7 +80,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200,
         "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/smart-snacks-for-kids-product-development-competition"
       },
@@ -122,7 +122,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200,
         "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/developing-solutions-for-developing-countries-product-development-competition"
       },
@@ -163,7 +163,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200,
         "finalUrl": "https://www.ift.org/advance-your-career/students/student-competitions/undergraduate-research-competition"
       },
@@ -207,7 +207,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -246,7 +246,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200,
         "finalUrl": "https://www.ift.org/advance-your-career/find-a-job"
       },
@@ -290,7 +290,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -329,7 +329,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -371,7 +371,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -412,7 +412,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -452,10 +452,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-15",
-        "httpStatus": 200,
-        "finalUrl": "https://www.pepsicojobs.com/students"
+        "state": "blocked",
+        "checkedOn": "2026-12-21",
+        "httpStatus": null,
+        "note": "Site refused the automated check (UND_ERR_CONNECT_TIMEOUT); open it by hand."
       },
       "tags": []
     },
@@ -495,7 +495,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -535,7 +535,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200,
         "finalUrl": "https://www.ncat.org/sustainable-agriculture/attra/"
       },
@@ -576,7 +576,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -614,7 +614,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -652,7 +652,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -690,7 +690,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -731,7 +731,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -772,7 +772,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -814,8 +814,9 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
-        "httpStatus": 200
+        "checkedOn": "2026-12-21",
+        "httpStatus": 200,
+        "finalUrl": "https://www.njagsociety.org/fah/volunteer-calendar/"
       },
       "tags": []
     },
@@ -859,7 +860,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -904,7 +905,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200,
         "finalUrl": "https://www.epa.gov/careers/students"
       },
@@ -945,7 +946,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -988,7 +989,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1031,7 +1032,7 @@
       "statusNote": null,
       "verification": {
         "state": "blocked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 403,
         "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
@@ -1073,7 +1074,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1117,7 +1118,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1159,7 +1160,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1200,7 +1201,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200,
         "finalUrl": "https://aecom.com/careers/graduates-and-early-careers/americas/"
       },
@@ -1242,7 +1243,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1287,9 +1288,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-15",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-21",
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -1343,7 +1345,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1379,7 +1381,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (bot wall).",
         "httpStatus": 200
       },
@@ -1436,7 +1438,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1492,7 +1494,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1548,7 +1550,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200,
         "finalUrl": "https://btaa.org/resources-for/students/srop/campus-profiles"
       },
@@ -1602,7 +1604,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1648,7 +1650,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1696,7 +1698,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1743,7 +1745,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1789,9 +1791,10 @@
       "status": "active",
       "statusNote": null,
       "verification": {
-        "state": "link-checked",
-        "checkedOn": "2026-12-15",
-        "httpStatus": 200
+        "state": "blocked",
+        "checkedOn": "2026-12-21",
+        "httpStatus": 403,
+        "note": "Site refused the automated check (HTTP 403); open it by hand."
       },
       "tags": []
     },
@@ -1835,7 +1838,7 @@
       "statusNote": null,
       "verification": {
         "state": "search-confirmed",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "note": "Confirmed by search; automated check was refused (HTTP 403).",
         "httpStatus": 403
       },
@@ -1878,7 +1881,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1924,7 +1927,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -1965,7 +1968,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
@@ -2007,7 +2010,7 @@
       "statusNote": null,
       "verification": {
         "state": "link-checked",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-21",
         "httpStatus": 200
       },
       "tags": []
